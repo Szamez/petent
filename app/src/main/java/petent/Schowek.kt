@@ -36,6 +36,15 @@ class Schowek(pliki: File, podreczne: File, private val klucz: () -> SecretKey =
     fun usunGotowe() { gotowe.deleteRecursively() }
 
     companion object {
+        /** Do szkicu dopisujemy wzór i nazwy rubryk, żeby po zmianie druku wpisy nie trafiły pod te same numery w innym miejscu. */
+        private fun podpis(p: Pole) = "${p.sek}|${p.t}|${p.typ}"
+        fun zOpisem(d: Dokument, w: Map<String, String>) = w.filterValues { it.isNotBlank() }.let { n -> if (n.isEmpty()) n else n + ("#wzor" to d.wersja) + d.pola.filter { it.id in n }.associate { "#" + it.id to podpis(it) } }
+        /** Wpisy ze szkicu i liczba tych, których nie ma gdzie przenieść (-1: ten sam wzór). */
+        fun przenies(d: Dokument, x: Map<String, String>): Pair<Map<String, String>, Int> {
+            val w = x.filterKeys { !it.startsWith("#") }; if ((x["#wzor"] ?: d.wersja) == d.wersja) return w to -1
+            val n = w.mapNotNull { (id, v) -> d.pola.filter { podpis(it) == x["#$id"] }.let { l -> l.find { it.id == id } ?: l.singleOrNull() }?.let { it.id to v } }.toMap()
+            return n to w.size - n.size
+        }
         private const val ALG = "AES/GCM/NoPadding"
         private fun kluczTelefonu(): SecretKey {
             val ks = KeyStore.getInstance("AndroidKeyStore").apply { load(null) }

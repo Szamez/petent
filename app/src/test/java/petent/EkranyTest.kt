@@ -17,7 +17,7 @@ import javax.crypto.spec.SecretKeySpec
 class EkranyTest {
     @get:Rule val p = Paparazzi(deviceConfig = DeviceConfig.PIXEL_5.copy(softButtons = false), theme = "android:Theme.Material.Light.NoActionBar")
     private val tmp = Files.createTempDirectory("petent").toFile()
-    private fun magazyn(szkice: Boolean = false) = Schowek(tmp, tmp) { SecretKeySpec(ByteArray(32) { 7 }, "AES") }.let { s -> if (szkice) s.zapisz("pobyt-staly", mapOf("nazwisko" to "Kowalski", "imię imiona" to "Jan", "numer pesel" to "44051401358")); Magazyn(probne(tmp), s) }
+    private fun magazyn(szkice: Boolean = false) = Schowek(tmp, tmp) { SecretKeySpec(ByteArray(32) { 7 }, "AES") }.let { s -> if (szkice) s.zapisz("pobyt-staly", mapOf("nazwisko" to "Kowalski", "imię imiona" to "Jan", "numer pesel" to "44051401358")); Magazyn(probne(tmp), s, Polozenia(File(tmp, "adresy.json")) { "{}" }) }
     private fun ekran(n: String, start: List<String> = emptyList(), z: Zakladka = Zakladka.DOKUMENTY, ciemny: Boolean = false, szkice: Boolean = false) {
         if (ciemny) p.unsafeUpdateConfig(DeviceConfig.PIXEL_5.copy(softButtons = false, nightMode = NightMode.NIGHT))
         val m = magazyn(szkice); p.snapshot(n) { Z { MotywPetent(ciemny) { Petent(m, start = start, poczatkowa = z, sprawdzaj = false) } } }
@@ -31,9 +31,10 @@ class EkranyTest {
     @Test fun sprawy() = ekran("sprawy", z = Zakladka.SPRAWY)
     @Test fun sprawa() = ekran("sprawa", listOf("sprawa:zameldowanie"))
     @Test fun urzedy() = ekran("urzedy", z = Zakladka.URZEDY)
+    @Test fun kartaUrzedu() = p.snapshot("karta-urzedu") { Z { MotywPetent(false) { KartaUrzedu(Urzad("us", "Urząd Skarbowy Kraków-Stare Miasto", "Kraków", "Kraków", "Kraków", "ul. Krowoderskich Zuchów 2", "31-272", "122618200", "https://www.gov.pl", ""), "2,3 km w linii prostej", 0, 10, {}, {}, {}) } } }
     @Test fun powiadomienia() = ekran("powiadomienia", z = Zakladka.POWIADOMIENIA)
     @Test fun oAplikacji() = ekran("o-aplikacji", listOf("o:"))
-    @Test fun gotowe() { val m = magazyn(true); val d = m.dane.dokument("pobyt-staly"); p.snapshot("gotowe") { Z { MotywPetent(false) { EkranGotowe(m, d, m.schowek.wczytaj("pobyt-staly"), null, {}) {} } } } }
+    @Test fun gotowe() { val m = magazyn(true); val d = m.dane.dokument("pobyt-staly"); p.snapshot("gotowe") { Z { MotywPetent(false) { EkranGotowe(m, d, m.dane.indeks, m.schowek.wczytaj("pobyt-staly"), null, {}) {} } } } }
     @Test fun rubryka() { val m = magazyn(true); val d = m.dane.dokument("pit-37"); p.snapshot("rubryka") { MotywPetent(false) { androidx.compose.material3.Surface { Rubryka(d, d.pola.first { it.id == "52" }, "12345,6", null, {}, {}, {}, {}, {}) } } } }
 
     @Test fun kadrMaDobryRozmiar() { val b = wytnij(Bitmap.createBitmap(3000, 2000, Bitmap.Config.ARGB_8888), 1f, 0f, 0f); assertEquals(826, b.width); assertEquals(1062, b.height) }

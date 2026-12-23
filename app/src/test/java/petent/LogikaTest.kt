@@ -38,19 +38,63 @@ class LogikaTest {
             d.pola.forEach { p -> assertTrue("${d.id} ${p.id}", p.s in d.strony.indices && p.t.isNotBlank() && p.o.isNotBlank()); if (p.typ == "opcje" || p.typ == "skresl") assertTrue("${d.id} ${p.id}", p.op.isNotEmpty()) }
         }
         val s = dane.sprawy(); assertTrue(s.size >= 50); s.forEach { x -> assertTrue(x.id, x.zrodlo.startsWith("https://") && x.koszt + x.gdzie + x.online != ""); assertTrue(x.id, x.dokumenty.all { it in ids }); assertTrue(x.id, x.urzad.isEmpty() || x.urzad in RODZAJE || x.urzad == "nfz") }
-        assertTrue(dane.urzedy().size > 6000)
+        val u = dane.urzedy(); assertTrue(u.size > 6000); assertTrue(u.all { it.punkt != null && it.punkt!!.lat in 48.9..55.0 && it.punkt!!.lon in 14.0..24.3 })
     }
 
     /** Pełna aktualizacja z podstawionego serwera, a potem uszkodzony plik: stare dane mają zostać. */
     @Test fun aktualizacja() {
         val kat = File(tmp, "proba"); val dane = probne(kat); val z = Zmiana("nowa1", "2027-01-01", "zmiana", cel = "pit-37", tytul = "PIT-37", tresc = "x")
         val zm = JSON.encodeToString(kotlinx.serialization.builtins.ListSerializer(Zmiana.serializer()), listOf(z) + dane.zmiany()).encodeToByteArray()
-        fun indeks(data: String, suma: String) = JSON.encodeToString(Indeks.serializer(), dane.indeks.copy(sprawdzono = data, pliki = dane.indeks.pliki + ("zmiany.json" to Plik(suma, zm.size.toLong())))).encodeToByteArray()
+        val t = java.time.Instant.parse("2099-06-01T00:00:00Z"); fun indeks(data: String, suma: String) = JSON.encodeToString(Indeks.serializer(), dane.indeks.copy(sprawdzono = data, pliki = dane.indeks.pliki + ("zmiany.json" to Plik(suma, zm.size.toLong())))).encodeToByteArray()
         val dobry = indeks("2099-01-01T00:00:00+00:00", Dane.sha(zm))
-        assertEquals(listOf(z), dane.aktualizuj { p, _ -> if (p == "indeks.json") dobry else zm }); assertEquals("nowa1", dane.zmiany()[0].id); assertEquals("2099-01-01T00:00:00+00:00", probne(kat).indeks.sprawdzono)
-        val zly = indeks("2099-02-01T00:00:00+00:00", "0".repeat(64)); assertThrows(IOException::class.java) { dane.aktualizuj { p, _ -> if (p == "indeks.json") zly else zm } }
+        assertEquals(listOf(z), dane.aktualizuj(t) { p, _ -> if (p == "indeks.json") dobry else zm }); assertEquals("nowa1", dane.zmiany()[0].id); assertEquals("2099-01-01T00:00:00+00:00", probne(kat).indeks.sprawdzono)
+        val zly = indeks("2099-02-01T00:00:00+00:00", "0".repeat(64)); assertThrows(IOException::class.java) { dane.aktualizuj(t) { p, _ -> if (p == "indeks.json") zly else zm } }
         assertEquals("2099-01-01T00:00:00+00:00", dane.indeks.sprawdzono); assertEquals("nowa1", dane.zmiany()[0].id)
-        assertEquals(emptyList<Zmiana>(), dane.aktualizuj { _, _ -> dobry })
+        assertEquals(emptyList<Zmiana>(), dane.aktualizuj(t) { _, _ -> dobry })
+    }
+
+    /** Dane podstawione przez włamywacza albo popsute przez automat: aplikacja ma je odrzucić i dalej działać na starych. */
+    @Test fun zlosliweDane() {
+        val kat = File(tmp, "atak"); val dane = probne(kat); val stary = dane.indeks; val t = java.time.Instant.parse("2099-06-01T00:00:00Z")
+        fun proba(data: String, zmien: Map<String, ByteArray> = emptyMap(), pliki: Map<String, Plik> = emptyMap()) {
+            val ix = JSON.encodeToString(Indeks.serializer(), stary.copy(sprawdzono = data, pliki = stary.pliki + zmien.mapValues { Plik(Dane.sha(it.value), it.value.size.toLong()) } + pliki)).encodeToByteArray()
+            assertThrows(Exception::class.java) { dane.aktualizuj(t) { p, _ -> if (p == "indeks.json") ix else zmien[p] ?: ByteArray(1) } }
+            assertEquals(stary, dane.indeks); assertEquals(stary, probne(kat).indeks); assertTrue(dane.dokument("pit-37").pola.isNotEmpty())
+        }
+        val d = "2099-05-01T00:00:00Z"; val pit = File("../dane/dokumenty/pit-37.json").readText()
+        proba("2199-01-01T00:00:00Z"); proba(d, mapOf("zmiany.json" to "to nie jest json".encodeToByteArray())); proba(d, mapOf("sprawy.json" to "[]".encodeToByteArray()))
+        proba(d, mapOf("dokumenty/pit-37.json" to pit.replaceFirst("\"s\":0", "\"s\":99").also { assertFalse(it == pit) }.encodeToByteArray()))
+        proba(d, pliki = mapOf("zmiany.json" to Plik("../../szkice/x", 10))); proba(d, pliki = mapOf("zmiany.json" to Plik("a".repeat(64), Long.MAX_VALUE)))
+        assertThrows(Exception::class.java) { dane.aktualizuj(t) { _, _ -> ByteArray(2_000_000) { '['.code.toByte() } } }
+        assertEquals(stary, dane.indeks)
+    }
+    @Test fun adresy() {
+        val d = probne(tmp); listOf("https://www.gov.pl/x", "https://www.podatki.gov.pl/a?b=c", "https://www.zus.pl/", "https://www.abramow.pl").forEach { assertTrue(it, d.bezpiecznaStrona(it)) }
+        listOf("https://gov.pl.oszust.com", "https://podatki-gov.pl", "https://www.gov.pl@oszust.com/", "https://oszust.com/www.gov.pl", "intent://x#Intent;end", "javascript:alert(1)", "file:///data", "https://oszust.com#.gov.pl", "https://oszust.com\\.gov.pl", "").forEach { assertFalse(it, d.bezpiecznaStrona(it)) }
+        assertFalse(d.bezpiecznyMail("a@oszust.com")); assertFalse(d.bezpiecznyMail("a@www.gov.pl?bcc=b@oszust.com")); assertTrue(d.bezpiecznyMail("kancelaria@ms.gov.pl"))
+        // Każdy link i e-mail z naszych własnych danych musi się otwierać.
+        d.sprawy().forEach { s -> assertTrue(s.id, d.bezpiecznaStrona(s.zrodlo) && (s.online.isEmpty() || d.bezpiecznaStrona(s.online)) && (s.email?.adres.isNullOrEmpty() || d.bezpiecznyMail(s.email!!.adres))) }
+        d.indeks.dokumenty.forEach { assertTrue(it.id, d.bezpiecznaStrona(d.dokument(it.id).strona)) }; assertEquals(emptyList<String>(), d.urzedy().map { it.www }.filter { it.isNotEmpty() && !d.bezpiecznaStrona(it) })
+    }
+    /** Urząd zmienił wzór: wpis idzie za nazwą rubryki, a nie za jej numerem. */
+    @Test fun szkicPoZmianieWzoru() {
+        val d = probne(tmp).dokument("pobyt-staly"); val a = pole("tekst").copy(id = "1", t = "Imię"); val b = a.copy(id = "2", t = "Nazwisko"); val c = a.copy(id = "3", t = "Miasto")
+        val stary = d.copy(wersja = "1", pola = listOf(a, b, c)); val nowy = d.copy(wersja = "2", pola = listOf(b.copy(id = "1"), a.copy(id = "2"))); val x = Schowek.zOpisem(stary, mapOf("1" to "JAN", "2" to "KOWALSKI", "3" to "ŁÓDŹ"))
+        assertEquals(mapOf("1" to "KOWALSKI", "2" to "JAN") to 1, Schowek.przenies(nowy, x)); assertEquals(mapOf("1" to "JAN", "2" to "KOWALSKI", "3" to "ŁÓDŹ") to -1, Schowek.przenies(stary, x)); assertEquals(emptyMap<String, String>(), Schowek.zOpisem(d, mapOf("1" to " ")))
+    }
+
+    /** Odpowiedzi skopiowane z usługi GUGiK 23.12.2026. */
+    @Test fun polozenia() {
+        fun u(m: String, pow: String, a: String, k: String) = Urzad("us", "X", m, pow, m, a, k, "", "", "", Punkt(50.0, 21.0))
+        val mielec = """{"type":"address","results":{"1":{"city":"Mielec","citypart":null,"street":"Żeromskiego","number":"26","code":"39-300","jednostka":"{Polska,podkarpackie,mielecki,Mielec}","x":"21.4393011538832","y":"50.2904751229626","accuracy":"1","id":1},"2":{"city":"Mielec","street":"Żurawskiego","number":"26","code":"39-300","jednostka":"{Polska,podkarpackie,mielecki,Mielec}","x":"21.46","y":"50.27","accuracy":"0.571429","id":2}}}"""
+        val a = u("Mielec", "mielecki", "ul. Żeromskiego 26", "39-300"); assertEquals(Punkt(50.2904751229626, 21.4393011538832), Polozenia.wybierz(mielec, a)); assertNull(Polozenia.wybierz(mielec, u("Mielno", "mielecki", "x", "39-300")))
+        assertNull(Polozenia.wybierz(mielec, u("Mielec", "inny", "x", "00-001"))); assertNull(Polozenia.wybierz("""{"type":"address","results":null}""", a))
+        assertEquals(listOf("Warszawa, al. Jana Pawła II 13/15", "Warszawa, al. Jana Pawła II 13", "Warszawa, Jana Pawła II 13"), Polozenia.zapytania(u("Warszawa", "Warszawa", "al. Jana Pawła II 13/15", ""))); assertEquals(listOf("Kraków, Wielopole 17a", "Kraków, Wielopole 17"), Polozenia.zapytania(u("Kraków", "Kraków", "ul. Wielopole 17a", "")))
+        assertEquals(emptyList<String>(), Polozenia.zapytania(u("X", "x", "", "")))
+        val plik = File(tmp, "adresy.json"); var pytan = 0; val p = Polozenia(plik) { q -> pytan++; assertTrue(q, q.endsWith("address=Mielec%2C%20%C5%BBeromskiego%2026")); mielec }
+        assertEquals(Punkt(50.0, 21.0), p.punkt(a)); assertTrue(p.ustal(a)); assertFalse(p.ustal(a)); assertEquals(1, pytan); p.zapisz(); assertEquals(50.2904751229626, Polozenia(plik) { error("bez sieci") }.punkt(a)!!.lat, 1e-9)
+        assertThrows(IOException::class.java) { Polozenia(File(tmp, "b.json")) { throw IOException() }.ustal(a) }
+        assertEquals(252.0, odleglosc(Punkt(52.2298, 21.0118), Punkt(50.0614, 19.9366)), 2.0); assertEquals("350 m w linii prostej", odlegloscPl(.352, true)); assertEquals("2,3 km w linii prostej", odlegloscPl(2.31, true)); assertEquals("około 12 km w linii prostej", odlegloscPl(12.2, false))
     }
 
     @Test fun schowekSzyfruje() {

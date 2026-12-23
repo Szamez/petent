@@ -34,20 +34,21 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
 class MainActivity : ComponentActivity() {
     private var otworz by mutableStateOf<String?>(null)
     override fun onCreate(s: Bundle?) {
-        super.onCreate(s); enableEdgeToEdge(); if (s == null) otworz = intent.getStringExtra("ekran")
-        setContent { MotywPetent { Petent(remember { (application as Aplikacja).let { Magazyn(it.dane, it.schowek, it.getSharedPreferences("petent", 0)) } }, otworz) { otworz = null } } }
+        super.onCreate(s); enableEdgeToEdge(); if (android.os.Build.VERSION.SDK_INT >= 33) setRecentsScreenshotEnabled(false) /* PESEL nie pokaże się na liście ostatnich aplikacji */; if (s == null) otworz = intent.getStringExtra("ekran")
+        setContent { MotywPetent { Petent(remember { (application as Aplikacja).let { Magazyn(it.dane, it.schowek, it.polozenia, it.getSharedPreferences("petent", 0)) } }, otworz) { otworz = null } } }
     }
     override fun onNewIntent(i: Intent) { super.onNewIntent(i); otworz = i.getStringExtra("ekran") }
 }
 
 /** Dane widoczne na ekranach. [wersja] rośnie po każdej aktualizacji i odświeża listy. */
-class Magazyn(val dane: Dane, val schowek: Schowek, private val pref: android.content.SharedPreferences? = null) {
+class Magazyn(val dane: Dane, val schowek: Schowek, val polozenia: Polozenia, private val pref: android.content.SharedPreferences? = null) {
     var wersja by mutableIntStateOf(0); private set
     var trwa by mutableStateOf(false); private set
     var komunikat by mutableStateOf<String?>(null)
@@ -99,7 +100,7 @@ enum class Zakladka(val nazwa: String, val ikona: ImageVector) { DOKUMENTY("Doku
     } else Scaffold(bottomBar = {
         NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceContainer) {
             Zakladka.entries.forEach { z ->
-                NavigationBarItem(z == zakladka, { zakladka = z }, { BadgedBox({ if (z == Zakladka.POWIADOMIENIA && m.nowe > 0) Badge { Text("${m.nowe}") } }) { Icon(z.ikona, null) } }, label = { Text(z.nazwa, style = MaterialTheme.typography.labelSmall, maxLines = 1) })
+                NavigationBarItem(z == zakladka, { zakladka = z }, { BadgedBox({ if (z == Zakladka.POWIADOMIENIA && m.nowe > 0) Badge { Text("${m.nowe}") } }) { Icon(z.ikona, null) } }, label = { Text(z.nazwa, style = MaterialTheme.typography.labelSmall, fontSize = 12.sp, maxLines = 1, softWrap = false, overflow = androidx.compose.ui.text.style.TextOverflow.Visible) })
             }
         }
     }) { p ->

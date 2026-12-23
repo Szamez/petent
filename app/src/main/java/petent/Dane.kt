@@ -24,32 +24,53 @@ class Dane(private val katalog: File, private val zAssets: (String) -> ByteArray
     private val plikIndeksu = File(katalog, "indeks.json")
     private val wbudowany: Indeks by lazy { JSON.decodeFromString(zAssets("indeks.json").decodeToString()) }
     @Volatile var indeks: Indeks = wczytajIndeks(); private set
+    // Stare pliki usuwamy dopiero przy starcie, bo otwarty formularz może jeszcze z nich korzystać.
+    init { val potrzebne = indeks.pliki.values.map { it.suma }.toSet() + plikIndeksu.name; katalog.listFiles()?.filter { it.name !in potrzebne }?.forEach { it.delete() } }
 
     private fun wczytajIndeks(): Indeks = try {
         val z = JSON.decodeFromString<Indeks>(plikIndeksu.readText())
         // Po aktualizacji APK wbudowane dane mogą być nowsze niż pobrane.
-        if (Instant.parse(z.sprawdzono) >= Instant.parse(wbudowany.sprawdzono)) z else wbudowany
+        if (chwila(z.sprawdzono) >= chwila(wbudowany.sprawdzono) && z.pliki.all { (p, x) -> wbudowany.pliki[p]?.suma == x.suma || File(katalog, x.suma).exists() }) z else wbudowany
     } catch (_: Exception) { wbudowany }
 
-    private fun bajty(p: String): ByteArray {
-        val suma = indeks.pliki[p]?.suma ?: throw IOException("Brak pliku $p")
+    private fun bajty(p: String, ix: Indeks = indeks): ByteArray {
+        val suma = ix.pliki[p]?.suma ?: throw IOException("Brak pliku $p")
         val f = File(katalog, suma)
         return if (f.exists()) f.readBytes() else zAssets(p)
     }
-    fun dokument(id: String): Dokument = JSON.decodeFromString(bajty("dokumenty/$id.json").decodeToString())
-    fun sprawy(): List<Sprawa> = JSON.decodeFromString(bajty("sprawy.json").decodeToString())
-    fun zmiany(): List<Zmiana> = JSON.decodeFromString(bajty("zmiany.json").decodeToString())
-    fun urzedy(): List<Urzad> = JSON.decodeFromString<JsonArray>(bajty("urzedy.json").decodeToString()).map { w -> w.jsonArray.map { it.jsonPrimitive.content }.let { Urzad(it[0], it[1], it[2], it[3], it[4], it[5], it[6], it[7], it[8], it[9]) } }
-    fun obraz(plik: String): Bitmap = bajty("dokumenty/$plik").let { BitmapFactory.decodeByteArray(it, 0, it.size, BitmapFactory.Options().apply { inPreferredConfig = Bitmap.Config.RGB_565 }) } ?: throw IOException("Uszkodzony obraz $plik")
+    fun dokument(id: String, ix: Indeks = indeks): Dokument = JSON.decodeFromString(bajty("dokumenty/$id.json", ix).decodeToString())
+    fun sprawy(ix: Indeks = indeks): List<Sprawa> = JSON.decodeFromString(bajty("sprawy.json", ix).decodeToString())
+    fun zmiany(ix: Indeks = indeks): List<Zmiana> = JSON.decodeFromString(bajty("zmiany.json", ix).decodeToString())
+    fun urzedy(ix: Indeks = indeks): List<Urzad> = JSON.decodeFromString<JsonArray>(bajty("urzedy.json", ix).decodeToString()).map { w -> w.jsonArray.map { it.jsonPrimitive.content }.let { Urzad(it[0], it[1], it[2], it[3], it[4], it[5], it[6], it[7], it[8], it[9], if (it.size > 11) Punkt(it[10].toDouble(), it[11].toDouble()) else null, it.size > 12) } }
+    fun obraz(plik: String, ix: Indeks = indeks): Bitmap = bajty("dokumenty/$plik", ix).let { BitmapFactory.decodeByteArray(it, 0, it.size, BitmapFactory.Options().apply { inPreferredConfig = Bitmap.Config.RGB_565 }) } ?: throw IOException("Uszkodzony obraz $plik")
 
     /** Ile pełnych dni minęło od ostatniego sprawdzenia źródeł przez automat. */
-    fun dniOdSprawdzenia(teraz: Instant = Instant.now()): Long = try { ChronoUnit.DAYS.between(Instant.parse(indeks.sprawdzono), teraz) } catch (_: Exception) { 999 }
+    fun dniOdSprawdzenia(teraz: Instant = Instant.now()): Long = try { ChronoUnit.DAYS.between(chwila(indeks.sprawdzono), teraz) } catch (_: Exception) { 999 }
+
+    /** Strony spoza gov.pl otwieramy tylko wtedy, gdy były już w podpisanym APK. Podmienione dane nie wyślą więc nikogo na fałszywą stronę. */
+    private val znaneAdresy: Set<String> by lazy { (urzedy(wbudowany).map { it.www } + sprawy(wbudowany).flatMap { listOf(it.zrodlo, it.online, "https://" + it.email?.adres?.substringAfter('@')) }).mapNotNull(::host).toSet() + "github.com" }
+    fun bezpiecznaStrona(adres: String): Boolean = host(adres)?.let { it == "gov.pl" || it.endsWith(".gov.pl") || it in znaneAdresy } ?: false
+    fun bezpiecznyMail(adres: String): Boolean = Regex("[A-Za-z0-9._-]+@[A-Za-z0-9.-]+").matches(adres) && bezpiecznaStrona("https://" + adres.substringAfter('@'))
+
+    /** Czy nowe dane da się odczytać w całości. Bez tego jeden zły plik zamykałby aplikację przy każdym starcie. */
+    private fun sprawdz(ix: Indeks) {
+        require(ix.dokumenty.isNotEmpty() && ix.dokumenty.map { it.id }.toSet().size == ix.dokumenty.size) { "Zły indeks" }
+        for (i in ix.dokumenty) {
+            i.stan(); val d = dokument(i.id, ix); require(d.id == i.id && d.strony.isNotEmpty() && d.pola.map { it.id }.toSet().size == d.pola.size) { "Zły dokument ${i.id}" }
+            for (s in d.strony) require("dokumenty/${s.plik}" in ix.pliki && s.w in 100f..3000f && s.h in 100f..3000f) { "Zła strona ${s.plik}" }
+            for (p in d.pola) require(p.s in d.strony.indices && p.k.all { it.size >= 2 }) { "Zła rubryka ${p.id}" }
+        }
+        require(sprawy(ix).isNotEmpty() && urzedy(ix).isNotEmpty()) { "Brak spraw albo urzędów" }; zmiany(ix)
+    }
 
     /** Pobiera nowsze dane. Zwraca nowe komunikaty; wyjątek oznacza, że zostają dotychczasowe dane. */
-    @Synchronized fun aktualizuj(pobierz: (String, Long) -> ByteArray = ::zSieci): List<Zmiana> {
+    @Synchronized fun aktualizuj(teraz: Instant = Instant.now(), pobierz: (String, Long) -> ByteArray = ::zSieci): List<Zmiana> {
         val surowy = pobierz("indeks.json", 2_000_000); val nowy = JSON.decodeFromString<Indeks>(surowy.decodeToString())
         if (nowy.format != 1) throw IOException("Te dane wymagają nowszej wersji aplikacji")
-        if (Instant.parse(nowy.sprawdzono) <= Instant.parse(indeks.sprawdzono)) return emptyList()
+        val kiedy = chwila(nowy.sprawdzono); if (kiedy <= chwila(indeks.sprawdzono)) return emptyList()
+        // Data z przyszłości zablokowałaby wszystkie następne aktualizacje.
+        if (kiedy > teraz.plus(2, ChronoUnit.DAYS)) throw IOException("Zła data danych")
+        if (nowy.pliki.size > 2000 || nowy.pliki.values.any { it.rozmiar !in 1..20_000_000L } || nowy.pliki.values.sumOf { it.rozmiar } > 200_000_000L) throw IOException("Za duże dane")
         katalog.mkdirs(); val znane = zmiany().map { it.id }.toSet()
         for ((p, x) in nowy.pliki) {
             require(Regex("[0-9a-f]{64}").matches(x.suma)) { "Zła suma" }
@@ -58,33 +79,37 @@ class Dane(private val katalog: File, private val zAssets: (String) -> ByteArray
             if (sha(b) != x.suma) throw IOException("Plik $p jest uszkodzony")
             File(katalog, x.suma + ".tmp").apply { writeBytes(b); if (!renameTo(File(katalog, x.suma))) throw IOException("Brak miejsca w telefonie") }
         }
+        sprawdz(nowy)
         File(katalog, "indeks.tmp").apply { writeBytes(surowy); if (!renameTo(plikIndeksu)) throw IOException("Brak miejsca w telefonie") }
         indeks = nowy
-        val potrzebne = nowy.pliki.values.map { it.suma }.toSet() + plikIndeksu.name
-        katalog.listFiles()?.filter { it.name !in potrzebne }?.forEach { it.delete() }
         return zmiany().filter { it.id !in znane }
     }
 
     companion object {
+        private fun host(adres: String): String? = try { java.net.URI(adres.trim()).takeIf { (it.scheme == "https" || it.scheme == "http") && it.userInfo == null }?.host?.lowercase() } catch (_: Exception) { null }
         val ADRESY = listOf("https://raw.githubusercontent.com/Szamez/petent/main/dane/", "https://szamez.github.io/petent/dane/")
         fun sha(b: ByteArray) = MessageDigest.getInstance("SHA-256").digest(b).joinToString("") { "%02x".format(it) }
         fun zSieci(p: String, max: Long): ByteArray {
             var blad: IOException? = null
-            for (a in ADRESY) try {
-                val c = URL(a + p).openConnection() as HttpURLConnection
-                c.connectTimeout = 15_000; c.readTimeout = 30_000; c.setRequestProperty("Cache-Control", "no-cache")
-                try {
-                    if (c.responseCode != 200) throw IOException("Serwer odpowiedział ${c.responseCode}")
-                    val b = c.inputStream.use { it.readNBytesCompat(max + 1) }
-                    if (b.size > max) throw IOException("Za duży plik $p")
-                    return b
-                } finally { c.disconnect() }
-            } catch (e: IOException) { blad = e }
+            for (a in ADRESY) try { return zAdresu(a + p, max) } catch (e: IOException) { blad = e }
             throw blad!!
+        }
+        fun zAdresu(adres: String, max: Long): ByteArray {
+            val c = URL(adres).openConnection() as HttpURLConnection
+            c.connectTimeout = 15_000; c.readTimeout = 30_000; c.instanceFollowRedirects = false; c.setRequestProperty("Cache-Control", "no-cache")
+            try {
+                if (c.responseCode != 200) throw IOException("Serwer odpowiedział ${c.responseCode}")
+                val b = c.inputStream.use { it.readNBytesCompat(max + 1) }
+                if (b.size > max) throw IOException("Za duża odpowiedź")
+                return b
+            } finally { c.disconnect() }
         }
         private fun java.io.InputStream.readNBytesCompat(n: Long): ByteArray { val o = java.io.ByteArrayOutputStream(); val b = ByteArray(16384); while (o.size() < n) { val r = read(b, 0, minOf(b.size.toLong(), n - o.size()).toInt()); if (r < 0) break; o.write(b, 0, r) }; return o.toByteArray() }
     }
 }
+
+/** Instant.parse nie rozumie przesunięcia +00:00 na starszych Androidach (sprawdzone na 8.0). */
+fun chwila(s: String): Instant = java.time.OffsetDateTime.parse(s).toInstant()
 
 /** Czy tego wzoru można dziś używać. */
 enum class Stan { AKTUALNY, NIEAKTUALNY, PRZYSZLY, WYGASL }

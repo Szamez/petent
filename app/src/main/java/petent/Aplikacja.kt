@@ -22,8 +22,10 @@ import java.util.concurrent.TimeUnit
 class Aplikacja : Application() {
     val dane by lazy { Dane(this) }
     val schowek by lazy { Schowek(filesDir, cacheDir) }
+    val polozenia by lazy { Polozenia(java.io.File(filesDir, "adresy.json")) }
     override fun onCreate() {
         super.onCreate()
+        schowek.usunGotowe()   // gotowe PDF-y leżą niezaszyfrowane tylko do zamknięcia aplikacji
         getSystemService(NotificationManager::class.java).createNotificationChannel(NotificationChannel(KANAL, "Zmiany w dokumentach", NotificationManager.IMPORTANCE_DEFAULT))
         WorkManager.getInstance(this).enqueueUniquePeriodicWork("dane", ExistingPeriodicWorkPolicy.KEEP,
             PeriodicWorkRequest.Builder(Sprawdzanie::class.java, 12, TimeUnit.HOURS).setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build()).build())

@@ -50,7 +50,7 @@ object PlikSer : KSerializer<Plik> {
 )
 @Serializable data class Zmiana(val id: String, val data: String, val rodzaj: String, val typ: String = "dokument", val cel: String = "", val tytul: String, val tresc: String, val lista: List<String> = emptyList())
 
-data class Urzad(val rodzaj: String, val nazwa: String, val miasto: String, val powiat: String, val gmina: String, val adres: String, val kod: String, val tel: String, val www: String, val ade: String) {
+data class Urzad(val rodzaj: String, val nazwa: String, val miasto: String, val powiat: String, val gmina: String, val adres: String, val kod: String, val tel: String, val www: String, val ade: String, val punkt: Punkt? = null, val zgrubnie: Boolean = false) {
     val szukane = uprosc("$nazwa $miasto $powiat $gmina $kod")
 }
 val RODZAJE = linkedMapOf(

@@ -127,7 +127,9 @@ fun ile(n: Int, a: String, b: String, c: String) = "$n " + if (n == 1) a else if
 }
 @Composable fun Punkty(l: List<String>) = Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { l.forEach { Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { Icon(Icons.Filled.Check, null, Modifier.padding(top = 2.dp).size(18.dp), MaterialTheme.colorScheme.primary); Text(it.replaceFirstChar { c -> c.uppercase() }, style = MaterialTheme.typography.bodyMedium) } } }
 @Composable fun Para(etykieta: String, t: String) { if (t.isNotBlank()) Column { Text(etykieta, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant); Text(t, style = MaterialTheme.typography.bodyMedium) } }
-@Composable fun strona(): (String) -> Unit { val c = LocalContext.current; return { otworz(c, Intent(Intent.ACTION_VIEW, Uri.parse(it))) } }
+@Composable fun strona(): (String) -> Unit { val c = LocalContext.current; return { if ((c.applicationContext as Aplikacja).dane.bezpiecznaStrona(it)) otworz(c, Intent(Intent.ACTION_VIEW, Uri.parse(it))) else nieznany(c) } }
+fun mail(c: android.content.Context, adres: String) = if ((c.applicationContext as Aplikacja).dane.bezpiecznyMail(adres)) otworz(c, Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:$adres"))) else nieznany(c)
+private fun nieznany(c: android.content.Context) = android.widget.Toast.makeText(c, "Petent nie zna tego adresu, więc go nie otworzy. Wejdź na stronę urzędu samodzielnie.", android.widget.Toast.LENGTH_LONG).show()
 @Composable fun Szukajka(w: String, zmien: (String) -> Unit, podpowiedz: String, m: Modifier = Modifier) = OutlinedTextField(w, zmien, m.fillMaxWidth(), placeholder = { Text(podpowiedz, maxLines = 1, overflow = TextOverflow.Ellipsis) }, singleLine = true, shape = MaterialTheme.shapes.medium,
     leadingIcon = { Icon(Icons.Filled.Search, null) }, trailingIcon = if (w.isEmpty()) null else ({ IconButton({ zmien("") }) { Icon(Icons.Filled.Close, "Wyczyść") } }), keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search))
 
@@ -278,9 +280,9 @@ fun ile(n: Int, a: String, b: String, c: String) = "$n " + if (n == 1) a else if
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                 val e = s.email
                 when (e?.rodzaj) {
-                    "tak" -> Droga("E-mailem", true, "${e.adres}\n${e.opis}", "Napisz wiadomość") { otworz(c, Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:${e.adres}"))) }
+                    "tak" -> Droga("E-mailem", true, "${e.adres}\n${e.opis}", "Napisz wiadomość") { mail(c, e.adres) }
                     "opis" -> Droga("E-mailem", true, e.opis)
-                    "pytania" -> Droga("E-mailem", false, "Tylko pytania: ${e.adres}. Wniosku tak nie złożysz.", "Zadaj pytanie") { otworz(c, Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:${e.adres}"))) }
+                    "pytania" -> Droga("E-mailem", false, "Tylko pytania: ${e.adres}. Wniosku tak nie złożysz.", "Zadaj pytanie") { mail(c, e.adres) }
                     else -> Droga("E-mailem", false, "Zwykły e-mail nie wystarczy, urząd zostawi taki wniosek bez rozpoznania.")
                 }
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
@@ -295,29 +297,29 @@ fun ile(n: Int, a: String, b: String, c: String) = "$n " + if (n == 1) a else if
 // --- urzędy
 @Composable fun EkranUrzedow(m: Magazyn, rodzaj: String, zmien: (String) -> Unit) {
     var w by rememberSaveable { mutableStateOf("") }; val c = LocalContext.current; val www = strona(); val wszystkie by produceState<List<Urzad>?>(null, m.wersja) { value = m.urzedy() }
-    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(20.dp, 12.dp, 20.dp, 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        item { Text("Znajdź urząd", Modifier.padding(vertical = 7.dp).semantics { heading() }, style = MaterialTheme.typography.headlineMedium) }
-        item { Szukajka(w, { w = it }, "Miasto, gmina lub kod pocztowy") }
-        item { Row(Modifier.horizontalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp)) { RODZAJE.forEach { (k, n) -> FilterChip(k == rodzaj, { zmien(k) }, { Text(n) }) } } }
-        val l = wszystkie
-        if (rodzaj == "paszporty") item { Text("Paszport wyrobisz też w terenowych punktach paszportowych. Ich adresy są na stronie urzędu wojewódzkiego.", style = MaterialTheme.typography.bodySmall) }
-        if (l == null) item { CircularProgressIndicator() } else if (w.isBlank()) item { Text("Wpisz miejscowość, a pokażę adres, telefon i stronę urzędu.", style = MaterialTheme.typography.bodyMedium) } else {
-            val x = l.filter { it.rodzaj == rodzaj && pasuje(w, it.szukane) }.sortedBy { if (uprosc(it.miasto).startsWith(uprosc(w.trim()))) 0 else 1 }
+    val tego = remember(wszystkie, rodzaj) { wszystkie?.filter { it.rodzaj == rodzaj } }
+    Column(Modifier.fillMaxSize().padding(20.dp, 12.dp, 20.dp, 0.dp), Arrangement.spacedBy(10.dp)) {
+        Text("Znajdź urząd", Modifier.padding(vertical = 7.dp).semantics { heading() }, style = MaterialTheme.typography.headlineMedium)
+        Szukajka(w, { w = it }, "Miasto, gmina lub kod pocztowy")
+        Row(Modifier.horizontalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp)) { RODZAJE.forEach { (k, n) -> FilterChip(k == rodzaj, { zmien(k) }, { Text(n) }) } }
+        if (rodzaj == "paszporty") Text("Paszport wyrobisz też w terenowych punktach paszportowych. Ich adresy są na stronie urzędu wojewódzkiego.", style = MaterialTheme.typography.bodySmall)
+        if (tego == null) CircularProgressIndicator() else if (w.isBlank()) MapaUrzedow(m, tego, Modifier.weight(1f).padding(bottom = 12.dp)) else LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            val x = tego.filter { pasuje(w, it.szukane) }.sortedBy { if (uprosc(it.miasto).startsWith(uprosc(w.trim()))) 0 else 1 }
             if (x.isEmpty()) item { Text("Nie ma tu takiego urzędu. Sprawdź pisownię albo wpisz nazwę powiatu, bo niektóre urzędy obsługują kilka gmin.", style = MaterialTheme.typography.bodyMedium) }
             items(x.take(60)) { u ->
                 Ramka {
                     Text(u.nazwa, style = MaterialTheme.typography.titleSmall)
-                    SelectionContainer { Column { Text("${u.adres}, ${u.kod} ${u.miasto}", style = MaterialTheme.typography.bodyMedium); if (u.ade.isNotEmpty()) Text("e-Doręczenia: ${u.ade}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) } }
+                    SelectionContainer { Column { Text(adresPocztowy(u), style = MaterialTheme.typography.bodyMedium); if (u.ade.isNotEmpty()) Text("e-Doręczenia: ${u.ade}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) } }
                     Row(Modifier.horizontalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp)) {
+                        OutlinedButton({ prowadz(c, u) }) { Text("Google Maps") }
                         if (u.tel.length >= 7) OutlinedButton({ otworz(c, Intent(Intent.ACTION_DIAL, Uri.parse("tel:${u.tel}"))) }) { Text("Zadzwoń") }
-                        OutlinedButton({ otworz(c, Intent(Intent.ACTION_VIEW, Uri.parse("geo:0,0?q=" + Uri.encode("${u.adres}, ${u.kod} ${u.miasto}")))) }) { Text("Mapa") }
                         if (u.www.isNotEmpty()) OutlinedButton({ www(u.www) }) { Text("Strona") }
                     }
                 }
             }
             if (x.size > 60) item { Text("Pokazuję 60 z ${x.size}. Doprecyzuj miejscowość.", style = MaterialTheme.typography.bodySmall) }
+            item { Text("Dane: Katalog Podmiotów Publicznych, dane.gov.pl. Przed wizytą zadzwoń i sprawdź godziny przyjęć.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
         }
-        item { Text("Dane: Katalog Podmiotów Publicznych, dane.gov.pl. Przed wizytą zadzwoń i sprawdź godziny przyjęć.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
     }
 }
 
@@ -345,7 +347,7 @@ fun ile(n: Int, a: String, b: String, c: String) = "$n " + if (n == 1) a else if
 // --- o aplikacji
 @Composable fun EkranOAplikacji(m: Magazyn, wroc: () -> Unit) {
     val www = strona(); val zakres = rememberCoroutineScope(); var usun by remember { mutableStateOf(false) }
-    if (usun) AlertDialog({ usun = false }, { TextButton({ m.schowek.usunWszystko(); m.odswiezSzkice(); usun = false; m.komunikat = "Wszystkie wpisane dane zostały usunięte z telefonu." }) { Text("Usuń wszystko") } }, dismissButton = { TextButton({ usun = false }) { Text("Zostaw") } }, title = { Text("Usunąć wszystkie wpisane dane?") }, text = { Text("Znikną wszystkie zaczęte formularze i zdjęcia. Tego nie da się cofnąć.") })
+    if (usun) AlertDialog({ usun = false }, { TextButton({ m.schowek.usunWszystko(); m.polozenia.usun(); m.odswiezSzkice(); usun = false; m.komunikat = "Wszystkie wpisane dane zostały usunięte z telefonu." }) { Text("Usuń wszystko") } }, dismissButton = { TextButton({ usun = false }) { Text("Zostaw") } }, title = { Text("Usunąć wszystkie wpisane dane?") }, text = { Text("Znikną wszystkie zaczęte formularze i zdjęcia. Tego nie da się cofnąć.") })
     Scaffold(topBar = { Pasek("O aplikacji", wroc) }) { p ->
         Column(Modifier.padding(p).verticalScroll(rememberScrollState()).padding(20.dp, 4.dp, 20.dp, 32.dp), Arrangement.spacedBy(16.dp)) {
             m.komunikat?.let { k -> Uwaga(k, akcja = "Zamknij") { m.komunikat = null } }
@@ -356,7 +358,8 @@ fun ile(n: Int, a: String, b: String, c: String) = "$n " + if (n == 1) a else if
                 Naglowek("Skąd wiadomo, że wzory są aktualne"); Text("Dwa razy dziennie automat porównuje wzory i opisy spraw ze stronami urzędów. Gdy coś się zmieni, przygotowuje nową wersję i daje znać w powiadomieniach.", style = MaterialTheme.typography.bodyMedium)
                 Text("Ostatnie sprawdzenie: ${m.wersja.let { dataPl(m.dane.indeks.sprawdzono) }}", style = MaterialTheme.typography.bodyMedium); OutlinedButton({ zakres.launch { m.aktualizuj(true) } }, enabled = !m.trwa) { Text(if (m.trwa) "Sprawdzam…" else "Sprawdź teraz") }
             }
-            Ramka { Naglowek("Twoje dane"); Text("To, co wpisujesz, zostaje w tym telefonie i jest zaszyfrowane. Aplikacja nie ma kont, reklam ani śledzenia i nic nie wysyła. Kto dostanie gotowy PDF, decydujesz Ty.", style = MaterialTheme.typography.bodyMedium); OutlinedButton({ usun = true }) { Text("Usuń wszystkie wpisane dane") } }
+            Ramka { Naglowek("Twoje dane"); Text("To, co wpisujesz, zostaje w tym telefonie i jest zaszyfrowane. Aplikacja nie ma kont, reklam ani śledzenia i nigdzie tego nie wysyła. Kto dostanie gotowy PDF, decydujesz Ty.", style = MaterialTheme.typography.bodyMedium); OutlinedButton({ usun = true }) { Text("Usuń wszystkie wpisane dane") } }
+            Ramka { Naglowek("Mapa i lokalizacja"); Text("Aplikacja czyta położenie telefonu tylko na ekranie mapy, żeby pokazać najbliższe urzędy. Nie zapisuje go i nikomu nie wysyła. Serwer mapy widzi, który fragment mapy oglądasz, a usługa adresowa GUGiK, o które urzędy pyta aplikacja.", style = MaterialTheme.typography.bodyMedium); Text("Mapa: OpenFreeMap, © OpenMapTiles, dane © autorzy OpenStreetMap. Urzędy: Katalog Podmiotów Publicznych, dane.gov.pl. Punkty adresowe: GUGiK. Miejscowości: GeoNames, CC BY 4.0.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
             Column { Text("Wersja ${BuildConfig.VERSION_NAME}. Czcionka Barlow, licencja OFL 1.1.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant); TextButton({ www("https://github.com/Szamez/petent") }, contentPadding = PaddingValues(0.dp, 8.dp)) { Text("Kod i dane źródłowe") } }
         }
     }

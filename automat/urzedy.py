@@ -20,16 +20,26 @@ def ladnie(n):
     if n != n.upper(): return n
     s = [w if re.fullmatch(r"[IVX]{1,4}", w) and w != "I" or w in ("ZUS", "US", "USC") else w.lower() if i and w in MALE else re.sub(r"[^\W\d_]+", lambda m: m[0].capitalize(), w) for i, w in enumerate(n.split())]
     return " ".join(s)
+def adres(www):
+    """W katalogu trafiają się literówki i polskie znaki w domenie; adres, którego nie da się naprawić, pomijamy."""
+    m = re.fullmatch(r"(https?://)([^/?#]+)(.*)", www)
+    try: h = re.sub(r"\.{2,}", ".", m[2]).lower().encode("idna").decode()
+    except (UnicodeError, TypeError): return ""
+    return m[1]+h+m[3] if re.fullmatch(r"([a-z0-9-]+\.)+[a-z]{2,}(:\d+)?", h) else ""
+def polozenia(out):
+    """Dopisuje położenie miejscowości (GeoNames, CC BY 4.0); trzecia liczba 1 znaczy, że to tylko środek powiatu. Dokładny punkt aplikacja ustala z adresu."""
+    m = json.loads((Path(__file__).parent/"miejscowosci.json").read_text())
+    return [u[:10]+m.get(f"{u[2]}|{u[3]}", []) for u in out]
 def skrot(f):
     csv.field_size_limit(10**9); out = []
     for r in csv.DictReader(open(f, encoding="utf-8-sig"), delimiter=";"):
         k = r["Status"] == "ACTIVE" and rodzaj(r)
         if not k: continue
         ul = " ".join(x for x in (r["Ulica siedziby"], r["Numer budynku siedziby"]+("/"+r["Numer lokalu siedziby"] if r["Numer lokalu siedziby"] else "")) if x).strip()
-        www = r["Strona www"].strip().split(",")[0].split(" ")[0]; www = www if www.startswith("http") else "https://"+www if "." in www else ""
+        www = r["Strona www"].strip().split(",")[0].split(" ")[0]; www = www if www.startswith("http") else "https://"+www if "." in www else ""; www = adres(www)
         out.append([k, ladnie(r["Nazwa podmiotu"].strip()), r["Miasto siedziby"], r["Powiat siedziby"], r["Gmina siedziby"], ul, r["Kod pocztowy siedziby"], re.sub(r"\D", "", r["Telefon"].split(",")[0])[-9:], www, r["Adres do e-doręczeń (ADE)"].split(",")[0].strip()])
     assert len(out) > 6000, "podejrzanie mało urzędów"
-    return sorted(out, key=lambda x: (x[2], x[1]))
+    return polozenia(sorted(out, key=lambda x: (x[2], x[1])))
 if __name__ == "__main__":
     f = sys.argv[1] if len(sys.argv) > 1 else None
     if not f:

@@ -23,6 +23,8 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.ime
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.imePadding
@@ -74,6 +76,9 @@ import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.graphics.FilterQuality
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.drawscope.Stroke
@@ -105,19 +110,21 @@ import kotlin.math.roundToInt
 private val BEZ_WPISU = setOf("podpis", "urzad")
 
 @Composable fun EkranFormularza(m: Magazyn, id: String, wroc: () -> Unit) {
-    val d = remember(id) { m.dane.dokument(id) }; val zakres = rememberCoroutineScope(); val ctx = LocalContext.current
-    val w = remember(id) { mutableStateMapOf<String, String>().apply { try { putAll(m.schowek.wczytaj(id)) } catch (_: Exception) { m.komunikat = "Nie udało się odczytać zaczętego formularza." } } }
+    val ix = remember(id) { m.dane.indeks }; val d = remember(id) { m.dane.dokument(id, ix) }; val zakres = rememberCoroutineScope(); val ctx = LocalContext.current
+    val w = remember(id) { mutableStateMapOf<String, String>().apply { try { val (wpisy, bezMiejsca) = Schowek.przenies(d, m.schowek.wczytaj(id)); putAll(wpisy)
+        if (bezMiejsca >= 0) m.komunikat = "Urząd zmienił ten druk, odkąd zaczęto go wypełniać. Wpisy przeniesione do nowego wzoru, sprawdź każdą rubrykę." + if (bezMiejsca > 0) " Do wpisania od nowa: $bezMiejsca." else ""  } catch (_: Exception) { m.komunikat = "Nie udało się odczytać zaczętego formularza." } } }
     var foto by remember(id) { mutableStateOf(try { m.schowek.foto(id) } catch (_: Exception) { null }) }
     var nr by rememberSaveable(id) { mutableIntStateOf(0) }; var wybrane by rememberSaveable(id) { mutableStateOf<String?>(null) }; var lista by rememberSaveable { mutableStateOf(false) }; var gotowe by rememberSaveable { mutableStateOf(false) }
     val doWypelnienia = remember(d) { d.pola.filter { it.typ != "urzad" } }; val pole = d.pola.find { it.id == wybrane }
     // Zapis po krótkiej przerwie w pisaniu oraz przy wyjściu.
-    val zapisz = { try { m.schowek.zapisz(id, w.toMap()); m.odswiezSzkice() } catch (_: Exception) { m.komunikat = "Nie udało się zapisać wpisanych danych." } }
+    val zapisz = { try { m.schowek.zapisz(id, Schowek.zOpisem(d, w.toMap())); m.odswiezSzkice() } catch (_: Exception) { m.komunikat = "Nie udało się zapisać wpisanych danych." } }
     LaunchedEffect(w.toMap()) { delay(600); withContext(Dispatchers.IO) { zapisz() } }
     val wyjdz = { zapisz(); wroc() }
     fun skocz(o: Int) { val i = doWypelnienia.indexOfFirst { it.id == wybrane } + o; doWypelnienia.getOrNull(i)?.let { wybrane = it.id; nr = it.s } }
+    m.komunikat?.let { k -> AlertDialog({ m.komunikat = null }, { TextButton({ m.komunikat = null }) { Text("Rozumiem") } }, text = { Text(k) }) }
     BackHandler { if (gotowe) gotowe = false else if (wybrane != null) wybrane = null else if (lista) lista = false else wyjdz() }
 
-    if (gotowe) { zapisz(); return EkranGotowe(m, d, w, foto, { gotowe = false }) { wybrane = it.id; nr = it.s; gotowe = false; lista = false } }
+    if (gotowe) { zapisz(); return EkranGotowe(m, d, ix, w, foto, { gotowe = false }) { wybrane = it.id; nr = it.s; gotowe = false; lista = false } }
     Scaffold(Modifier.imePadding(), topBar = {
         Pasek(d.nazwa, wyjdz) { IconButton({ lista = !lista; wybrane = null }) { Icon(if (lista) IkonaDokument else Icons.AutoMirrored.Filled.List, if (lista) "Pokaż formularz" else "Pokaż listę rubryk") }; TextButton({ gotowe = true }) { Text("Gotowe") } }
     }, bottomBar = {
@@ -140,7 +147,7 @@ private val BEZ_WPISU = setOf("podpis", "urzad")
                 }
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
             }
-        } else Kartka(m, d, nr, w, foto, pole, Modifier.padding(p)) { wybrane = it?.id }
+        } else Kartka(m, d, ix, nr, w, foto, pole, Modifier.padding(p)) { wybrane = it?.id }
     }
 }
 
@@ -153,8 +160,8 @@ fun opisWartosci(p: Pole, w: String): String = when {
 }
 
 /** Strona formularza: przybliżanie dwoma palcami, przesuwanie, dotknięcie rubryki. */
-@Composable private fun Kartka(m: Magazyn, d: Dokument, nr: Int, w: Map<String, String>, foto: Bitmap?, wybrane: Pole?, mod: Modifier, klik: (Pole?) -> Unit) {
-    val s = d.strony[nr]; val obraz by produceState<Pair<Int, Bitmap>?>(null, nr) { value = withContext(Dispatchers.IO) { try { nr to m.dane.obraz(s.plik) } catch (_: Exception) { null } } }
+@Composable private fun Kartka(m: Magazyn, d: Dokument, ix: Indeks, nr: Int, w: Map<String, String>, foto: Bitmap?, wybrane: Pole?, mod: Modifier, klik: (Pole?) -> Unit) {
+    val s = d.strony[nr]; val obraz by produceState<Pair<Int, Bitmap>?>(null, nr) { value = withContext(Dispatchers.IO) { try { nr to m.dane.obraz(s.plik, ix) } catch (_: Exception) { null } } }
     var skala by remember(nr) { mutableFloatStateOf(1f) }; var ox by remember(nr) { mutableFloatStateOf(0f) }; var oy by remember(nr) { mutableFloatStateOf(0f) }
     BoxWithConstraints(mod.fillMaxSize().clipToBounds().background(MaterialTheme.colorScheme.surfaceVariant)) {
         val W = constraints.maxWidth.toFloat(); val okno = constraints.maxHeight.toFloat(); val H = W * s.h / s.w
@@ -206,21 +213,23 @@ private object KropkiWDacie : VisualTransformation {
 /** Dolny panel: co to za rubryka, co przygotować i miejsce na wpis. */
 @Composable fun Rubryka(d: Dokument, p: Pole, w: String, foto: Bitmap?, zmien: (String) -> Unit, zmienFoto: (Bitmap?) -> Unit, zamknij: () -> Unit, wstecz: () -> Unit, dalej: () -> Unit) {
     var wzor by remember(p.id) { mutableStateOf(false) }
+    // Przy pisaniu klawiatura zostaje otwarta i następna rubryka od razu przyjmuje tekst.
+    var pisze by remember { mutableStateOf(false) }; val klawiatura = WindowInsets.ime.getBottom(LocalDensity.current) > 0; val nast = { pisze = klawiatura; dalej() }; val poprz = { pisze = klawiatura; wstecz() }
     Column(Modifier.fillMaxWidth().navigationBarsPadding().padding(20.dp, 10.dp, 20.dp, 10.dp)) {
         Column(Modifier.heightIn(max = 330.dp).verticalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp)) {
             Row { Column(Modifier.weight(1f).padding(top = 6.dp)) { if (p.sek.isNotEmpty()) Text(p.sek, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant); Naglowek(p.t) }; IconButton(zamknij) { Icon(Icons.Filled.Close, "Zamknij rubrykę") } }
             Text(p.o, style = MaterialTheme.typography.bodyMedium)
             if (p.p.isNotEmpty()) Text("Przygotuj: ${p.p}", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
-            key(p.id) { Wpis(d, p, w, foto, zmien, zmienFoto, dalej) }
+            key(p.id) { Wpis(d, p, w, foto, zmien, zmienFoto, pisze, nast) }
             blad(p, w)?.let { Text(it, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodyMedium) }
             if (p.wz.isNotEmpty()) { TextButton({ wzor = !wzor }, contentPadding = PaddingValues(0.dp, 4.dp)) { Text(if (wzor) "Ukryj tekst ze wzoru" else "Pokaż tekst ze wzoru") }; if (wzor) Text(p.wz, style = MaterialTheme.typography.bodySmall) }
         }
-        Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween) { TextButton(wstecz) { Text("Poprzednia") }; Button(dalej) { Text("Następna rubryka") } }
+        Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween) { TextButton(poprz) { Text("Poprzednia") }; Button(nast) { Text("Następna rubryka") } }
     }
 }
 @Composable private fun key(k: Any, t: @Composable () -> Unit) = androidx.compose.runtime.key(k) { t() }
 
-@Composable private fun Wpis(d: Dokument, p: Pole, w: String, foto: Bitmap?, zmien: (String) -> Unit, zmienFoto: (Bitmap?) -> Unit, dalej: () -> Unit) {
+@Composable private fun Wpis(d: Dokument, p: Pole, w: String, foto: Bitmap?, zmien: (String) -> Unit, zmienFoto: (Bitmap?) -> Unit, pisze: Boolean, dalej: () -> Unit) {
     when (p.typ) {
         in BEZ_WPISU -> Unit
         "ptak" -> Wybor("Zaznacz krzyżykiem", w.isNotEmpty(), Role.Checkbox) { zmien(if (w.isEmpty()) "x" else "") }
@@ -229,7 +238,8 @@ private object KropkiWDacie : VisualTransformation {
         "foto" -> Zdjecie(d, foto, zmienFoto)
         else -> {
             val wielowiersz = p.k.isEmpty() && p.typ == "tekst" && p.h - ((p.g ?: p.y) - p.y) > .045f
-            OutlinedTextField(w, { zmien(oczysc(p, it)) }, Modifier.fillMaxWidth(), label = { Text(podpowiedz(p)) }, isError = blad(p, w) != null, singleLine = !wielowiersz, maxLines = if (wielowiersz) 5 else 1, visualTransformation = if (p.typ == "data") KropkiWDacie else VisualTransformation.None,
+            val fokus = remember { FocusRequester() }; LaunchedEffect(Unit) { if (pisze) fokus.requestFocus() }
+            OutlinedTextField(w, { zmien(oczysc(p, it)) }, Modifier.fillMaxWidth().focusRequester(fokus), label = { Text(podpowiedz(p)) }, isError = blad(p, w) != null, singleLine = !wielowiersz, maxLines = if (wielowiersz) 5 else 1, visualTransformation = if (p.typ == "data") KropkiWDacie else VisualTransformation.None,
                 keyboardOptions = KeyboardOptions(capitalization = if (p.typ == "email") KeyboardCapitalization.None else KeyboardCapitalization.Sentences, imeAction = if (wielowiersz) ImeAction.Default else ImeAction.Next, keyboardType = when (p.typ) { "pesel", "nip", "peselnip", "regon", "krs", "konto", "data", "rok", "kod" -> KeyboardType.Number; "kwota" -> KeyboardType.Decimal; "tel" -> KeyboardType.Phone; "email" -> KeyboardType.Email; else -> KeyboardType.Text }),
                 keyboardActions = KeyboardActions(onNext = { dalej() }))
             if (p.typ == "data" && "urodz" !in p.t && w.isEmpty()) TextButton({ zmien(LocalDate.now().let { "%02d%02d%04d".format(it.dayOfMonth, it.monthValue, it.year) }) }, contentPadding = PaddingValues(0.dp, 4.dp)) { Text("Wstaw dzisiejszą datę") }
@@ -288,10 +298,10 @@ fun wytnij(b: Bitmap, z: Float, dx: Float, dy: Float): Bitmap {
 }
 
 // --- gotowy dokument
-@Composable fun EkranGotowe(m: Magazyn, d: Dokument, w: Map<String, String>, foto: Bitmap?, wroc: () -> Unit, popraw: (Pole) -> Unit) {
+@Composable fun EkranGotowe(m: Magazyn, d: Dokument, ix: Indeks, w: Map<String, String>, foto: Bitmap?, wroc: () -> Unit, popraw: (Pole) -> Unit) {
     val ctx = LocalContext.current; val zakres = rememberCoroutineScope(); var robi by remember { mutableStateOf(false) }; var blad by remember { mutableStateOf<String?>(null) }
     val zle = d.pola.mapNotNull { p -> blad(p, w[p.id].orEmpty())?.let { p to it } }; val ile = d.pola.count { !w[it.id].isNullOrBlank() }; val podpisy = d.pola.filter { it.typ == "podpis" }
-    fun zPdf(co: (File) -> Unit) { robi = true; blad = null; zakres.launch { val f = withContext(Dispatchers.IO) { try { plikGotowy(ctx, nazwaPliku(d)).also { f -> f.outputStream().use { zapiszPdf(d, w, foto, m.dane::obraz, it) } } } catch (_: Exception) { null } }; robi = false; if (f == null) blad = "Nie udało się przygotować pliku. Sprawdź, czy w telefonie jest wolne miejsce." else co(f) } }
+    fun zPdf(co: (File) -> Unit) { robi = true; blad = null; zakres.launch { val f = withContext(Dispatchers.IO) { try { plikGotowy(ctx, nazwaPliku(d)).also { f -> f.outputStream().use { zapiszPdf(d, w, foto, { m.dane.obraz(it, ix) }, it) } } } catch (_: Exception) { null } }; robi = false; if (f == null) blad = "Nie udało się przygotować pliku. Sprawdź, czy w telefonie jest wolne miejsce." else co(f) } }
     val zapis = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/pdf")) { u -> if (u != null) zPdf { f -> try { ctx.contentResolver.openOutputStream(u)!!.use { o -> f.inputStream().use { it.copyTo(o) } }; blad = "Zapisane." } catch (_: Exception) { blad = "Nie udało się zapisać pliku w tym miejscu." } } }
     Scaffold(topBar = { Pasek("Gotowy dokument", wroc) }) { p ->
         Column(Modifier.padding(p).verticalScroll(rememberScrollState()).padding(20.dp, 4.dp, 20.dp, 32.dp), Arrangement.spacedBy(14.dp)) {

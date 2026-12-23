@@ -14,8 +14,9 @@ android {
         applicationId = "io.github.szamez.petent"
         minSdk = 26
         targetSdk = 37
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
+        ndk { abiFilters += (findProperty("abi") as String? ?: "arm64-v8a,armeabi-v7a").split(",") }   // -Pabi=x86 do próby na emulatorze
     }
     signingConfigs {
         if (klucz.isNotEmpty()) create("wydanie") {
@@ -24,7 +25,8 @@ android {
     }
     buildTypes {
         release {
-            isMinifyEnabled = false   // shortcut: bez zmniejszania kodu, włączyć po próbie na telefonie przed Google Play
+            isMinifyEnabled = true; isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
             signingConfig = signingConfigs.findByName("wydanie")
         }
     }
@@ -44,6 +46,7 @@ dependencies {
     implementation("androidx.compose.material:material-icons-core:1.7.8")
     implementation("androidx.activity:activity-compose:1.13.1")
     implementation("androidx.work:work-runtime:2.12.0")
+    implementation("org.maplibre.gl:android-sdk-opengl:13.8.1")   // wersja domyślna wymaga Vulkana i na telefonie bez niego zamyka aplikację
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
     testImplementation("junit:junit:4.13.2")
 }
