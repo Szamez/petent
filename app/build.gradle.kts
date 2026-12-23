@@ -24,9 +24,7 @@ android {
     }
     buildTypes {
         release {
-            isMinifyEnabled = true
-            isShrinkResources = true
-            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+            isMinifyEnabled = false   // shortcut: bez zmniejszania kodu, włączyć po próbie na telefonie przed Google Play
             signingConfig = signingConfigs.findByName("wydanie")
         }
     }

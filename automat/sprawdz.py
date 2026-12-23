@@ -126,7 +126,7 @@ def sprawdz_dokument(id_, stan, zm, start):
             st["zapowiedziany"] = c["akt"]; komunikat(zm, "zapowiedz", "dokument", id_, f"{h['nazwa']}: będzie nowy wzór", f"Nowy wzór obowiązuje od {c['od']} (Dz.U. {c['akt'].replace('/', ' poz. ')}). Do tego dnia używaj obecnego.")
         if pdf is None: st["sprawdzono"] = DZIS; return False
         o = odcisk(pdf); zmiana = not start and st.get("odcisk") not in (None, o)
-        if not zmiana and stary and st.get("meta") and st.get("tresc") == tresc_h and not stary.get("nieaktualny"): st.update(sprawdzono=DZIS, odcisk=o, url=u); return False
+        if not start and not zmiana and stary and st.get("meta") and st.get("tresc") == tresc_h and not stary.get("nieaktualny"): st.update(sprawdzono=DZIS, odcisk=o, url=u); return False
         if zmiana and st.get("probowano") == o and st.get("tresc_probowana") == tresc_h: st["sprawdzono"] = DZIS; return False
         try:
             nowy, meta = B.dokument(id_, pdf, k/"img", st.get("meta") if zmiana else None)

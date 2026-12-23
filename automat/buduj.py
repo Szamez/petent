@@ -27,7 +27,7 @@ SKROT = r"\s*(\(art\.|\(po zaokr|\(zgodne z|\(należy|\(zaznacz|\(z kwadrat|\(sk
 def krotko(t, n=80):
     t = re.sub(r"^\d+\.\s+(?=\w)|^[-–]\s*|\s+\d{1,2}\)", "", t).strip(); k = re.sub(SKROT, "", t).strip(" ,:;–-*") or t
     if len(k) > n: k = k[:n].rsplit(" ", 1)[0]+"…"
-    return re.sub(r"\s+", " ", re.sub(r"\.{3,}|(\. ){2,}|…{2,}|^[\d\s),]+(?=[A-ZĄĆĘŁŃÓŚŹŻ])", " ", k[:1].upper()+k[1:])).strip()
+    return re.sub(r"\bpesel\b", "PESEL", re.sub(r"\s+", " ", re.sub(r"\.{3,}|(\. ){2,}|…{2,}|^[\d\s),]+(?=[A-ZĄĆĘŁŃÓŚŹŻ])", " ", k[:1].upper()+k[1:])).strip())
 
 def opisz(q, sposob):
     """Tytuł, opis prostym językiem, co przygotować i typ rubryki. Pole „w” to dosłowny tekst ze wzoru."""
