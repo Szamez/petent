@@ -49,17 +49,17 @@ import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
@@ -86,6 +86,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.vector.path
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.SpanStyle
@@ -96,6 +97,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.launch
 
@@ -125,27 +127,39 @@ fun ile(n: Int, a: String, b: String, c: String) = "$n " + if (n == 1) a else if
         if (akcja != null) OutlinedButton(klik, border = BorderStroke(1.dp, na), colors = ButtonDefaults.outlinedButtonColors(contentColor = na)) { Text(akcja) }
     }
 }
-@Composable fun Punkty(l: List<String>) = Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { l.forEach { Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { Icon(Icons.Filled.Check, null, Modifier.padding(top = 2.dp).size(18.dp), MaterialTheme.colorScheme.primary); Text(it.replaceFirstChar { c -> c.uppercase() }, style = MaterialTheme.typography.bodyMedium) } } }
+@Composable fun Punkty(l: List<String>) = Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { l.forEach { Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { Icon(Icons.Filled.Check, null, Modifier.padding(top = 2.dp).size(18.dp), MaterialTheme.colorScheme.primary); Surowy(t(it).replaceFirstChar { c -> c.uppercase() }, style = MaterialTheme.typography.bodyMedium) } } }
 @Composable fun Para(etykieta: String, t: String) { if (t.isNotBlank()) Column { Text(etykieta, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant); Text(t, style = MaterialTheme.typography.bodyMedium) } }
 @Composable fun strona(): (String) -> Unit { val c = LocalContext.current; return { if ((c.applicationContext as Aplikacja).dane.bezpiecznaStrona(it)) otworz(c, Intent(Intent.ACTION_VIEW, Uri.parse(it))) else nieznany(c) } }
 fun mail(c: android.content.Context, adres: String) = if ((c.applicationContext as Aplikacja).dane.bezpiecznyMail(adres)) otworz(c, Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:$adres"))) else nieznany(c)
-private fun nieznany(c: android.content.Context) = android.widget.Toast.makeText(c, "Petent nie zna tego adresu, więc go nie otworzy. Wejdź na stronę urzędu samodzielnie.", android.widget.Toast.LENGTH_LONG).show()
+private fun nieznany(c: android.content.Context) = android.widget.Toast.makeText(c, t("Petent nie zna tego adresu, więc go nie otworzy. Wejdź na stronę urzędu samodzielnie."), android.widget.Toast.LENGTH_LONG).show()
 @Composable fun Szukajka(w: String, zmien: (String) -> Unit, podpowiedz: String, m: Modifier = Modifier) = OutlinedTextField(w, zmien, m.fillMaxWidth(), placeholder = { Text(podpowiedz, maxLines = 1, overflow = TextOverflow.Ellipsis) }, singleLine = true, shape = MaterialTheme.shapes.medium,
     leadingIcon = { Icon(Icons.Filled.Search, null) }, trailingIcon = if (w.isEmpty()) null else ({ IconButton({ zmien("") }) { Icon(Icons.Filled.Close, "Wyczyść") } }), keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search))
 
+private const val DRUK_PO_POLSKU = "Druk zostaje po polsku, bo taki przyjmuje urząd. Przetłumaczone są objaśnienia."
+/** Przycisk z językiem i lista do wyboru. Nazwy są w swoich językach, żeby każdy znalazł swoją. */
+@Composable fun WyborJezyka(krotko: Boolean) {
+    var otwarty by remember { mutableStateOf(false) }; val app = LocalContext.current.applicationContext; val kod = Jezyk.teraz.kod
+    Box {
+        OutlinedButton({ otwarty = true }, Modifier.semantics { contentDescription = t("Język") + ": " + JEZYKI[kod] }, contentPadding = PaddingValues(if (krotko) 12.dp else 20.dp, 8.dp)) { Surowy(if (krotko) kod.uppercase() else JEZYKI.getValue(kod), style = MaterialTheme.typography.titleSmall) }
+        DropdownMenu(otwarty, { otwarty = false }) { JEZYKI.forEach { (k, n) -> DropdownMenuItem({ Surowy(n, style = MaterialTheme.typography.bodyLarge) }, { otwarty = false; app.getSharedPreferences("petent", 0).edit().putString("jezyk", k).apply(); (app as Aplikacja).jezyk(k) }, trailingIcon = if (k == kod) ({ Icon(Icons.Filled.Check, null) }) else null) } }
+    }
+}
+
+/** Cyrylica nie ma wąskiej czcionki numerka, więc najdłuższe słowo zmniejszamy do szerokości odcinka. */
+private fun rozmiar(s: String, szer: Int, zwykly: Int) = if (s.none { it in '\u0400'..'\u04FF' }) zwykly else minOf(zwykly, (szer / (.66f * s.split(' ', '-').maxOf { it.length })).toInt())
 /** Dokument jako numerek z kolejki: na odcinku skrót, za perforacją nazwa i stan. */
 @Composable fun Numerek(d: DokInfo, zaczety: Boolean = false, klik: () -> Unit) {
-    val z = LocalZnaki.current; val s = d.stan(); val zly = s == Stan.NIEAKTUALNY || s == Stan.WYGASL; val linia = MaterialTheme.colorScheme.outlineVariant
+    val z = LocalZnaki.current; val s = d.stan(); val sk = t(d.skrot.ifEmpty { d.nazwa }); val zly = s == Stan.NIEAKTUALNY || s == Stan.WYGASL; val linia = MaterialTheme.colorScheme.outlineVariant
     Surface(Modifier.fillMaxWidth().clip(NumerekKsztalt(104.dp)).clickable(role = Role.Button, onClick = klik), color = MaterialTheme.colorScheme.surfaceContainerLow) {
         Row(Modifier.height(IntrinsicSize.Min).heightIn(min = 76.dp)) {
             Box(Modifier.width(104.dp).fillMaxHeight().background(if (zly) MaterialTheme.colorScheme.errorContainer else z.numerek).padding(8.dp), Alignment.Center) {
-                Text(d.skrot.ifEmpty { d.nazwa }, color = if (zly) MaterialTheme.colorScheme.onErrorContainer else z.naNumerku, fontFamily = Numerkowy, fontSize = if (d.skrot.length > 8) 18.sp else 25.sp, lineHeight = if (d.skrot.length > 8) 20.sp else 27.sp, textAlign = TextAlign.Center)
+                Text(sk, color = if (zly) MaterialTheme.colorScheme.onErrorContainer else z.naNumerku, fontFamily = Numerkowy, fontSize = rozmiar(sk, 88, if (sk.length > 8) 18 else 25).sp, lineHeight = 1.08.em, textAlign = TextAlign.Center)
             }
             Column(Modifier.weight(1f).drawBehind { drawLine(linia, Offset(0f, 10.dp.toPx()), Offset(0f, size.height - 10.dp.toPx()), 1.5.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(4.dp.toPx(), 4.dp.toPx()))) }.padding(16.dp, 12.dp), Arrangement.spacedBy(2.dp, Alignment.CenterVertically)) {
                 Text(if (uprosc(d.skrot) == uprosc(d.nazwa)) d.krotko else d.nazwa, style = MaterialTheme.typography.titleSmall)
                 if (uprosc(d.skrot) != uprosc(d.nazwa)) Text(d.krotko, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                val t = when (s) { Stan.NIEAKTUALNY -> "Urząd zmienił wzór"; Stan.WYGASL -> "Wzór już nie obowiązuje"; Stan.PRZYSZLY -> "Obowiązuje od ${dataPl(d.waznyOd)}"; Stan.AKTUALNY -> if (zaczety) "Zaczęty, dokończ" else "" }
-                if (t.isNotEmpty()) Text(t, style = MaterialTheme.typography.labelMedium, color = if (zly) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.primary)
+                val stan = when (s) { Stan.NIEAKTUALNY -> "Urząd zmienił wzór"; Stan.WYGASL -> "Wzór już nie obowiązuje"; Stan.PRZYSZLY -> "Obowiązuje od ${dataPl(d.waznyOd)}"; Stan.AKTUALNY -> if (zaczety) "Zaczęty, dokończ" else "" }
+                if (stan.isNotEmpty()) Text(stan, style = MaterialTheme.typography.labelMedium, color = if (zly) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.primary)
             }
         }
     }
@@ -158,7 +172,7 @@ private fun nieznany(c: android.content.Context) = android.widget.Toast.makeText
 
 // --- zakładka Dokumenty
 @Composable fun EkranGlowny(m: Magazyn, idz: (String) -> Unit) = LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(20.dp, 12.dp, 20.dp, 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-    item { Row(verticalAlignment = Alignment.CenterVertically) { Text("Petent", Modifier.weight(1f).semantics { heading() }, style = MaterialTheme.typography.headlineMedium); IconButton({ idz("szukaj:") }) { Icon(Icons.Filled.Search, "Szukaj") }; IconButton({ idz("o:") }) { Icon(Icons.Filled.Info, "O aplikacji") } } }
+    item { Row(verticalAlignment = Alignment.CenterVertically) { Text("Petent", Modifier.weight(1f).semantics { heading() }, style = MaterialTheme.typography.headlineMedium); WyborJezyka(true); IconButton({ idz("szukaj:") }) { Icon(Icons.Filled.Search, "Szukaj") }; IconButton({ idz("o:") }) { Icon(Icons.Filled.Info, "O aplikacji") } } }
     item { StareDane(m) }
     val szkice = m.szkice.mapNotNull { s -> m.dokumenty.find { it.id == s } }
     if (szkice.isNotEmpty()) { item { Naglowek("Zaczęte") }; items(szkice, { "s" + it.id }) { Numerek(it, true) { idz("dok:${it.id}") } } }
@@ -184,10 +198,10 @@ private fun nieznany(c: android.content.Context) = android.widget.Toast.makeText
     Scaffold(topBar = { Pasek("Szukaj", wroc) }) { p ->
         Column(Modifier.padding(p).padding(horizontal = 20.dp)) {
             Szukajka(w, { w = it }, "Np. meldunek, samochód, urodzenie", Modifier.focusRequester(fokus))
-            val d = m.dokumenty.filter { pasuje(w, uprosc("${it.nazwa} ${it.krotko} ${it.kategoria} ${it.skrot}")) }; val s = m.sprawy.filter { pasuje(w, uprosc("${it.nazwa} ${it.kto} ${it.kategoria}")) }
+            val d = m.dokumenty.filter { pasuje(w, uprosc("${it.nazwa} ${it.krotko} ${it.kategoria} ${it.skrot} ${t(it.nazwa)} ${t(it.krotko)} ${t(it.kategoria)}")) }; val s = m.sprawy.filter { pasuje(w, uprosc("${it.nazwa} ${it.kto} ${it.kategoria} ${t(it.nazwa)} ${t(it.kto)} ${t(it.kategoria)}")) }
             LazyColumn(contentPadding = PaddingValues(0.dp, 16.dp, 0.dp, 32.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 if (w.isBlank()) return@LazyColumn
-                if (d.isEmpty() && s.isEmpty()) item { Text("Nic nie pasuje do „$w”. Spróbuj innego słowa, np. nazwy formularza albo urzędu.", style = MaterialTheme.typography.bodyMedium) }
+                if (d.isEmpty() && s.isEmpty()) item { Surowy(t("Nic nie pasuje do „{0}”. Spróbuj innego słowa, np. nazwy formularza albo urzędu.", w), style = MaterialTheme.typography.bodyMedium) }
                 if (d.isNotEmpty()) { item { Naglowek("Dokumenty") }; items(d, { "d" + it.id }) { Numerek(it, it.id in m.szkice) { idz("dok:${it.id}") } } }
                 if (s.isNotEmpty()) { item { Naglowek("Sprawy", Modifier.padding(top = 8.dp)) }; items(s, { "s" + it.id }) { WierszSprawy(it) { idz("sprawa:${it.id}") } } }
             }
@@ -209,7 +223,7 @@ private fun nieznany(c: android.content.Context) = android.widget.Toast.makeText
             }
             Surface(Modifier.fillMaxWidth(), NumerekKsztalt(132.dp, 9.dp), if (zly) MaterialTheme.colorScheme.errorContainer else z.numerek, if (zly) MaterialTheme.colorScheme.onErrorContainer else z.naNumerku) {
                 Row(Modifier.height(IntrinsicSize.Min).heightIn(min = 124.dp)) {
-                    Box(Modifier.width(132.dp).fillMaxHeight().padding(10.dp), Alignment.Center) { Text(info.skrot.ifEmpty { d.nazwa }, fontFamily = Numerkowy, fontSize = if (info.skrot.length > 8) 26.sp else 38.sp, lineHeight = if (info.skrot.length > 8) 28.sp else 40.sp, textAlign = TextAlign.Center) }
+                    Box(Modifier.width(132.dp).fillMaxHeight().padding(10.dp), Alignment.Center) { val sk = t(info.skrot.ifEmpty { d.nazwa }); Text(sk, fontFamily = Numerkowy, fontSize = rozmiar(sk, 112, if (sk.length > 8) 26 else 38).sp, lineHeight = 1.08.em, textAlign = TextAlign.Center) }
                     val kreska = if (zly) MaterialTheme.colorScheme.onErrorContainer else z.naNumerku
                     Column(Modifier.weight(1f).drawBehind { drawLine(kreska.copy(alpha = .55f), Offset(0f, 14.dp.toPx()), Offset(0f, size.height - 14.dp.toPx()), 2.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(6.dp.toPx(), 5.dp.toPx()))) }.padding(18.dp, 14.dp).fillMaxHeight(), Arrangement.spacedBy(4.dp, Alignment.CenterVertically)) {
                         if (uprosc(info.skrot) != uprosc(d.nazwa)) Text(d.nazwa, Modifier.semantics { heading() }, style = MaterialTheme.typography.titleLarge); Text(d.krotko, style = MaterialTheme.typography.bodyMedium)
@@ -224,6 +238,7 @@ private fun nieznany(c: android.content.Context) = android.widget.Toast.makeText
                 Text(when { zly -> "Pokaż stary wzór mimo to"; zaczety -> "Dokończ wypełnianie"; d.tryb == "druk" -> "Otwórz i wypełnij"; else -> "Otwórz wzór" }, style = MaterialTheme.typography.titleSmall)
             }
             if (zaczety) TextButton({ usun = true }) { Text("Usuń wpisane dane") }
+            if (Jezyk.teraz.kod != "pl") Uwaga(DRUK_PO_POLSKU)
             if (d.trybOpis.isNotEmpty()) Uwaga(d.trybOpis)
             if (d.przygotuj.isNotEmpty()) Ramka { Naglowek("Przygotuj, zanim zaczniesz"); Punkty(d.przygotuj) }
             Ramka { Para("Kiedy", d.kiedy); Para("Gdzie", d.gdzie); if (d.uwaga.isNotEmpty()) Para("Warto wiedzieć", d.uwaga) }
@@ -235,11 +250,13 @@ private fun nieznany(c: android.content.Context) = android.widget.Toast.makeText
 }
 
 // --- sprawy
+/** Początek opisu kosztu do listy spraw. */
+private fun krotkiKoszt(k: String): String { val pl = k.substringBefore('.').substringBefore(", a"); val x = t(pl); return if (x == pl && t(k) != k) t(k).substringBefore(". ").removeSuffix(".") else x }
 @Composable fun WierszSprawy(s: Sprawa, klik: () -> Unit) = Ramka(klik = klik) {
     Row(verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
             Text(s.nazwa, style = MaterialTheme.typography.titleSmall)
-            Text(if (s.nieaktualna.isNotEmpty()) "Urząd zmienił informacje, sprawdź u źródła" else listOf(if (s.online.isNotEmpty()) "Online" else "Bez drogi online", s.koszt.substringBefore('.').substringBefore(',' + " a").let { if (it.length > 42) it.take(40).substringBeforeLast(' ') + "…" else it }.replaceFirstChar { it.lowercase() }).filter { it.isNotEmpty() }.joinToString(", ") { it }.replaceFirstChar { it.uppercase() }, style = MaterialTheme.typography.bodySmall, color = if (s.nieaktualna.isNotEmpty()) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(if (s.nieaktualna.isNotEmpty()) "Urząd zmienił informacje, sprawdź u źródła" else listOf(t(if (s.online.isNotEmpty()) "Online" else "Bez drogi online"), krotkiKoszt(s.koszt).let { if (it.length > 42) it.take(40).substringBeforeLast(' ') + "…" else it }.replaceFirstChar { it.lowercase() }).filter { it.isNotEmpty() }.joinToString(", ") { it }.replaceFirstChar { it.uppercase() }, style = MaterialTheme.typography.bodySmall, color = if (s.nieaktualna.isNotEmpty()) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurfaceVariant)
         }
         Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
     }
@@ -251,7 +268,7 @@ private fun nieznany(c: android.content.Context) = android.widget.Toast.makeText
         item { Text("Sprawy urzędowe", Modifier.padding(vertical = 7.dp).semantics { heading() }, style = MaterialTheme.typography.headlineMedium) }
         item { Szukajka(w, { w = it }, "Co chcesz załatwić?") }
         if (w.isBlank()) item { Row(Modifier.horizontalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp)) { (listOf("Popularne") + sprawy.map { it.kategoria }.distinct()).forEach { FilterChip(it == k, { k = it }, { Text(it) }) } } }
-        val l = if (w.isBlank()) sprawy.filter { if (k == "Popularne") it.popularna else it.kategoria == k } else sprawy.filter { pasuje(w, uprosc("${it.nazwa} ${it.kto} ${it.kategoria} ${it.przygotuj}")) }
+        val l = if (w.isBlank()) sprawy.filter { if (k == "Popularne") it.popularna else it.kategoria == k } else sprawy.filter { pasuje(w, uprosc("${it.nazwa} ${it.kto} ${it.kategoria} ${it.przygotuj} ${t(it.nazwa)} ${t(it.kto)} ${t(it.kategoria)}")) }
         if (l.isEmpty()) item { Text("Nie ma takiej sprawy. Spróbuj innego słowa.", style = MaterialTheme.typography.bodyMedium) }
         items(l, { it.id }) { WierszSprawy(it) { idz("sprawa:${it.id}") } }
     }
@@ -282,7 +299,7 @@ private fun nieznany(c: android.content.Context) = android.widget.Toast.makeText
                 when (e?.rodzaj) {
                     "tak" -> Droga("E-mailem", true, "${e.adres}\n${e.opis}", "Napisz wiadomość") { mail(c, e.adres) }
                     "opis" -> Droga("E-mailem", true, e.opis)
-                    "pytania" -> Droga("E-mailem", false, "Tylko pytania: ${e.adres}. Wniosku tak nie złożysz.", "Zadaj pytanie") { mail(c, e.adres) }
+                    "pytania" -> Droga("E-mailem", false, t("Tylko pytania: {0}. Wniosku tak nie złożysz.", e.adres), "Zadaj pytanie") { mail(c, e.adres) }
                     else -> Droga("E-mailem", false, "Zwykły e-mail nie wystarczy, urząd zostawi taki wniosek bez rozpoznania.")
                 }
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
@@ -308,8 +325,8 @@ private fun nieznany(c: android.content.Context) = android.widget.Toast.makeText
             if (x.isEmpty()) item { Text("Nie ma tu takiego urzędu. Sprawdź pisownię albo wpisz nazwę powiatu, bo niektóre urzędy obsługują kilka gmin.", style = MaterialTheme.typography.bodyMedium) }
             items(x.take(60)) { u ->
                 Ramka {
-                    Text(u.nazwa, style = MaterialTheme.typography.titleSmall)
-                    SelectionContainer { Column { Text(adresPocztowy(u), style = MaterialTheme.typography.bodyMedium); if (u.ade.isNotEmpty()) Text("e-Doręczenia: ${u.ade}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) } }
+                    Surowy(u.nazwa, style = MaterialTheme.typography.titleSmall)
+                    SelectionContainer { Column { Surowy(adresPocztowy(u), style = MaterialTheme.typography.bodyMedium); if (u.ade.isNotEmpty()) Text("e-Doręczenia: ${u.ade}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) } }
                     Row(Modifier.horizontalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp)) {
                         OutlinedButton({ prowadz(c, u) }) { Text("Google Maps") }
                         if (u.tel.length >= 7) OutlinedButton({ otworz(c, Intent(Intent.ACTION_DIAL, Uri.parse("tel:${u.tel}"))) }) { Text("Zadzwoń") }
@@ -351,9 +368,10 @@ private fun nieznany(c: android.content.Context) = android.widget.Toast.makeText
     Scaffold(topBar = { Pasek("O aplikacji", wroc) }) { p ->
         Column(Modifier.padding(p).verticalScroll(rememberScrollState()).padding(20.dp, 4.dp, 20.dp, 32.dp), Arrangement.spacedBy(16.dp)) {
             m.komunikat?.let { k -> Uwaga(k, akcja = "Zamknij") { m.komunikat = null } }
-            Text(buildAnnotatedString { append("Znasz to: brakuje jednego załącznika, rubryka wypełniona nie tak, proszę wrócić jutro. "); withStyle(SpanStyle(fontWeight = FontWeight.SemiBold)) { append("Urzędniczy ping-pong.") } }, style = MaterialTheme.typography.headlineSmall)
+            androidx.compose.material3.Text(buildAnnotatedString { append(t("Znasz to: brakuje jednego załącznika, rubryka wypełniona nie tak, proszę wrócić jutro.") + " "); withStyle(SpanStyle(fontWeight = FontWeight.SemiBold)) { append(t("Urzędniczy ping-pong.")) } }, style = MaterialTheme.typography.headlineSmall)
             Text("Petent powstał po to, żeby już nigdy nie trzeba było niepotrzebnie wracać do urzędu i znowu stać w tych kolejkach. Sprawdź przed wyjściem z domu, co wypełnić, co zabrać i czy w ogóle trzeba tam jechać.", style = MaterialTheme.typography.bodyLarge)
             Uwaga("Petent to nieoficjalna aplikacja. Nie jest powiązana z żadnym urzędem i nie zastępuje porady prawnej ani podatkowej.")
+            Ramka { Naglowek("Język"); WyborJezyka(false); Text(DRUK_PO_POLSKU, style = MaterialTheme.typography.bodyMedium) }
             Ramka {
                 Naglowek("Skąd wiadomo, że wzory są aktualne"); Text("Dwa razy dziennie automat porównuje wzory i opisy spraw ze stronami urzędów. Gdy coś się zmieni, przygotowuje nową wersję i daje znać w powiadomieniach.", style = MaterialTheme.typography.bodyMedium)
                 Text("Ostatnie sprawdzenie: ${m.wersja.let { dataPl(m.dane.indeks.sprawdzono) }}", style = MaterialTheme.typography.bodyMedium); OutlinedButton({ zakres.launch { m.aktualizuj(true) } }, enabled = !m.trwa) { Text(if (m.trwa) "Sprawdzam…" else "Sprawdź teraz") }

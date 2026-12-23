@@ -23,6 +23,14 @@ class EkranyTest {
         val m = magazyn(szkice); p.snapshot(n) { Z { MotywPetent(ciemny) { Petent(m, start = start, poczatkowa = z, sprawdzaj = false) } } }
     }
     @Test fun glowny() = ekran("glowny")
+    private fun wJezyku(j: String, co: () -> Unit) { Jezyk.ustaw(probne(tmp), j); try { co() } finally { Jezyk.ustaw(probne(tmp), "pl") } }
+    @Test fun ukrGlowny() = wJezyku("uk") { ekran("uk-glowny") }
+    @Test fun ukrDokument() = wJezyku("uk") { ekran("uk-dokument", listOf("dok:pobyt-staly")) }
+    @Test fun ukrSprawa() = wJezyku("uk") { ekran("uk-sprawa", listOf("sprawa:zameldowanie")) }
+    @Test fun rosSprawy() = wJezyku("ru") { ekran("ru-sprawy", z = Zakladka.SPRAWY) }
+    @Test fun niemKategoria() = wJezyku("de") { ekran("de-kategoria", listOf("kat:Meldunek i dowód")) }
+    @Test fun niemRubryka() = wJezyku("de") { val m = magazyn(true); val d = m.dane.dokument("pit-37"); p.snapshot("de-rubryka") { MotywPetent(false) { androidx.compose.material3.Surface { Rubryka(d, d.pola.first { it.id == "52" }, "12345,6", null, {}, {}, {}, {}, {}) } } } }
+    @Test fun angOAplikacji() = wJezyku("en") { ekran("en-o-aplikacji", listOf("o:")) }
     @Test fun glownyCiemny() = ekran("glowny-ciemny", ciemny = true, szkice = true)
     @Test fun kategoria() = ekran("kategoria", listOf("kat:Meldunek i dowód"))
     @Test fun dokument() = ekran("dokument", listOf("dok:pit-37"))

@@ -48,7 +48,6 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
@@ -56,7 +55,6 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -88,6 +86,7 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.input.ImeAction
@@ -140,10 +139,10 @@ private val BEZ_WPISU = setOf("podpis", "urzad")
         if (lista) LazyColumn(Modifier.padding(p), contentPadding = PaddingValues(20.dp, 8.dp, 20.dp, 32.dp)) {
             itemsIndexed(doWypelnienia, { _, x -> x.id }) { i, x ->
                 val poprz = doWypelnienia.getOrNull(i - 1)
-                if (x.s != poprz?.s || x.sek != poprz.sek) Naglowek(if (x.sek.isNotEmpty()) x.sek else "Strona ${x.s + 1}", Modifier.padding(top = 18.dp, bottom = 6.dp))
+                if (x.s != poprz?.s || x.sek != poprz.sek) Surowy(x.sek.ifEmpty { t("Strona ${x.s + 1}") }, Modifier.padding(top = 18.dp, bottom = 6.dp).semantics { heading() }, style = MaterialTheme.typography.titleMedium)
                 Column(Modifier.fillMaxWidth().clickable(role = Role.Button) { wybrane = x.id; nr = x.s }.padding(vertical = 10.dp)) {
                     Text(x.t, style = MaterialTheme.typography.bodyMedium); val v = w[x.id].orEmpty(); val b = blad(x, v)
-                    Text(b ?: opisWartosci(x, v), style = MaterialTheme.typography.bodySmall, color = if (b != null) MaterialTheme.colorScheme.error else if (v.isNotEmpty()) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant)
+                    Surowy(b?.let { t(it) } ?: opisWartosci(x, v), style = MaterialTheme.typography.bodySmall, color = if (b != null) MaterialTheme.colorScheme.error else if (v.isNotEmpty()) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
             }
@@ -152,10 +151,11 @@ private val BEZ_WPISU = setOf("podpis", "urzad")
 }
 
 fun opisWartosci(p: Pole, w: String): String = when {
-    p.typ == "podpis" -> "Podpis długopisem po wydrukowaniu"
-    w.isBlank() -> "Puste"
-    p.typ == "ptak" -> "Zaznaczone"
-    p.typ == "opcje" || p.typ == "skresl" -> w.split(",").mapNotNull { p.op.getOrNull(it.toIntOrNull() ?: -1)?.t }.joinToString(", ").ifEmpty { "Zaznaczone" }
+    p.typ == "podpis" -> t("Podpis długopisem po wydrukowaniu")
+    w.isBlank() -> t("Puste")
+    p.typ == "ptak" -> t("Zaznaczone")
+    p.typ == "opcje" || p.typ == "skresl" -> w.split(",").mapNotNull { p.op.getOrNull(it.toIntOrNull() ?: -1)?.t?.let { o -> t(o) } }.joinToString(", ").ifEmpty { t("Zaznaczone") }
+    p.typ == "foto" -> t(w)
     else -> ladnie(p, w)
 }
 
@@ -177,7 +177,7 @@ fun opisWartosci(p: Pole, w: String): String = when {
         if (b == null) Box(Modifier.fillMaxSize(), Alignment.Center) { CircularProgressIndicator() }
         else {
             val ib = remember(b) { b.asImageBitmap() }; val tu = remember(d, nr) { d.pola.filter { it.s == nr } }; val zolty = Color(0xFFFFCE3A); val niebieski = Color(0xFF1E3A8A); val czerwony = Color(0xFFB3261E)
-            Canvas(Modifier.fillMaxSize().semantics { contentDescription = "Strona ${nr + 1} formularza ${d.nazwa}. Rubryki przeczytasz i wypełnisz na liście rubryk." }
+            Canvas(Modifier.fillMaxSize().semantics { contentDescription = t("Strona {0} formularza {1}. Rubryki przeczytasz i wypełnisz na liście rubryk.", "${nr + 1}", t(d.nazwa)) }
                 .pointerInput(nr, okno) { detectTransformGestures { c, pan, zoom, _ -> val n = (skala * zoom).coerceIn(1f, 6f); ox = c.x - (c.x - ox) * n / skala + pan.x; oy = c.y - (c.y - oy) * n / skala + pan.y; skala = n; trzymaj() } }
                 .pointerInput(nr, okno) {
                     detectTapGestures { t ->
@@ -217,12 +217,12 @@ private object KropkiWDacie : VisualTransformation {
     var pisze by remember { mutableStateOf(false) }; val klawiatura = WindowInsets.ime.getBottom(LocalDensity.current) > 0; val nast = { pisze = klawiatura; dalej() }; val poprz = { pisze = klawiatura; wstecz() }
     Column(Modifier.fillMaxWidth().navigationBarsPadding().padding(20.dp, 10.dp, 20.dp, 10.dp)) {
         Column(Modifier.heightIn(max = 330.dp).verticalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp)) {
-            Row { Column(Modifier.weight(1f).padding(top = 6.dp)) { if (p.sek.isNotEmpty()) Text(p.sek, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant); Naglowek(p.t) }; IconButton(zamknij) { Icon(Icons.Filled.Close, "Zamknij rubrykę") } }
+            Row { Column(Modifier.weight(1f).padding(top = 6.dp)) { if (p.sek.isNotEmpty()) Surowy(p.sek, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant); Naglowek(p.t) }; IconButton(zamknij) { Icon(Icons.Filled.Close, "Zamknij rubrykę") } }
             Text(p.o, style = MaterialTheme.typography.bodyMedium)
             if (p.p.isNotEmpty()) Text("Przygotuj: ${p.p}", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
             key(p.id) { Wpis(d, p, w, foto, zmien, zmienFoto, pisze, nast) }
             blad(p, w)?.let { Text(it, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodyMedium) }
-            if (p.wz.isNotEmpty()) { TextButton({ wzor = !wzor }, contentPadding = PaddingValues(0.dp, 4.dp)) { Text(if (wzor) "Ukryj tekst ze wzoru" else "Pokaż tekst ze wzoru") }; if (wzor) Text(p.wz, style = MaterialTheme.typography.bodySmall) }
+            if (p.wz.isNotEmpty()) { TextButton({ wzor = !wzor }, contentPadding = PaddingValues(0.dp, 4.dp)) { Text(if (wzor) "Ukryj tekst ze wzoru" else "Pokaż tekst ze wzoru") }; if (wzor) Surowy(p.wz, style = MaterialTheme.typography.bodySmall) }
         }
         Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween) { TextButton(poprz) { Text("Poprzednia") }; Button(nast) { Text("Następna rubryka") } }
     }
@@ -234,7 +234,7 @@ private object KropkiWDacie : VisualTransformation {
         in BEZ_WPISU -> Unit
         "ptak" -> Wybor("Zaznacz krzyżykiem", w.isNotEmpty(), Role.Checkbox) { zmien(if (w.isEmpty()) "x" else "") }
         "opcje" -> { val z = w.split(",").mapNotNull { it.toIntOrNull() }.toSet(); Column { p.op.forEachIndexed { i, o -> Wybor(o.t.ifEmpty { "Zaznacz" }, i in z, Role.Checkbox) { zmien((if (i in z) z - i else z + i).sorted().joinToString(",")) } } } }
-        "skresl" -> Column { p.op.forEachIndexed { i, o -> Wybor(o.t.replaceFirstChar { it.uppercase() }, w == "$i", Role.RadioButton) { zmien(if (w == "$i") "" else "$i") } } }
+        "skresl" -> Column { p.op.forEachIndexed { i, o -> Wybor(t(o.t).replaceFirstChar { it.uppercase() }, w == "$i", Role.RadioButton) { zmien(if (w == "$i") "" else "$i") } } }
         "foto" -> Zdjecie(d, foto, zmienFoto)
         else -> {
             val wielowiersz = p.k.isEmpty() && p.typ == "tekst" && p.h - ((p.g ?: p.y) - p.y) > .045f
@@ -313,7 +313,7 @@ fun wytnij(b: Bitmap, z: Float, dx: Float, dy: Float): Bitmap {
             OutlinedButton({ zPdf { wyslij(ctx, it, "application/pdf") } }, Modifier.fillMaxWidth().heightIn(min = 50.dp), enabled = !robi) { Text("Wyślij plik") }
             blad?.let { Text(it, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.primary) }
             if (d.tryb == "druk") Ramka {
-                Naglowek("Zanim pójdziesz"); Punkty(listOfNotNull("Wydrukuj w skali 100%, na białym papierze A4", if (podpisy.isNotEmpty()) "Podpisz długopisem w ${if (podpisy.size == 1) "jednym miejscu" else "${podpisy.size} miejscach"}: ${podpisy.joinToString { it.t.lowercase() }}" else null, if (d.kreskuj) "Puste rubryki są już przekreślone, bo tak każe ten druk" else null) + d.przygotuj.map { "Zabierz: $it" })
+                Naglowek("Zanim pójdziesz"); Punkty(listOfNotNull("Wydrukuj w skali 100%, na białym papierze A4", if (podpisy.isNotEmpty()) "Podpisz długopisem w ${if (podpisy.size == 1) "jednym miejscu" else "${podpisy.size} miejscach"}: ${podpisy.joinToString { t(it.t).let { x -> if (Jezyk.teraz.kod == "de") x else x.lowercase() } }}" else null, if (d.kreskuj) "Puste rubryki są już przekreślone, bo tak każe ten druk" else null) + d.przygotuj.map { "Zabierz: $it" })
                 Text("Nie wysyłaj tego pliku do urzędu zwykłym e-mailem. Bez podpisu elektronicznego urząd go nie rozpatrzy.", style = MaterialTheme.typography.bodyMedium)
             }
         }

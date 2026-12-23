@@ -26,24 +26,32 @@ class Aplikacja : Application() {
     override fun onCreate() {
         super.onCreate()
         schowek.usunGotowe()   // gotowe PDF-y leżą niezaszyfrowane tylko do zamknięcia aplikacji
-        getSystemService(NotificationManager::class.java).createNotificationChannel(NotificationChannel(KANAL, "Zmiany w dokumentach", NotificationManager.IMPORTANCE_DEFAULT))
+        jezyk(Jezyk.zapisany(getSharedPreferences("petent", 0)))
         WorkManager.getInstance(this).enqueueUniquePeriodicWork("dane", ExistingPeriodicWorkPolicy.KEEP,
             PeriodicWorkRequest.Builder(Sprawdzanie::class.java, 12, TimeUnit.HOURS).setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build()).build())
     }
+    /** Ustawia język aplikacji i nazwę kanału powiadomień w ustawieniach telefonu. */
+    fun jezyk(kod: String) { Jezyk.ustaw(dane, kod); getSystemService(NotificationManager::class.java).createNotificationChannel(NotificationChannel(KANAL, t("Zmiany w dokumentach"), NotificationManager.IMPORTANCE_DEFAULT)) }
 }
 
 const val KANAL = "zmiany"
 
 class Sprawdzanie(ctx: Context, p: WorkerParameters) : Worker(ctx, p) {
     override fun doWork(): Result = try {
-        val nowe = (applicationContext as Aplikacja).dane.aktualizuj(); if (nowe.isNotEmpty()) powiadom(applicationContext, nowe); Result.success()
+        val a = applicationContext as Aplikacja; val nowe = a.dane.aktualizuj(); a.jezyk(Jezyk.teraz.kod); if (nowe.isNotEmpty()) powiadom(applicationContext, nowe); Result.success()
     } catch (_: Exception) { if (runAttemptCount < 3) Result.retry() else Result.success() }
 }
 
 fun powiadom(ctx: Context, z: List<Zmiana>) {
     if (Build.VERSION.SDK_INT >= 33 && ctx.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) return
     val i = PendingIntent.getActivity(ctx, 0, Intent(ctx, MainActivity::class.java).putExtra("ekran", "powiadomienia").addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP), PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
-    val styl = NotificationCompat.InboxStyle().also { s -> z.take(6).forEach { s.addLine(it.tytul) } }
-    ctx.getSystemService(NotificationManager::class.java).notify(1, NotificationCompat.Builder(ctx, KANAL).setSmallIcon(R.drawable.powiadomienie).setColor(0xFF1E3A8A.toInt())
-        .setContentTitle(if (z.size == 1) z[0].tytul else "Zmiany w dokumentach: ${z.size}").setContentText(if (z.size == 1) z[0].tresc else z[0].tytul).setStyle(if (z.size == 1) NotificationCompat.BigTextStyle().bigText(z[0].tresc) else styl).setContentIntent(i).setAutoCancel(true).build())
+    // Zwinięte: jeden pasek z tytułem. Rozwinięte: cała treść zmian, bez otwierania aplikacji.
+    val tytul = if (z.size == 1) t(z[0].tytul) else t("Zmiany w dokumentach: ${z.size}"); val krotko = if (z.size == 1) t(z[0].tresc) else z.joinToString(", ") { t(it.tytul) }
+    fun calosc(x: Zmiana) = (listOf(t(x.tresc)) + x.lista.map { "• " + t(it) }).joinToString("\n")
+    val cale = if (z.size == 1) calosc(z[0]) else z.joinToString("\n\n") { t(it.tytul) + "\n" + calosc(it) }
+    ctx.getSystemService(NotificationManager::class.java).notify(1, NotificationCompat.Builder(ctx, KANAL).setSmallIcon(R.drawable.powiadomienie).setLargeIcon(ikona(ctx)).setColor(0xFF1E3A8A.toInt())
+        .setContentTitle(tytul).setContentText(krotko).setStyle(NotificationCompat.BigTextStyle().setBigContentTitle(tytul).bigText(cale)).setContentIntent(i).setAutoCancel(true).build())
 }
+
+/** Kolorowa ikona aplikacji jako obrazek w powiadomieniu. */
+private fun ikona(ctx: Context) = androidx.core.content.ContextCompat.getDrawable(ctx, R.mipmap.ikona)!!.let { d -> val b = android.graphics.Bitmap.createBitmap(192, 192, android.graphics.Bitmap.Config.ARGB_8888); d.setBounds(0, 0, 192, 192); d.draw(android.graphics.Canvas(b)); b }

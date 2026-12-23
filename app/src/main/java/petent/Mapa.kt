@@ -29,12 +29,10 @@ import androidx.compose.material.icons.filled.LocationOn
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.FilledTonalIconButton
-import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
@@ -120,7 +118,7 @@ fun prowadz(c: android.content.Context, u: Urzad) = otworz(c, Intent(Intent.ACTI
             if (bladMapy) Surface(Modifier.align(Alignment.TopStart).padding(10.dp).padding(end = 60.dp), MaterialTheme.shapes.medium) { Column(Modifier.padding(14.dp, 10.dp)) { Text("Brak internetu, więc widać same punkty urzędów.", style = MaterialTheme.typography.bodySmall); TextButton({ bladMapy = false; proba++ }) { Text("Wczytaj mapę ponownie") } } }
             Column(Modifier.align(Alignment.TopEnd).padding(8.dp)) {
                 FilledTonalIconButton({ mapa?.animateCamera(CameraUpdateFactory.zoomIn()) }) { Icon(Icons.Filled.Add, "Przybliż mapę") }
-                FilledTonalIconButton({ mapa?.animateCamera(CameraUpdateFactory.zoomOut()) }) { Text("−", Modifier.semantics { contentDescription = "Oddal mapę" }, style = MaterialTheme.typography.titleLarge) }
+                FilledTonalIconButton({ mapa?.animateCamera(CameraUpdateFactory.zoomOut()) }) { Text("−", Modifier.semantics { contentDescription = t("Oddal mapę") }, style = MaterialTheme.typography.titleLarge) }
                 if (ja != null) FilledTonalIconButton({ lokalizuj() }) { Icon(Icons.Filled.LocationOn, "Moja lokalizacja") }
             }
             if (ja == null) Column(Modifier.align(Alignment.BottomCenter).padding(16.dp, 16.dp, 16.dp, 34.dp), Arrangement.spacedBy(8.dp), Alignment.CenterHorizontally) {
@@ -136,7 +134,7 @@ fun prowadz(c: android.content.Context, u: Urzad) = otworz(c, Intent(Intent.ACTI
     val c = LocalContext.current
     Ramka(MaterialTheme.colorScheme.surfaceContainerHigh) {
         Row(verticalAlignment = Alignment.Top) {
-            Column(Modifier.weight(1f), Arrangement.spacedBy(4.dp)) { Text(u.nazwa, style = MaterialTheme.typography.titleMedium); Text(adresPocztowy(u), style = MaterialTheme.typography.bodyMedium); if (daleko != null) Text(daleko, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+            Column(Modifier.weight(1f), Arrangement.spacedBy(4.dp)) { Surowy(u.nazwa, style = MaterialTheme.typography.titleMedium); Surowy(adresPocztowy(u), style = MaterialTheme.typography.bodyMedium); if (daleko != null) Text(daleko, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
             if (ile > 1) TextButton(nastepny, contentPadding = PaddingValues(6.dp, 0.dp)) { Text("${nr + 1} z $ile"); Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, "Następny urząd") }
             IconButton(zamknij) { Icon(Icons.Filled.Close, "Zamknij") }
         }
@@ -201,5 +199,5 @@ private const val GRANAT = 0xFF1E3A8A.toInt(); private const val ZOLTY = 0xFFFFC
     }
     LaunchedEffect(styl, wybrany, dokladnosc) { styl?.let { s -> zrodlo(s, "wybrany")?.setGeoJson(FeatureCollection.fromFeatures(listOfNotNull(wybrany?.let { m.polozenia.punkt(it)?.f() }))) } }
     LaunchedEffect(styl, ja) { styl?.let { s -> zrodlo(s, "ja")?.setGeoJson(FeatureCollection.fromFeatures(listOfNotNull(ja?.f()))) } }
-    AndroidView({ widok }, Modifier.fillMaxSize().semantics { contentDescription = "Mapa urzędów. Najbliższe urzędy przejrzysz przyciskiem Następny urząd pod mapą." })
+    AndroidView({ widok }, Modifier.fillMaxSize().semantics { contentDescription = t("Mapa urzędów. Najbliższe urzędy przejrzysz przyciskiem Następny urząd pod mapą.") })
 }

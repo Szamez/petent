@@ -43,7 +43,7 @@ fun nazwaPliku(d: Dokument, rozsz: String = "pdf") = uprosc(d.nazwa).replace(Reg
 
 fun wyslij(ctx: Context, f: File, typ: String) {
     val u = FileProvider.getUriForFile(ctx, ctx.packageName + ".pliki", f)
-    ctx.startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType(typ).putExtra(Intent.EXTRA_STREAM, u).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION).also { it.clipData = android.content.ClipData.newRawUri("", u) }, "Wyślij plik"))
+    ctx.startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType(typ).putExtra(Intent.EXTRA_STREAM, u).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION).also { it.clipData = android.content.ClipData.newRawUri("", u) }, t("Wyślij plik")))
 }
 
 fun drukuj(ctx: Context, f: File, nazwa: String, strony: Int) {
@@ -57,4 +57,4 @@ fun drukuj(ctx: Context, f: File, nazwa: String, strony: Int) {
     (ctx.getSystemService(Context.PRINT_SERVICE) as PrintManager).print(nazwa, a, PrintAttributes.Builder().setMediaSize(PrintAttributes.MediaSize.ISO_A4).build())
 }
 
-fun otworz(ctx: Context, i: Intent) = try { ctx.startActivity(i) } catch (_: ActivityNotFoundException) { Toast.makeText(ctx, "Brak aplikacji, która to otworzy", Toast.LENGTH_LONG).show() }
+fun otworz(ctx: Context, i: Intent) = try { ctx.startActivity(i) } catch (_: ActivityNotFoundException) { Toast.makeText(ctx, t("Brak aplikacji, która to otworzy"), Toast.LENGTH_LONG).show() }

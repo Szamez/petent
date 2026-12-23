@@ -26,6 +26,19 @@ class LogikaTest {
         assertEquals("30001", znakiDoKratek(pole("kod", 5), "30-001")); assertEquals("30-001", znakiDoKratek(pole("kod", 6), "30-001"))
         assertNull(blad(pole("pesel"), "")); assertNotNull(blad(pole("pesel"), "123")); assertNotNull(blad(pole("tel", 9), "+48 600 700 800"))
     }
+    @Test fun tlumaczenia() {
+        val dane = probne(tmp); val u = Jezyk("uk", dane.tlumaczenia("uk")); val e = Jezyk("en", dane.tlumaczenia("en")); val n = Jezyk("de", dane.tlumaczenia("de")); val pl = Jezyk("pl", emptyMap())
+        assertEquals("Dokumenty", pl.tlumacz("Dokumenty")); assertEquals("Documents", e.tlumacz("Dokumenty")); assertEquals("Coś, czego nie ma w słowniku 12", e.tlumacz("Coś, czego nie ma w słowniku 12"))
+        assertEquals("NIP ma 10 cyfr, tu jest 7.".filter { it.isDigit() }, u.tlumacz("NIP ma 10 cyfr, tu jest 7.").filter { it.isDigit() })
+        assertEquals("5 November 2026", e.tlumacz("5 listopada 2026")); assertEquals("5. November 2026", n.tlumacz("5 listopada 2026")); assertTrue(u.tlumacz("Obowiązuje od 5 listopada 2026").endsWith("5 листопада 2026"))
+        assertEquals("Changed wording of the field “Surname” (item 7)", e.tlumacz("Zmieniony tekst rubryki „Nazwisko” (poz. 7)")); assertTrue(e.tlumacz("Zabierz: dowód osobisty").startsWith("Take: "))
+        assertTrue(e.tlumacz("PIT-37: znowu aktualny").endsWith(": up to date again")); assertEquals("a\nDocuments", e.tlumacz("a\nDokumenty"))
+        // Każdy tekst dokumentów i spraw ma tłumaczenie, bez resztek znaczników.
+        val T = (dane.indeks.dokumenty.map { dane.dokument(it.id) }.flatMap { d -> listOf(d.nazwa, d.krotko, d.kiedy, d.gdzie, d.uwaga, d.trybOpis) + d.przygotuj + d.pola.filter { it.typ != "urzad" }.flatMap { p -> listOf(p.t, p.o, p.p) + p.op.map { it.t } } } + dane.sprawy().flatMap { listOf(it.nazwa, it.kto, it.koszt, it.czas, it.termin, it.gdzie, it.osobiscie, it.onlineOpis, it.uwaga) + it.przygotuj }).filter { it.isNotBlank() }.distinct()
+        for (j in listOf(u, e, n)) { val x = T.map { it to j.tlumacz(it) }; val zle = x.filter { (a, b) -> '#' in b && '#' !in a || '@' in b && '@' !in a || a.filter { it.isDigit() }.length > b.filter { it.isDigit() }.length }; assertTrue("${j.kod} ${zle.size} ${zle.take(5)}", zle.isEmpty()) }
+        val bez = T.filter { it.length > 12 && u.tlumacz(it) == it }; assertTrue("${bez.size} ${bez.take(8)}", bez.size < 15); println("bez uk: $bez")
+        assertNotNull(blad(pole("tekst"), "Шевченко")); assertNull(blad(pole("tekst"), "Shevchenko"))
+    }
     @Test fun stany() {
         val d = DokInfo("a", "A", "k", "x"); assertEquals(Stan.AKTUALNY, d.stan()); assertEquals(Stan.NIEAKTUALNY, d.copy(nieaktualny = "2026-12-01").stan())
         val t = LocalDate.of(2027, 1, 18); assertEquals(Stan.WYGASL, d.copy(waznyDo = "2027-01-17").stan(t)); assertEquals(Stan.AKTUALNY, d.copy(waznyDo = "2027-01-17").stan(t.minusDays(1)))

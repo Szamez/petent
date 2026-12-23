@@ -33,6 +33,7 @@ fun oczysc(p: Pole, s: String): String {
 /** Komunikat o błędzie albo null. Puste rubryki są w porządku. */
 fun blad(p: Pole, w: String): String? {
     if (w.isBlank()) return null
+    if (w.any { it in '\u0400'..'\u04FF' }) return "Wpisz to literami łacińskimi, tak jak w paszporcie."
     if (p.k.isNotEmpty() && znakiDoKratek(p, w).length > p.k.size) return "Kratek jest ${p.k.size}, a wpis jest dłuższy. Skróć go."
     return when (p.typ) {
         "pesel" -> if (peselOk(w)) null else if (w.length < 11) "PESEL ma 11 cyfr, tu jest ${w.length}." else "Ten PESEL ma błąd w którejś cyfrze."
@@ -58,4 +59,4 @@ fun znakiDoKratek(p: Pole, w: String): String = when (p.typ) {
 
 fun ladnie(p: Pole, w: String): String = if (p.typ == "data" && w.length == 8) "${w.take(2)}.${w.substring(2, 4)}.${w.drop(4)}" else if (p.typ == "konto") w.take(2) + " " + w.drop(2).chunked(4).joinToString(" ") else w
 fun dataPl(iso: String): String = try { val d = LocalDate.parse(iso.take(10)); "${d.dayOfMonth} ${MIES[d.monthValue - 1]} ${d.year}" } catch (_: DateTimeParseException) { iso }
-private val MIES = listOf("stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września", "października", "listopada", "grudnia")
+val MIES = listOf("stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września", "października", "listopada", "grudnia")

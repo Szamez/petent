@@ -15,12 +15,10 @@ import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material3.Badge
 import androidx.compose.material3.BadgedBox
-import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -68,7 +66,7 @@ class Magazyn(val dane: Dane, val schowek: Schowek, val polozenia: Polozenia, pr
         trwa = true
         val blad = withContext(Dispatchers.IO) { try { dane.aktualizuj(); null } catch (e: Exception) { e } }
         trwa = false
-        if (blad == null) { urz = null; wersja++ }
+        if (blad == null) { urz = null; wersja++; Jezyk.ustaw(dane, Jezyk.teraz.kod) }
         if (recznie) komunikat = if (blad == null) "Sprawdzone. Masz najnowsze dane, jakie przygotował Petent." else "Nie udało się połączyć. Zostają dane zapisane w telefonie."
     }
 }
@@ -100,7 +98,7 @@ enum class Zakladka(val nazwa: String, val ikona: ImageVector) { DOKUMENTY("Doku
     } else Scaffold(bottomBar = {
         NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceContainer) {
             Zakladka.entries.forEach { z ->
-                NavigationBarItem(z == zakladka, { zakladka = z }, { BadgedBox({ if (z == Zakladka.POWIADOMIENIA && m.nowe > 0) Badge { Text("${m.nowe}") } }) { Icon(z.ikona, null) } }, label = { Text(z.nazwa, style = MaterialTheme.typography.labelSmall, fontSize = 12.sp, maxLines = 1, softWrap = false, overflow = androidx.compose.ui.text.style.TextOverflow.Visible) })
+                NavigationBarItem(z == zakladka, { zakladka = z }, { BadgedBox({ if (z == Zakladka.POWIADOMIENIA && m.nowe > 0) Badge { Surowy("${m.nowe}") } }) { Icon(z.ikona, null) } }, label = { Text(z.nazwa, style = MaterialTheme.typography.labelSmall, fontSize = 12.sp, maxLines = 1, softWrap = false, overflow = androidx.compose.ui.text.style.TextOverflow.Visible) })
             }
         }
     }) { p ->

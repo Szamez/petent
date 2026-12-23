@@ -3,7 +3,7 @@ Użycie: sprawdz.py [--start] [--tylko id,id]   (PODMIANA="id=plik.pdf;..." pods
 import re, sys, os, json, html, time, shutil, zipfile, hashlib, tempfile, subprocess, urllib.parse, datetime as dt
 from pathlib import Path
 import pypdf, pdfplumber
-import buduj as B, ksiazeczka
+import buduj as B, ksiazeczka, jezyki
 D = B.D; UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36 PetentBot (+https://github.com/Szamez/petent)"
 TERAZ = dt.datetime.now(dt.timezone.utc).replace(microsecond=0); DZIS = TERAZ.date().isoformat()
 ELI = "https://api.sejm.gov.pl/eli/acts"
@@ -216,7 +216,8 @@ def main():
     for p in S: p["nieaktualna"] = stan["sprawy"].get(p["id"], {}).get("nieaktualna", ""); p["sprawdzono"] = stan["sprawy"].get(p["id"], {}).get("sprawdzono", "")
     if not tylko and not start and zmiany > .2*wszystkie:
         shutil.rmtree(D); shutil.copytree(kopia, D); sys.exit(f"STOP: naraz zmieniło się {zmiany} z {wszystkie} źródeł. Nic nie opublikowano, trzeba sprawdzić ręcznie.")
-    zapisz(D/"sprawy.json", S); zapisz(D/"zmiany.json", zm[:200]); zapisz(D/"stan.json", stan); indeks(stan)
+    zapisz(D/"sprawy.json", S); zapisz(D/"zmiany.json", zm[:200]); zapisz(D/"stan.json", stan); b = jezyki.zbuduj(); indeks(stan)
+    if b: print("bez tłumaczenia (aplikacja pokaże po polsku):", len(b))
     print(f"sprawdzono {wszystkie}, zmian {zmiany}, niepobranych {len(bledy)}"); print("\n".join(bledy))
     if len(bledy) > .3*wszystkie: sys.exit("Za dużo źródeł nie odpowiada.")
 

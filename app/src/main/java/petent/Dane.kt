@@ -40,6 +40,7 @@ class Dane(private val katalog: File, private val zAssets: (String) -> ByteArray
     }
     fun dokument(id: String, ix: Indeks = indeks): Dokument = JSON.decodeFromString(bajty("dokumenty/$id.json", ix).decodeToString())
     fun sprawy(ix: Indeks = indeks): List<Sprawa> = JSON.decodeFromString(bajty("sprawy.json", ix).decodeToString())
+    fun tlumaczenia(kod: String, ix: Indeks = indeks): Map<String, String> = JSON.decodeFromString(bajty("jezyki/$kod.json", ix).decodeToString())
     fun zmiany(ix: Indeks = indeks): List<Zmiana> = JSON.decodeFromString(bajty("zmiany.json", ix).decodeToString())
     fun urzedy(ix: Indeks = indeks): List<Urzad> = JSON.decodeFromString<JsonArray>(bajty("urzedy.json", ix).decodeToString()).map { w -> w.jsonArray.map { it.jsonPrimitive.content }.let { Urzad(it[0], it[1], it[2], it[3], it[4], it[5], it[6], it[7], it[8], it[9], if (it.size > 11) Punkt(it[10].toDouble(), it[11].toDouble()) else null, it.size > 12) } }
     fun obraz(plik: String, ix: Indeks = indeks): Bitmap = bajty("dokumenty/$plik", ix).let { BitmapFactory.decodeByteArray(it, 0, it.size, BitmapFactory.Options().apply { inPreferredConfig = Bitmap.Config.RGB_565 }) } ?: throw IOException("Uszkodzony obraz $plik")
@@ -61,6 +62,7 @@ class Dane(private val katalog: File, private val zAssets: (String) -> ByteArray
             for (p in d.pola) require(p.s in d.strony.indices && p.k.all { it.size >= 2 }) { "Zła rubryka ${p.id}" }
         }
         require(sprawy(ix).isNotEmpty() && urzedy(ix).isNotEmpty()) { "Brak spraw albo urzędów" }; zmiany(ix)
+        for (j in JEZYKI.keys - "pl") if ("jezyki/$j.json" in ix.pliki) tlumaczenia(j, ix)
     }
 
     /** Pobiera nowsze dane. Zwraca nowe komunikaty; wyjątek oznacza, że zostają dotychczasowe dane. */
