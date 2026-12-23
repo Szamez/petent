@@ -2676,7 +2676,6 @@ Usunąć wpisane dane?|Delete what you entered?|Eingaben löschen?|Видали�
 Formularz będzie znowu pusty. Tego nie da się cofnąć.|The form will be empty again. This can't be undone.|Das Formular ist dann wieder leer. Das lässt sich nicht rückgängig machen.|Бланк знову буде порожнім. Це не можна скасувати.|Бланк снова будет пустым. Это нельзя отменить.
 Usuń dane|Delete data|Daten löschen|Видалити дані|Удалить данные
 Usuń wpisane dane|Delete what you entered|Eingaben löschen|Видалити введені дані|Удалить введённые данные
-Kod i dane źródłowe|Source code and data|Quellcode und Daten|Код і вихідні дані|Код и исходные данные
 Wersja #. Czcionka Barlow, licencja OFL #.|Version #. Barlow font, OFL # licence.|Version #. Schrift Barlow, Lizenz OFL #.|Версія #. Шрифт Barlow, ліцензія OFL #.|Версия #. Шрифт Barlow, лицензия OFL #.
 Petent nie zna tego adresu, więc go nie otworzy. Wejdź na stronę urzędu samodzielnie.|Petent doesn't know this address, so it won't open it. Go to the office website yourself.|Petent kennt diese Adresse nicht und öffnet sie nicht. Öffne die Amtswebsite selbst.|Petent не знає цієї адреси, тому не відкриє її. Зайди на сторінку установи самостійно.|Petent не знает этот адрес, поэтому не откроет его. Зайди на страницу учреждения сам.
 Wybierz rodzaj dokumentu|Choose a document type|Dokumentart wählen|Вибери вид документа|Выбери вид документа

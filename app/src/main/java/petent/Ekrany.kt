@@ -370,7 +370,7 @@ private fun krotkiKoszt(k: String): String { val pl = k.substringBefore('.').sub
 
 // --- o aplikacji
 @Composable fun EkranOAplikacji(m: Magazyn, wroc: () -> Unit) {
-    val www = strona(); val zakres = rememberCoroutineScope(); var usun by remember { mutableStateOf(false) }
+    val zakres = rememberCoroutineScope(); var usun by remember { mutableStateOf(false) }
     if (usun) AlertDialog({ usun = false }, { TextButton({ m.schowek.usunWszystko(); m.polozenia.usun(); m.odswiezSzkice(); usun = false; m.komunikat = "Wszystkie wpisane dane zostały usunięte z telefonu." }) { Text("Usuń wszystko") } }, dismissButton = { TextButton({ usun = false }) { Text("Zostaw") } }, title = { Text("Usunąć wszystkie wpisane dane?") }, text = { Text("Znikną wszystkie zaczęte formularze i zdjęcia. Tego nie da się cofnąć.") })
     Scaffold(topBar = { Pasek("O aplikacji", wroc) }) { p ->
         Column(Modifier.padding(p).verticalScroll(rememberScrollState()).padding(20.dp, 4.dp, 20.dp, 32.dp), Arrangement.spacedBy(16.dp)) {
@@ -385,7 +385,7 @@ private fun krotkiKoszt(k: String): String { val pl = k.substringBefore('.').sub
             }
             Ramka { Naglowek("Twoje dane"); Text("To, co wpisujesz, zostaje w tym telefonie i jest zaszyfrowane. Aplikacja nie ma kont, reklam ani śledzenia i nigdzie tego nie wysyła. Kto dostanie gotowy PDF, decydujesz Ty.", style = MaterialTheme.typography.bodyMedium); OutlinedButton({ usun = true }) { Text("Usuń wszystkie wpisane dane") } }
             Ramka { Naglowek("Mapa i lokalizacja"); Text("Aplikacja czyta położenie telefonu tylko na ekranie mapy, żeby pokazać najbliższe urzędy. Nie zapisuje go i nikomu nie wysyła. Serwer mapy widzi, który fragment mapy oglądasz, a usługa adresowa GUGiK, o które urzędy pyta aplikacja.", style = MaterialTheme.typography.bodyMedium); Text("Mapa: OpenFreeMap, © OpenMapTiles, dane © autorzy OpenStreetMap. Urzędy: Katalog Podmiotów Publicznych, dane.gov.pl. Punkty adresowe: GUGiK. Miejscowości: GeoNames, CC BY 4.0.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
-            Column { Text("Wersja ${BuildConfig.VERSION_NAME}. Czcionka Barlow, licencja OFL 1.1.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant); TextButton({ www("https://github.com/Szamez/petent") }, contentPadding = PaddingValues(0.dp, 8.dp)) { Text("Kod i dane źródłowe") } }
+            Text("Wersja ${BuildConfig.VERSION_NAME}. Czcionka Barlow, licencja OFL 1.1.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }
 }

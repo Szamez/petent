@@ -49,7 +49,7 @@ class Dane(private val katalog: File, private val zAssets: (String) -> ByteArray
     fun dniOdSprawdzenia(teraz: Instant = Instant.now()): Long = try { ChronoUnit.DAYS.between(chwila(indeks.sprawdzono), teraz) } catch (_: Exception) { 999 }
 
     /** Strony spoza gov.pl otwieramy tylko wtedy, gdy były już w podpisanym APK. Podmienione dane nie wyślą więc nikogo na fałszywą stronę. */
-    private val znaneAdresy: Set<String> by lazy { (urzedy(wbudowany).map { it.www } + sprawy(wbudowany).flatMap { listOf(it.zrodlo, it.online, "https://" + it.email?.adres?.substringAfter('@')) }).mapNotNull(::host).toSet() + "github.com" }
+    private val znaneAdresy: Set<String> by lazy { (urzedy(wbudowany).map { it.www } + sprawy(wbudowany).flatMap { listOf(it.zrodlo, it.online, "https://" + it.email?.adres?.substringAfter('@')) }).mapNotNull(::host).toSet() }
     fun bezpiecznaStrona(adres: String): Boolean = host(adres)?.let { it == "gov.pl" || it.endsWith(".gov.pl") || it in znaneAdresy } ?: false
     fun bezpiecznyMail(adres: String): Boolean = Regex("[A-Za-z0-9._-]+@[A-Za-z0-9.-]+").matches(adres) && bezpiecznaStrona("https://" + adres.substringAfter('@'))
 
