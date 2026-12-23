@@ -6,14 +6,11 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.animation.AnimatedContent
-import androidx.compose.animation.core.CubicBezierEasing
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.EaseOutQuad
 import androidx.compose.animation.core.tween
-import androidx.compose.animation.core.updateTransition
-import androidx.compose.animation.slideInHorizontally
-import androidx.compose.animation.slideOutHorizontally
-import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
@@ -29,6 +26,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -36,13 +34,14 @@ import androidx.compose.runtime.saveable.listSaver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.input.pointer.PointerEventPass
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -126,13 +125,23 @@ enum class Zakladka(val nazwa: String, val ikona: ImageVector) { DOKUMENTY("Doku
 }
 
 /**
- * Stary ekran odjeżdża w bok, a nowy wjeżdża z drugiej strony, oba naraz i bez zanikania. Ruch rusza i hamuje łagodnie.
- * Przy szybkim klikaniu trwające przesunięcie dojeżdża do końca, a potem jedziemy od razu do ostatniego celu.
+ * Zwykłe przesunięcie: ekrany leżą obok siebie w rzędzie, a [cel] wjeżdża w okno od razu po kliknięciu.
+ * Kliknięcie w trakcie ruchu tylko zmienia miejsce, do którego jedziemy, więc nic nie czeka i nie przeskakuje.
  */
 @Composable private fun <T> Przejscie(cel: T, kierunek: (T, T) -> Int, mod: Modifier, tresc: @Composable (T) -> Unit) {
-    var widoczny by remember { mutableStateOf(cel) }; var k by remember { mutableIntStateOf(1) }; val p = updateTransition(widoczny, "ekran"); val stoi = p.currentState == p.targetState
-    LaunchedEffect(cel, stoi) { if (stoi && widoczny != cel) { k = kierunek(widoczny, cel); widoczny = cel } }
-    // Dotknięcia jadącego ekranu nic nie robią, żeby podwójne kliknięcie nie otworzyło dwóch ekranów.
-    p.AnimatedContent(mod.pointerInput(stoi) { if (!stoi) awaitPointerEventScope { while (true) awaitPointerEvent(PointerEventPass.Initial).changes.forEach { it.consume() } } },
-        { val c = tween<IntOffset>(380, easing = CubicBezierEasing(.4f, 0f, .2f, 1f)); val w = k; slideInHorizontally(c) { it * w } togetherWith slideOutHorizontally(c) { -it * w } using null }) { tresc(it) }
+    var rzad by remember { mutableStateOf(mapOf(cel to 0)) }; var ostatni by remember { mutableStateOf(cel) }; val okno = remember { Animatable(0f) }
+    LaunchedEffect(cel) {
+        if (cel !in rzad) rzad = rzad + (cel to if (kierunek(ostatni, cel) > 0) rzad.values.max() + 1 else rzad.values.min() - 1)
+        ostatni = cel; val miejsce = rzad.getValue(cel)
+        if (okno.value != miejsce.toFloat()) { withFrameNanos { }; okno.animateTo(miejsce.toFloat(), tween(240, easing = EaseOutQuad)) }   // najpierw klatka na złożenie nowego ekranu
+        rzad = mapOf(cel to miejsce)
+    }
+    Box(mod) {
+        rzad.forEach { (x, miejsce) ->
+            key(x) {
+                // Odjeżdżający ekran nie przyjmuje dotknięć, żeby podwójne kliknięcie nie otworzyło dwóch ekranów.
+                Box(Modifier.fillMaxSize().graphicsLayer { translationX = (miejsce - okno.value) * size.width }.pointerInput(x == cel) { if (x != cel) awaitPointerEventScope { while (true) awaitPointerEvent(PointerEventPass.Initial).changes.forEach { it.consume() } } }) { tresc(x) }
+            }
+        }
+    }
 }

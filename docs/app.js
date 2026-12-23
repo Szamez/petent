@@ -205,29 +205,34 @@ const doDruku = async (id, ix = D.ix) => ({h, ik, t, surowy, okno, przyciskIk, P
 
 // --- nawigacja: adres po „#” to ekran, więc działa gest cofania
 const ZAKLADKI = [['start', 'Dokumenty', 'dokument'], ['sprawy', 'Sprawy', 'lista'], ['urzedy', 'Urzędy', 'punkt'], ['powiadomienia', 'Powiadomienia', 'dzwonek']];
-const app = document.getElementById('app'), przewin = {}; let nr = 0, ostatni = '', glebokosc = 0, sprzatnij = null;
-let kierunek = 1, bezRuchu = false, trwa = null; function wroc() { if (glebokosc > 0) history.back(); else { cofam = true; idz('start'); } } let cofam = false;
+const app = document.getElementById('app'), nav = document.createElement('nav'), przewin = {}; let nr = 0, ostatni = '', glebokosc = 0, kierunek = 1, bezRuchu = false, cofam = false;
+let rzad = new Map();   // ekrany leżące obok siebie: adres → {el, miejsce, gora, koniec}
+function wroc() { if (glebokosc > 0) history.back(); else { cofam = true; idz('start'); } }
+const nrZakladki = q => ZAKLADKI.findIndex(z => z[0] === q.split(':')[0]), przesuniecie = el => new DOMMatrix(getComputedStyle(el).transform).e / (el.offsetWidth || 1);
+const RUCH = {duration: 240, easing: 'cubic-bezier(.25,.46,.45,.94)', fill: 'both'}, jedz = (el, z, d) => { el.getAnimations().forEach(a => a.cancel()); return el.animate([{transform: `translateX(${z * 100}%)`}, {transform: `translateX(${d * 100}%)`}], RUCH); };
+/** Zwykłe przesunięcie: nowy ekran staje obok i od razu wjeżdża. Kliknięcie w trakcie ruchu tylko zmienia miejsce, do którego jedziemy. */
+function przesun(adres, el, koniec, y, st) {
+  const cel = rzad.get(ostatni), okno = cel.miejsce - przesuniecie(cel.el), d = y - scrollY, miejsca = [...rzad.values()].map(x => x.miejsce), byl = rzad.get(adres); byl?.el.remove(); byl?.koniec?.();
+  const nowy = {el, koniec, gora: 0, miejsce: byl?.miejsce ?? (st > 0 ? Math.max(...miejsca) + 1 : Math.min(...miejsca) - 1)}; rzad.set(adres, nowy); app.insertBefore(el, nav);
+  for (const x of rzad.values()) if (x !== nowy) { x.gora += d; x.el.style.cssText = `pointer-events:none;position:absolute;left:0;right:0;top:${x.gora}px`; }
+  scrollTo(0, y); let a; for (const x of rzad.values()) { const r = jedz(x.el, x.miejsce - okno, x.miejsce - nowy.miejsce); if (x === nowy) a = r; }
+  a.onfinish = () => { a.cancel(); for (const [k, x] of rzad) if (x !== nowy) { x.el.remove(); x.koniec?.(); rzad.delete(k); } };
+}
 async function rysuj(wMiejscu = false) {
-  const n = ++nr;
-  // Przy szybkim klikaniu trwające przesunięcie dojeżdża do końca, a potem jedziemy od razu do ostatniego celu.
-  if (trwa) { app.querySelectorAll('nav a').forEach(a => a.hash === location.hash ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); await trwa; if (n !== nr) return; }
-  const adres = location.hash.slice(1) || 'start', /* samo „#” przewija stronę na górę */ [e, ...r] = adres.split(':'), id = decodeURIComponent(r.join(':')); if (ostatni !== adres) przewin[ostatni] = wys; const y = wMiejscu ? scrollY : przewin[adres] ?? 0;
+  const n = ++nr, adres = location.hash.slice(1) || 'start', /* samo „#” przewija stronę na górę */ [e, ...r] = adres.split(':'), id = decodeURIComponent(r.join(':')), zak = nrZakladki(adres), zmiana = ostatni !== adres;
+  for (const a of nav.children) if (zak >= 0) a.hash === '#' + adres ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');   // podświetlenie od razu, także gdy ekran dopiero się wczytuje
   let x; try { x = await (EKRANY[e] ?? EKRANY.start)(id); } catch (b) { console.error(b); x = strona(uwaga('Nie udało się pobrać danych. Sprawdź połączenie z internetem.', true, h('button.obrys', {onclick: () => (D.ix ? rysuj() : start())}, 'Spróbuj jeszcze raz')), D.ix && h('a.tekstowy', {href: '#start'}, 'Dokumenty')); }
   x = [x].flat().filter(Boolean); if (n !== nr) return x.forEach(q => q.koniec?.());
-  document.documentElement.lang = J.kod; const nz = q => ZAKLADKI.findIndex(z => z[0] === q.split(':')[0]), zak = nz(adres) >= 0, ile = nowe().length, stary = app.querySelector('.ekran'), staryPasek = app.querySelector('nav');
-  const ekran = h('div.ekran', null, x), pas = zak && h('nav', {'aria-label': 'Menu główne'}, ZAKLADKI.map(([k, naz, i]) => h('a', {href: '#' + k, 'aria-current': k === e && 'page'}, h('span.kapsulka', null, ik(i), k === 'powiadomienia' && ile > 0 && h('span.liczba', null, surowy('' + ile))), h('span', null, naz))));
-  const sprzataj = sprzatnij; sprzatnij = x.map(q => q.koniec).find(Boolean); const zTabNaTab = zak && nz(ostatni) >= 0, st = zTabNaTab ? Math.sign(nz(adres) - nz(ostatni)) : kierunek;
-  if (wMiejscu || !stary || adres === ostatni || bezRuchu || matchMedia('(prefers-reduced-motion: reduce)').matches) { sprzataj?.(); app.replaceChildren(ekran, ...(pas ? [pas] : [])); scrollTo(0, y); }
+  if (zmiana) przewin[ostatni] = scrollY; const y = wMiejscu ? scrollY : przewin[adres] ?? 0, el = h('div.ekran' + (zak >= 0 ? '.zakladka' : ''), null, x), koniec = x.map(q => q.koniec).find(Boolean), poprz = nrZakladki(ostatni), st = zak >= 0 && poprz >= 0 ? Math.sign(zak - poprz) : kierunek, ile = nowe().length;
+  document.documentElement.lang = J.kod; nav.setAttribute('aria-label', t('Menu główne')); nav.replaceChildren(...ZAKLADKI.map(([k, naz, i]) => h('a', {href: '#' + k, 'aria-current': k === e && 'page'}, h('span.kapsulka', null, ik(i), k === 'powiadomienia' && ile > 0 && h('span.liczba', null, surowy('' + ile))), h('span', null, naz))));
+  if (wMiejscu || !zmiana || !rzad.size || bezRuchu || matchMedia('(prefers-reduced-motion: reduce)').matches) { rzad.forEach(q => q.koniec?.()); nav.getAnimations().forEach(a => a.cancel()); nav.hidden = zak < 0; app.replaceChildren(el, nav); rzad = new Map([[adres, {el, koniec, gora: 0, miejsce: 0}]]); scrollTo(0, y); }
   else {
-    // Stary ekran odjeżdża w bok, a nowy wjeżdża z drugiej strony, oba naraz i bez zanikania. Pasek zakładek stoi.
-    stary.style.cssText = `pointer-events:none;position:absolute;left:0;right:0;top:${y - scrollY}px`; staryPasek && zTabNaTab && staryPasek.remove(); app.append(ekran, ...(pas ? [pas] : [])); scrollTo(0, y);
-    const c = {duration: 380, easing: 'cubic-bezier(.4,0,.2,1)'}, poza = k => `translateX(${k * 105}%)`, ruch = [stary.animate([{transform: 'none'}, {transform: poza(-st)}], {...c, fill: 'forwards'}), ekran.animate([{transform: poza(st)}, {transform: 'none'}], c)];
-    if (!zTabNaTab) { staryPasek && ruch.push(staryPasek.animate([{transform: 'none'}, {transform: poza(-st)}], {...c, fill: 'forwards'})); pas && ruch.push(pas.animate([{transform: poza(st)}, {transform: 'none'}], c)); }
-    trwa = new Promise(ok => { ruch[0].onfinish = () => { trwa = null; ruch.forEach(a => a.cancel()); sprzataj?.(); stary.remove(); staryPasek?.remove(); ok(); }; });
+    // Pasek zakładek stoi, a przy wejściu głębiej odjeżdża razem z ekranem.
+    if (zak >= 0 && nav.hidden) { nav.hidden = false; jedz(nav, st, 0).onfinish = z => z.target.cancel(); } else if (zak >= 0 ? przesuniecie(nav) : !nav.hidden) { const a = jedz(nav, przesuniecie(nav), zak >= 0 ? 0 : -st); a.onfinish = () => { a.cancel(); nav.hidden = zak < 0; }; }
+    przesun(adres, el, koniec, y, st);
   }
-  bezRuchu = false; ostatni = adres; if (!wMiejscu && n > 1) { const g = [...ekran.querySelectorAll('h1')].find(q => q.textContent); if (g && !ekran.contains(document.activeElement)) { g.tabIndex = -1; g.focus({preventScroll: true}); } }
+  bezRuchu = false; ostatni = adres; if (!wMiejscu && n > 1) { const g = [...el.querySelectorAll('h1')].find(q => q.textContent); if (g && !el.contains(document.activeElement)) { g.tabIndex = -1; g.focus({preventScroll: true}); } }
 }
-let wys = 0; addEventListener('scroll', () => { wys = scrollY; }, {passive: true});
 history.scrollRestoration = 'manual'; addEventListener('popstate', z => { const g = history.state?.g; kierunek = g != null && g < glebokosc || cofam ? -1 : 1; cofam = false; bezRuchu = !!z.hasUAVisualTransition; /* gest cofania w Safari ma własną animację */ glebokosc = g ?? glebokosc; });
 addEventListener('hashchange', () => { if (history.state?.g == null) history.replaceState({g: ++glebokosc}, ''); rysuj(); });
 
