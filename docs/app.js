@@ -3,6 +3,8 @@ import * as L from './logika.js';
 
 const ONLINE = location.hostname.endsWith('.github.io');
 const BAZA = ONLINE ? 'https://raw.githubusercontent.com/Szamez/petent/main/dane/' : new URL('../dane/', location.href).href;
+// Strona nie może sama włączyć aplikacji, ale w sklepie zainstalowana ma przycisk „Otwórz”.
+const MOBYWATEL = /iPhone|iPad|Macintosh/.test(navigator.userAgent) ? 'https://apps.apple.com/pl/app/mobywatel/id1339613469' : 'https://play.google.com/store/apps/details?id=pl.nask.mobywatel';
 const DRUK_PO_POLSKU = 'Druk zostaje po polsku, bo taki przyjmuje urząd. Przetłumaczone są objaśnienia.';
 
 // --- pamięć urządzenia
@@ -165,6 +167,7 @@ const EKRANY = {
     return [pasek(''), strona(h('h1', null, s.nazwa), s.nieaktualna && uwaga('Urząd zmienił stronę z tą sprawą. Zanim pójdziesz, porównaj kwoty i terminy ze źródłem.', true, link(s.zrodlo, 'Otwórz stronę urzędu', 'obrys')), h('p', null, s.kto ?? ''),
       ramka(para('Koszt', s.koszt), para('Termin', s.termin), para('Ile się czeka', s.czas)), s.przygotuj?.length > 0 && ramka(naglowek('Co przygotować'), punkty(s.przygotuj)), d.length > 0 && [naglowek('Dokumenty do wypełnienia'), d.map(numerek)],
       ramka(naglowek('Jak to załatwić'), droga('Przez internet', !!s.online, tekst(s.online ? s.onlineOpis : 'Tej sprawy nie załatwisz online.'), s.online && link(s.online, 'Otwórz stronę')),
+        s.mobywatel && droga('W aplikacji mObywatel', true, [h('p', null, surowy(t('Wybierz kolejno: {0}.', s.mobywatel.gdzie))), tekst(s.mobywatel.opis)], link(MOBYWATEL, 'Otwórz mObywatel')),
         e?.rodzaj === 'tak' ? droga('E-mailem', true, [h('p', null, surowy(e.adres)), tekst(e.opis)], link('mailto:' + e.adres, 'Napisz wiadomość')) : e?.rodzaj === 'opis' ? droga('E-mailem', true, tekst(e.opis)) : e?.rodzaj === 'pytania' ? droga('E-mailem', false, h('p', null, surowy(t('Tylko pytania: {0}. Wniosku tak nie złożysz.', e.adres))), link('mailto:' + e.adres, 'Zadaj pytanie')) : droga('E-mailem', false, tekst('Zwykły e-mail nie wystarczy, urząd zostawi taki wniosek bez rozpoznania.')),
         droga('Osobiście lub pocztą', !!s.gdzie, s.gdzie || s.osobiscie ? [tekst(s.gdzie), tekst(s.osobiscie)] : tekst('Tej sprawy nie załatwia się w okienku.'), s.urzad in L.RODZAJE && h('button.tekstowy', {onclick: () => { pamiec.rodzaj = s.urzad; pamiec.urzad = ''; idz('urzedy'); }}, 'Znajdź urząd'))),
       s.uwaga && uwaga(s.uwaga), s.sprawdzono && h('small', null, `Sprawdzone ze źródłem ${L.dataPl(s.sprawdzono)}`), link(s.zrodlo, 'Źródło: strona urzędu'))];
@@ -215,7 +218,7 @@ async function rysuj(wMiejscu = false) {
   else {
     // Stary ekran odjeżdża w bok, a nowy wjeżdża z drugiej strony, oba naraz i bez zanikania. Pasek zakładek stoi.
     stary.style.cssText = `position:absolute;left:0;right:0;top:${y - scrollY}px`; staryPasek && zTabNaTab && staryPasek.remove(); app.append(ekran, ...(pas ? [pas] : [])); scrollTo(0, y);
-    const c = {duration: 320, easing: 'cubic-bezier(.25,.8,.25,1)'}, poza = k => `translateX(${k * 105}%)`, ruch = [stary.animate([{transform: 'none'}, {transform: poza(-st)}], {...c, fill: 'forwards'}), ekran.animate([{transform: poza(st)}, {transform: 'none'}], c)];
+    const c = {duration: 480, easing: 'cubic-bezier(.4,0,.2,1)'}, poza = k => `translateX(${k * 105}%)`, ruch = [stary.animate([{transform: 'none'}, {transform: poza(-st)}], {...c, fill: 'forwards'}), ekran.animate([{transform: poza(st)}, {transform: 'none'}], c)];
     if (!zTabNaTab) { staryPasek && ruch.push(staryPasek.animate([{transform: 'none'}, {transform: poza(-st)}], {...c, fill: 'forwards'})); pas && ruch.push(pas.animate([{transform: poza(st)}, {transform: 'none'}], c)); }
     let raz = false; const koniec = () => { if (raz) return; raz = true; ruch.forEach(a => a.cancel()); sprzataj?.(); stary.remove(); staryPasek?.remove(); }; ruch[0].onfinish = koniec; zakoncz.push(koniec);
   }

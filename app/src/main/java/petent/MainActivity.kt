@@ -91,8 +91,8 @@ enum class Zakladka(val nazwa: String, val ikona: ImageVector) { DOKUMENTY("Doku
     val pamiec = rememberSaveableStateHolder(); var ruch by remember { mutableIntStateOf(1) }
     LaunchedEffect(Unit) { if (sprawdzaj) m.aktualizuj(false) }
     LaunchedEffect(otworz) { if (otworz == "powiadomienia") { ruch = 1; zakladka = Zakladka.POWIADOMIENIA; stos = emptyList(); otwarto() } }
-    // Stary ekran odjeżdża w bok, a nowy wjeżdża z drugiej strony, oba naraz i bez zanikania. Pasek zakładek stoi.
-    val przesun: AnimatedContentTransitionScope<*>.() -> ContentTransform = { val c = tween<IntOffset>(320, easing = CubicBezierEasing(.25f, .8f, .25f, 1f)); slideInHorizontally(c) { it * ruch } togetherWith slideOutHorizontally(c) { -it * ruch } using null }
+    // Ruch rusza i hamuje łagodnie. Stary ekran odjeżdża w bok, a nowy wjeżdża z drugiej strony, oba naraz i bez zanikania. Pasek zakładek stoi.
+    val przesun: AnimatedContentTransitionScope<*>.() -> ContentTransform = { val c = tween<IntOffset>(480, easing = CubicBezierEasing(.4f, 0f, .2f, 1f)); slideInHorizontally(c) { it * ruch } togetherWith slideOutHorizontally(c) { -it * ruch } using null }
     val naZakladke: (Zakladka) -> Unit = { ruch = if (it < zakladka) -1 else 1; zakladka = it }
     val idz: (String) -> Unit = { if (stos.lastOrNull() != it) { ruch = 1; stos = stos + it } }
     val wroc = { if (stos.isNotEmpty()) { ruch = -1; pamiec.removeState(stos.last()); stos = stos.dropLast(1) } }

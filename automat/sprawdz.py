@@ -160,6 +160,7 @@ def sprawy():
             k, v = l.split(":", 1); v = v.strip(); k = re.sub(r"-(\w)", lambda m: m[1].upper(), k.strip())
             if k in ("przygotuj", "dokumenty"): p[k] = [x.strip() for x in v.split(";") if x.strip()]
             elif k == "email": a = [x.strip() for x in v.split("|")]+["", ""]; p["email"] = dict(rodzaj=a[0], adres=a[1], opis=a[2])
+            elif k == "mobywatel": a = v.split("|"); p[k] = dict(gdzie=" › ".join(x.strip() for x in ("Usługi > "+a[0]).split(">")), opis=a[1].strip())   # ścieżka w aplikacji mObywatel
             elif k == "online" and v == "nie": pass
             else: p[k] = v
     for p in out:

@@ -8,6 +8,7 @@ czas: Do 30 dni od złożenia odcisków palców. Po wniosku online masz 30 dni, 
 gdzie: Dowolny urząd gminy, niezależnie od meldunku.
 online: https://www.mobywatel.gov.pl/form-viewer/?name=wniosek-o-wydanie-dowodu-osobistego
 online-opis: Wniosek złożysz online, ale raz i tak trzeba przyjść do wybranego urzędu: na odciski palców i podpis.
+mobywatel: Załatw sprawę > Dowód osobisty | Złożysz tu wniosek dla siebie albo dla dziecka. Na odciski palców i tak trzeba przyjść do urzędu.
 zrodlo: uzyskaj-dowod-osobisty
 @ dowod-utrata | Zgubiony lub zniszczony dowód | Dokumenty i meldunek | 1 | gmina
 kto: Każdy, kto zgubił dowód albo komu dowód się uszkodził. Kradzież wystarczy zgłosić policji.
@@ -18,6 +19,7 @@ czas: Dowód zostaje unieważniony od razu, także w nocy i w dni wolne, jeśli 
 gdzie: Dowolny urząd gminy.
 online: https://www.mobywatel.gov.pl/twoje-dane/rdo/twoj-dokument
 uwaga: Jeśli myślisz, że dowód się odnajdzie, możesz go na razie tylko zawiesić. Po unieważnieniu złóż wniosek o nowy dowód.
+mobywatel: Załatw sprawę > Dowód osobisty > Unieważnij swój dowód | Możesz tu też tylko zawiesić dowód, jeśli myślisz, że się odnajdzie.
 zrodlo: zglos-utrate-lub-uszkodzenie-swojego-dowodu-osobistego-uniewaznij-dowod
 @ kradziez-tozsamosci | Ktoś użył moich danych (kradzież tożsamości) | Dokumenty i meldunek | 0 | gmina
 kto: Każdy, kto podejrzewa, że ktoś wykorzystał jego dane, i potrafi to uprawdopodobnić.
@@ -27,6 +29,7 @@ czas: Urzędnik unieważnia dowód od razu.
 gdzie: Dowolny urząd gminy.
 online: https://www.mobywatel.gov.pl/form-viewer/?name=zglos-nieuprawnione-wykorzystanie-swoich-danych-osobowych-kradziez-tozsamosci
 uwaga: Zastrzeż też numer PESEL.
+mobywatel: Załatw sprawę > Dowód osobisty > Unieważnij swój dowód | Jako powód wybierz kradzież tożsamości.
 zrodlo: zglos-nieuprawnione-wykorzystanie-swoich-danych-osobowych-kradziez-tozsamosci--uniewaznij-dowod
 @ paszport | Paszport dla dorosłego | Dokumenty i meldunek | 1 | paszporty
 kto: Osoba, która chce dostać paszport. Wniosek składasz osobiście.
@@ -47,6 +50,7 @@ gdzie: Dowolny punkt paszportowy w Polsce.
 online: https://www.gov.pl/web/gov/uzyskaj-paszport-dla-dziecka
 online-opis: Zasady wniosku online opisuje karta usługi.
 uwaga: Drugi rodzic może wyrazić zgodę później, także przez internet, ale do tego czasu paszport nie zostanie wydany.
+mobywatel: Załatw sprawę > Paszport | Tylko dla dziecka do 12 lat, paszport zwykły lub tymczasowy. Drugi rodzic wyrazi tam zgodę w swojej aplikacji.
 zrodlo: uzyskaj-paszport-dla-dziecka
 @ paszport-tymczasowy | Paszport tymczasowy w pilnej sprawie | Dokumenty i meldunek | 0 | paszporty
 kto: Osoba w nagłej sytuacji, która nie może czekać na zwykły paszport.
@@ -115,6 +119,7 @@ gdzie: Dowolny urząd gminy.
 online: https://www.mobywatel.gov.pl/twoje-dane/rzp-pesel
 email: pytania | zastrzeganie-pomoc@cyfra.gov.pl
 uwaga: Zastrzeżenie cofniesz sam: na stałe albo do wybranej daty i godziny.
+mobywatel: Zastrzeż PESEL | Zastrzeżenie włączysz i cofniesz jednym przełącznikiem.
 zrodlo: zastrzez-swoj-numer-pesel-lub-cofnij-zastrzezenie
 @ profil-zaufany | Profil zaufany | Dokumenty i meldunek | 1 | gmina
 kto: Każdy, kto chce załatwiać sprawy urzędowe przez internet.
@@ -148,6 +153,7 @@ czas: Akt powstaje następnego dnia roboczego, jeśli urząd ma już kartę urod
 termin: 21 dni od wystawienia karty urodzenia.
 gdzie: Urząd stanu cywilnego właściwy dla miejsca urodzenia dziecka.
 online: https://www.gov.pl/web/gov/zglos-urodzenie-dziecka
+mobywatel: Załatw sprawę > Rodzina > Zgłoś urodzenie dziecka | Potrzebna jest skrzynka do e-Doręczeń.
 zrodlo: zglos-urodzenie-dziecka
 @ zgon | Zgłoszenie zgonu | Rodzina i stan cywilny | 0 | usc
 kto: Małżonek lub inna osoba z rodziny zmarłego albo jej pełnomocnik.
@@ -486,6 +492,7 @@ koszt: Przeglądanie online bezpłatne. Odpis zwykły pocztą 45 zł, zupełny 9
 czas: Od razu przy okienku, pocztą do 30 dni.
 gdzie: Centralna Informacja Ksiąg Wieczystych lub jej oddział przy sądzie rejonowym.
 online: https://ekw.ms.gov.pl/
+mobywatel: Księgi wieczyste > Twoje księgi | Tylko dla nieruchomości, której jesteś właścicielem lub współwłaścicielem. Numeru księgi nie trzeba znać.
 zrodlo: uzyskaj-odpis-wyciag-albo-zaswiadczenie-z-ksiegi-wieczystej
 @ ksiega-wpis | Wpis do księgi wieczystej | Dom i nieruchomości | 0 | sad
 kto: Właściciel lub inna osoba, której prawo ma być wpisane.
@@ -521,6 +528,7 @@ czas: Najpóźniej następnego dnia roboczego po dniu wpływu wniosku.
 online: https://www.biznes.gov.pl/pl/portal/ou736
 online-opis: Tylko przez internet. Od 1 listopada 2026 urząd gminy nie przyjmie papierowego wniosku od osoby pełnoletniej.
 osobiscie: Papier zostaje bez rozpoznania. Wyjątek to osoby niepełnoletnie.
+mobywatel: Firma | Tylko dla pierwszej działalności. Wniosek podpiszesz profilem zaufanym.
 zrodlo: https://www.biznes.gov.pl/pl/portal/ou736
 @ firma-zmiana | Zmiana, zawieszenie lub zamknięcie firmy | Firma i sąd | 0 | gmina
 kto: Przedsiębiorca wpisany do CEIDG albo jego pełnomocnik.
@@ -529,6 +537,7 @@ dokumenty: ceidg-1
 koszt: Bezpłatnie
 gdzie: Dowolny urząd gminy przyjmie też papierowy wniosek na nowym wzorze 3.3.
 online: https://www.biznes.gov.pl/pl/portal/ou736
+mobywatel: Firma | Zawiesisz tu i wznowisz działalność. Inne zmiany zrób na biznes.gov.pl.
 zrodlo: https://pliki.biznes.gov.pl/akademia/20261016/Zmiany_w_CEIDG_najczesciej_zadawane_pytania_16_10_2026.pdf
 @ niekaralnosc | Zaświadczenie o niekaralności | Firma i sąd | 1 | sad
 kto: Każdy, kto potrzebuje informacji o sobie z Krajowego Rejestru Karnego.

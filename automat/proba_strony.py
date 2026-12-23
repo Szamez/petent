@@ -12,7 +12,7 @@ with sync_playwright() as p:
     def ekran(jezyk="pl-PL", ciemny=False):
         c = b.new_context(viewport=dict(width=390, height=844), device_scale_factor=2, is_mobile=True, has_touch=True, locale=jezyk, color_scheme="dark" if ciemny else "light", accept_downloads=True, geolocation=dict(latitude=50.06, longitude=19.94), permissions=["geolocation"]); g = c.new_page()
         g.bledy = []; g.on("pageerror", lambda e: g.bledy.append(str(e))); g.on("console", lambda m: g.bledy.append(m.text) if m.type == "error" and "ERR_" not in m.text and "Failed to" not in m.text else None); return g
-    def idz(g, h, co="main", obraz=None): g.goto(A+"#"+h); g.locator(co).first.wait_for(); g.wait_for_timeout(350); obraz and g.screenshot(path=K/f"{obraz}.png")
+    def idz(g, h, co="main", obraz=None): g.goto(A+"#"+h); g.locator(co).first.wait_for(); g.wait_for_timeout(650); obraz and g.screenshot(path=K/f"{obraz}.png")
     g = ekran(); idz(g, "", obraz="glowny"); assert g.locator("a.ramka").count() == 7
     # Zasady: te same przypadki co w LogikaTest.kt
     assert g.evaluate("""async () => { const L = await import('./logika.js'), zle = [], r = (n, a, b) => JSON.stringify(a) === JSON.stringify(b) || zle.push([n, a, b]), pole = (typ, k = 0) => ({id: 'a', typ, k: Array.from({length: k}, (_, i) => [i*.05, .05])});
@@ -23,7 +23,7 @@ with sync_playwright() as p:
       r('en', ['Dokumenty', '5 listopada 2026', 'PIT-37: znowu aktualny', 'Zmieniony tekst rubryki „Nazwisko” (poz. 7)', 'Coś, czego nie ma 12'].map(x => e.tlumacz(x)), ['Documents', '5 November 2026', 'PIT-37: up to date again', 'Changed wording of the field “Surname” (item 7)', 'Coś, czego nie ma 12']); r('de', n.tlumacz('5 listopada 2026'), '5. November 2026'); r('uk', u.tlumacz('Obowiązuje od 5 listopada 2026').endsWith('5 листопада 2026'), true);
       const d = {wersja: 'B', pola: [{id: '2', t: 'Nazwisko', typ: 'tekst'}, {id: '1', t: 'Imię', typ: 'tekst'}]}, stary = {wersja: 'A', pola: [{id: '1', t: 'Nazwisko', typ: 'tekst'}, {id: '3', t: 'Znikło', typ: 'tekst'}]}; r('szkic', L.przenies(d, L.zOpisem(stary, {1: 'Kowal', 3: 'x'})), [{2: 'Kowal'}, 1]);
       return zle.length ? JSON.stringify(zle) : 'ok'; }""") == "ok" or print("BŁĄD", g.bledy)
-    for h, n in (("kat:Meldunek%20i%20dow%C3%B3d", "kategoria"), ("dok:pobyt-staly", "dokument"), ("sprawy", "sprawy"), ("sprawa:zameldowanie", "sprawa"), ("powiadomienia", "powiadomienia"), ("o", "o")): idz(g, h, obraz=n)
+    for h, n in (("kat:Meldunek%20i%20dow%C3%B3d", "kategoria"), ("dok:pobyt-staly", "dokument"), ("sprawy", "sprawy"), ("sprawa:zameldowanie", "sprawa"), ("sprawa:zastrzez-pesel", "mobywatel"), ("powiadomienia", "powiadomienia"), ("o", "o")): idz(g, h, obraz=n)
     # Wypełnianie dotykiem i klawiaturą
     idz(g, "druk:pobyt-staly", ".pole", "druk"); g.locator('.pole[data-id="nazwisko"]').tap(); g.wait_for_timeout(500); g.locator(".panel input").fill("Kowalski-Żółciński"); g.keyboard.press("Enter"); g.wait_for_timeout(400); assert g.evaluate("document.activeElement.tagName") == "INPUT"
     g.keyboard.type("Jan"); g.keyboard.press("Enter"); g.wait_for_timeout(400); g.keyboard.type("44051401358"); g.wait_for_timeout(400); assert g.locator(".panel .blad").is_visible(); g.screenshot(path=K/"rubryka.png")
@@ -42,11 +42,11 @@ with sync_playwright() as p:
     idz(g, "szukaj", "input"); g.locator("input").fill("samochód"); g.wait_for_timeout(200); g.screenshot(path=K/"szukaj.png"); assert g.locator("main a").count() > 1
     idz(g, "urzedy", ".mapa"); g.wait_for_timeout(3000); g.get_by_text("Pokaż urzędy w pobliżu").tap(); g.locator(".karta").wait_for(timeout=20000); g.wait_for_timeout(2500); g.screenshot(path=K/"mapa.png"); g.locator("input").fill("Wieliczka"); g.wait_for_timeout(300); g.screenshot(path=K/"urzedy.png")
     # Przesunięcie ekranów: oba naraz, bez zanikania, pasek stoi, miejsce przewinięcia zostaje
-    g.goto(A); g.locator("nav").wait_for(); g.locator("nav a").nth(1).tap(); g.wait_for_timeout(600); g.evaluate("scrollTo(0, 500)"); g.wait_for_timeout(100); g.locator("nav a").nth(0).tap(); g.wait_for_timeout(60)
+    g.goto(A); g.locator("nav").wait_for(); g.locator("nav a").nth(1).tap(); g.wait_for_timeout(800); g.evaluate("scrollTo(0, 500)"); g.wait_for_timeout(100); g.locator("nav a").nth(0).tap(); g.wait_for_timeout(120)
     x = g.evaluate("[[...document.querySelectorAll('.ekran')].map(m => [m.getBoundingClientRect().left, m.getBoundingClientRect().top, getComputedStyle(m).opacity]), document.querySelector('nav').getBoundingClientRect().left, document.querySelectorAll('nav').length, document.documentElement.scrollWidth]"); assert len(x[0]) == 2 and x[0][0][1] == -500 and x[0][1][1] == 0 and x[0][0][0] > 0 > x[0][1][0] and x[0][0][2] == "1" and x[1:] == [0, 1, 390], x
-    g.wait_for_timeout(500); assert g.locator(".ekran").count() == 1; g.locator("nav a").nth(1).tap(); g.wait_for_timeout(500); assert g.evaluate("scrollY") == 500
+    g.wait_for_timeout(700); assert g.locator(".ekran").count() == 1; g.locator("nav a").nth(1).tap(); g.wait_for_timeout(700); assert g.evaluate("scrollY") == 500
     # Cofanie, praca bez internetu
-    g.goto(A); g.locator("a.ramka").first.tap(); g.wait_for_timeout(300); g.locator("a.numerek").first.tap(); g.wait_for_timeout(400); g.locator(".pasek button").tap(); g.wait_for_timeout(300); assert "kat:" in g.url; g.go_back(); g.wait_for_timeout(300); assert g.locator("nav").count() == 1
+    g.goto(A); g.locator("a.ramka").first.tap(); g.wait_for_timeout(700); g.locator("a.numerek").first.tap(); g.wait_for_timeout(700); g.locator(".pasek button").tap(); g.wait_for_timeout(700); assert "kat:" in g.url; g.go_back(); g.wait_for_timeout(700); assert g.locator("nav").count() == 1
     g.context.set_offline(True); g.reload(); g.locator("a.ramka").first.wait_for(); idz(g, "druk:pobyt-staly", ".pole"); g.locator(".kartka:not(.czeka)").wait_for(); g.context.set_offline(False)
     print("błędy pl:", g.bledy)
     for j, h, n, c in (("uk-UA", "", "uk", False), ("de-DE", "dok:pit-37", "de", True), ("ru-RU", "sprawa:dowod", "ru", False), ("fr-FR", "sprawy", "en", True)): g = ekran(j, c); idz(g, h, obraz="j-"+n); assert g.evaluate("document.documentElement.lang") == n; print("błędy", n, g.bledy)

@@ -38,6 +38,7 @@ class EkranyTest {
     @Test fun formularz() = ekran("formularz", listOf("druk:pobyt-staly"), szkice = true)
     @Test fun sprawy() = ekran("sprawy", z = Zakladka.SPRAWY)
     @Test fun sprawa() = ekran("sprawa", listOf("sprawa:zameldowanie"))
+    @Test fun mobywatel() = ekran("mobywatel", listOf("sprawa:zastrzez-pesel"))
     @Test fun urzedy() = ekran("urzedy", z = Zakladka.URZEDY)
     @Test fun kartaUrzedu() = p.snapshot("karta-urzedu") { Z { MotywPetent(false) { KartaUrzedu(Urzad("us", "Urząd Skarbowy Kraków-Stare Miasto", "Kraków", "Kraków", "Kraków", "ul. Krowoderskich Zuchów 2", "31-272", "122618200", "https://www.gov.pl", ""), "2,3 km w linii prostej", 0, 10, {}, {}, {}) } } }
     @Test fun powiadomienia() = ekran("powiadomienia", z = Zakladka.POWIADOMIENIA)

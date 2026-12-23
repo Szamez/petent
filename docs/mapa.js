@@ -25,7 +25,7 @@ export class Mapa {
   }
   async pokaz(urzedy) {
     this.urzedy = urzedy; this.wybierz([]); if (this.m) { this.m.resize(); this.dane(); if (this.ja) this.najblizsze(); return; }
-    if (this.robi) return; this.robi = true; await new Promise(ok => setTimeout(ok, 350)); if (!this.zyje) return;   // po wjeździe ekranu, bo ładowanie mapy zacinałoby przesunięcie
+    if (this.robi) return; this.robi = true; await new Promise(ok => setTimeout(ok, 520)); if (!this.zyje) return;   // po wjeździe ekranu, bo ładowanie mapy zacinałoby przesunięcie
     if (!document.querySelector('link[href="mapa/maplibre-gl.css"]')) await new Promise(ok => { const l = this.h('link', {rel: 'stylesheet', href: 'mapa/maplibre-gl.css', onload: ok, onerror: ok}); document.head.append(l); });
     try { this.ml = await import('./mapa/maplibre-gl.mjs'); if (!this.zyje) return; this.utworz(); if (this.ja) this.najblizsze(); } catch (e) { console.error(e); this.robi = false; this.napis('Nie udało się pobrać danych. Sprawdź połączenie z internetem.', ['Wczytaj mapę ponownie', () => { this.napis(); this.pokaz(this.urzedy); }]); }
   }

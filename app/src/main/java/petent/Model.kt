@@ -42,11 +42,13 @@ object PlikSer : KSerializer<Plik> {
 }
 
 @Serializable data class Mail(val rodzaj: String = "", val adres: String = "", val opis: String = "")
+/** Droga przez aplikację mObywatel: kolejne przyciski i uwagi. */
+@Serializable data class Mobywatel(val gdzie: String = "", val opis: String = "")
 @Serializable data class Sprawa(
     val id: String, val nazwa: String, val kategoria: String, val popularna: Boolean = false, val urzad: String = "", val kto: String = "",
     val przygotuj: List<String> = emptyList(), val dokumenty: List<String> = emptyList(), val koszt: String = "", val czas: String = "", val termin: String = "",
     val gdzie: String = "", val online: String = "", val onlineOpis: String = "", val osobiscie: String = "", val uwaga: String = "",
-    val email: Mail? = null, val zrodlo: String = "", val nieaktualna: String = "", val sprawdzono: String = "",
+    val email: Mail? = null, val mobywatel: Mobywatel? = null, val zrodlo: String = "", val nieaktualna: String = "", val sprawdzono: String = "",
 )
 @Serializable data class Zmiana(val id: String, val data: String, val rodzaj: String, val typ: String = "dokument", val cel: String = "", val tytul: String, val tresc: String, val lista: List<String> = emptyList())
 

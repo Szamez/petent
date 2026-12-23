@@ -131,6 +131,9 @@ fun ile(n: Int, a: String, b: String, c: String) = "$n " + if (n == 1) a else if
 @Composable fun Para(etykieta: String, t: String) { if (t.isNotBlank()) Column { Text(etykieta, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant); Text(t, style = MaterialTheme.typography.bodyMedium) } }
 @Composable fun strona(): (String) -> Unit { val c = LocalContext.current; return { if ((c.applicationContext as Aplikacja).dane.bezpiecznaStrona(it)) otworz(c, Intent(Intent.ACTION_VIEW, Uri.parse(it))) else nieznany(c) } }
 fun mail(c: android.content.Context, adres: String) = if ((c.applicationContext as Aplikacja).dane.bezpiecznyMail(adres)) otworz(c, Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:$adres"))) else nieznany(c)
+/** Otwiera zainstalowaną aplikację mObywatel, a gdy jej nie ma, jej stronę w Google Play. */
+fun mobywatel(c: android.content.Context) = otworz(c, c.packageManager.getLaunchIntentForPackage(MOBYWATEL) ?: Intent(Intent.ACTION_VIEW, Uri.parse("https://play.google.com/store/apps/details?id=$MOBYWATEL")))
+private const val MOBYWATEL = "pl.nask.mobywatel"
 private fun nieznany(c: android.content.Context) = android.widget.Toast.makeText(c, t("Petent nie zna tego adresu, więc go nie otworzy. Wejdź na stronę urzędu samodzielnie."), android.widget.Toast.LENGTH_LONG).show()
 @Composable fun Szukajka(w: String, zmien: (String) -> Unit, podpowiedz: String, m: Modifier = Modifier) = OutlinedTextField(w, zmien, m.fillMaxWidth(), placeholder = { Text(podpowiedz, maxLines = 1, overflow = TextOverflow.Ellipsis) }, singleLine = true, shape = MaterialTheme.shapes.medium,
     leadingIcon = { Icon(Icons.Filled.Search, null) }, trailingIcon = if (w.isEmpty()) null else ({ IconButton({ zmien("") }) { Icon(Icons.Filled.Close, "Wyczyść") } }), keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search))
@@ -295,6 +298,10 @@ private fun krotkiKoszt(k: String): String { val pl = k.substringBefore('.').sub
                 Naglowek("Jak to załatwić")
                 Droga("Przez internet", s.online.isNotEmpty(), if (s.online.isEmpty()) "Tej sprawy nie załatwisz online." else s.onlineOpis, if (s.online.isNotEmpty()) "Otwórz stronę" else null) { www(s.online) }
                 HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                s.mobywatel?.let { x ->
+                    Droga("W aplikacji mObywatel", true, t("Wybierz kolejno: {0}.", x.gdzie) + "\n" + t(x.opis), "Otwórz mObywatel") { mobywatel(c) }
+                    HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                }
                 val e = s.email
                 when (e?.rodzaj) {
                     "tak" -> Droga("E-mailem", true, "${e.adres}\n${e.opis}", "Napisz wiadomość") { mail(c, e.adres) }
