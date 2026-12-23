@@ -177,7 +177,8 @@ private const val GRANAT = 0xFF1E3A8A.toInt(); private const val ZOLTY = 0xFFFFC
         }
     }
     // Bez internetu nie ma tła, ale punkty urzędów i użytkownika nadal widać.
-    LaunchedEffect(mapa, ciemno, bezTla) {
+    val kod = Jezyk.teraz.kod
+    LaunchedEffect(mapa, ciemno, bezTla, kod) {
         val mp = mapa ?: return@LaunchedEffect; styl = null
         mp.setStyle(if (bezTla) Style.Builder().fromJson("""{"version":8,"sources":{},"layers":[{"id":"tlo","type":"background","paint":{"background-color":"${if (ciemno) "#232c2f" else "#dee5e3"}"}}]}""") else Style.Builder().fromUri(STYL + if (ciemno) "dark" else "liberty")) { s ->
             s.addSource(GeoJsonSource("urzedy", FeatureCollection.fromFeatures(emptyList()), GeoJsonOptions().withCluster(true).withClusterRadius(38).withClusterMaxZoom(10)))
@@ -187,6 +188,8 @@ private const val GRANAT = 0xFF1E3A8A.toInt(); private const val ZOLTY = 0xFFFFC
             if (!bezTla) s.addLayer(SymbolLayer("ile", "urzedy").withProperties(PropertyFactory.textField(Expression.toString(Expression.get("point_count_abbreviated"))), PropertyFactory.textFont(arrayOf("Noto Sans Regular")), PropertyFactory.textSize(13f), PropertyFactory.textColor(BIALY), PropertyFactory.textAllowOverlap(true), PropertyFactory.textIgnorePlacement(true)).withFilter(Expression.has("point_count")))
             s.addLayer(kolo("urzedy", "urzedy", GRANAT, ZOLTY, 9f, 3f).withFilter(Expression.not(Expression.has("point_count"))))
             s.addLayer(kolo("wybrany", "wybrany", ZOLTY, GRANAT, 12f, 4f)); s.addLayer(kolo("ja", "ja", 0xFF1A73E8.toInt(), BIALY, 8f, 3f))
+            // Styl mapy ma nazwy po angielsku; bierzemy nazwę w języku aplikacji, a gdy jej brak, miejscową.
+            s.layers.filterIsInstance<SymbolLayer>().filter { "name_en" in it.textField.expression?.toString().orEmpty() }.forEach { it.setProperties(PropertyFactory.textField(Expression.coalesce(Expression.get("name:$kod"), Expression.get("name:latin"), Expression.get("name")))) }
             styl = s
         }
     }

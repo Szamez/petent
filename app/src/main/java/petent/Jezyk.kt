@@ -49,8 +49,8 @@ class Jezyk(val kod: String, private val slownik: Map<String, String>) {
         private val ZDANIA = Regex("(?<=[.!?…”]) (?=[A-ZĄĆĘŁŃÓŚŹŻ„])"); private val LICZBA = Regex("(?<!\\{)\\d+(?:[.,]\\d+)*"); private val DATA = Regex("(\\d{1,2}) (${MIES.joinToString("|")}) (\\d{4})"); private val CYTAT = Regex("„(.+)”")
         var teraz by mutableStateOf(Jezyk("pl", emptyMap())); private set
         fun ustaw(dane: Dane, kod: String) { teraz = try { Jezyk(kod, if (kod == "pl") emptyMap() else dane.tlumaczenia(kod)) } catch (_: Exception) { Jezyk("pl", emptyMap()) } }
-        /** Wybór użytkownika, a przed pierwszym wyborem język telefonu. */
-        fun zapisany(pref: android.content.SharedPreferences) = pref.getString("jezyk", null) ?: Locale.getDefault().language.takeIf { it in JEZYKI } ?: "pl"
+        /** Wybór użytkownika, a przed pierwszym wyborem język telefonu. Kto ma telefon w innym języku, zaczyna po angielsku. */
+        fun zapisany(pref: android.content.SharedPreferences) = pref.getString("jezyk", null) ?: Locale.getDefault().language.takeIf { it in JEZYKI } ?: "en"
     }
 }
 
