@@ -123,7 +123,7 @@ const teksty = (...x) => L.doSzukania(x.join(' ') + ' ' + x.map(y => t(y)).join(
 // --- ekrany
 const pamiec = {szukaj: '', sprawy: '', kat: 'Popularne', urzad: '', rodzaj: 'gmina'};
 const EKRANY = {
-  '': () => {
+  start: () => {
     const kat = Map.groupBy ? Map.groupBy(D.ix.dokumenty, d => d.kategoria) : D.ix.dokumenty.reduce((m, d) => m.set(d.kategoria, [...(m.get(d.kategoria) ?? []), d]), new Map()), z = zaczete().map(id => D.ix.dokumenty.find(d => d.id === id)).filter(Boolean);
     return strona(h('div.tytul', null, h('h1', null, surowy('Petent')), wyborJezyka(), h('a.okragly', {href: '#szukaj', 'aria-label': 'Szukaj'}, ik('szukaj')), h('a.okragly', {href: '#o', 'aria-label': 'O aplikacji'}, ik('info'))),
       naTelefonie() && h('div.uwaga', null, h('b', null, 'Zainstaluj Petenta na iPhonie'), h('span', null, 'W Safari dotknij przycisku udostępniania (kwadrat ze strzałką w górę), a potem „Do ekranu początkowego”. Petent będzie działał jak zwykła aplikacja, a zaczęte formularze nie znikną po kilku dniach.'), h('button.obrys', {onclick: e => { P.zapisz('bezInstalacji', true); e.currentTarget.parentNode.remove(); }}, 'Rozumiem')),
@@ -140,7 +140,7 @@ const EKRANY = {
     pokaz(pamiec.szukaj); const pole = szukajka(pamiec.szukaj, pokaz, 'Np. meldunek, samochód, urodzenie'); setTimeout(() => !pamiec.szukaj && pole.querySelector('input').focus()); return [pasek('Szukaj'), strona(pole, wyniki)];
   },
   dok: async id => {
-    const i = D.ix.dokumenty.find(d => d.id === id); if (!i) return EKRANY[''](); const d = await D.dokument(id), s = L.stan(i), zly = s === 'NIEAKTUALNY' || s === 'WYGASL', zacz = zaczete().includes(id), sp = D.sprawy.filter(x => x.dokumenty?.includes(id));
+    const i = D.ix.dokumenty.find(d => d.id === id); if (!i) return EKRANY.start(); const d = await D.dokument(id), s = L.stan(i), zly = s === 'NIEAKTUALNY' || s === 'WYGASL', zacz = zaczete().includes(id), sp = D.sprawy.filter(x => x.dokumenty?.includes(id));
     return [pasek(''), strona(
       zly && uwaga(s === 'WYGASL' ? `Ten wzór obowiązywał do ${L.dataPl(i.waznyDo)}. Urząd nie przyjmie już takiego druku.` : 'Ten wzór jest nieaktualny. Urząd go zmienił, a aplikacja nie zdążyła jeszcze przygotować nowego. Nie korzystaj z niego, bo wrócisz z niczym.', true, i.nastepca ? h('a.obrys', {href: '#dok:' + i.nastepca}, 'Przejdź do nowego wzoru') : link(d.strona, 'Pobierz aktualny ze strony urzędu', 'obrys')),
       h('div.numerek.wielki' + (zly ? '.zly' : ''), null, odcinek(i, 112, 26, 38), h('span.opis', null, L.uprosc(i.skrot || '') !== L.uprosc(d.nazwa) && h('h1.duzy', null, d.nazwa), h('span', null, d.krotko))),
@@ -201,20 +201,28 @@ const EKRANY = {
 const doDruku = async (id, ix = D.ix) => ({h, ik, t, surowy, okno, przyciskIk, P, L, naglowek, punkty, ramka, uwaga, wroc, kod: () => J.kod, d: await D.dokument(id, ix), plik: p => D.plik('dokumenty/' + p, ix)});
 
 // --- nawigacja: adres po „#” to ekran, więc działa gest cofania
-const ZAKLADKI = [['', 'Dokumenty', 'dokument'], ['sprawy', 'Sprawy', 'lista'], ['urzedy', 'Urzędy', 'punkt'], ['powiadomienia', 'Powiadomienia', 'dzwonek']];
+const ZAKLADKI = [['start', 'Dokumenty', 'dokument'], ['sprawy', 'Sprawy', 'lista'], ['urzedy', 'Urzędy', 'punkt'], ['powiadomienia', 'Powiadomienia', 'dzwonek']];
 const app = document.getElementById('app'), przewin = {}; let nr = 0, ostatni = '', glebokosc = 0, sprzatnij = null;
-let kierunek = 'dalej'; function wroc() { if (glebokosc > 0) history.back(); else { cofam = true; idz(''); } } let cofam = false;
+let kierunek = 1, bezRuchu = false; const zakoncz = []; function wroc() { if (glebokosc > 0) history.back(); else { cofam = true; idz('start'); } } let cofam = false;
 async function rysuj(wMiejscu = false) {
-  const n = ++nr, adres = location.hash.slice(1), [e, ...r] = adres.split(':'), id = decodeURIComponent(r.join(':')); if (ostatni !== adres) przewin[ostatni] = wys; const y = wMiejscu ? scrollY : przewin[adres] ?? 0;
-  let x; try { x = await (EKRANY[e] ?? EKRANY[''])(id); } catch (b) { console.error(b); x = strona(uwaga('Nie udało się pobrać danych. Sprawdź połączenie z internetem.', true, h('button.obrys', {onclick: () => (D.ix ? rysuj() : start())}, 'Spróbuj jeszcze raz')), D.ix && h('a.tekstowy', {href: '#'}, 'Dokumenty')); }
-  if (n !== nr) return; sprzatnij?.(); x = [x].flat(); sprzatnij = x.map(q => q?.koniec).find(Boolean);
-  document.documentElement.lang = J.kod; const zak = ZAKLADKI.some(z => z[0] === e), ile = nowe().length;
-  const z = x => ZAKLADKI.findIndex(q => q[0] === x.split(':')[0]), ruch = z(adres) >= 0 && z(ostatni) >= 0 ? (z(adres) < z(ostatni) ? 'wstecz' : 'dalej') : kierunek;
-  if (!wMiejscu && n > 1 && adres !== ostatni) x.filter(Boolean).forEach(q => q.classList.add('wejscie', ruch)); app.className = e; app.replaceChildren(...x.filter(Boolean), ...(zak ? [h('nav', {'aria-label': 'Menu główne'}, ZAKLADKI.map(([k, naz, i]) => h('a', {href: '#' + k, 'aria-current': k === e && 'page'}, h('span.kapsulka', null, ik(i), k === 'powiadomienia' && ile > 0 && h('span.liczba', null, surowy('' + ile))), h('span', null, naz))))] : []));
-  ostatni = adres; scrollTo(0, y); if (!wMiejscu && n > 1) { const g = [...app.querySelectorAll('h1')].find(q => q.textContent); if (g && !app.contains(document.activeElement)) { g.tabIndex = -1; g.focus({preventScroll: true}); } }
+  const n = ++nr, adres = location.hash.slice(1) || 'start', /* samo „#” przewija stronę na górę */ [e, ...r] = adres.split(':'), id = decodeURIComponent(r.join(':')); if (ostatni !== adres) przewin[ostatni] = wys; const y = wMiejscu ? scrollY : przewin[adres] ?? 0;
+  let x; try { x = await (EKRANY[e] ?? EKRANY.start)(id); } catch (b) { console.error(b); x = strona(uwaga('Nie udało się pobrać danych. Sprawdź połączenie z internetem.', true, h('button.obrys', {onclick: () => (D.ix ? rysuj() : start())}, 'Spróbuj jeszcze raz')), D.ix && h('a.tekstowy', {href: '#start'}, 'Dokumenty')); }
+  if (n !== nr) return; zakoncz.splice(0).forEach(f => f()); x = [x].flat().filter(Boolean);
+  document.documentElement.lang = J.kod; const nz = q => ZAKLADKI.findIndex(z => z[0] === q.split(':')[0]), zak = nz(adres) >= 0, ile = nowe().length, stary = app.querySelector('.ekran'), staryPasek = app.querySelector('nav');
+  const ekran = h('div.ekran', null, x), pas = zak && h('nav', {'aria-label': 'Menu główne'}, ZAKLADKI.map(([k, naz, i]) => h('a', {href: '#' + k, 'aria-current': k === e && 'page'}, h('span.kapsulka', null, ik(i), k === 'powiadomienia' && ile > 0 && h('span.liczba', null, surowy('' + ile))), h('span', null, naz))));
+  const sprzataj = sprzatnij; sprzatnij = x.map(q => q.koniec).find(Boolean); const zTabNaTab = zak && nz(ostatni) >= 0, st = zTabNaTab ? Math.sign(nz(adres) - nz(ostatni)) : kierunek;
+  if (wMiejscu || !stary || adres === ostatni || bezRuchu || matchMedia('(prefers-reduced-motion: reduce)').matches) { sprzataj?.(); app.replaceChildren(ekran, ...(pas ? [pas] : [])); scrollTo(0, y); }
+  else {
+    // Stary ekran odjeżdża w bok, a nowy wjeżdża z drugiej strony, oba naraz i bez zanikania. Pasek zakładek stoi.
+    stary.style.cssText = `position:absolute;left:0;right:0;top:${y - scrollY}px`; staryPasek && zTabNaTab && staryPasek.remove(); app.append(ekran, ...(pas ? [pas] : [])); scrollTo(0, y);
+    const c = {duration: 320, easing: 'cubic-bezier(.25,.8,.25,1)'}, poza = k => `translateX(${k * 105}%)`, ruch = [stary.animate([{transform: 'none'}, {transform: poza(-st)}], {...c, fill: 'forwards'}), ekran.animate([{transform: poza(st)}, {transform: 'none'}], c)];
+    if (!zTabNaTab) { staryPasek && ruch.push(staryPasek.animate([{transform: 'none'}, {transform: poza(-st)}], {...c, fill: 'forwards'})); pas && ruch.push(pas.animate([{transform: poza(st)}, {transform: 'none'}], c)); }
+    let raz = false; const koniec = () => { if (raz) return; raz = true; ruch.forEach(a => a.cancel()); sprzataj?.(); stary.remove(); staryPasek?.remove(); }; ruch[0].onfinish = koniec; zakoncz.push(koniec);
+  }
+  bezRuchu = false; ostatni = adres; if (!wMiejscu && n > 1) { const g = [...ekran.querySelectorAll('h1')].find(q => q.textContent); if (g && !ekran.contains(document.activeElement)) { g.tabIndex = -1; g.focus({preventScroll: true}); } }
 }
 let wys = 0; addEventListener('scroll', () => { wys = scrollY; }, {passive: true});
-history.scrollRestoration = 'manual'; addEventListener('popstate', () => { const g = history.state?.g; kierunek = g != null && g < glebokosc || cofam ? 'wstecz' : 'dalej'; cofam = false; glebokosc = g ?? glebokosc; });
+history.scrollRestoration = 'manual'; addEventListener('popstate', z => { const g = history.state?.g; kierunek = g != null && g < glebokosc || cofam ? -1 : 1; cofam = false; bezRuchu = !!z.hasUAVisualTransition; /* gest cofania w Safari ma własną animację */ glebokosc = g ?? glebokosc; });
 addEventListener('hashchange', () => { if (history.state?.g == null) history.replaceState({g: ++glebokosc}, ''); rysuj(); });
 
 // Klawiatura iPhone'a zasłania dół strony, więc ekran formularza dopasowujemy do widocznego kawałka.

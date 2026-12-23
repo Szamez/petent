@@ -41,6 +41,10 @@ with sync_playwright() as p:
     # Wyszukiwarka, urzędy, mapa bez internetu
     idz(g, "szukaj", "input"); g.locator("input").fill("samochód"); g.wait_for_timeout(200); g.screenshot(path=K/"szukaj.png"); assert g.locator("main a").count() > 1
     idz(g, "urzedy", ".mapa"); g.wait_for_timeout(3000); g.get_by_text("Pokaż urzędy w pobliżu").tap(); g.locator(".karta").wait_for(timeout=20000); g.wait_for_timeout(2500); g.screenshot(path=K/"mapa.png"); g.locator("input").fill("Wieliczka"); g.wait_for_timeout(300); g.screenshot(path=K/"urzedy.png")
+    # Przesunięcie ekranów: oba naraz, bez zanikania, pasek stoi, miejsce przewinięcia zostaje
+    g.goto(A); g.locator("nav").wait_for(); g.locator("nav a").nth(1).tap(); g.wait_for_timeout(600); g.evaluate("scrollTo(0, 500)"); g.wait_for_timeout(100); g.locator("nav a").nth(0).tap(); g.wait_for_timeout(60)
+    x = g.evaluate("[[...document.querySelectorAll('.ekran')].map(m => [m.getBoundingClientRect().left, m.getBoundingClientRect().top, getComputedStyle(m).opacity]), document.querySelector('nav').getBoundingClientRect().left, document.querySelectorAll('nav').length, document.documentElement.scrollWidth]"); assert len(x[0]) == 2 and x[0][0][1] == -500 and x[0][1][1] == 0 and x[0][0][0] > 0 > x[0][1][0] and x[0][0][2] == "1" and x[1:] == [0, 1, 390], x
+    g.wait_for_timeout(500); assert g.locator(".ekran").count() == 1; g.locator("nav a").nth(1).tap(); g.wait_for_timeout(500); assert g.evaluate("scrollY") == 500
     # Cofanie, praca bez internetu
     g.goto(A); g.locator("a.ramka").first.tap(); g.wait_for_timeout(300); g.locator("a.numerek").first.tap(); g.wait_for_timeout(400); g.locator(".pasek button").tap(); g.wait_for_timeout(300); assert "kat:" in g.url; g.go_back(); g.wait_for_timeout(300); assert g.locator("nav").count() == 1
     g.context.set_offline(True); g.reload(); g.locator("a.ramka").first.wait_for(); idz(g, "druk:pobyt-staly", ".pole"); g.locator(".kartka:not(.czeka)").wait_for(); g.context.set_offline(False)

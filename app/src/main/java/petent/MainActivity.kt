@@ -6,11 +6,15 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.animation.core.Animatable
-import androidx.compose.animation.core.EaseOut
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.AnimatedContentTransitionScope
+import androidx.compose.animation.ContentTransform
+import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.animation.core.tween
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
@@ -34,10 +38,10 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -84,19 +88,16 @@ enum class Zakladka(val nazwa: String, val ikona: ImageVector) { DOKUMENTY("Doku
     var zakladka by rememberSaveable { mutableStateOf(poczatkowa) }
     var stos by rememberSaveable(stateSaver = listSaver<List<String>, String>({ it }, { it })) { mutableStateOf(start) }
     var rodzajUrzedu by rememberSaveable { mutableStateOf("gmina") }
-    val pamiec = rememberSaveableStateHolder(); var ruch by remember { mutableIntStateOf(0) }
+    val pamiec = rememberSaveableStateHolder(); var ruch by remember { mutableIntStateOf(1) }
     LaunchedEffect(Unit) { if (sprawdzaj) m.aktualizuj(false) }
     LaunchedEffect(otworz) { if (otworz == "powiadomienia") { ruch = 1; zakladka = Zakladka.POWIADOMIENIA; stos = emptyList(); otwarto() } }
-    // Nowy ekran łagodnie się pojawia: z prawej, gdy idziemy dalej, i z lewej, gdy wracamy. Pierwszy ekran stoi od razu.
-    val gdzie = stos.lastOrNull() ?: zakladka.name; val wejscie = remember(gdzie) { Animatable(if (ruch == 0) 1f else 0f) }
-    LaunchedEffect(gdzie) { wejscie.animateTo(1f, tween(320, easing = EaseOut)) }
-    val pojawianie = Modifier.graphicsLayer { alpha = wejscie.value; translationX = (1 - wejscie.value) * ruch * 10.dp.toPx() }
+    // Stary ekran odjeżdża w bok, a nowy wjeżdża z drugiej strony, oba naraz i bez zanikania. Pasek zakładek stoi.
+    val przesun: AnimatedContentTransitionScope<*>.() -> ContentTransform = { val c = tween<IntOffset>(320, easing = CubicBezierEasing(.25f, .8f, .25f, 1f)); slideInHorizontally(c) { it * ruch } togetherWith slideOutHorizontally(c) { -it * ruch } using null }
     val naZakladke: (Zakladka) -> Unit = { ruch = if (it < zakladka) -1 else 1; zakladka = it }
-    val idz: (String) -> Unit = { ruch = 1; stos = stos + it }
-    val wroc = { ruch = -1; pamiec.removeState(stos.last()); stos = stos.dropLast(1) }
+    val idz: (String) -> Unit = { if (stos.lastOrNull() != it) { ruch = 1; stos = stos + it } }
+    val wroc = { if (stos.isNotEmpty()) { ruch = -1; pamiec.removeState(stos.last()); stos = stos.dropLast(1) } }
     BackHandler(stos.isNotEmpty() || zakladka != Zakladka.DOKUMENTY) { if (stos.isNotEmpty()) wroc() else naZakladke(Zakladka.DOKUMENTY) }
-    val e = stos.lastOrNull()
-    Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) { if (e != null) Box(pojawianie) { pamiec.SaveableStateProvider(e) {
+    AnimatedContent(stos.lastOrNull(), Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background), przesun, label = "ekran") { e -> if (e != null) { pamiec.SaveableStateProvider(e) {
         val id = e.substringAfter(':')
         when (e.substringBefore(':')) {
             "kat" -> EkranKategorii(m, id, idz, wroc)
@@ -113,9 +114,9 @@ enum class Zakladka(val nazwa: String, val ikona: ImageVector) { DOKUMENTY("Doku
             }
         }
     }) { p ->
-        Box(Modifier.fillMaxSize().padding(p).then(pojawianie)) {
-            pamiec.SaveableStateProvider(zakladka.name) {
-                when (zakladka) {
+        AnimatedContent(zakladka, Modifier.fillMaxSize().padding(p).clipToBounds(), przesun, label = "zakładka") { z ->
+            pamiec.SaveableStateProvider(z.name) {
+                when (z) {
                     Zakladka.DOKUMENTY -> EkranGlowny(m, idz)
                     Zakladka.SPRAWY -> EkranSpraw(m, idz)
                     Zakladka.URZEDY -> EkranUrzedow(m, rodzajUrzedu) { rodzajUrzedu = it }

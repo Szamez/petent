@@ -41,6 +41,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
@@ -114,7 +115,9 @@ fun prowadz(c: android.content.Context, u: Urzad) = otworz(c, Intent(Intent.ACTI
 
     Column(mod, Arrangement.spacedBy(8.dp)) {
         Box(Modifier.fillMaxWidth().weight(1f).clip(MaterialTheme.shapes.large).background(MaterialTheme.colorScheme.surfaceVariant)) {
-            if (!podglad) key(proba) { Plotno(m, urzedy, dokladnosc, ja, wybrany, { mapa = it }, { a, b -> widok = a to b }, { bladMapy = it }) { wybrane = it; nr = 0 } }
+            // Mapa startuje dopiero po wjeździe ekranu, bo jej tworzenie zacinałoby przesunięcie.
+            val poWjezdzie by produceState(false) { delay(350); value = true }
+            if (!podglad && poWjezdzie) key(proba) { Plotno(m, urzedy, dokladnosc, ja, wybrany, { mapa = it }, { a, b -> widok = a to b }, { bladMapy = it }) { wybrane = it; nr = 0 } }
             if (bladMapy) Surface(Modifier.align(Alignment.TopStart).padding(10.dp).padding(end = 60.dp), MaterialTheme.shapes.medium) { Column(Modifier.padding(14.dp, 10.dp)) { Text("Brak internetu, więc widać same punkty urzędów.", style = MaterialTheme.typography.bodySmall); TextButton({ bladMapy = false; proba++ }) { Text("Wczytaj mapę ponownie") } } }
             Column(Modifier.align(Alignment.TopEnd).padding(8.dp)) {
                 FilledTonalIconButton({ mapa?.animateCamera(CameraUpdateFactory.zoomIn()) }) { Icon(Icons.Filled.Add, "Przybliż mapę") }
