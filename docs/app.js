@@ -206,21 +206,24 @@ const doDruku = async (id, ix = D.ix) => ({h, ik, t, surowy, okno, przyciskIk, P
 // --- nawigacja: adres po „#” to ekran, więc działa gest cofania
 const ZAKLADKI = [['start', 'Dokumenty', 'dokument'], ['sprawy', 'Sprawy', 'lista'], ['urzedy', 'Urzędy', 'punkt'], ['powiadomienia', 'Powiadomienia', 'dzwonek']];
 const app = document.getElementById('app'), przewin = {}; let nr = 0, ostatni = '', glebokosc = 0, sprzatnij = null;
-let kierunek = 1, bezRuchu = false; const zakoncz = []; function wroc() { if (glebokosc > 0) history.back(); else { cofam = true; idz('start'); } } let cofam = false;
+let kierunek = 1, bezRuchu = false, trwa = null; function wroc() { if (glebokosc > 0) history.back(); else { cofam = true; idz('start'); } } let cofam = false;
 async function rysuj(wMiejscu = false) {
-  const n = ++nr, adres = location.hash.slice(1) || 'start', /* samo „#” przewija stronę na górę */ [e, ...r] = adres.split(':'), id = decodeURIComponent(r.join(':')); if (ostatni !== adres) przewin[ostatni] = wys; const y = wMiejscu ? scrollY : przewin[adres] ?? 0;
+  const n = ++nr;
+  // Przy szybkim klikaniu trwające przesunięcie dojeżdża do końca, a potem jedziemy od razu do ostatniego celu.
+  if (trwa) { app.querySelectorAll('nav a').forEach(a => a.hash === location.hash ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); await trwa; if (n !== nr) return; }
+  const adres = location.hash.slice(1) || 'start', /* samo „#” przewija stronę na górę */ [e, ...r] = adres.split(':'), id = decodeURIComponent(r.join(':')); if (ostatni !== adres) przewin[ostatni] = wys; const y = wMiejscu ? scrollY : przewin[adres] ?? 0;
   let x; try { x = await (EKRANY[e] ?? EKRANY.start)(id); } catch (b) { console.error(b); x = strona(uwaga('Nie udało się pobrać danych. Sprawdź połączenie z internetem.', true, h('button.obrys', {onclick: () => (D.ix ? rysuj() : start())}, 'Spróbuj jeszcze raz')), D.ix && h('a.tekstowy', {href: '#start'}, 'Dokumenty')); }
-  if (n !== nr) return; zakoncz.splice(0).forEach(f => f()); x = [x].flat().filter(Boolean);
+  x = [x].flat().filter(Boolean); if (n !== nr) return x.forEach(q => q.koniec?.());
   document.documentElement.lang = J.kod; const nz = q => ZAKLADKI.findIndex(z => z[0] === q.split(':')[0]), zak = nz(adres) >= 0, ile = nowe().length, stary = app.querySelector('.ekran'), staryPasek = app.querySelector('nav');
   const ekran = h('div.ekran', null, x), pas = zak && h('nav', {'aria-label': 'Menu główne'}, ZAKLADKI.map(([k, naz, i]) => h('a', {href: '#' + k, 'aria-current': k === e && 'page'}, h('span.kapsulka', null, ik(i), k === 'powiadomienia' && ile > 0 && h('span.liczba', null, surowy('' + ile))), h('span', null, naz))));
   const sprzataj = sprzatnij; sprzatnij = x.map(q => q.koniec).find(Boolean); const zTabNaTab = zak && nz(ostatni) >= 0, st = zTabNaTab ? Math.sign(nz(adres) - nz(ostatni)) : kierunek;
   if (wMiejscu || !stary || adres === ostatni || bezRuchu || matchMedia('(prefers-reduced-motion: reduce)').matches) { sprzataj?.(); app.replaceChildren(ekran, ...(pas ? [pas] : [])); scrollTo(0, y); }
   else {
     // Stary ekran odjeżdża w bok, a nowy wjeżdża z drugiej strony, oba naraz i bez zanikania. Pasek zakładek stoi.
-    stary.style.cssText = `position:absolute;left:0;right:0;top:${y - scrollY}px`; staryPasek && zTabNaTab && staryPasek.remove(); app.append(ekran, ...(pas ? [pas] : [])); scrollTo(0, y);
-    const c = {duration: 480, easing: 'cubic-bezier(.4,0,.2,1)'}, poza = k => `translateX(${k * 105}%)`, ruch = [stary.animate([{transform: 'none'}, {transform: poza(-st)}], {...c, fill: 'forwards'}), ekran.animate([{transform: poza(st)}, {transform: 'none'}], c)];
+    stary.style.cssText = `pointer-events:none;position:absolute;left:0;right:0;top:${y - scrollY}px`; staryPasek && zTabNaTab && staryPasek.remove(); app.append(ekran, ...(pas ? [pas] : [])); scrollTo(0, y);
+    const c = {duration: 380, easing: 'cubic-bezier(.4,0,.2,1)'}, poza = k => `translateX(${k * 105}%)`, ruch = [stary.animate([{transform: 'none'}, {transform: poza(-st)}], {...c, fill: 'forwards'}), ekran.animate([{transform: poza(st)}, {transform: 'none'}], c)];
     if (!zTabNaTab) { staryPasek && ruch.push(staryPasek.animate([{transform: 'none'}, {transform: poza(-st)}], {...c, fill: 'forwards'})); pas && ruch.push(pas.animate([{transform: poza(st)}, {transform: 'none'}], c)); }
-    let raz = false; const koniec = () => { if (raz) return; raz = true; ruch.forEach(a => a.cancel()); sprzataj?.(); stary.remove(); staryPasek?.remove(); }; ruch[0].onfinish = koniec; zakoncz.push(koniec);
+    trwa = new Promise(ok => { ruch[0].onfinish = () => { trwa = null; ruch.forEach(a => a.cancel()); sprzataj?.(); stary.remove(); staryPasek?.remove(); ok(); }; });
   }
   bezRuchu = false; ostatni = adres; if (!wMiejscu && n > 1) { const g = [...ekran.querySelectorAll('h1')].find(q => q.textContent); if (g && !ekran.contains(document.activeElement)) { g.tabIndex = -1; g.focus({preventScroll: true}); } }
 }

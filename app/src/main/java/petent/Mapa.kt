@@ -116,7 +116,7 @@ fun prowadz(c: android.content.Context, u: Urzad) = otworz(c, Intent(Intent.ACTI
     Column(mod, Arrangement.spacedBy(8.dp)) {
         Box(Modifier.fillMaxWidth().weight(1f).clip(MaterialTheme.shapes.large).background(MaterialTheme.colorScheme.surfaceVariant)) {
             // Mapa startuje dopiero po wjeździe ekranu, bo jej tworzenie zacinałoby przesunięcie.
-            val poWjezdzie by produceState(false) { delay(520); value = true }
+            val poWjezdzie by produceState(false) { delay(420); value = true }
             if (!podglad && poWjezdzie) key(proba) { Plotno(m, urzedy, dokladnosc, ja, wybrany, { mapa = it }, { a, b -> widok = a to b }, { bladMapy = it }) { wybrane = it; nr = 0 } }
             if (bladMapy) Surface(Modifier.align(Alignment.TopStart).padding(10.dp).padding(end = 60.dp), MaterialTheme.shapes.medium) { Column(Modifier.padding(14.dp, 10.dp)) { Text("Brak internetu, więc widać same punkty urzędów.", style = MaterialTheme.typography.bodySmall); TextButton({ bladMapy = false; proba++ }) { Text("Wczytaj mapę ponownie") } } }
             Column(Modifier.align(Alignment.TopEnd).padding(8.dp)) {

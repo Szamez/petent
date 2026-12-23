@@ -14,8 +14,8 @@ android {
         applicationId = "io.github.szamez.petent"
         minSdk = 26
         targetSdk = 37
-        versionCode = 7
-        versionName = "1.4"
+        versionCode = 8
+        versionName = "1.4.1"
         ndk { abiFilters += (findProperty("abi") as String? ?: "arm64-v8a,armeabi-v7a").split(",") }   // -Pabi=x86 do próby na emulatorze
     }
     signingConfigs {

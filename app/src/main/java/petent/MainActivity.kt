@@ -7,10 +7,9 @@ import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.animation.AnimatedContent
-import androidx.compose.animation.AnimatedContentTransitionScope
-import androidx.compose.animation.ContentTransform
 import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.animation.core.tween
+import androidx.compose.animation.core.updateTransition
 import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
@@ -40,6 +39,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.sp
@@ -91,13 +92,10 @@ enum class Zakladka(val nazwa: String, val ikona: ImageVector) { DOKUMENTY("Doku
     val pamiec = rememberSaveableStateHolder(); var ruch by remember { mutableIntStateOf(1) }
     LaunchedEffect(Unit) { if (sprawdzaj) m.aktualizuj(false) }
     LaunchedEffect(otworz) { if (otworz == "powiadomienia") { ruch = 1; zakladka = Zakladka.POWIADOMIENIA; stos = emptyList(); otwarto() } }
-    // Ruch rusza i hamuje łagodnie. Stary ekran odjeżdża w bok, a nowy wjeżdża z drugiej strony, oba naraz i bez zanikania. Pasek zakładek stoi.
-    val przesun: AnimatedContentTransitionScope<*>.() -> ContentTransform = { val c = tween<IntOffset>(480, easing = CubicBezierEasing(.4f, 0f, .2f, 1f)); slideInHorizontally(c) { it * ruch } togetherWith slideOutHorizontally(c) { -it * ruch } using null }
-    val naZakladke: (Zakladka) -> Unit = { ruch = if (it < zakladka) -1 else 1; zakladka = it }
     val idz: (String) -> Unit = { if (stos.lastOrNull() != it) { ruch = 1; stos = stos + it } }
     val wroc = { if (stos.isNotEmpty()) { ruch = -1; pamiec.removeState(stos.last()); stos = stos.dropLast(1) } }
-    BackHandler(stos.isNotEmpty() || zakladka != Zakladka.DOKUMENTY) { if (stos.isNotEmpty()) wroc() else naZakladke(Zakladka.DOKUMENTY) }
-    AnimatedContent(stos.lastOrNull(), Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background), przesun, label = "ekran") { e -> if (e != null) { pamiec.SaveableStateProvider(e) {
+    BackHandler(stos.isNotEmpty() || zakladka != Zakladka.DOKUMENTY) { if (stos.isNotEmpty()) wroc() else zakladka = Zakladka.DOKUMENTY }
+    Przejscie(stos.lastOrNull(), { _, _ -> ruch }, Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) { e -> if (e != null) { pamiec.SaveableStateProvider(e) {
         val id = e.substringAfter(':')
         when (e.substringBefore(':')) {
             "kat" -> EkranKategorii(m, id, idz, wroc)
@@ -110,11 +108,11 @@ enum class Zakladka(val nazwa: String, val ikona: ImageVector) { DOKUMENTY("Doku
     } } else Scaffold(bottomBar = {
         NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceContainer) {
             Zakladka.entries.forEach { z ->
-                NavigationBarItem(z == zakladka, { naZakladke(z) }, { BadgedBox({ if (z == Zakladka.POWIADOMIENIA && m.nowe > 0) Badge { Surowy("${m.nowe}") } }) { Icon(z.ikona, null) } }, label = { Text(z.nazwa, style = MaterialTheme.typography.labelSmall, fontSize = 12.sp, maxLines = 1, softWrap = false, overflow = androidx.compose.ui.text.style.TextOverflow.Visible) })
+                NavigationBarItem(z == zakladka, { zakladka = z }, { BadgedBox({ if (z == Zakladka.POWIADOMIENIA && m.nowe > 0) Badge { Surowy("${m.nowe}") } }) { Icon(z.ikona, null) } }, label = { Text(z.nazwa, style = MaterialTheme.typography.labelSmall, fontSize = 12.sp, maxLines = 1, softWrap = false, overflow = androidx.compose.ui.text.style.TextOverflow.Visible) })
             }
         }
     }) { p ->
-        AnimatedContent(zakladka, Modifier.fillMaxSize().padding(p).clipToBounds(), przesun, label = "zakładka") { z ->
+        Przejscie(zakladka, { stara, nowa -> if (nowa < stara) -1 else 1 }, Modifier.fillMaxSize().padding(p).clipToBounds()) { z ->
             pamiec.SaveableStateProvider(z.name) {
                 when (z) {
                     Zakladka.DOKUMENTY -> EkranGlowny(m, idz)
@@ -125,4 +123,16 @@ enum class Zakladka(val nazwa: String, val ikona: ImageVector) { DOKUMENTY("Doku
             }
         }
     } }
+}
+
+/**
+ * Stary ekran odjeżdża w bok, a nowy wjeżdża z drugiej strony, oba naraz i bez zanikania. Ruch rusza i hamuje łagodnie.
+ * Przy szybkim klikaniu trwające przesunięcie dojeżdża do końca, a potem jedziemy od razu do ostatniego celu.
+ */
+@Composable private fun <T> Przejscie(cel: T, kierunek: (T, T) -> Int, mod: Modifier, tresc: @Composable (T) -> Unit) {
+    var widoczny by remember { mutableStateOf(cel) }; var k by remember { mutableIntStateOf(1) }; val p = updateTransition(widoczny, "ekran"); val stoi = p.currentState == p.targetState
+    LaunchedEffect(cel, stoi) { if (stoi && widoczny != cel) { k = kierunek(widoczny, cel); widoczny = cel } }
+    // Dotknięcia jadącego ekranu nic nie robią, żeby podwójne kliknięcie nie otworzyło dwóch ekranów.
+    p.AnimatedContent(mod.pointerInput(stoi) { if (!stoi) awaitPointerEventScope { while (true) awaitPointerEvent(PointerEventPass.Initial).changes.forEach { it.consume() } } },
+        { val c = tween<IntOffset>(380, easing = CubicBezierEasing(.4f, 0f, .2f, 1f)); val w = k; slideInHorizontally(c) { it * w } togetherWith slideOutHorizontally(c) { -it * w } using null }) { tresc(it) }
 }
