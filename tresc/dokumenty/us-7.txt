@@ -1,0 +1,19 @@
+nazwa: US-7
+krotko: Wniosek o zaświadczenie z ZUS
+kategoria: ZUS i zdrowie
+wersja: wzór z zus.pl
+kiedy: Gdy bank, urząd lub pracodawca chce potwierdzenia okresów ubezpieczenia.
+gdzie: Dowolna placówka ZUS, poczta albo konto PUE/eZUS
+strona: https://www.zus.pl/-/wniosek-us-7
+link: Pobierz plik "Wniosek US-7
+sposob: zw
+
+przygotuj: PESEL; okres, którego dotyczy zaświadczenie; nazwa lub NIP pracodawcy
+==
+1:0 | Chcę zaświadczenie | Zaznacz, jeśli potrzebujesz dokumentu do pokazania w banku lub urzędzie.
+1:1 | Chcę informację | Zaznacz, jeśli wystarczy Ci sama informacja.
+2:1 | Okres składek w OFE | Od kiedy do kiedy, np. 01.2005 – 12.2013.
+2:3 | Opis innej sprawy | Napisz własnymi słowami, co ma potwierdzić ZUS.
+2:5 | Okres | Od kiedy do kiedy, np. 01.2015 – 12.2020.
++ 2 7.2 57.2 84.6 11 | Uzasadnienie | Do czego potrzebujesz dokumentu, np. „do banku w sprawie kredytu”.
++ 2 43 79.3 49.5 4.3 podpis | Podpis | Czytelny podpis długopisem.

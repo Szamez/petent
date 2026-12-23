@@ -1,0 +1,21 @@
+nazwa: PB-2
+krotko: Zgłoszenie robót budowlanych, np. garażu lub altany
+kategoria: Dom i budowa
+wersja: wzór PB-2 z gunb.gov.pl
+kiedy: Przed rozpoczęciem robót, które wymagają zgłoszenia, ale nie pozwolenia.
+gdzie: Starostwo powiatowe lub miasto na prawach powiatu, także przez e-budownictwo.gunb.gov.pl
+wzor: https://www.gov.pl/attachment/58b0b8c6-a322-4904-a99d-54cedff665ff
+strona: https://www.gov.pl/web/gunb/wzory-wnioskow-zgloszen-i-zawiadomien
+link: \(PB-2\)|innych robót budowlanych
+sposob: zw
+linie: etykiety
+uwaga: PB-2 nie dotyczy budowy ani przebudowy domu jednorodzinnego. Do tego jest PB-2a.
+przygotuj: numer działki; opis robót; szkic; wypełniony PB-5
+==
+1:0 | Nazwa urzędu | Np. „Starosta Wielicki” albo „Prezydent Miasta Krakowa”.
+2:11 | Opis robót | Napisz, co budujesz, jakie ma wymiary i z czego. Np. „wolnostojący garaż 6 x 5 m, murowany, dach jednospadowy”.
+2:12 | Planowany termin rozpoczęcia | Data, od której chcesz zacząć. | | tekst
+2:20 | Identyfikator działki | Długi numer działki, np. 126101_1.0005.123/4. Znajdziesz go na geoportal.gov.pl. | geoportal.gov.pl
+2:24 | Inny załącznik | Nazwa dodatkowego dokumentu, np. „szkic sytuacyjny”.
+2:26 | Podpis i data | Czytelny podpis i data, gdy składasz na papierze. | | podpis
+2:25 | Inny załącznik (zaznacz) | Zaznacz, jeśli dołączasz jeszcze inny dokument.

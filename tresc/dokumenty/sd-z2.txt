@@ -1,0 +1,54 @@
+nazwa: SD-Z2
+krotko: Zgłoszenie darowizny lub spadku od najbliższej rodziny
+kategoria: Podatki
+wersja: SD-Z2(6)
+kiedy: Masz 6 miesięcy. Zgłoszenie w terminie daje pełne zwolnienie z podatku.
+gdzie: Urząd skarbowy wskazany w objaśnieniach na druku
+wzor: https://www.podatki.gov.pl/media/fr0prfme/sd-z2-06-014.pdf
+strona: https://www.podatki.gov.pl/podatki-osobiste/sd/formularze-sd/
+link: media/[^ ]*sd-z2
+rozbij: 53,57,61,65,70,75
+sposob: num
+uwaga: Darowizna pieniędzy musi przejść przelewem lub przekazem pocztowym. Potwierdzenie dołącz do zgłoszenia.
+przygotuj: PESEL swój i darczyńcy lub zmarłego; dowód przelewu; wartość majątku; postanowienie o spadku albo akt poświadczenia
+==
+4 | Data nabycia | Dzień, w którym dostałeś pieniądze lub rzecz. | potwierdzenie przelewu lub postanowienie sądu
+5 | Data powstania obowiązku podatkowego | Przy darowiźnie zwykle dzień jej otrzymania, przy spadku dzień uprawomocnienia się postanowienia sądu lub rejestracji aktu poświadczenia.
+24 | PESEL lub NIP darczyńcy albo zmarłego | Numer osoby, od której pochodzi majątek. | PESEL darczyńcy lub zmarłego
+40 | Jak dostałeś majątek | Zaznacz właściwy kwadrat, np. darowizna albo dziedziczenie.
+41 | Zniesienie współwłasności, użytkowanie, służebność | Zaznacz tylko, jeśli dotyczy jednego z tych rzadszych przypadków.
+45 | Dokument potwierdzający nabycie | Zaznacz dokument, który masz, np. umowę albo orzeczenie sądu.
+79 | Środki pieniężne | Tu zgłaszasz darowaną lub odziedziczoną gotówkę. Kwotę wpisz w ostatniej kolumnie. | potwierdzenie przelewu
+81 | Skąd pochodzą pieniądze | Nazwa banku, z którego przyszedł przelew.
+82 | Kwota pieniędzy | Kwota, którą dostałeś. | potwierdzenie przelewu
+54,58,62,66,71,76,80,84 | Twój udział | Ułamek, który Ci przypadł. Całość to 1/1, połowa to 1/2.
+69,74 | W tym wartość budynku mieszkalnego | Wartość samego budynku, jeśli jest na nieruchomości.
+88 | Pokrewieństwo | Zaznacz, kim jesteś dla osoby, od której dostałeś majątek. Dostałeś od rodzica lub dziadka? Jesteś zstępnym. Od dziecka lub wnuka? Jesteś wstępnym.
+89 | Jak przekazano pieniądze | Zaznacz drogę, np. rachunek bankowy. Gotówka do ręki nie daje zwolnienia.
+95 | Imię i nazwisko osoby podpisującej | Imię i nazwisko tego, kto podpisuje zgłoszenie.
+83 | Jednostki funduszu inwestycyjnego | Tu wpisujesz udział w jednostkach funduszu, jeśli je dostałeś.
+85 | Nazwa funduszu | Nazwa towarzystwa funduszy inwestycyjnych. | wyciąg z funduszu
+53/1,57/1 | Powierzchnia mieszkania w m² | Metraż lokalu, który dostałeś. Jeśli to nie mieszkanie, zostaw puste. | akt notarialny lub umowa
+53/2,57/2,61/2,65/2,65/4,70/3 | Numer księgi wieczystej | Numer w postaci KR1P/00012345/6, jeśli nieruchomość ma księgę. | akt notarialny lub ekw.ms.gov.pl
+61/1,65/1 | Powierzchnia gruntu w m² | Wielkość działki, którą dostałeś. | wypis z ewidencji gruntów
+65/3,70/2 | Powierzchnia budynku w m² | Powierzchnia użytkowa budynku mieszkalnego na tej nieruchomości.
+70/1 | Powierzchnia gospodarstwa w hektarach | Łączna powierzchnia gospodarstwa rolnego.
+61,65 | Prawo do gruntu | Zaznacz, czy to własność, czy użytkowanie wieczyste.
+75/1 | Marka samochodu | Np. „Opel”. | dowód rejestracyjny
+75/2 | Typ samochodu | Pole D.2 w dowodzie rejestracyjnym. | dowód rejestracyjny
+75/4 | Rok produkcji | Rok z dowodu rejestracyjnego.
+-75/3
++ 2 10.8 68.1 11.6 1.2 | Model samochodu | Pole D.3 w dowodzie rejestracyjnym. | dowód rejestracyjny
++ 2 29.2 68.1 11.8 1.2 | Numer rejestracyjny | Numer z tablic. | dowód rejestracyjny
++ 3 8.7 12.50 26.3 5.2 | Inna rzecz, wiersz 9: co dostałeś | Opisz rzecz lub prawo, którego nie ma na liście powyżej, np. biżuteria, obraz, udział w spółce.
++ 3 35.4 12.50 11.8 5.2 | Inna rzecz, wiersz 9: Twój udział | Ułamek, który Ci przypadł. Całość to 1/1.
++ 3 47.5 12.50 28.6 5.2 | Inna rzecz, wiersz 9: gdzie się znajduje | Adres miejsca, w którym jest ta rzecz.
++ 3 76.6 12.50 19 5.2 | Inna rzecz, wiersz 9: wartość | Wartość rynkowa Twojej części w złotych.
++ 3 8.7 18.22 26.3 5.2 | Inna rzecz, wiersz 10: co dostałeś | Opisz rzecz lub prawo, którego nie ma na liście powyżej, np. biżuteria, obraz, udział w spółce.
++ 3 35.4 18.22 11.8 5.2 | Inna rzecz, wiersz 10: Twój udział | Ułamek, który Ci przypadł. Całość to 1/1.
++ 3 47.5 18.22 28.6 5.2 | Inna rzecz, wiersz 10: gdzie się znajduje | Adres miejsca, w którym jest ta rzecz.
++ 3 76.6 18.22 19 5.2 | Inna rzecz, wiersz 10: wartość | Wartość rynkowa Twojej części w złotych.
++ 3 8.7 23.94 26.3 5.2 | Inna rzecz, wiersz 11: co dostałeś | Opisz rzecz lub prawo, którego nie ma na liście powyżej, np. biżuteria, obraz, udział w spółce.
++ 3 35.4 23.94 11.8 5.2 | Inna rzecz, wiersz 11: Twój udział | Ułamek, który Ci przypadł. Całość to 1/1.
++ 3 47.5 23.94 28.6 5.2 | Inna rzecz, wiersz 11: gdzie się znajduje | Adres miejsca, w którym jest ta rzecz.
++ 3 76.6 23.94 19 5.2 | Inna rzecz, wiersz 11: wartość | Wartość rynkowa Twojej części w złotych.

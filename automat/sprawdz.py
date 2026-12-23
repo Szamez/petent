@@ -1,0 +1,223 @@
+"""Automat Petenta: sprawdza źródła, przebudowuje dokumenty po zmianie wzoru i dopisuje komunikaty dla aplikacji.
+Użycie: sprawdz.py [--start] [--tylko id,id]   (PODMIANA="id=plik.pdf;..." podstawia wzór w testach)"""
+import re, sys, os, json, html, time, shutil, zipfile, hashlib, tempfile, subprocess, urllib.parse, datetime as dt
+from pathlib import Path
+import pypdf, pdfplumber
+import buduj as B, ksiazeczka
+D = B.D; UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36 PetentBot (+https://github.com/Szamez/petent)"
+TERAZ = dt.datetime.now(dt.timezone.utc).replace(microsecond=0); DZIS = TERAZ.date().isoformat()
+ELI = "https://api.sejm.gov.pl/eli/acts"
+js = lambda p, dom=None: json.loads(p.read_text()) if p.exists() else dom
+def zapisz(p, o): p.parent.mkdir(parents=True, exist_ok=True); p.write_text(json.dumps(o, ensure_ascii=False, separators=(",", ":"), sort_keys=False))
+
+class Blad(Exception): pass
+_strony = {}
+def pobierz(u, prob=4):
+    if u in _strony: return _strony[u]
+    for i in range(prob):
+        r = subprocess.run(["curl", "-sL", "--fail", "--proto", "=https", "-m", "90", "--max-filesize", "60000000", "--compressed", "-A", UA, u], capture_output=True)
+        if r.returncode == 0 and r.stdout and b"Incapsula" not in r.stdout[:3000]: _strony[u] = r.stdout; return r.stdout
+        time.sleep(4+8*i)
+    raise Blad(f"nie udało się pobrać {u}")
+
+def tekst(b):
+    t = re.sub(r"<(script|style|nav|footer|header)\b.*?</\1>", " ", b.decode("utf-8", "replace"), flags=re.S | re.I)
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).replace("\u200b", "")
+
+def link_wzoru(h):
+    """Aktualny plik ze strony urzędu. Gdy jest kilka wersji, bierzemy najnowszą dla roku, który się teraz rozlicza."""
+    s = pobierz(h["strona"]).decode("utf-8", "replace"); L = []
+    for m in re.finditer(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', s, re.S):
+        u = urllib.parse.urljoin(h["strona"], html.unescape(m[1])).split("?t=")[0]; t = tekst(m[2].encode()).strip()
+        if not re.search(r"attachment/|\.pdf|\.docx", u): continue
+        if ".{0,2" in h["link"]: t = tekst(s[max(0, m.start()-900):m.start()].encode())[-250:]+" "+t
+        if re.search(h["link"], f"{t} {u}", re.I | re.S): L.append((u, t))
+    if not L: raise Blad(f"na stronie {h['strona']} nie ma już odnośnika do wzoru")
+    L = [x for x in L if ".docx" not in x[1]] or L
+    rok = str(TERAZ.year if TERAZ.month >= 10 else TERAZ.year-1); w = lambda x: int((re.search(r"\((\d{1,2})\)", x[1]) or [0, 0])[1])
+    return max([x for x in L if rok in x[1]] or L, key=w)      # przy równych wersjach zostaje pierwszy odnośnik
+
+DOCX = {}
+def na_pdf(b, cel):
+    if b[:4] == b"%PDF": cel.write_bytes(b); return
+    if b[:2] == b"PK":
+        z = cel.with_suffix(".docx"); z.write_bytes(b); DOCX[str(cel)] = hashlib.sha256(zipfile.ZipFile(z).read("word/document.xml")).hexdigest()   # układ po konwersji zależy od wersji LibreOffice
+        subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(cel.parent), str(z)], check=True, capture_output=True, timeout=180); return
+    raise Blad("pobrany plik nie jest ani PDF, ani DOCX")
+
+def wytnij(b, cel, kotwica=None, zakres=None, ksiaz=False, ile=2):
+    """Strony z załącznika do rozporządzenia: podany zakres albo strona z kotwicą i następna."""
+    z = cel.with_name("akt.pdf"); z.write_bytes(b); r = pypdf.PdfReader(z)
+    if zakres: s = list(range(zakres[0]-1, zakres[1]))
+    else:
+        k = re.sub(r"\W", "", kotwica).lower(); s = [i for i, p in enumerate(r.pages) if k in re.sub(r"\W", "", p.extract_text() or "").lower()][:1]
+        if not s: return False
+        s = list(range(s[0], min(s[0]+ile, len(r.pages))))
+    w = pypdf.PdfWriter()
+    for i in s: w.add_page(r.pages[i])
+    w.write(cel)
+    if ksiaz: q = cel.with_name("bok.pdf"); shutil.move(cel, q); ksiazeczka.rozloz(q, cel)
+    return True
+
+def nowszy_akt(h, st):
+    """Najnowsze rozporządzenie o pasującym tytule, ogłoszone po tym, z którego mamy wzór."""
+    o = json.loads(pobierz(f"{ELI}/search?publisher=DU&limit=40&sortBy=ELI&sortDir=desc&title={urllib.parse.quote(h['akt'])}"))
+    return [(f"{a['year']}/{a['pos']}", a.get("entryIntoForce") or a["promulgation"], a["title"]) for a in o.get("items", []) if a["announcementDate"] > "2024-11-20" and f"{a['year']}/{a['pos']}" not in st["akty"]]
+
+def wzor(id_, h, st, kat):
+    """Zwraca (plik, opis źródła). Pusty plik oznacza „bez zmian w źródle”."""
+    cel = kat/"wzor.pdf"
+    for x in filter(None, os.environ.get("PODMIANA", "").split(";")):
+        if x.split("=")[0] == id_: shutil.copy(x.split("=")[1], cel); return cel, st.get("url", "")
+    if h.get("wzor") == "reczny": shutil.copy(B.T/"wzory"/f"{id_}.pdf", cel); return cel, ""
+    if "link" in h:
+        u, opis = link_wzoru(h); na_pdf(pobierz(u), cel); st["opis"] = opis; return cel, u
+    baza, _, ogon = h["wzor"].partition("#"); ksiaz = "@ksiazeczka" in ogon; ile = 2 if "-" in ogon.split("@")[0] else 1
+    if "--start" in sys.argv: st["akty"] = [a for a, *_ in nowszy_akt(h, dict(akty=[]))]; st.pop("czeka", None); st.pop("url", None)
+    for akt, wchodzi, tytul in nowszy_akt(h, st):
+        st["akty"].append(akt); q = kat/"nowy.pdf"
+        if wytnij(pobierz(f"{ELI}/DU/{akt}/text.pdf"), q, h["kotwica"], None, ksiaz, ile): st["czeka"] = dict(akt=akt, od=wchodzi, tytul=tytul); break
+    c = st.get("czeka")
+    if c and c["od"] <= DZIS and not h.get("nastepca"):
+        wytnij(pobierz(f"{ELI}/DU/{c['akt']}/text.pdf"), cel, h["kotwica"], None, ksiaz, ile); return cel, f"{ELI}/DU/{c['akt']}/text.pdf"
+    if st.get("url", "").startswith(ELI) and st["url"] != baza: return None, st["url"]
+    a, b = map(int, re.match(r"(\d+)(?:-(\d+))?", ogon+"").group(1, 2)) if "-" in ogon.split("@")[0] else (int(ogon.split("@")[0]),)*2
+    wytnij(pobierz(baza), cel, None, (a, b), ksiaz); return cel, baza
+
+def odcisk(pdf):
+    """Zmienia się tylko wtedy, gdy zmienia się treść albo układ, a nie sam plik."""
+    if str(pdf) in DOCX: return DOCX[str(pdf)]
+    m = hashlib.sha256()
+    with pdfplumber.open(pdf) as d:
+        for p in d.pages: m.update("".join(f"{c['text']}{round(c['x0'])},{round(c['top'])};" for c in p.chars if c["text"].strip()).encode()); m.update(str((len(p.rects), len(p.lines))).encode())
+    m.update(json.dumps(sorted((q["s"], q["t"], round(q["x"], 2), round(q["y"], 2)) for q in B.PL.widgety(str(pdf))), ensure_ascii=False).encode())
+    return m.hexdigest()
+
+def roznice(a, b):
+    """Co zmienił urząd, w zdaniach dla człowieka. Rubryki parujemy po treści, bo numery przesuwają się po każdej zmianie."""
+    def k(d):
+        n, o = {}, {}
+        for p in d["pola"]: x = re.sub(r"[\d\W]+", " ", p["t"].lower()).strip(); n[x] = n.get(x, 0)+1; o[f"{x}#{n[x]}"] = p
+        return o
+    A, N = k(a), k(b); num = lambda p: re.fullmatch(r"\d+", p["id"]); n = lambda p: f"„{p['t']}”"+(f" (poz. {p['id']})" if num(p) else ""); tr = lambda p: re.sub(r"[\d\W]+", " ", p.get("wz", "")).strip(); out = []
+    if a["wersja"] != b["wersja"]: out.append(f"Nowa wersja: {b['wersja']}")
+    if len(a["strony"]) != len(b["strony"]): out.append(f"Liczba stron: było {len(a['strony'])}, jest {len(b['strony'])}")
+    out += [f"Nowa rubryka {n(p)}" for x, p in N.items() if x not in A]+[f"Usunięta rubryka {n(p)}" for x, p in A.items() if x not in N]
+    out += [f"Zmieniony tekst rubryki {n(p)}" for x, p in N.items() if x in A and tr(p) != tr(A[x])]
+    prze = sum(1 for x, p in N.items() if x in A and num(p) and p["id"] != A[x]["id"])
+    if prze: out.append(f"Nowe numery ma tyle rubryk: {prze}")
+    return (out[:12]+[f"Pozostałe zmiany: {len(out)-12}"] if len(out) > 13 else out) or ["Zmienił się układ lub drobny tekst na druku, rubryki są te same"]
+
+def wersja_z_pdf(pdf, stara, opis=""):
+    if m := re.search(r"((?:PIT|PCC|SD)[-/ ]?\w+) \((\d+)\) (za [^|]*?\d{4}(?: r\.)?(?: i (?:za )?\d{4}(?: r\.)?)?)", opis): return f"{m[1]}({m[2]}), {m[3]}"
+    t = "".join(p.extract_text() or "" for p in pypdf.PdfReader(pdf).pages[:2]); m = re.match(r"((?:PIT|PCC|SD|CEIDG)[-/][\w/]+)\s?\((\d+)\)", stara)
+    n = m and re.search(re.escape(m[1]).replace(r"\-", r"\s?-\s?")+r"\s*\(?(\d{1,2})\)", t); return f"{m[1]}({n[1]})" if n and n[1] != m[2] else stara
+
+def komunikat(zm, rodzaj, typ, id_, tytul, tresc, lista=()):
+    if "--start" in sys.argv: return                 # pierwsze wczytanie to nie zmiana u urzędu
+    zm.insert(0, dict(id=hashlib.sha256(f"{DZIS}{rodzaj}{id_}{tresc}".encode()).hexdigest()[:12], data=DZIS, rodzaj=rodzaj, typ=typ, cel=id_, tytul=tytul, tresc=tresc, lista=list(lista)))
+
+def sprawdz_dokument(id_, stan, zm, start):
+    txt = B.T/"dokumenty"/f"{id_}.txt"; h, _ = B.naglowek(txt.read_text()); plik = D/"dokumenty"/f"{id_}.json"; stary = js(plik)
+    st = stan.setdefault("dokumenty", {}).setdefault(id_, dict(akty=[])); tresc_h = hashlib.sha256(txt.read_bytes()+(B.T/"slownik.txt").read_bytes()).hexdigest()
+    with tempfile.TemporaryDirectory() as k:
+        k = Path(k); pdf, u = wzor(id_, h, st, k); c = st.get("czeka")
+        if c and not st.get("zapowiedziany") == c["akt"] and c["od"] > DZIS and not h.get("nastepca"):
+            st["zapowiedziany"] = c["akt"]; komunikat(zm, "zapowiedz", "dokument", id_, f"{h['nazwa']}: będzie nowy wzór", f"Nowy wzór obowiązuje od {c['od']} (Dz.U. {c['akt'].replace('/', ' poz. ')}). Do tego dnia używaj obecnego.")
+        if pdf is None: st["sprawdzono"] = DZIS; return False
+        o = odcisk(pdf); zmiana = not start and st.get("odcisk") not in (None, o)
+        if not zmiana and stary and st.get("meta") and st.get("tresc") == tresc_h and not stary.get("nieaktualny"): st.update(sprawdzono=DZIS, odcisk=o, url=u); return False
+        if zmiana and st.get("probowano") == o and st.get("tresc_probowana") == tresc_h: st["sprawdzono"] = DZIS; return False
+        try:
+            nowy, meta = B.dokument(id_, pdf, k/"img", st.get("meta") if zmiana else None)
+            if zmiana: nowy["wersja"] = st["wersja"] = wersja_z_pdf(pdf, stary["wersja"], st.get("opis", ""))
+            elif st.get("wersja"): nowy["wersja"] = st["wersja"]
+            if zmiana and len(nowy["pola"]) < len(stary["pola"])*.5: raise AssertionError("po zmianie zniknęła ponad połowa rubryk")
+        except (AssertionError, ValueError, KeyError, subprocess.SubprocessError) as e:
+            if start or not stary: raise
+            print("NIE DA SIĘ PRZEBUDOWAĆ", id_, e); st.update(probowano=o, tresc_probowana=tresc_h)
+            if not stary.get("nieaktualny"):
+                komunikat(zm, "nieaktualny", "dokument", id_, f"{h['nazwa']}: urząd zmienił wzór", "Nowy wzór różni się tak bardzo, że trzeba go przygotować od nowa. Do tego czasu nie korzystaj z tego dokumentu w aplikacji, tylko pobierz aktualny ze strony urzędu.")
+                stary["nieaktualny"] = DZIS; zapisz(plik, stary)
+            return True
+        for p in (D/"dokumenty").glob(f"{id_}-*.webp"):
+            if re.fullmatch(re.escape(id_)+r"-\d+-[0-9a-f]{8}\.webp", p.name): p.unlink()
+        for p in (k/"img").iterdir(): shutil.copy(p, D/"dokumenty"/p.name)
+        zapisz(plik, nowy)
+        if zmiana:
+            komunikat(zm, "zmiana", "dokument", id_, f"{h['nazwa']}: co zmienił urząd", "Na stronie urzędu pojawił się nowy wzór.", roznice(stary, nowy))
+        if zmiana or (stary and stary.get("nieaktualny")):
+            komunikat(zm, "naprawiony", "dokument", id_, f"{h['nazwa']}: znowu aktualny", "Aplikacja ma już nowy wzór. Rubryki są klikalne i opisane. Jeśli zacząłeś wypełniać stary, sprawdź wpisane dane.")
+        st.update(odcisk=o, url=u, tresc=tresc_h, sprawdzono=DZIS)
+        if not st.get("meta") or not zmiana: st["meta"] = meta          # numery w tresc/ odnoszą się do wzoru, na którym je pisano; st.pop("probowano", None); return zmiana
+
+# --- sprawy urzędowe
+def sprawy():
+    out, p = [], None
+    for l in (B.T/"sprawy.txt").read_text().splitlines():
+        if l.startswith("@"): a = [x.strip() for x in l[1:].split("|")]; p = dict(id=a[0], nazwa=a[1], kategoria=a[2], popularna=a[3] == "1", urzad="" if a[4] == "-" else a[4]); out.append(p)
+        elif ":" in l and l[0] != "#":
+            k, v = l.split(":", 1); v = v.strip(); k = re.sub(r"-(\w)", lambda m: m[1].upper(), k.strip())
+            if k in ("przygotuj", "dokumenty"): p[k] = [x.strip() for x in v.split(";") if x.strip()]
+            elif k == "email": a = [x.strip() for x in v.split("|")]+["", ""]; p["email"] = dict(rodzaj=a[0], adres=a[1], opis=a[2])
+            elif k == "online" and v == "nie": pass
+            else: p[k] = v
+    for p in out:
+        if not p["zrodlo"].startswith("http"): p["zrodlo"] = "https://www.gov.pl/web/gov/"+p["zrodlo"]
+    return out
+
+LICZBY = r"\d[\d ]*(?:,\d+)? (?:zł|dni|miesi\w+|EUR|procent)|\d+%"
+def liczby(p):
+    """Kwoty i terminy z karty, które muszą dosłownie być na stronie źródłowej."""
+    t = " ".join(str(p.get(k, "")) for k in ("koszt", "czas", "termin")); return sorted({re.sub(r"\s", "", re.sub(r"miesi\w+", "miesi", x)) for x in re.findall(LICZBY, t)})
+
+def sprawdz_sprawe(p, stan, zm, start):
+    st = stan.setdefault("sprawy", {}).setdefault(p["id"], {}); b = pobierz(p["zrodlo"])
+    if b[:4] == b"%PDF":
+        with tempfile.NamedTemporaryFile(suffix=".pdf") as f: f.write(b); f.flush(); t = " ".join(q.extract_text() or "" for q in pypdf.PdfReader(f.name).pages)
+    else: t = tekst(b)
+    z = re.sub(r"\s", "", re.sub(r"miesi\w+", "miesi", t)); L = liczby(p); jest = [x for x in L if x in z]; o = hashlib.sha256(z.encode()).hexdigest(); karta = hashlib.sha256(json.dumps(p, sort_keys=True).encode()).hexdigest(); wyn = False
+    if start or st.get("karta") != karta: st.update(jest=jest, karta=karta); st.pop("nieaktualna", None)
+    elif (brak := [x for x in st["jest"] if x not in z]) and not st.get("nieaktualna"):
+        st["nieaktualna"] = DZIS; wyn = True; komunikat(zm, "nieaktualny", "sprawa", p["id"], f"{p['nazwa']}: urząd zmienił informacje", "Na stronie urzędu nie ma już liczb, które podaje ta karta. Zanim pójdziesz, sprawdź stronę urzędu.", [re.sub(r"(\d)([a-zA-Zł])", r"\1 \2", x).replace("miesi", "mies.") for x in brak])
+    elif st.get("nieaktualna") and all(x in z for x in st["jest"]):
+        st.pop("nieaktualna"); wyn = True; komunikat(zm, "naprawiony", "sprawa", p["id"], f"{p['nazwa']}: znowu aktualna", "Kwoty i terminy na karcie znowu zgadzają się ze stroną urzędu.")
+    st.update(odcisk=o, sprawdzono=DZIS); return wyn, [x for x in L if x not in jest]
+
+def indeks(stan):
+    dok = []
+    for f in sorted((D/"dokumenty").glob("*.json")):
+        d = js(f); dok.append({k: d.get(k, "") for k in ("id", "nazwa", "krotko", "kategoria", "skrot", "tryb", "waznyOd", "waznyDo", "nastepca", "nieaktualny")} | dict(sprawdzono=stan["dokumenty"].get(d["id"], {}).get("sprawdzono", "")))
+    pliki = {str(p.relative_to(D)): [hashlib.sha256(p.read_bytes()).hexdigest(), p.stat().st_size] for p in sorted(D.rglob("*")) if p.is_file() and p.name not in ("indeks.json", "stan.json")}
+    zapisz(D/"indeks.json", dict(format=1, sprawdzono=TERAZ.isoformat(), dokumenty=dok, pliki=pliki))
+
+def main():
+    start = "--start" in sys.argv; tylko = sys.argv[sys.argv.index("--tylko")+1].split(",") if "--tylko" in sys.argv else None
+    stan = js(D/"stan.json", {}); zm = js(D/"zmiany.json", []); kopia = Path(tempfile.mkdtemp())/"dane"
+    if D.exists(): shutil.copytree(D, kopia)
+    bledy, zmiany, wszystkie = [], 0, 0
+    for id_ in sorted(p.stem for p in (B.T/"dokumenty").glob("*.txt")):
+        if tylko and id_ not in tylko: continue
+        wszystkie += 1
+        try: zmiany += bool(sprawdz_dokument(id_, stan, zm, start))
+        except Blad as e: bledy.append(f"{id_}: {e}")
+        except Exception as e:
+            if not start: raise
+            print("BŁĄD", id_, type(e).__name__, e)
+    S = sprawy(); ids = {p.stem for p in (D/"dokumenty").glob("*.json")}
+    for p in S:
+        assert all(d in ids for d in p.get("dokumenty", [])), f"sprawa {p['id']} wskazuje nieznany dokument"
+        if tylko and p["id"] not in tylko: continue
+        wszystkie += 1
+        try:
+            w, brak = sprawdz_sprawe(p, stan, zm, start); zmiany += w
+            if brak and start: print("nie ma dosłownie w źródle:", p["id"], brak)
+        except Blad as e: bledy.append(f"{p['id']}: {e}")
+    for p in S: p["nieaktualna"] = stan["sprawy"].get(p["id"], {}).get("nieaktualna", ""); p["sprawdzono"] = stan["sprawy"].get(p["id"], {}).get("sprawdzono", "")
+    if not tylko and not start and zmiany > .2*wszystkie:
+        shutil.rmtree(D); shutil.copytree(kopia, D); sys.exit(f"STOP: naraz zmieniło się {zmiany} z {wszystkie} źródeł. Nic nie opublikowano, trzeba sprawdzić ręcznie.")
+    zapisz(D/"sprawy.json", S); zapisz(D/"zmiany.json", zm[:200]); zapisz(D/"stan.json", stan); indeks(stan)
+    print(f"sprawdzono {wszystkie}, zmian {zmiany}, niepobranych {len(bledy)}"); print("\n".join(bledy))
+    if len(bledy) > .3*wszystkie: sys.exit("Za dużo źródeł nie odpowiada.")
+
+if __name__ == "__main__": main()

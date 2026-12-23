@@ -1,0 +1,15 @@
+nazwa: PIT-28
+krotko: Roczne zeznanie na ryczałcie: firma lub najem prywatny
+kategoria: Podatki
+wersja: PIT-28(28), za 2026 rok
+kiedy: Składasz do 30 kwietnia za poprzedni rok, jeśli płacisz ryczałt od firmy albo wynajmujesz prywatnie mieszkanie.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania
+wzor: https://www.gov.pl/attachment/89f251c2-a028-473a-bf5c-d07cc4300806
+strona: https://www.gov.pl/web/finanse/pit-28
+link: PIT-28 \(\d+\).*attachment
+sposob: num
+przygotuj: ewidencja przychodów; potwierdzenia wpłat ryczałtu; umowa najmu; zestawienie składek
+==
+225 | Doliczenia do ryczałtu | Kwota, o którą rośnie ryczałt, np. po utracie prawa do ulgi. Zwykle puste.
+228 | Ryczałt | Ryczałt po uwzględnieniu wcześniejszych rubryk. | kalkulator
+265 | | | | tekst

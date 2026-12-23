@@ -1,0 +1,17 @@
+nazwa: Wymeldowanie z pobytu czasowego
+skrot: Wymeld. czasowe
+krotko: Wyprowadzka przed końcem zgłoszonego okresu
+kategoria: Meldunek i dowód
+wersja: EL/WPC/4
+kiedy: Najpóźniej w dniu wyprowadzki.
+gdzie: Urząd gminy lub przez internet na gov.pl
+wzor: https://www.gov.pl/attachment/4d4d8ba0-5f95-497a-86ba-7a35f06ede80
+strona: https://www.gov.pl/web/gov/wymelduj-sie-z-pobytu-czasowego
+link: wymeldowania z miejsca pobytu czasowego
+sposob: widg
+
+przygotuj: dowód osobisty lub paszport; pełnomocnictwo, jeśli działasz za kogoś
+==
+nazwisko pełnomocnika | Nazwisko pełnomocnika | Wypełnij tylko, jeśli zgłasza ktoś za Ciebie. Sam? Zostaw puste.
+imię pełnomocnika | Imię pełnomocnika | Wypełnij tylko, jeśli zgłasza ktoś za Ciebie. Sam? Zostaw puste.
++ 2 30 61 39.7 8.2 podpis | Podpis osoby zgłaszającej | Twój czytelny podpis długopisem.

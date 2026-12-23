@@ -1,0 +1,38 @@
+"""Adresy urzędów z Katalogu Podmiotów Publicznych (dane.gov.pl) w skróconej postaci dla aplikacji. Użycie: urzedy.py [plik.csv]"""
+import csv, sys, json, re, subprocess, tempfile
+from pathlib import Path
+D = Path(__file__).resolve().parent.parent/"dane"
+API = "https://api.dane.gov.pl/1.4/datasets/3520/resources?per_page=2&sort=-data_date&lang=pl"
+def rodzaj(r):
+    t, n = r["Typ podmiotu"].strip(), r["Nazwa podmiotu"].upper()
+    if t in ("urzędy miast i gmin", "urzędy dzielnicowe m. st. Warszawy"): return "gmina"
+    if t == "starostwa powiatowe": return "starostwo"
+    if t == "urzędy stanu cywilnego": return "usc"
+    if t.startswith("jednostki Krajowej Administracji Skarbowej") and "URZĄD SKARBOWY" in n: return "us"
+    if t.startswith("placówki Zakładu Ubezpieczeń"): return "zus"
+    if t == "urzędy pracy" and "WOJEW" not in n: return "pup"
+    if t == "sądy rejonowe": return "sad"
+    if t == "urzędy wojewódzkie": return "paszporty"
+    if t.startswith("zespoły do spraw orzekania"): return "orzekanie"
+MALE = {"W", "WE", "I", "DO", "SPRAW", "O", "NAD", "POD", "PRZY", "Z", "ZE", "NA", "ST.", "M."}
+def ladnie(n):
+    """Nazwy w katalogu są kapitalikami; przywracamy zwykłą pisownię, skróty rzymskie zostają."""
+    if n != n.upper(): return n
+    s = [w if re.fullmatch(r"[IVX]{1,4}", w) and w != "I" or w in ("ZUS", "US", "USC") else w.lower() if i and w in MALE else re.sub(r"[^\W\d_]+", lambda m: m[0].capitalize(), w) for i, w in enumerate(n.split())]
+    return " ".join(s)
+def skrot(f):
+    csv.field_size_limit(10**9); out = []
+    for r in csv.DictReader(open(f, encoding="utf-8-sig"), delimiter=";"):
+        k = r["Status"] == "ACTIVE" and rodzaj(r)
+        if not k: continue
+        ul = " ".join(x for x in (r["Ulica siedziby"], r["Numer budynku siedziby"]+("/"+r["Numer lokalu siedziby"] if r["Numer lokalu siedziby"] else "")) if x).strip()
+        www = r["Strona www"].strip().split(",")[0].split(" ")[0]; www = www if www.startswith("http") else "https://"+www if "." in www else ""
+        out.append([k, ladnie(r["Nazwa podmiotu"].strip()), r["Miasto siedziby"], r["Powiat siedziby"], r["Gmina siedziby"], ul, r["Kod pocztowy siedziby"], re.sub(r"\D", "", r["Telefon"].split(",")[0])[-9:], www, r["Adres do e-doręczeń (ADE)"].split(",")[0].strip()])
+    assert len(out) > 6000, "podejrzanie mało urzędów"
+    return sorted(out, key=lambda x: (x[2], x[1]))
+if __name__ == "__main__":
+    f = sys.argv[1] if len(sys.argv) > 1 else None
+    if not f:
+        j = json.loads(subprocess.run(["curl", "-sL", "--fail", "-m", "90", API], capture_output=True, check=True).stdout); u = next(a["attributes"]["csv_download_url"] or a["attributes"]["download_url"] for a in j["data"] if "csv" in str(a["attributes"].get("format", "")).lower() or "csv" in str(a["attributes"].get("download_url", "")))
+        f = tempfile.mkstemp(suffix=".csv")[1]; subprocess.run(["curl", "-sL", "--fail", "--retry", "5", "-C", "-", "-m", "600", "-o", f, u], check=True)
+    o = skrot(f); (D/"urzedy.json").write_text(json.dumps(o, ensure_ascii=False, separators=(",", ":"))); print(len(o))

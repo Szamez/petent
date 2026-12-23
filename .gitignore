@@ -1,0 +1,9 @@
+.gradle/
+build/
+local.properties
+*.jks
+*.keystore
+klucz.properties
+__pycache__/
+.kotlin/
+app/src/test/snapshots/

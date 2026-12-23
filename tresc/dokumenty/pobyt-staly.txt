@@ -1,0 +1,21 @@
+nazwa: Zgłoszenie pobytu stałego
+skrot: Pobyt stały
+krotko: Zameldowanie na stałe pod nowym adresem
+kategoria: Meldunek i dowód
+wersja: EL/ZPS/1
+kiedy: Najpóźniej w 30. dniu od wprowadzenia się.
+gdzie: Urząd gminy lub przez internet na gov.pl
+wzor: https://www.gov.pl/attachment/82958602-cf7d-4d31-8911-627a1566075f
+strona: https://www.gov.pl/web/gov/zamelduj-sie-na-pobyt-staly-lub-czasowy-dluzszy-niz-3-miesiace
+link: zgłoszenia pobytu stałego
+sposob: widg
+uwaga: Stary meldunek stały zniknie automatycznie. Nie musisz wcześniej się wymeldowywać.
+przygotuj: dowód osobisty lub paszport; pełnomocnictwo, jeśli działasz za kogoś
+==
+nazwisko pełnomocnika | Nazwisko pełnomocnika | Wypełnij tylko, jeśli zgłasza ktoś za Ciebie. Sam? Zostaw puste.
+imię pełnomocnika | Imię pełnomocnika | Wypełnij tylko, jeśli zgłasza ktoś za Ciebie. Sam? Zostaw puste.
+oświadczenie właściciela miejscowość | Miejscowość (oświadczenie właściciela) | Wpisuje właściciel lokalu lub inna osoba z tytułem prawnym. Jeśli to Twój lokal, wpisujesz Ty.
+oświadczenie właściciela data | Data (oświadczenie właściciela) | Dzień podpisania przez właściciela lokalu.
+zaznacz, jeśli chcesz się wymeldować z miejsca pobytu czasowego | Wymeldowanie z pobytu czasowego | Zaznacz, jeśli kończysz jednocześnie pobyt czasowy pod innym adresem.
++ 3 29.8 8.6 39.2 8.2 podpis | Podpis właściciela lokalu | Podpisuje osoba z tytułem prawnym do lokalu, np. właściciel. Jeśli to Ty, podpisz tu i niżej. | właściciel z długopisem
++ 3 30 31.4 39.5 9.1 podpis | Podpis osoby zgłaszającej | Twój czytelny podpis długopisem.

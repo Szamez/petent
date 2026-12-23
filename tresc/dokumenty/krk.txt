@@ -1,0 +1,31 @@
+nazwa: Zapytanie o niekaralność (KRK)
+skrot: KRK
+krotko: Zaświadczenie z Krajowego Rejestru Karnego o osobie
+kategoria: Sąd i zaświadczenia
+wersja: Dz.U. 2024 poz. 1817
+kiedy: Gdy pracodawca, uczelnia lub urząd chce zaświadczenia o niekaralności.
+gdzie: Punkt informacyjny KRK przy sądzie, osobiście lub pocztą
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/1817/text.pdf#5
+strona: https://www.gov.pl/krajowy-rejestr-karny/oplaty
+akt: udzielania informacji o osobach oraz o podmiotach zbiorowych
+kotwica: ZAPYTANIE O UDZIELENIE INFORMACJI O OSOBIE
+sposob: zw
+uwaga: Papierowo 30 zł, przez internet 20 zł. W tytule przelewu wpisz imię, nazwisko i datę z tego zapytania.
+przygotuj: PESEL; nazwisko rodowe matki; dowód opłaty 30 zł
+==
+1:0 | Data wystawienia | Dzień, w którym wypełniasz zapytanie. Tę samą datę wpisz w tytule przelewu.
+1:2 | Numer paszportu | Tylko dla osób bez numeru PESEL. | | tekst
+1:4 | Nazwisko (także przybrane) | Obecne nazwisko.
+1:5 | Imiona | Wszystkie imiona.
++ 1 21.7 48.7 18.7 1.6 | Data urodzenia | Dzień, miesiąc i rok urodzenia. | | tekst
+1:8 | Nazwisko rodowe matki | Nazwisko, które Twoja mama nosiła przed pierwszym ślubem.
+1:11 | Miejsce zamieszkania | Adres, pod którym mieszkasz.
+1:12 | Po co Ci zaświadczenie | Np. „zatrudnienie w szkole” albo „wyjazd do pracy za granicę”.
+1:13 | Po co Ci zaświadczenie (ciąg dalszy) | Druga linia na dłuższe uzasadnienie.
++ 1 9.2 65.3 1.3 1.0 ptak | Kartoteka karna | Zaznacz prawie zawsze. To ona potwierdza niekaralność.
++ 1 53.6 65.3 1.3 1.0 ptak | Kartoteka nieletnich | Zaznacz tylko, jeśli ktoś wyraźnie tego wymaga.
++ 1 9.2 67.8 1.3 1.0 ptak | Kartoteka pozbawionych wolności i poszukiwanych | Zaznacz tylko, jeśli ktoś wyraźnie tego wymaga.
+1:14 | Zakres danych | Zwykle „pełny zakres danych”.
+-1:15
+1:16 | Podpis | Podpis osoby, która pyta. | | podpis
+1:1 | Numer PESEL | Jedenaście cyfr, po jednej w kratce. | numer PESEL | pesel

@@ -1,0 +1,39 @@
+nazwa: Wniosek o rejestrację pojazdu
+skrot: Pojazd
+krotko: Rejestracja, wyrejestrowanie i zawiadomienie o sprzedaży auta
+kategoria: Auto
+wersja: Dz.U. 2024 poz. 1709, ważny do 17 stycznia 2027
+wazny_do: 2027-01-17
+nastepca: pojazd-2027
+kiedy: Po kupnie, sprowadzeniu, sprzedaży lub zezłomowaniu pojazdu.
+gdzie: Wydział komunikacji: starostwo, miasto na prawach powiatu, w Warszawie urząd dzielnicy
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/1709/text.pdf#18-19
+strona: https://www.gov.pl/web/gov/zarejestruj-pojazd
+akt: w sprawie rejestracji i oznaczania pojazdów
+kotwica: Wnoszę o rejestrację
+sposob: zw
+uwaga: Ten sam druk służy do rejestracji, wyrejestrowania i zawiadomienia o zbyciu. Od 18 stycznia 2027 obowiązuje nowy wzór.
+przygotuj: umowa lub faktura; dowód rejestracyjny; tablice; dokument tożsamości; dowód opłat
+==
+1:0 | Imię i nazwisko lub nazwa właściciela | Właściciel pojazdu tak jak na umowie. Przy współwłaścicielach wpisz wszystkich.
+1:2 | Imię i nazwisko (ciąg dalszy) | Druga linia na długie nazwy lub współwłaściciela.
+1:1 | Miejscowość i data | Miejscowość i dzień, w którym wypełniasz wniosek.
+1:3 | Adres właściciela | Ulica, numer domu i mieszkania.
+1:4 | Adres właściciela (ciąg dalszy) | Kod pocztowy i miejscowość.
+1:5 | Nazwa urzędu | Np. „Starosta Wielicki” albo „Prezydent Miasta Krakowa”.
+1:6 | PESEL, REGON lub data urodzenia | Osoba prywatna wpisuje PESEL, firma REGON.
+1:7 | Miejscowość urzędu | Siedziba urzędu, do którego składasz wniosek.
+1:8 | Cel czasowej rejestracji | Wypełnij tylko przy rejestracji czasowej, np. „wywóz za granicę”. Przy zwykłej rejestracji puste.
+~ 1 | rejestrację;czasową rejestrację w celu;wyrejestrowanie;zawiadamiam o zbyciu | Czego dotyczy wniosek | Wybierz jedno. Pozostałe możliwości aplikacja przekreśli.
+1:9 | Rodzaj pojazdu i przeznaczenie | Np. „samochód osobowy”. | dowód rejestracyjny
+1:10 | Marka, typ, model | Pola D.1, D.2 i D.3 w dowodzie rejestracyjnym. | dowód rejestracyjny
+1:11 | Rok produkcji | Rok z dowodu rejestracyjnego lub umowy.
+1:12 | Numer VIN | Siedemnaście znaków, pole E w dowodzie rejestracyjnym. | dowód rejestracyjny
+1:13 | Dotychczasowy numer rejestracyjny | Numer z obecnych tablic.
+1:14 | Data sprowadzenia z UE | Tylko dla aut sprowadzonych z kraju Unii i rejestrowanych w Polsce pierwszy raz.
++ 1 45.5 55 34 1.6 | Data zbycia pojazdu | Wypełnij tylko, gdy zawiadamiasz o sprzedaży lub darowaniu auta. | umowa sprzedaży
+1:15-1:18 | Załączony dokument | Wypisz po kolei to, co dołączasz, np. umowę, dowód rejestracyjny, potwierdzenie opłat. | | tekst
+1:19 | Własny napis na tablicach | Tylko przy tablicach indywidualnych, które kosztują 1000 zł.
+~ 1 | tak@1;nie@1 | Tablice zmniejszone | „Tak” tylko wtedy, gdy auto ma mniejsze miejsce na tablicę. Zwykle „nie”.
+~ 1 | tak@2;nie@2 | Zostawić dotychczasowy numer? | „Tak”, jeśli chcesz zachować obecne tablice i spełniają one wymagania.
+1:20 | Podpis właściciela | Podpisują wszyscy współwłaściciele. | | podpis

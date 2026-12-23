@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><resources><color name="tlo">#12181A</color><style name="Petent" parent="android:Theme.Material.NoActionBar"><item name="android:windowBackground">@color/tlo</item></style></resources>

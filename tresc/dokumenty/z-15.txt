@@ -1,0 +1,20 @@
+nazwa: Z-15
+skrot: Z-15
+krotko: Zasiłek opiekuńczy na chore dziecko lub bliskiego
+kategoria: ZUS i zdrowie
+wersja: wzór z zus.pl
+kiedy: Gdy zostajesz w domu z chorym dzieckiem lub członkiem rodziny.
+gdzie: Dowolna placówka ZUS, poczta albo konto PUE/eZUS
+strona: https://www.zus.pl/-/o%C5%9Bwiadczenie-zus-z-15
+link: Pobierz plik "Wniosek Z-15
+sposob: zw
+
+przygotuj: PESEL swój i dziecka; NIP pracodawcy; numer konta; liczba dni opieki w tym roku
+==
+-6:0
+2:6 | Okres opieki | Dni, za które chcesz zasiłek, od kiedy do kiedy. | daty ze zwolnienia
+3:2 | Kiedy opiekę może przejąć domownik | Dni, w które ktoś inny z domu może zająć się chorym. Jeśli zaznaczyłeś „nie”, zostaw puste.
+5:11 | Kto sprawował opiekę | Kim jest dla Ciebie ta osoba, np. „żona”.
+5:12 | Nad kim | Kim jest dla Ciebie osoba chora, np. „córka”.
+3:9,3:11,3:13,3:23,3:25,3:27,4:9,4:11,4:13,5:6,5:8,5:10 | Liczba dni opieki w tym roku | Policz dni, za które wypłacono już zasiłek opiekuńczy w tym roku. | wypłaty zasiłku | liczba
++ 5 43 78 49.5 4.3 podpis | Miejscowość i podpis | Dopisz miejscowość i podpisz się długopisem.

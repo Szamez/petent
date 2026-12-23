@@ -1,0 +1,35 @@
+nazwa: Oświadczenie o majątku (zwolnienie z kosztów)
+skrot: Koszty sądowe
+krotko: Prośba o zwolnienie z opłat sądowych
+kategoria: Sąd i zaświadczenia
+wersja: wzór Ministerstwa Sprawiedliwości
+kiedy: Razem z wnioskiem o zwolnienie z kosztów sądowych.
+gdzie: Sąd, który prowadzi lub ma prowadzić sprawę
+wzor: https://www.gov.pl/attachment/a371b45b-47b7-4572-a931-6f2ce8a980bb
+strona: https://www.gov.pl/web/sprawiedliwosc/formularze-pism-procesowych-w-postepowaniu-cywilnym
+link: Wzór oświadczenia o stanie rodzinnym, majątku
+sposob: zw
+uwaga: Wypełnij każdą rubrykę bez skreśleń. Jeśli czegoś nie masz, wpisz „nie posiadam”.
+przygotuj: zaświadczenia o dochodach; rachunki i raty; dane o oszczędnościach; sygnatura sprawy
+==
+-1:0,1:1,1:3,1:5,2:0,2:1,2:2,2:18,3:0,3:4,4:0,4:1,5:0,5:2,5:4
+1:2 | Sąd | Nazwa i siedziba sądu, np. „Sąd Rejonowy dla Krakowa-Śródmieścia, I Wydział Cywilny”.
+1:4 | Sygnatura sprawy | Numer sprawy z pisma z sądu. Jeśli sprawa dopiero się zaczyna, wpisz „brak”. | pismo z sądu
+1:6 | Twoje dane | Imię, nazwisko i PESEL. Przedsiębiorca dodaje NIP.
+2:3,2:6,2:9,2:12,2:15 | Domownik: imię i nazwisko | Osoba, z którą mieszkasz i prowadzisz wspólne gospodarstwo. Mieszkasz sam? Wpisz „brak”.
+2:4,2:7,2:10,2:13,2:16 | Domownik: data urodzenia | Data urodzenia tej osoby.
+2:5,2:8,2:11,2:14,2:17 | Domownik: kim jest dla Ciebie | Np. „żona”, „syn”, „partner”.
+2:19 | Mieszkanie lub dom, w którym mieszkasz | Adres, metraż i szacunkowa wartość, jeśli to Twoja własność. Wynajmujesz? Napisz to.
+2:20 | Nieruchomość rolna | Adres, powierzchnia, wartość i sposób użytkowania. Nie masz? Wpisz „nie posiadam”.
+2:21 | Inne nieruchomości | Działki, garaże, drugie mieszkanie. Nie masz? Wpisz „nie posiadam”.
+3:1 | Oszczędności | Kwoty na kontach i w gotówce, z walutą. | stan konta z dzisiaj
+3:2 | Papiery wartościowe | Akcje, udziały, jednostki funduszy i ich wartość.
+3:3 | Kto jest Ci winien pieniądze | Kwoty, które inni mają Ci oddać, i termin.
+3:5 | Rzeczy warte ponad 5000 zł | Auto, sprzęt, biżuteria: nazwa, rok i wartość każdej rzeczy.
+4:2,4:5,4:8,4:11,4:14 | Kto zarabia | Twoje imię i nazwisko albo domownika.
+4:3,4:6,4:9,4:12,4:15 | Skąd pochodzi dochód | Np. „umowa o pracę”, „zasiłek”, „alimenty”.
+4:4,4:7,4:10,4:13,4:16 | Dochód na rękę | Kwota netto i okres, np. „3200 zł miesięcznie”. | pasek z wypłaty
+4:17 | Stałe wydatki i długi | Czynsz, media, raty, leki, alimenty, każde z kwotą miesięczną. | rachunki
+5:1 | Co jeszcze sąd powinien wiedzieć | Np. choroba, utrata pracy, nagłe wydatki.
+5:3 | Miejscowość i data | Gdzie i kiedy podpisujesz.
+5:5 | Podpis | Czytelny podpis długopisem. | | podpis

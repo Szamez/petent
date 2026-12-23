@@ -1,0 +1,19 @@
+nazwa: PIT-36
+krotko: Roczne zeznanie z firmy na skali, najmu, dochodów zagranicznych
+kategoria: Podatki
+wersja: PIT-36(32), za lata 2025 i 2026
+kiedy: Składasz do 30 kwietnia za poprzedni rok, jeśli sam płaciłeś zaliczki lub miałeś dochody bez płatnika.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania
+wzor: https://www.gov.pl/attachment/99d2a7a6-437b-4093-b125-4670cce7a428
+strona: https://www.gov.pl/web/finanse/pit-36
+link: PIT-36 \(\d+\).*attachment
+sposob: num
+uwaga: Przy firmie potrzebny jest zwykle także załącznik PIT/B.
+przygotuj: PIT-11 od płatników; podsumowanie księgi przychodów i rozchodów; potwierdzenia zaliczek; numer konta
+==
+6 | Sposób rozliczenia podatku | Zaznacz jeden sposób: indywidualnie, wspólnie z małżonkiem albo jako osoba samotnie wychowująca dziecko.
+7,8 | Rozliczenie według art. 29 ust. 4 | Dotyczy osób mieszkających za granicą. Większość osób zostawia puste.
+248,249 | Strata z działów specjalnych po zmniejszeniach | Dotyczy działów specjalnych produkcji rolnej. Większość osób zostawia puste.
+297 | Tytuł doliczenia | Napisz, z czego wynika doliczenie do podatku. Zwykle puste.
+461-484 | =Odsetki za miesiąc | Odsetki od zaliczek ograniczonych lub niezapłaconych w terminie. Zwykle puste. | wyliczenie odsetek
+509 | Dochody lub przychody z art. 45 ust. 3c | Rzadka sytuacja opisana na druku. Zwykle puste.

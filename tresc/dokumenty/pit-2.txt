@@ -1,0 +1,29 @@
+nazwa: PIT-2
+krotko: Oświadczenia dla pracodawcy o kwocie wolnej i zaliczkach
+kategoria: Podatki
+wersja: PIT-2(9)
+kiedy: Składasz pracodawcy, najlepiej pierwszego dnia pracy albo gdy zmienia się Twoja sytuacja.
+gdzie: U pracodawcy lub zleceniodawcy, nie w urzędzie
+wzor: https://www.gov.pl/attachment/7d32c2f6-e428-4824-80fc-bd2f6c07bb0f
+strona: https://www.gov.pl/web/finanse/pit-2
+link: PIT-2 \(\d+\).*attachment
+sposob: num
+przygotuj: PESEL; nazwa firmy
+==
+5 | Nazwa pracodawcy lub zleceniodawcy | Pełna nazwa firmy, która wypłaca Ci pieniądze. | umowa
+6 | Kwota zmniejszająca podatek | Zaznacz, jaką część kwoty wolnej ma uwzględniać ten pracodawca. Masz jedno miejsce pracy? Wybierz całość (1/12). Dwa? Możesz podzielić.
+7 | Wycofanie oświadczenia o kwocie zmniejszającej | Zaznacz tylko, jeśli cofasz wcześniejsze oświadczenie.
+8 | Mniejsza część kwoty zmniejszającej | Dla osób, którym płatnik sam odejmuje całą kwotę, np. ZUS emerytom. Tu poprosisz, żeby odejmował mniejszą część, bo resztę stosuje pracodawca.
+9 | Wycofanie tego wniosku | Zaznacz tylko, jeśli cofasz wcześniejsze oświadczenie.
+10 | Wspólne rozliczenie z małżonkiem lub dzieckiem | Zaznacz, jeśli chcesz rozliczyć rok wspólnie z małżonkiem albo jako samotny rodzic i spełniasz warunki z druku.
+11 | Wycofanie oświadczenia o wspólnym rozliczeniu | Zaznacz tylko, jeśli cofasz wcześniejsze oświadczenie.
+12 | Podwyższone koszty dojazdu | Zaznacz, jeśli mieszkasz w innej miejscowości niż pracujesz i nie dostajesz dodatku za rozłąkę.
+13 | Wycofanie podwyższonych kosztów | Zaznacz tylko, jeśli cofasz wcześniejsze oświadczenie.
+14 | Zwolnienia: powrót, rodzina 4+, senior | Zaznacz ulgę, z której korzystasz. Pracodawca przestanie pobierać zaliczki do limitu.
+15 | Wycofanie oświadczenia o zwolnieniu | Zaznacz tylko, jeśli cofasz wcześniejsze oświadczenie.
+16 | Rezygnacja z ulgi dla młodych lub kosztów | Zaznacz, jeśli chcesz, żeby zaliczki liczono bez ulgi dla młodych albo bez kosztów pracowniczych.
+17 | Wycofanie wniosku o rezygnację | Zaznacz tylko, jeśli cofasz wcześniejszy wniosek.
+18 | Rezygnacja z 50% kosztów autorskich | Zaznacz, jeśli jesteś twórcą i nie chcesz podwyższonych kosztów w ciągu roku.
+19 | Wycofanie wniosku o koszty autorskie | Zaznacz tylko, jeśli cofasz wcześniejszy wniosek.
+20 | Niepobieranie zaliczek w roku | Dla osób, których roczny dochód nie przekroczy kwoty wolnej. Wpisz rok.
+21 | Wycofanie wniosku o niepobieranie zaliczek | Zaznacz tylko, jeśli cofasz wcześniejszy wniosek.

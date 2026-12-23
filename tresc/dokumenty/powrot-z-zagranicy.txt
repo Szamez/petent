@@ -1,0 +1,17 @@
+nazwa: Zgłoszenie powrotu z zagranicy
+skrot: Powrót
+krotko: Powrót z wyjazdu dłuższego niż 6 miesięcy
+kategoria: Meldunek i dowód
+wersja: wzór z gov.pl
+kiedy: Po powrocie, jeśli wcześniej zgłosiłeś wyjazd.
+gdzie: Urząd gminy lub przez internet na gov.pl
+wzor: https://www.gov.pl/attachment/7f92212b-0623-4c71-a3a1-efe6513f08d1
+strona: https://www.gov.pl/web/gov/zglos-powrot-z-zagranicy
+link: zgłoszenia powrotu
+sposob: widg
+
+przygotuj: dowód osobisty lub paszport; pełnomocnictwo, jeśli działasz za kogoś
+==
+nazwisko pełnomocnika | Nazwisko pełnomocnika | Wypełnij tylko, jeśli zgłasza ktoś za Ciebie. Sam? Zostaw puste.
+imię pełnomocnika | Imię pełnomocnika | Wypełnij tylko, jeśli zgłasza ktoś za Ciebie. Sam? Zostaw puste.
++ 2 30 35.5 39.9 5.3 podpis | Podpis osoby zgłaszającej | Twój czytelny podpis długopisem.

@@ -1,0 +1,16 @@
+nazwa: PIT/O
+krotko: Załącznik z ulgami: na dzieci, internet, darowizny, rehabilitacja
+kategoria: Podatki
+wersja: PIT/O(30)
+kiedy: Dołączasz do PIT-36, PIT-37 lub PIT-28, gdy odliczasz ulgi. Sam nie wystarczy.
+gdzie: Razem z zeznaniem rocznym
+wzor: https://www.gov.pl/attachment/0c62212d-9b09-42f5-a04d-08b78240d82c
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: PIT/O \(\d+\) Informacja o odliczeniach.{0,260}(attachment|pit-o_)
+sposob: num
+przygotuj: PESEL-e dzieci; faktury i potwierdzenia przelewów; orzeczenie o niepełnosprawności przy uldze rehabilitacyjnej
+==
+4 | Numer załącznika | Wpisz 1. Kolejny numer tylko wtedy, gdy składasz więcej niż jeden PIT/O. | | liczba
+39,54 | Rodzaj innej ulgi | Nazwa ulgi, której nie ma na liście powyżej. Zwykle puste.
+48 | Liczba dzieci | Na ile dzieci odliczasz ulgę. | | liczba
+D.1/1,D.2/1,D.3/1,D.4/1,D.5/1,D.6/1,D.7/1,D.8/1 | Komu przekazałeś darowiznę | Pełna nazwa organizacji oraz jej adres. | potwierdzenie przelewu

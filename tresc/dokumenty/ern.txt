@@ -1,0 +1,14 @@
+nazwa: ERN
+krotko: Wniosek o rentę z tytułu niezdolności do pracy
+kategoria: ZUS i zdrowie
+wersja: wzór z zus.pl
+kiedy: Gdy choroba nie pozwala Ci pracować.
+gdzie: Dowolna placówka ZUS, poczta albo konto PUE/eZUS
+strona: https://www.zus.pl/-/wniosek-zus-rp-1r
+link: Pobierz plik "Wniosek ERN
+sposob: zw
+
+przygotuj: zaświadczenie o stanie zdrowia; dokumentacja medyczna; świadectwa pracy; wypełniony ERP-6
+==
+-1:0
++ 5 43 80.4 49.5 4.3 podpis | Podpis | Czytelny podpis długopisem.

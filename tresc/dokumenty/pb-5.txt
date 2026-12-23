@@ -1,0 +1,14 @@
+nazwa: PB-5
+krotko: Oświadczenie o prawie do działki na cele budowlane
+kategoria: Dom i budowa
+wersja: wzór PB-5 z gunb.gov.pl
+kiedy: Dołączasz do wniosku o pozwolenie na budowę lub do zgłoszenia robót.
+gdzie: Razem z wnioskiem lub zgłoszeniem
+wzor: https://www.gov.pl/attachment/0bac7f79-cfeb-4ed8-a6c8-2d831cee570c
+strona: https://www.gov.pl/web/gunb/wzory-wnioskow-zgloszen-i-zawiadomien
+link: prawie do dysponowania nieruchomością
+sposob: zw
+przygotuj: numer działki; akt własności lub umowa; zgoda współwłaścicieli
+==
+1:29 | Identyfikator działki | Długi numer działki, np. 126101_1.0005.123/4. Znajdziesz go na geoportal.gov.pl. | geoportal.gov.pl
+1:30 | Liczba dodatkowych stron | Wypełnij, jeśli działek jest więcej i dopisujesz je na osobnych kartkach. | | liczba

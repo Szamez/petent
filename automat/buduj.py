@@ -1,0 +1,233 @@
+"""Składa dane aplikacji: wzór PDF + opisy z tresc/ -> dane/dokumenty/<id>.json i obrazy stron. Bez udziału człowieka."""
+import re, sys, json, io, hashlib, functools
+from pathlib import Path
+import pypdfium2 as P
+from PIL import Image
+import komorki, pola as PL
+R = Path(__file__).resolve().parent.parent; T = R/"tresc"; D = R/"dane"
+SZER = 2000                                       # szerokość strony w pikselach, ok. 240 dpi dla A4
+
+def naglowek(tekst):
+    h, _, reszta = tekst.partition("\n==")
+    return dict(re.split(r":\s*", l, maxsplit=1) for l in h.splitlines() if ":" in l), reszta.strip().splitlines()
+
+@functools.cache
+def slownik():
+    out, dz = {}, None
+    for l in (T/"slownik.txt").read_text().splitlines():
+        if not l.strip() or l[0] == "#": continue
+        if l[0] == "[": dz = out.setdefault(l.strip("[]"), []); continue
+        c = [x.strip() for x in re.split(r" \|(?= |$)", l)] + ["", "", ""]
+        dz.append((re.compile(c[0], re.I), c[1], c[2], c[3]))
+    return out
+
+def szukaj(dz, t): return next(((o, p, y) for r, o, p, y in slownik()[dz] if t and r.search(t)), None)
+
+SKROT = r"\s*(\(art\.|\(po zaokr|\(zgodne z|\(należy|\(zaznacz|\(z kwadrat|\(skreśl|\(niepotrzebne|\(dzień|\(wymień|\(uzupełn|\(w przypadku|\(jeśli|\(Możesz|Odlicz(?:enie|enia|ysz) (?:podatnika|nie)|W poz\.|Wpisz|Jeśli|Kwota (?:z|nie|ni)|Od (?:sumy|kwoty)|Suma (?:kwot|wyk)|Należy|, o któr|Tę poz|Poz\.|– wykazan|Podatnik -|Różnicę|\d\.\s[a-zż]).*"
+def krotko(t, n=80):
+    t = re.sub(r"^\d+\.\s+(?=\w)|^[-–]\s*|\s+\d{1,2}\)", "", t).strip(); k = re.sub(SKROT, "", t).strip(" ,:;–-*") or t
+    if len(k) > n: k = k[:n].rsplit(" ", 1)[0]+"…"
+    return re.sub(r"\s+", " ", re.sub(r"\.{3,}|(\. ){2,}|…{2,}|^[\d\s),]+(?=[A-ZĄĆĘŁŃÓŚŹŻ])", " ", k[:1].upper()+k[1:])).strip()
+
+def opisz(q, sposob):
+    """Tytuł, opis prostym językiem, co przygotować i typ rubryki. Pole „w” to dosłowny tekst ze wzoru."""
+    t, w, k = q.get("t", ""), q.get("wiersz", ""), q.get("kol", "")
+    op = q.get("op"); ptak = q.get("ptak") or q.get("maly"); typ = "opcje" if op else "tekst" if t.startswith("Płeć") else "ptak" if ptak else "kwota" if q.get("kw") or (w and not t and sposob == "num" and k) else "tekst"
+    if q.get("urzad"): return dict(t=krotko(t) or "Wypełnia urząd", o="Wypełnia urząd. Nic tu nie wpisuj.", p="", typ="urzad")
+    if sposob == "num" and w and not t:
+        ty = krotko(w); kk = krotko(k, 60); W, K = szukaj("wiersz", w), szukaj("kolumna", kk)
+        o = " ".join(x for x in ((W or [""])[0], (K or [""])[0]) if x)
+        return dict(t=f"{ty} – {kk if re.match('[IVX]', kk) else kk[:1].lower()+kk[1:]}" if kk else ty, o=o or "Zastosuj się do treści wiersza z formularza, którą widzisz niżej.", p=(W or ["", ""])[1] or (K or ["", ""])[1], typ=typ)
+    ty = krotko(t or k)
+    if t.startswith("Płeć"): ptak = None
+    if ptak and q.get("pytanie"): return dict(t=f"{ty.capitalize()}: {krotko(q['pytanie'], 90)}", o=f"Zaznacz, jeśli Twoja odpowiedź brzmi „{ty.lower()}”. Pytanie: {q['pytanie']}.", p="", typ="ptak")
+    if ptak:
+        s = szukaj("etykieta", t) if re.search("zgod|nie posiad", t, re.I) else None; pyt = q.get("pyt", "") or q.get("sek", "")
+        return dict(t=ty, o=s[0] if s else ("Zaznacz, jeśli to właściwa odpowiedź na pytanie: "+krotko(pyt, 140)+"." if re.fullmatch("tak|nie", ty, re.I) and pyt else "Zaznacz, jeśli to dotyczy Ciebie. Jeśli nie, zostaw puste."), p="", typ="ptak")
+    if q.get("pod") and t == q["pod"]: return dict(t=krotko(re.sub(r"^(Jeśli|Jeżeli) TAK, ", "", t)), o=t.rstrip(".")+". Jeśli to Cię nie dotyczy, zostaw puste.", p="", typ="tekst")
+    s = szukaj("etykieta", t) or (szukaj("kolumna", k) if not t else None)
+    if s: return dict(t=ty, o=s[0], p=s[1], typ=typ if op or (typ == "kwota" and not s[2]) else s[2] or "tekst")
+    return dict(t=ty, o="Zaznacz właściwą odpowiedź." if op else "Wpisz dane, o które prosi rubryka. Pełny tekst ze wzoru jest niżej.", p="", typ=typ)
+
+def zakres(sel, ids):
+    out = []
+    for s in sel.split(","):
+        s = s.strip()
+        if s.endswith(":*"): out += [i for i in ids if i.startswith(s[:-1])]
+        elif re.fullmatch(r"(\d+:)?\d+-(\d+:)?\d+", s) :
+            a, b = s.split("-")
+            if a not in ids or b not in ids: raise ValueError(f"brak rubryki {s}")
+            out += ids[ids.index(a):ids.index(b)+1]
+        elif s in ids: out.append(s)
+        else: raise ValueError(f"brak rubryki {s}")
+    return out
+
+def prostokat(pg, txt, ktory=1):
+    """Położenie tekstu na stronie (do przekreślania „niepotrzebne skreślić”)."""
+    zn = [c for c in pg.chars if c["text"].strip()]; s = "".join(c["text"] for c in zn); q = re.sub(r"\s", "", txt); i = -1
+    for _ in range(ktory):
+        i = s.find(q, i+1)
+        if i < 0: raise ValueError(f"nie ma na stronie tekstu „{txt}”")
+    z = zn[i:i+len(q)]; W, H = float(pg.width), float(pg.height); a = min(c["x0"] for c in z); g = min(c["top"] for c in z); g2 = max(c["bottom"] for c in z)
+    return dict(x=round(a/W, 4), y=round(g/H, 4), w=round((max(c["x1"] for c in z)-a)/W, 4), h=round((g2-g)/H, 4))
+
+def rubryki(pdf, h, linie, wzorzec=None):
+    """wzorzec: opis poprzedniego wzoru. Gdy urząd zmieni druk, ręczne objaśnienia przenosimy po treści rubryki, nigdy po samym numerze."""
+    sposob = h["sposob"]; lt = h.get("linie", ""); marg = 19 if "ksiazeczka" in h.get("wzor", "") else 0; strony = PL.otworz(pdf, marg); obr = None
+    if sposob == "widg":
+        F = PL.widgety(pdf)
+        for q in F: q["id"] = q["t"].lower()
+        licz = {}
+        for q in F:
+            licz[q["id"]] = n = licz.get(q["id"], 0)+1
+            if n > 1: q["id"] += f"#{n}"
+    else:
+        obr = komorki.wszystko(pdf, lt, marg)
+        F = PL.numerowane(obr) if sposob == "num" else PL.zwykle(pdf, obr, lt == "etykiety", marg)
+    prz = PL.przypisy(pdf) if sposob == "num" else {}
+    if sposob == "num":                           # nagłówek kolumny ma sens tylko w tabeli, czyli gdy w wierszu jest więcej rubryk
+        for q in F:
+            if q.get("kol") and not any(z is not q and z["s"] == q["s"] and abs(z["y"]-q["y"]) < .006 for z in F): q["kol"] = ""
+    out = []
+    for q in F:
+        p = dict(id=q["id"], s=q["s"], **{k: round(float(q[k]), 4) for k in "xywh"}, **opisz(q, sposob))
+        wz = " ".join(x for x in (q.get("t", ""), q.get("wiersz", ""), f"Kolumna: {q['kol']}." if q.get("kol") else "") if x)
+        wz += "".join(f"\n{n}) {prz[n]}" for n in q.get("odn", []) if n in prz)
+        if sposob == "widg": wz = ""
+        if len(wz) > len(p["t"])+3: p["wz"] = wz
+        p["sek"] = q.get("sek", "")
+        if "k" in q and sposob == "num": p["dol"] = True
+        if "k" in q: p["k"] = [[round(float(a), 4), round(float(b), 4)] for a, b in q["k"]]
+        if "op" in q: p["op"] = [{z: (round(float(o[z]), 4) if z != "t" else re.sub(r"^\d\.\s*", "", o[z])) for z in ("x", "y", "w", "h", "t")} for o in q["op"]]
+        if p["typ"] == "kwota" and "k" in p: p["typ"] = "liczba"
+        if "k" not in p and "op" not in p and p["typ"] not in ("ptak", "urzad"):   # gdzie w ramce kończy się drukowana etykieta
+            pg = strony[q["s"]]; W, H = float(pg.width), float(pg.height)
+            et = [c["bottom"]/H for c in pg.chars if c["text"] not in " ,.…_" and q["x"]*W-1 < c["x0"] < (q["x"]+q["w"])*W and q["y"]*H-1 < c["top"] and c["bottom"] < (q["y"]+q["h"])*H+1 and not (p["typ"] == "kwota" and c["x0"]/W > q["x"]+q["w"]*.4)]
+            if et and (q["y"]+q["h"]-max(et))*H > 8: p["g"] = round(max(et), 4)
+            elif et and p["typ"] != "kwota":      # brak miejsca pod etykietą: piszemy za nią, w tym samym wierszu
+                pr = max(c["x1"]/W for c in pg.chars if c["text"] not in " ,.…_" and q["x"]*W-1 < c["x0"] < (q["x"]+q["w"])*W and q["y"]*H-1 < c["top"] and c["bottom"] < (q["y"]+q["h"])*H+1)
+                if (q["x"]+q["w"]-pr)*W > 30: p["gx"] = round(pr+.004, 4)
+        if q.get("kropki"): p["kr"] = True
+        if p["typ"] == "kwota":
+            pg = strony[q["s"]]; W, H = float(pg.width), float(pg.height)
+            pr = [c for c in pg.chars if c["text"] == "," and q["x"]*W < c["x0"] < (q["x"]+q["w"])*W and q["y"]*H < c["top"] and c["bottom"] < (q["y"]+q["h"])*H+3]
+            if pr and (pr[-1]["x0"]/W-q["x"])/q["w"] > .5: p["prz"] = round(pr[-1]["x0"]/W, 4)
+            zl = [c["top"]/H for c in pg.chars if c["text"] == "ł" and q["x"]*W < c["x0"] < (q["x"]+q["w"])*W and q["y"]*H < c["top"] and c["bottom"] < (q["y"]+q["h"])*H+3]
+            if pr and zl and "prz" in p: p["yb"] = round(zl[-1], 4)      # wydrukowane „zł, gr” zostaje pod kwotą
+        if p["typ"] == "peselnip":
+            pg = strony[q["s"]]; s = "".join(c["text"] for c in pg.chars if c["text"].strip())
+            naz = [(c["x0"], c["top"]) for c in pg.chars]
+            for klucz, txt in (("nip", "NIP"), ("pesel", "numerPESEL")):
+                for n in range(1, 9):
+                    try: r = prostokat(pg, txt, n)
+                    except ValueError: break
+                    if q["x"]-.005 <= r["x"] and r["x"]+r["w"] <= q["x"]+q["w"]+.01 and q["y"]-.005 <= r["y"] <= q["y"]+q["h"]: p.setdefault("sk", {})[klucz] = r; break
+        out.append(p)
+    if h.get("kwadraty"):                         # luźne kwadraty poza numerowanymi rubrykami (KW-WPIS)
+        for s, pg in enumerate(strony):
+            W, H = float(pg.width), float(pg.height); C = [p for p in out if p["s"] == s]
+            for n, q in enumerate(z for z in PL.bez_ramek(pg, None, C, W, H) if z.get("maly")):
+                et = " ".join(w["text"] for w in pg.extract_words() if q["x"]+q["w"] <= w["x0"]/W and abs((w["top"]+w["bottom"])/2/H-q["y"]-q["h"]/2) < .006)
+                out.append(dict(id=f"q{s+1}.{n+1}", s=s, x=round(q["x"], 4), y=round(q["y"], 4), w=round(q["w"], 4), h=round(q["h"], 4), t=krotko(et) or "Zaznacz", o="Zaznacz, jeśli o to wnioskujesz. Możesz zaznaczyć więcej niż jedno.", p="", typ="ptak", sek=""))
+    for i in filter(None, h.get("rozbij", "").split(",")):    # w jednej ramce kilka wykropkowanych miejsc (np. metraż i numer księgi)
+        q = next(p for p in out if p["id"] == i); pg = strony[q["s"]]; W, H = float(pg.width), float(pg.height); n = 0
+        w_r = sorted([c for c in pg.chars if q["x"]*W-1 < c["x0"] < (q["x"]+q["w"])*W and q["y"]*H-1 < c["top"] < (q["y"]+q["h"])*H and c["text"].strip()], key=lambda c: (round(c["bottom"]/3), c["x0"])); ciag, przed = [], ""
+        def zamknij():
+            nonlocal n, przed
+            if len(ciag) >= 5:
+                n += 1; a, b = ciag[0], ciag[-1]; et = re.sub(r"^\d+\.|[;,:]", "", przed).strip()[-60:]
+                out.append(dict(id=f"{i}/{n}", s=q["s"], x=round(a["x0"]/W, 4), y=round((a["bottom"]-10)/H, 4), w=round((b["x1"]-a["x0"])/W, 4), h=round(10/H, 4), t=krotko(et) or q["t"], o="Wpisz w wykropkowane miejsce. Jeśli ten wiersz Cię nie dotyczy, zostaw puste.", p="", typ="tekst", sek=q["sek"], kr=True)); przed = ""
+            ciag.clear()
+        pop = None
+        for c in w_r:
+            if ciag and (c["text"] != "." or abs(c["bottom"]-ciag[-1]["bottom"]) > 3): zamknij()
+            if c["text"] == ".": ciag.append(c)
+            else: przed += (" " if pop and (c["x0"]-pop["x1"] > 1 or abs(c["bottom"]-pop["bottom"]) > 3) else "")+c["text"]
+            pop = c
+        zamknij()
+        if n and "op" not in q: out.remove(q)
+    for q in [p for p in out if p["typ"] == "konto" and "k" not in p]:    # dwa wpisy w jednej rubryce
+        pg = strony[q["s"]]; r = {}
+        for txt in ("Numer IBAN:", "Kod SWIFT:"):
+            for n in range(1, 9):
+                try: z = prostokat(pg, txt, n)
+                except ValueError: break
+                if q["y"] <= z["y"] <= q["y"]+q["h"]: r[txt] = z; break
+        if len(r) < 2: continue
+        a, b = r["Numer IBAN:"], r["Kod SWIFT:"]; kon = b["x"]-.022 if abs(a["y"]-b["y"]) < .005 else q["x"]+q["w"]
+        for k, z, x1, naz, op, ty in (("a", a, kon, "Numer konta (IBAN)", "Dwadzieścia sześć cyfr numeru konta do zwrotu podatku. Przepisz je z aplikacji banku.", "konto"), ("b", b, q["x"]+q["w"], "Kod SWIFT", "Potrzebny tylko dla konta w zagranicznym banku.", "tekst")):
+            x0 = z["x"]+z["w"]+.004; out.append(dict(id=q["id"]+k, s=q["s"], x=round(x0, 4), y=round(z["y"]-.003, 4), w=round(x1-x0, 4), h=round(z["h"]+.005, 4), t=naz, o=op, p="numer konta" if k == "a" else "", typ=ty, sek=q["sek"]))
+        out.remove(q)
+    kl, ln = {}, {}
+    for p in out: k = re.sub(r"[\d\W]+", " ", (p.get("wz") or p["t"]).lower()).strip()+"|"+p.get("sek", "")[:30].lower()*(sposob == "zw"); ln[k] = ln.get(k, 0)+1; kl[p["id"]] = f"{k}#{ln[k]}"
+    odc = [hashlib.sha256("".join(f"{c['text']}{round(c['x0'])},{round(c['top'])};" for c in pg.chars if c["text"].strip()).encode()).hexdigest()[:16] for pg in strony]; meta = dict(kl=kl, strony=odc)
+    ids0 = list(kl); tr = {i: i for i in ids0}; proby = brak = 0
+    if wzorzec: ids0 = list(wzorzec["kl"]); na = {k: i for i, k in kl.items()}; tr = {i: na.get(k) for i, k in wzorzec["kl"].items()}
+    def cele(L):
+        nonlocal proby, brak
+        proby += len(L); brak += sum(tr[i] is None for i in L); return [tr[i] for i in L if tr[i] is not None]
+    def ta_sama(s):
+        if wzorzec and (s >= len(odc) or s >= len(wzorzec["strony"]) or odc[s] != wzorzec["strony"][s]): raise ValueError(f"ręcznie ustawiona rubryka na zmienionej stronie {s+1}")
+    # opisy napisane ręcznie
+    ile = 0
+    for l in linie:
+        l = l.strip()
+        if not l: continue
+        c = [x.strip() for x in l.split("|")]
+        if l[0] == "-": u = set(cele(zakres(l[1:], ids0))); out = [p for p in out if p["id"] not in u]; continue
+        if l[0] == "+":
+            a = c[0][1:].split(); s, x, y, w, hh = int(a[0])-1, *[float(z)/100 for z in a[1:5]]; ta_sama(s); ile += 1; c += [""]*5
+            p = dict(id=f"r{ile}", s=s, x=round(x, 4), y=round(y, 4), w=round(w, 4), h=round(hh, 4), t=c[1], o=c[2], p=c[3], typ=c[4] or next((z for z in a[5:] if "=" not in z), "tekst"), sek="")
+            for z in a[5:]:
+                if z.startswith("k="): n = int(z[2:]); p["k"] = [[round(x+i*w/n, 4), round(w/n, 4)] for i in range(n)]
+            out.append(p); continue
+        if l[0] == "~":
+            s = int(c[0][1:])-1; ta_sama(s); ile += 1; op = []
+            for o in c[1].split(";"):
+                o, _, n = o.partition("@")
+                r = prostokat(strony[s], "tak/nie", int(n)) if n else prostokat(strony[s], o)
+                if n: r["w"] = round(r["w"]*.43, 4); r["x"] = round(r["x"]+(r["w"]/.43*.57 if o == "nie" else 0), 4)
+                op.append(dict(r, t=o))
+            b = [min(o[z] for o in op) for z in "xy"]
+            out.append(dict(id=f"r{ile}", s=s, x=b[0], y=b[1], w=round(max(o["x"]+o["w"] for o in op)-b[0], 4), h=round(max(o["y"]+o["h"] for o in op)-b[1], 4), t=c[2], o=c[3], p="", typ="skresl", op=op, sek="")); continue
+        c += [""]*4
+        for i in cele([i for i in ids0 if re.fullmatch(c[0][3:], i)] if c[0].startswith("re:") else zakres(c[0], ids0) if sposob != "widg" else [i for i in ids0 if i.split("#")[0] == c[0].lower()] or zakres(c[0], ids0)):
+            p = next((p for p in out if p["id"] == i), None)
+            if not p: continue
+            pelny = p.get("wz") or p["t"] or i
+            if c[1].startswith("="): p["t"] = krotko(c[1][1:].replace("{po myślniku}", i.split(" - ", 1)[-1]).replace("{pełny}", re.sub(r"^\w\)\s*", "", pelny)), 150)
+            elif c[1]: p["t"] = c[1]
+            if c[2]: p["o"] = c[2]
+            if c[3]: p["p"] = c[3]
+            if c[4]: p["typ"] = c[4]
+    if wzorzec and brak > max(3, (.6 if sposob == "num" else .3)*proby): raise ValueError(f"nie udało się przenieść {brak} z {proby} objaśnień")
+    out.sort(key=lambda p: (p["s"], round(p["y"]*70), p["x"]))
+    return [{k: v for k, v in p.items() if v not in ("", None)} for p in out], meta
+
+def obrazy(pdf, id_, kat):
+    d = P.PdfDocument(pdf); d.init_forms(); kat.mkdir(parents=True, exist_ok=True); out = []
+    for i, pg in enumerate(d):
+        w, h = pg.get_size(); im = pg.render(scale=SZER/w, may_draw_forms=True).to_pil().convert("L").point([round(round(z/17)*17) for z in range(256)])
+        b = io.BytesIO(); im.convert("RGB").save(b, "WEBP", lossless=True, quality=70); n = f"{id_}-{i+1}-{hashlib.sha256(b.getvalue()).hexdigest()[:8]}.webp"; (kat/n).write_bytes(b.getvalue()); out.append(dict(plik=n, w=round(w, 1), h=round(h, 1)))
+    return out
+
+def sprawdz_dok(d):
+    """Zatrzymuje publikację, jeśli wynik nie wygląda jak formularz."""
+    n = len(d["strony"]); assert d["pola"], "brak rubryk"; ids = [p["id"] for p in d["pola"]]; assert len(ids) == len(set(ids)), "powtórzone id"
+    for p in d["pola"]:
+        assert 0 <= p["s"] < n and 0 <= p["x"] < 1 and 0 <= p["y"] < 1 and p["x"]+p["w"] <= 1.01 and p["y"]+p["h"] <= 1.01 and p["w"] > 0 and p["h"] > 0, f"rubryka poza stroną {p['id']}"
+        assert p.get("t") and p.get("o"), f"rubryka bez opisu {p['id']}"
+
+def dokument(id_, pdf, kat=None, wzorzec=None):
+    h, linie = naglowek((T/"dokumenty"/f"{id_}.txt").read_text()); poz, meta = rubryki(str(pdf), h, linie, wzorzec)
+    lista = lambda k: [x.strip() for x in h.get(k, "").split(";") if x.strip()]
+    d = dict(id=id_, nazwa=h["nazwa"], krotko=h["krotko"], kategoria=h["kategoria"], skrot=h.get("skrot", h["nazwa"]), wersja=h["wersja"], kiedy=h["kiedy"], gdzie=h["gdzie"], tryb=h.get("tryb", "druk"), trybOpis=h.get("tryb_opis", ""), uwaga=h.get("uwaga", ""), przygotuj=lista("przygotuj"),
+             strona=h["strona"], waznyOd=h.get("wazny_od", ""), waznyDo=h.get("wazny_do", ""), nastepca=h.get("nastepca", ""), kreskuj=h.get("kreskuj") == "1", strony=obrazy(str(pdf), id_, kat or D/"dokumenty"), pola=poz)
+    sprawdz_dok(d); return d, meta
+
+if __name__ == "__main__":
+    zr = Path(sys.argv[1]); wyb = sys.argv[2:] or sorted(p.stem for p in (T/"dokumenty").glob("*.txt")); zle = 0
+    for i in wyb:
+        try: d, _ = dokument(i, zr/i/"wzor.pdf"); (D/"dokumenty"/f"{i}.json").write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":"))); print(i, len(d["strony"]), len(d["pola"]), sum("Wpisz dane, o które" in p["o"] or "Zastosuj się" in p["o"] for p in d["pola"]))
+        except Exception as e: zle += 1; print("BŁĄD", i, type(e).__name__, e)
+    sys.exit(zle > 0)

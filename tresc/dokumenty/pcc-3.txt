@@ -1,0 +1,31 @@
+nazwa: PCC-3
+krotko: Podatek od kupna auta, pożyczki i innych umów
+kategoria: Podatki
+wersja: PCC-3(6)
+kiedy: Masz 14 dni od podpisania umowy. Dotyczy zakupów od osób prywatnych, nie z faktury.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania
+wzor: https://www.podatki.gov.pl/media/1crptyvc/pcc-3-06-08.pdf
+strona: https://www.podatki.gov.pl/podatki-osobiste/pcc/formularze-pcc/
+link: /pcc-3-\d
+sposob: num
+przygotuj: umowa sprzedaży lub pożyczki; wartość rynkowa rzeczy; PESEL
+==
+4 | Data umowy | Dzień, w którym podpisałeś umowę. | umowa
+7 | Kto składa deklarację | Kupujesz sam? Zaznacz „inny podmiot”. Kupujących jest kilku? Zaznacz „podmiot zobowiązany solidarnie”, a pozostali dopisują się na załączniku PCC-3/A.
+8 | Rodzaj podatnika | Osoba prywatna zaznacza drugi kwadrat, „osoba fizyczna”. Pierwszy jest dla firm i organizacji.
+9 | Nazwisko, pierwsze imię, data urodzenia | Osoba prywatna wpisuje te trzy dane. Firma pełną nazwę.
+20 | Co podlega podatkowi | Przy zakupie auta zaznacz „umowa”.
+21 | Gdzie znajduje się rzecz | Auto kupione i używane w Polsce to „terytorium RP”.
+22 | Gdzie zawarto umowę | Zaznacz, czy umowę podpisano w Polsce, czy za granicą.
+23 | Krótki opis umowy | Jedno zdanie, np. „umowa sprzedaży samochodu Opel Astra, rok 2014, nr rej. KR 12345”. | umowa i dowód rejestracyjny
+24 | Podstawa opodatkowania, stawka 1% | Prawa majątkowe. Przy zakupie auta zostaw puste.
+25 | Podatek przy stawce 1% | Przy zakupie auta zostaw puste.
+26 | Podstawa opodatkowania, stawka 2% | Tu wpisz wartość rynkową auta lub innej rzeczy, zaokrągloną do pełnych złotych. Liczy się wartość rynkowa, nawet gdy cena na umowie jest niższa. | wartość rynkowa rzeczy
+27 | Podatek przy stawce 2% | 2% kwoty z poz. 26, zaokrąglone do pełnych złotych.
+46 | Kwota należnego podatku | Suma podatków z kolumny d. Przy samym aucie to kwota z poz. 27.
+53 | Kwota podatku do zapłaty | Przy zakupie auta przepisz poz. 46. Tyle przelewasz do urzędu skarbowego.
+47 | Typ spółki | Tylko dla umów spółki. Przy zakupie auta puste.
+48 | Czego dotyczy podstawa | Tylko dla umów spółki. Przy zakupie auta puste.
+42 | Podatek 19 zł | Dotyczy ustanowienia hipoteki na nieznaną kwotę. Przy aucie puste. | | kwota
+49-52 | =Umowa spółki: {pełny} | Tylko dla umów spółki. Przy zakupie auta puste.
+23 | | | | tekst

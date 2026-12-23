@@ -1,0 +1,21 @@
+nazwa: Zgłoszenie pobytu czasowego
+skrot: Pobyt czasowy
+krotko: Zameldowanie na czas określony, ponad 3 miesiące
+kategoria: Meldunek i dowód
+wersja: EL/ZPC/2
+kiedy: Najpóźniej w 30. dniu od wprowadzenia się.
+gdzie: Urząd gminy lub przez internet na gov.pl
+wzor: https://www.gov.pl/attachment/606f2b47-0c11-4744-a2b4-9eab57c2fbb8
+strona: https://www.gov.pl/web/gov/zamelduj-sie-na-pobyt-staly-lub-czasowy-dluzszy-niz-3-miesiace
+link: zgłoszenia pobytu czasowego
+sposob: widg
+
+przygotuj: dowód osobisty lub paszport; pełnomocnictwo, jeśli działasz za kogoś
+==
+nazwisko pełnomocnika | Nazwisko pełnomocnika | Wypełnij tylko, jeśli zgłasza ktoś za Ciebie. Sam? Zostaw puste.
+imię pełnomocnika | Imię pełnomocnika | Wypełnij tylko, jeśli zgłasza ktoś za Ciebie. Sam? Zostaw puste.
+oświadczenie właściciela miejscowość | Miejscowość (oświadczenie właściciela) | Wpisuje właściciel lokalu lub inna osoba z tytułem prawnym. Jeśli to Twój lokal, wpisujesz Ty.
+oświadczenie właściciela data | Data (oświadczenie właściciela) | Dzień podpisania przez właściciela lokalu.
+zaznacz, jeśli chcesz się wymeldować z miejsca pobytu stałego | Wymeldowanie z pobytu stałego | Zaznacz tylko, jeśli naprawdę rezygnujesz ze stałego meldunku. Zwykle zostawia się puste.
++ 3 30.5 35.7 39.5 8.3 podpis | Podpis właściciela lokalu | Podpisuje osoba z tytułem prawnym do lokalu, np. właściciel. | właściciel z długopisem
++ 3 30.5 58 39.5 9 podpis | Podpis osoby zgłaszającej | Twój czytelny podpis długopisem.

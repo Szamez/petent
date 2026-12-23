@@ -1,0 +1,198 @@
+# Prosty język dla powtarzalnych rubryk. Format: wyrażenie | opis | co przygotować | typ. Pierwsze pasujące wygrywa.
+[etykieta]
+^%$ | Stawka lub udział w procentach. Wpisz samą liczbę. | | tekst
+podpis.*(imię i nazwisko)?.*(osoby (uprawnionej|reprezentującej|odbierającej)|pełnomocnika) | Tu podpisuje się tylko ktoś, kto działa za Ciebie. Jeśli składasz sam, zostaw puste. | pełnomocnictwo | podpis
+imię i nazwisko oraz podpis osoby | Tu podpisuje się tylko ktoś, kto działa za Ciebie. Jeśli składasz sam, zostaw puste. | pełnomocnictwo | podpis
+podpis małżonka | Podpis małżonka, potrzebny przy wspólnym rozliczeniu. Złóż go długopisem po wydrukowaniu. | | podpis
+(czytelny |własnoręczny )?podpis | Podpisz długopisem po wydrukowaniu. Bez podpisu urząd odeśle dokument do poprawki. | długopis | podpis
+identyfikator podatkowy.*małżonk | PESEL małżonka, a jeśli prowadzi firmę lub jest na VAT, to NIP. Aplikacja sama skreśli ten numer, którego nie podajesz. | PESEL albo NIP małżonka | peselnip
+identyfikator podatkowy | Wpisz PESEL. NIP podajesz, jeśli prowadzisz firmę albo jesteś podatnikiem VAT. Aplikacja sama skreśli ten, którego nie używasz. | PESEL albo NIP | peselnip
+seria i numer .*dowodu | Trzy litery i sześć cyfr z dowodu osobistego. | dowód osobisty lub jego numer | tekst
+nazwa, seria i numer dokumentu|rodzaj, seria i numer dokumentu | Rodzaj dokumentu oraz jego serię i numer, np. „dowód osobisty ABC123456”. W drukach ZUS ta rubryka jest dla osób, które nie mają numeru PESEL. | dowód osobisty lub paszport | tekst
+nie posiadam|nie posiada$ | Zaznacz, jeśli nie masz tego numeru lub danych. Wtedy rubrykę obok zostaw pustą. | | ptak
+\bpesel\b | Jedenaście cyfr numeru PESEL, po jednej w kratce. | numer PESEL | pesel
+\bregon\b | Numer REGON, 9 cyfr (jednostki lokalne 14). Znajdziesz go w CEIDG. | numer REGON | regon
+\bnip\b.*płatnika|^nip | Dziesięć cyfr NIP, bez kresek. NIP pracodawcy jest na umowie i na PIT-11. | numer NIP | nip
+nkp | Numer konta płatnika w ZUS oraz adres jego siedziby. Jeśli go nie znasz, wpisz sam adres. | adres firmy | tekst
+nazwisko rodowe matki | Nazwisko, które Twoja mama nosiła przed pierwszym ślubem. | | tekst
+nazwisko rodowe | Nazwisko z aktu urodzenia, czyli sprzed ewentualnego ślubu. | | tekst
+poprzednio używane nazwiska | Wszystkie wcześniejsze nazwiska. Jeśli nigdy ich nie zmieniałeś, zostaw puste. | | tekst
+nazwisko.*pierwsze imię.*data urodzenia | Osoba fizyczna wpisuje nazwisko, pierwsze imię i datę urodzenia. Firma pełną nazwę. | | tekst
+imię ojca, imię matki | Osoba fizyczna wpisuje imię ojca i imię matki. Firma nazwę skróconą. | | tekst
+imię i nazwisko|imię / nazwisko|nazwisko i imię | Pełne imię i nazwisko, tak jak w dowodzie. Firma wpisuje nazwę. | | tekst
+nazwisko.*1 człon | Pierwszy człon nazwiska, drukowanymi literami, jedna litera w kratce. | | tekst
+nazwisko.*2 człon | Drugi człon nazwiska. Jeśli masz nazwisko jednoczłonowe, zostaw puste. | | tekst
+nazwisk | Nazwisko dokładnie tak jak w dowodzie. Przy podwójnym wpisz oba człony z łącznikiem. | | tekst
+imi.* ojca | Pierwsze imię ojca. | | tekst
+imi.* matki | Pierwsze imię matki. | | tekst
+drugie imię | Drugie imię, jeśli masz je w dowodzie. | | tekst
+pierwsze imię | Tylko pierwsze imię, tak jak w dowodzie. | | tekst
+^imi | Imię lub imiona, tak jak w dowodzie. | | tekst
+data urodzenia | Data urodzenia w kolejności dzień, miesiąc, rok, np. 07 03 1988. | | data
+data i miejsce urodzenia | Data i miejscowość urodzenia. | | tekst
+miejsce urodzenia | Miejscowość urodzenia z aktu urodzenia, bez kodu i ulicy. | | tekst
+kraj.* urodzenia | Kraj, w którym się urodziłeś, według dzisiejszej nazwy. | | tekst
+kraj .*miejsca zamieszkania | Kraj, w którym mieszkałeś wcześniej. Jeśli cały czas mieszkasz w Polsce, wpisz POLSKA. | | tekst
+obywatelstwo | Obywatelstwo, np. polskie. | | tekst
+płeć | K dla kobiety, M dla mężczyzny. | | tekst
+skrytk.*epuap|adres skrzynki | Adres skrytki ePUAP lub e-Doręczeń, jeśli chcesz dostawać pisma elektronicznie. Nieobowiązkowe. | | tekst
+doręczeń elektronicznych|e-doręczeń | Adres do e-Doręczeń zaczyna się od AE:PL. Jeśli go nie masz, zostaw puste. | adres do e-Doręczeń | tekst
+e-?mail|poczty elektronicznej | Adres e-mail. Zwykle nieobowiązkowy, ale urząd szybciej wyjaśni z Tobą drobny błąd. | | email
+telefon | Numer telefonu. Zwykle nieobowiązkowy, ale urząd szybciej wyjaśni z Tobą drobny błąd. | | tel
+kod pocztowy | Pięć cyfr kodu pocztowego, np. 30-001. | | kod
+opis nietypowego miejsca | Wypełnij tylko wtedy, gdy adres trudno znaleźć, np. działka bez numeru lub stoisko na targu. | | tekst
+numer (domu|nieruchomości|budynku)|nr (domu|budynku) | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
+numer lokalu|nr lokalu | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
+ulica | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
+województwo | Województwo, np. MAŁOPOLSKIE. | | tekst
+powiat | Powiat. W mieście na prawach powiatu wpisz nazwę miasta. | | tekst
+gmina | Gmina lub dzielnica. W mieście zwykle nazwa miasta. | | tekst
+^poczta | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
+miejscowość.*data|miejscowość i data | Miejscowość i dzień, w którym podpisujesz dokument. | | tekst
+miejscowość | Nazwa miejscowości. | | tekst
+^(kraj|państwo|nazwa państwa) | Państwo, np. POLSKA. | | tekst
+skrytka pocztowa | Numer skrytki, jeśli odbierasz pocztę w skrytce. W innym razie puste. | | tekst
+adresat | Imię i nazwisko lub nazwa tego, kto ma odbierać listy. Możesz zostawić puste, jeśli to Ty. | | tekst
+rachun.*(osobisty|bankowy)|numer.*rachunku | Dwadzieścia sześć cyfr numeru konta. Przepisz je z aplikacji banku, nie z karty. | numer rachunku (IBAN) | konto
+kod swift | Potrzebny tylko dla konta w zagranicznym banku. | | tekst
+waluta | Trzyliterowy skrót waluty konta, np. PLN. | | tekst
+kraj siedziby banku | Wypełnij tylko dla konta w zagranicznym banku. | | tekst
+^status$|status dokumentu | Wypełnia urząd. Nic tu nie wpisuj. | | urzad
+^(nr|numer) dokumentu$ | Wypełnia urząd. Nic tu nie wpisuj. | | urzad
+^rok( \d)?$ | Rok, za który się rozliczasz, a nie rok, w którym składasz formularz. | | rok
+urząd.*(skarbowy|adresowan) | Nazwa Twojego urzędu skarbowego, np. „Urząd Skarbowy Kraków-Krowodrza”. Liczy się miejsce zamieszkania, a nie zameldowania. | nazwa urzędu skarbowego | tekst
+rodzaj korekty | Tylko przy poprawianiu złożonego już formularza. Zwykła korekta to pierwszy kwadrat. | | opcje
+składasz.*korekt|cel złożenia | Pierwszy raz składasz ten formularz? Zaznacz złożenie. Poprawiasz wcześniejszy? Zaznacz korektę. | | opcje
+numer krs | Dziesięć cyfr numeru KRS organizacji, której przekazujesz 1,5% podatku. Wpisz też zera z przodu. | numer KRS organizacji | krs
+cel szczegółowy | Na co organizacja ma wydać pieniądze, np. imię, nazwisko i numer podopiecznego. Możesz zostawić puste. | nazwa celu od organizacji | tekst
+wyrażam zgodę.*danych|zgodę na przekazanie | Zaznacz, jeśli zgadzasz się, żeby urzędy widziały te dane w rejestrze danych kontaktowych. Nieobowiązkowe, zgodę możesz cofnąć. | | ptak
+wyrażam zgodę | Zaznacz, jeśli organizacja może się dowiedzieć, że to Ty przekazałeś jej 1,5%. | | opcje
+kdr|karty? dużej rodziny | Zaznacz, jeśli masz ważną Kartę Dużej Rodziny. Zwrot podatku przyjdzie szybciej. | | opcje
+data wypełnienia|data zgłoszenia|data wystawienia | Dzień, w którym wypełniasz dokument: dzień, miesiąc, rok. | | data
+oświadczeni.* data|^data$ | Dzień, w którym podpisujesz dokument: dzień, miesiąc, rok. | | data
+data (początkowa|od)|od dnia | Pierwszy dzień okresu, którego dotyczy wniosek. | | data
+data (końcowa|do) | Ostatni dzień okresu, którego dotyczy wniosek. | | data
+data powrotu | Dzień powrotu do Polski. | bilet lub inny ślad daty, jeśli nie pamiętasz | data
+^data|data (rozpoczęcia|powstania|wydania|nabycia|dokonania|zbycia) | Data w kolejności dzień, miesiąc, rok. | | data
+^od roku | Pierwszy rok wybranego okresu, cztery cyfry. | | rok
+^do roku | Ostatni rok wybranego okresu, cztery cyfry. | | rok
+liczba dołączonych|liczba załącz|załączam | Ile załączników dokładasz do tego dokumentu. Policz je przed wyjściem z domu. | | liczba
+uwagi | Dodatkowe wyjaśnienia dla urzędu. Możesz zostawić puste. | | tekst
+kod pkd|^pkd | Pięcioznakowy kod działalności, np. 62.10.B wpisz jako 6210B. Kod dobierzesz w wyszukiwarce na biznes.gov.pl. | kody PKD | tekst
+^(PIT|SSE|certyfikat|PCC|SD)[-/ ] ?\w* | Ile sztuk tego załącznika dołączasz. Jeśli żadnego, zostaw puste. | | liczba
+^rok \( | Rok z objaśnienia przy tej rubryce, cztery cyfry. | | rok
+straty z lat ubiegłych | Wymień, z jakiego źródła pochodzi strata. | zeznania z poprzednich lat | tekst
+identyfikator europejski | Tylko dla osób z innego kraju Unii, które nie mają numeru PESEL. | | tekst
+nazwa dokumentu | Rodzaj dokumentu tożsamości, np. „dowód osobisty”. | | tekst
+seria i numer | Seria i numer Twojego dokumentu tożsamości. | dowód osobisty lub paszport | tekst
+sygnatura dokumentu|organ wydający | Dotyczy cudzoziemców. Przepisz z dokumentu, który daje prawo do prowadzenia firmy. | dokument pobytowy | tekst
+strona www | Adres strony firmy, jeśli ją masz. | | tekst
+inna forma kontaktu | Np. profil firmy w sieci. Nieobowiązkowe. | | tekst
+nazwa skrócona | Skrót nazwy firmy, do 31 znaków. | | tekst
+nazwa firmy|nazwa jednostki lokalnej | Nazwa firmy. Przy jednoosobowej działalności musi zawierać Twoje imię i nazwisko. | | tekst
+liczba pracujących | Ile osób będzie pracować, razem z Tobą. | | liczba
+niepublicznego dostawcy | Nazwa firmy prowadzącej Twoją skrzynkę do e-Doręczeń. | | tekst
+jednostki terenowej krus | Tylko dla osób ubezpieczonych w KRUS. | | tekst
+nr tel | Numer telefonu. Nieobowiązkowy, ale urząd szybciej wyjaśni z Tobą drobny błąd. | | tel
+ostatni dzień | Ostatni dzień działania firmy: dzień, miesiąc, rok. | | data
+zawiesiłem|wznowiłem | Data w kolejności dzień, miesiąc, rok. | | data
+z lat$|z następującego | Lata, z których mają być liczone zarobki, albo odpowiedź na pytanie z wiersza. | | tekst
+w którym z tych państw | Nazwa kraju, w którym ostatnio miałeś ubezpieczenie. | | tekst
+za okres|^okres | Od kiedy do kiedy, np. 01.2015 – 12.2020. | | tekst
+liczb. dni|^za$|\bza$ | Liczba dni opieki w tym roku. | | liczba
+stopień pokrewieństwa | Kim jest dla Ciebie ta osoba, np. „syn”. | | tekst
+[wiersz]
+należn[ay] zaliczka | Zaliczka na podatek, która przypadała za ten miesiąc lub kwartał. | podsumowanie zaliczek z całego roku
+należny podatek | Podatek przypadający za ten miesiąc lub kwartał. | podsumowanie zaliczek z całego roku
+zapłacon[ay] (podatek|zaliczka) | Kwota faktycznie przelana za ten miesiąc lub kwartał. | potwierdzenia przelewów do urzędu
+wpłacony ryczałt | Suma ryczałtu przelanego w ciągu roku. | potwierdzenia przelewów do urzędu
+ryczałt.*po odliczeniach | Ryczałt po odjęciu ulg. | kalkulator
+^ryczałt$ | Ryczałt wyliczony za ten miesiąc lub kwartał. | ewidencja przychodów
+działy specjalne | Dotyczy działów specjalnych produkcji rolnej, np. szklarni. Większość osób zostawia puste. | podsumowanie roku z ksiąg
+nierejestrowana | Drobna działalność bez rejestracji w CEIDG. | uproszczona ewidencja sprzedaży
+przetworzonych produktów roślinnych | Sprzedaż własnych przetworów rolnych. | ewidencja sprzedaży
+odpłatne zbycie rzeczy | Sprzedaż rzeczy ruchomej, zanim minęło pół roku od końca miesiąca zakupu. | umowa kupna i sprzedaży
+zbycia składników majątku | Przychód ze sprzedaży majątku firmy. | umowa sprzedaży
+wierzytelności|art\. 26i|art\. 21a | Rozliczenie faktur, za które ktoś nie zapłacił w terminie. Dotyczy tylko przedsiębiorców. | lista niezapłaconych faktur
+organ podatkowy na podstawie | Dotyczy tylko osób, którym urząd skarbowy sam określił przychód. Zwykle puste. | decyzja urzędu skarbowego
+terminal | Koszt terminala płatniczego w firmie. | faktury za terminal
+odsetek | Dawna ulga odsetkowa od kredytu mieszkaniowego. Większość osób zostawia puste. | umowa kredytu
+żołnierzy|robotyzac|dodatkowa obniżka|ulg inwestycyjnych|przepisów wykonawczych | Rzadka ulga dla przedsiębiorców. Jeśli jej nie znasz, zostaw puste. | dokumenty ulgi
+strata po|straty|strat z | Rozliczenie straty z działalności. Kwoty weź z rubryk wskazanych w treści wiersza. | kalkulator
+doliczen|zwiększenia podstawy | Kwota, o którą rośnie podatek lub podstawa, np. po utracie prawa do ulgi. Zwykle puste. | 
+po odliczeni | Kwota po odjęciu wcześniejszych odliczeń. Działanie opisuje treść wiersza. | kalkulator
+^\d+([,.]\d+)? ?% | Część przychodów lub ryczałtu przypadająca na tę stawkę. Działanie opisuje treść wiersza. | ewidencja przychodów
+^podatek | Podatek wyliczony zgodnie z treścią wiersza. | kalkulator
+ulga dla młodych | Ulga dla osób do 26. roku życia: zarobki do limitu są bez podatku. | PIT-11, rubryki z przychodami zwolnionymi
+ulga na powrót | Ulga dla osób, które wróciły do Polski z zagranicy i spełniają warunki ustawy. | dokumenty potwierdzające mieszkanie za granicą
+rodzin 4\+ | Ulga dla rodziców co najmniej czworga dzieci. Dane dzieci wpisujesz w PIT/O. | numery PESEL dzieci
+pracujących seniorów | Ulga dla osób, które osiągnęły wiek emerytalny, pracują i nie pobierają emerytury. | PIT-11
+na etacie|stosunk.*pracy|służbow | Zarobki z umowy o pracę. Zsumuj kwoty, jeśli miałeś kilku pracodawców. | PIT-11 od każdego pracodawcy
+emerytur | Emerytury i renty z ZUS lub KRUS. | PIT-40A albo PIT-11A
+umów zlecenia|działalność wykonywana osobiście|zleceni | Zlecenia, umowy o dzieło i podobne umowy. | PIT-11 od zleceniodawców
+praktyk absolwenckich | Wynagrodzenie z praktyk absolwenckich lub stażu uczniowskiego. | PIT-11
+zasiłku macierzyńskiego | Zasiłek macierzyński wypłacony w tym roku. | PIT-11 lub PIT-11A
+prawa autorskie | Honoraria i przychody z praw autorskich. | PIT-11 lub umowy
+najm|dzierżaw | Najem i dzierżawa. | umowy najmu i potwierdzenia wpłat
+działalnoś.*gospodarcz|działalności prowadzonej | Prowadzona działalność gospodarcza. | podsumowanie roku z księgi przychodów lub ewidencji
+kapitał|papier|udział | Zyski z inwestycji. | PIT-8C z biura maklerskiego
+walut wirtualnych | Kryptowaluty. Liczy się sprzedaż za zwykłe pieniądze i płacenie nimi, a nie zamiana jednej kryptowaluty na drugą. | historia transakcji z giełdy
+PIT-8C | Kwoty z informacji od biura maklerskiego. | PIT-8C
+inne źródła|innych źródeł | Dochody, które nie pasują do żadnego wiersza powyżej. | PIT-11 lub inne informacje od płatników
+składki na ubezpieczenia społeczne i zdrowotne | Suma opłaconych składek. Od niej zależy, ile niewykorzystanej ulgi na dzieci dostaniesz jako zwrot. | PIT-11, a przy firmie zestawienie składek
+składki na ubezpieczenia społeczne | Składki społeczne, które obniżają dochód. | PIT-11, a przy firmie potwierdzenia przelewów do ZUS
+składk.*zdrowotn | Składki zdrowotne, tylko w zakresie, który dopuszcza ta forma podatku. | zestawienie składek z ZUS
+strat.* z lat | Część straty z poprzednich lat, którą teraz odliczasz. | zeznania z poprzednich lat
+związk.*zawodow | Składki dla związku zawodowego, do limitu z ustawy. | PIT-11 lub zaświadczenie ze związku
+krwiodawstw | Ekwiwalent za oddaną honorowo krew. | zaświadczenie ze stacji krwiodawstwa
+kultu religijnego | Darowizny na cele kultu religijnego. | potwierdzenie przelewu
+kształcenia zawodowego | Darowizny rzeczowe dla szkół zawodowych. | umowa lub potwierdzenie darowizny
+działalność poży | Darowizny dla organizacji pożytku publicznego. To nie jest 1,5% podatku. | potwierdzenie przelewu
+pałacu | Darowizna na odbudowę Pałacu Saskiego i sąsiednich budynków. | potwierdzenie przelewu
+wysokość darowizny | Kwota przekazana tej organizacji. | potwierdzenie przelewu
+darowizn | Darowizny odliczane na podstawie innych ustaw. | potwierdzenie przelewu
+rehabilitacyjna | Wydatki związane z niepełnosprawnością Twoją lub osoby na Twoim utrzymaniu. | orzeczenie i faktury
+internetowa | Wydatki na internet w domu. Ulga działa tylko przez dwa kolejne lata. | faktury za internet
+termomodernizacyjna | Wydatki na ocieplenie lub ogrzewanie własnego domu jednorodzinnego. | faktury VAT
+ikze | Wpłaty na konto IKZE, do rocznego limitu. | potwierdzenie z instytucji prowadzącej IKZE
+zabytki | Wydatki na zabytek wpisany do rejestru lub ewidencji. | faktury i zaświadczenie konserwatora
+nienależnie pobranych | Zwrócone w tym roku świadczenia, które wcześniej zwiększyły dochód. | potwierdzenie zwrotu
+liczba miesięcy | Ile miesięcy w roku przysługuje Ci ulga na to dziecko, najwyżej 12. | 
+ulg[aię] na dzieci|odliczenie z tytułu ulgi | Ulga na dzieci. Kwotę liczysz za każdy miesiąc opieki. | numery PESEL dzieci
+abolicyjna | Ulga dla osób, które zarabiały także za granicą. | zagraniczne rozliczenie i załącznik PIT/ZG
+uczniowska | Ulga przyznana dawną decyzją, dziś rzadko spotykana. | decyzja urzędu skarbowego
+PIT/O | Przepisz sumę ulg z załącznika PIT/O. | wypełniony PIT/O
+PIT/D | Przepisz kwotę z załącznika PIT/D. Dotyczy starych ulg mieszkaniowych. | wypełniony PIT/D
+do zapłaty | Tyle dopłacasz. Przelew zrób na swój mikrorachunek podatkowy. | 
+nadpłat | Tyle urząd Ci odda na konto podane niżej. | 
+łączny zwrot|dodatkowy zwrot | Kwota, którą dostaniesz z powrotem. | 
+podatek należny | Ostateczny podatek za cały rok. | 
+podstawa obliczenia | Kwota, od której liczysz podatek. Zaokrąglij ją do pełnych złotych. | 
+stawka podatku | Stawka podatku w procentach. | 
+obliczony podatek|podatek od dochodów | Podatek wyliczony od podstawy. | kalkulator
+kwota dla opp|wnioskowana kwota | Wylicz 1,5% podatku należnego i zaokrąglij do pełnych dziesiątek groszy w dół. | 
+podatek zapłacony za granicą | Podatek zapłacony w innym kraju, przeliczony na złote. | zagraniczne potwierdzenie podatku
+umowa sprzedaży | Kupno od osoby prywatnej, np. samochodu, albo nabycie prawa majątkowego. | umowa sprzedaży
+umowa pożyczki | Pożyczka od osoby prywatnej. | umowa pożyczki
+umowa zamiany | Zamiana rzeczy między osobami prywatnymi. | umowa zamiany
+hipotek | Ustanowienie hipoteki. | dokument ustanowienia hipoteki
+spółk | Umowa spółki lub jej zmiana. | umowa spółki
+razem|suma | Podsumowanie wcześniejszych wierszy. | kalkulator
+[kolumna]
+^(PIT|SSE|certyfikat)[-/ ] ?\w* | Ile sztuk tego załącznika dołączasz. Jeśli żadnego, zostaw puste. | | liczba
+koszty.*lat ubiegłych|poniesione w latach | Koszty z wcześniejszych lat, których jeszcze nie rozliczyłeś. |
+koszty uzyskania | Koszty uzyskania przychodów. Przy etacie i zleceniu przepisz je z PIT-11. | 
+^dochód | Przychód minus koszty. Jeśli wyjdzie na minusie, zostaw puste i wypełnij stratę. | 
+^strata | Koszty minus przychód. Wypełniasz tylko wtedy, gdy koszty są wyższe. | 
+zaliczka | Zaliczki na podatek, które pracodawca już wpłacił. | 
+przychody objęte zwolnieniem | Przychody, od których nie płacisz podatku dzięki tej uldze. | 
+korzystam z ulgi | Zaznacz, jeśli korzystasz z tej ulgi. | 
+^przych|ogółem przychody | Cała kwota przed odjęciem kosztów i podatku. | 
+^\d+([,.]\d+)? ?% | Przychody opodatkowane tą stawką ryczałtu. | 
+^podatnik | Wpisz kwotę podatnika, czyli osoby z części „Dane podatnika”. | 
+^małżonek | Wypełnij tylko przy wspólnym rozliczeniu, kwotą małżonka. | 
+podstawa opodatkowania | Wartość rynkowa rzeczy lub prawa, a przy pożyczce jej kwota. | 
+stawka podatku | Stawka z ustawy, w procentach. | 
+należny podatek|obliczony | Podstawa pomnożona przez stawkę. | 
+wartość rynkowa | Ile ta rzecz jest warta dzisiaj na rynku. | ogłoszenia podobnych rzeczy lub wycena
+miejsce położenia | Adres lub miejscowość, gdzie znajduje się ta rzecz. | 

@@ -1,0 +1,25 @@
+nazwa: Zgłoszenie utraty lub uszkodzenia dowodu
+skrot: Utrata dowodu
+krotko: Unieważnienie zgubionego lub zniszczonego dowodu
+kategoria: Meldunek i dowód
+wersja: DO/F/2 (wzór z gov.pl)
+kiedy: Jak najszybciej po zgubieniu. Kradzież wystarczy zgłosić policji.
+gdzie: Dowolny urząd gminy albo online w mObywatelu
+wzor: https://www.gov.pl/attachment/af25d236-7a55-4cf5-95e3-e6016c5a6938
+strona: https://www.gov.pl/web/gov/zglos-utrate-lub-uszkodzenie-swojego-dowodu-osobistego-uniewaznij-dowod
+link: zgłoszenia utraty lub uszkodzenia
+sposob: widg
+uwaga: Online unieważnisz dowód od razu, także w nocy. To bezpieczniejsze niż czekanie na otwarcie urzędu.
+przygotuj: numer dowodu, jeśli go pamiętasz; uszkodzony dowód
+==
+utrata dowodu | Utrata dowodu | Zaznacz, jeśli dowód zginął.
+uszkodzenie dowodu | Uszkodzenie dowodu | Zaznacz, jeśli dowód jest zniszczony lub nieczytelny.
+zaznacz, gdy dowód został przekazany | Dowód został przekazany | Tylko przy uszkodzeniu. Zaznacz, jeśli oddałeś go już do urzędu.
+uszkodzony dowód osobisty zostanie przekazany | Dowód zostanie przekazany | Tylko przy uszkodzeniu. Zaznacz, jeśli dopiero go oddasz.
+osobiście | Przekażę osobiście | Zaznacz, jeśli sam przyniesiesz uszkodzony dowód.
+pocztą | Przekażę pocztą | Zaznacz, jeśli wyślesz uszkodzony dowód listem.
+zaznacz, jak chcesz odebrać zaświadczenie - osobiście na piśmie | Zaświadczenie odbiorę osobiście | Ten punkt jest dla osób, które są za granicą i zgłaszają pocztą lub faksem.
+zaznacz, jak chcesz odebrać zaświadczenie - pocztą na piśmie | Zaświadczenie proszę wysłać pocztą | Ten punkt jest dla osób, które są za granicą i zgłaszają pocztą lub faksem.
++ 2 50 65.5 36 4 podpis | Podpis osoby zgłaszającej | Czytelny podpis długopisem.
+dane osoby zgłaszającej imię (imiona) | Imię osoby zgłaszającej | Imię tego, kto składa zgłoszenie.
+dane osoby zgłaszającej nazwisko | Nazwisko osoby zgłaszającej | Nazwisko tego, kto składa zgłoszenie.

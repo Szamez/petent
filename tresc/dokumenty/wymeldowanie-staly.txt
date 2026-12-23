@@ -1,0 +1,17 @@
+nazwa: Wymeldowanie z pobytu stałego
+skrot: Wymeld. stałe
+krotko: Wyprowadzka na stałe bez nowego meldunku
+kategoria: Meldunek i dowód
+wersja: EL/WPS/3
+kiedy: Najpóźniej w dniu wyprowadzki.
+gdzie: Urząd gminy lub przez internet na gov.pl
+wzor: https://www.gov.pl/attachment/94144e02-8410-4ab8-8937-ee2551be9ded
+strona: https://www.gov.pl/web/gov/wymelduj-sie-z-pobytu-stalego
+link: wymeldowania z miejsca pobytu stałego
+sposob: widg
+uwaga: Jeśli meldujesz się pod nowym adresem, nie potrzebujesz tego druku. Wymeldowanie nastąpi automatycznie.
+przygotuj: dowód osobisty lub paszport; pełnomocnictwo, jeśli działasz za kogoś
+==
+nazwisko pełnomocnika | Nazwisko pełnomocnika | Wypełnij tylko, jeśli zgłasza ktoś za Ciebie. Sam? Zostaw puste.
+imię pełnomocnika | Imię pełnomocnika | Wypełnij tylko, jeśli zgłasza ktoś za Ciebie. Sam? Zostaw puste.
++ 2 30 44.7 39.2 8.3 podpis | Podpis osoby zgłaszającej | Twój czytelny podpis długopisem.

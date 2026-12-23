@@ -1,0 +1,65 @@
+package petent
+
+import kotlinx.serialization.KSerializer
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.builtins.ListSerializer
+import kotlinx.serialization.encoding.Decoder
+import kotlinx.serialization.encoding.Encoder
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonPrimitive
+
+val JSON = Json { ignoreUnknownKeys = true; coerceInputValues = true }
+
+@Serializable data class Prost(val x: Float, val y: Float, val w: Float, val h: Float, val t: String = "")
+
+/** Rubryka formularza. Położenie w ułamkach strony (0..1). */
+@Serializable data class Pole(
+    val id: String, val s: Int, val x: Float, val y: Float, val w: Float, val h: Float,
+    val t: String, val o: String, val p: String = "", val typ: String = "tekst", val sek: String = "", val wz: String = "",
+    val k: List<List<Float>> = emptyList(), val op: List<Prost> = emptyList(), val sk: Map<String, Prost> = emptyMap(),
+    val g: Float? = null, val prz: Float? = null, val dol: Boolean = false, val gx: Float? = null, val yb: Float? = null, val kr: Boolean = false,
+)
+@Serializable data class Strona(val plik: String, val w: Float, val h: Float)
+@Serializable data class Dokument(
+    val id: String, val nazwa: String, val krotko: String, val kategoria: String, val wersja: String, val kiedy: String, val gdzie: String,
+    val tryb: String = "druk", val trybOpis: String = "", val uwaga: String = "", val przygotuj: List<String> = emptyList(), val strona: String,
+    val waznyOd: String = "", val waznyDo: String = "", val nastepca: String = "", val nieaktualny: String = "", val kreskuj: Boolean = false,
+    val strony: List<Strona>, val pola: List<Pole>,
+)
+@Serializable data class DokInfo(
+    val id: String, val nazwa: String, val krotko: String, val kategoria: String, val skrot: String = "", val tryb: String = "druk", val waznyOd: String = "",
+    val waznyDo: String = "", val nastepca: String = "", val nieaktualny: String = "", val sprawdzono: String = "",
+)
+@Serializable data class Indeks(val format: Int = 1, val sprawdzono: String = "", val dokumenty: List<DokInfo> = emptyList(), val pliki: Map<String, Plik> = emptyMap())
+/** W JSON zapisane jako [suma, rozmiar]. */
+@Serializable(with = PlikSer::class) data class Plik(val suma: String, val rozmiar: Long)
+
+object PlikSer : KSerializer<Plik> {
+    private val lista = ListSerializer(JsonPrimitive.serializer())
+    override val descriptor = lista.descriptor
+    override fun deserialize(decoder: Decoder) = lista.deserialize(decoder).let { Plik(it[0].content, it[1].content.toLong()) }
+    override fun serialize(encoder: Encoder, value: Plik) = lista.serialize(encoder, listOf(JsonPrimitive(value.suma), JsonPrimitive(value.rozmiar)))
+}
+
+@Serializable data class Mail(val rodzaj: String = "", val adres: String = "", val opis: String = "")
+@Serializable data class Sprawa(
+    val id: String, val nazwa: String, val kategoria: String, val popularna: Boolean = false, val urzad: String = "", val kto: String = "",
+    val przygotuj: List<String> = emptyList(), val dokumenty: List<String> = emptyList(), val koszt: String = "", val czas: String = "", val termin: String = "",
+    val gdzie: String = "", val online: String = "", val onlineOpis: String = "", val osobiscie: String = "", val uwaga: String = "",
+    val email: Mail? = null, val zrodlo: String = "", val nieaktualna: String = "", val sprawdzono: String = "",
+)
+@Serializable data class Zmiana(val id: String, val data: String, val rodzaj: String, val typ: String = "dokument", val cel: String = "", val tytul: String, val tresc: String, val lista: List<String> = emptyList())
+
+data class Urzad(val rodzaj: String, val nazwa: String, val miasto: String, val powiat: String, val gmina: String, val adres: String, val kod: String, val tel: String, val www: String, val ade: String) {
+    val szukane = uprosc("$nazwa $miasto $powiat $gmina $kod")
+}
+val RODZAJE = linkedMapOf(
+    "gmina" to "Urząd gminy lub miasta", "usc" to "Urząd stanu cywilnego", "starostwo" to "Starostwo powiatowe", "us" to "Urząd skarbowy", "zus" to "ZUS",
+    "pup" to "Urząd pracy", "sad" to "Sąd rejonowy", "paszporty" to "Urząd wojewódzki (paszporty)", "orzekanie" to "Orzekanie o niepełnosprawności",
+)
+
+/** Do wyszukiwania: małe litery, bez polskich znaków. */
+fun uprosc(s: String): String = buildString(s.length) {
+    for (c in s.lowercase()) append(when (c) { 'ą' -> 'a'; 'ć' -> 'c'; 'ę' -> 'e'; 'ł' -> 'l'; 'ń' -> 'n'; 'ó' -> 'o'; 'ś' -> 's'; 'ż', 'ź' -> 'z'; else -> c })
+}
+fun pasuje(szukane: String, w: String) = uprosc(szukane).split(" ").filter { it.isNotBlank() }.all { it in w }

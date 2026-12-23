@@ -1,0 +1,13 @@
+nazwa: PIT-OP
+krotko: 1,5% podatku od emeryta lub rencisty
+kategoria: Podatki
+wersja: PIT-OP(3)
+kiedy: Składasz do 30 kwietnia, jeśli ZUS rozliczył Cię na PIT-40A i nie wysyłasz własnego PIT-u.
+gdzie: Urząd skarbowy właściwy dla miejsca zamieszkania
+wzor: https://www.podatki.gov.pl/media/ohuitkaw/pit-op_-03-10.pdf
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit-op
+sposob: num
+przygotuj: PESEL; numer KRS organizacji
+==
+12 | Wycofuję zgodę | Zaznacz, jeśli nie chcesz już, żeby organizacja poznała Twoje dane.

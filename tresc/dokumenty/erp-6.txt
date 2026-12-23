@@ -1,0 +1,21 @@
+nazwa: ERP-6
+krotko: Lista okresów pracy i nauki do emerytury lub renty
+kategoria: ZUS i zdrowie
+wersja: wzór z zus.pl
+kiedy: Dołączasz do wniosku o emeryturę lub rentę.
+gdzie: Dowolna placówka ZUS, poczta albo konto PUE/eZUS
+strona: https://www.zus.pl/-/informacja-rp-6
+link: Pobierz plik "Informacja ERP-6
+sposob: zw
+
+przygotuj: świadectwa pracy; dyplom; książeczka wojskowa; zaświadczenia o zarobkach
+==
+-1:4-1:7
+1:8,1:9 | Okres: od lub do | W lewej kolumnie data rozpoczęcia, w prawej data zakończenia. Każdy okres w nowej linii, zaczynając od ukończenia 15 lat. | świadectwa pracy | tekst
+1:10 | Gdzie pracowałeś lub się uczyłeś | Nazwa zakładu pracy i rodzaj okresu, np. „praca”, „studia”, „urlop wychowawczy”. | świadectwa pracy
+1:11 | Jaki dowód dołączasz | Np. „świadectwo pracy z 30.06.2004”.
+-2:0-2:3
+2:4,2:5 | Okres: od lub do | W lewej kolumnie data rozpoczęcia, w prawej data zakończenia. Każdy okres w nowej linii, zaczynając od ukończenia 15 lat. | świadectwa pracy | tekst
+2:6 | Gdzie pracowałeś lub się uczyłeś | Nazwa zakładu pracy i rodzaj okresu, np. „praca”, „studia”, „urlop wychowawczy”. | świadectwa pracy
+2:7 | Jaki dowód dołączasz | Np. „świadectwo pracy z 30.06.2004”.
++ 2 43 80.2 49.5 4.3 podpis | Podpis | Czytelny podpis długopisem.

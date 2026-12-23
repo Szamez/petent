@@ -1,0 +1,27 @@
+nazwa: Wniosek o dowód osobisty
+skrot: Dowód
+krotko: Podgląd danych, o które zapyta urzędnik
+kategoria: Meldunek i dowód
+wersja: DO/W/1 (wzór udostępniany przez gminy)
+tryb: urzad
+tryb_opis: Wniosek w urzędzie wypełnia w systemie urzędnik, a Ty go podpisujesz. Ten wzór pokazuje, jakie dane musisz znać. Druku nie musisz przynosić.
+kiedy: Najlepiej przed końcem ważności obecnego dowodu.
+gdzie: Dowolny urząd gminy albo online w mObywatelu
+wzor: reczny
+strona: https://www.gov.pl/web/gov/uzyskaj-dowod-osobisty
+sposob: widg
+uwaga: Zabierz zdjęcie 35 x 45 mm. Raz trzeba przyjść osobiście, bo urząd pobiera odciski palców.
+przygotuj: zdjęcie 35 x 45 mm; ważny dowód lub paszport
+==
+zaznacz, jeśli chcesz mieć certyfikat podpisu osobistego | Certyfikat podpisu osobistego | Pozwala podpisywać dokumenty w internecie za pomocą dowodu. Bezpłatny i nieobowiązkowy.
+re:powód ubiegania się o wydanie dowodu - .* | =Powód: {po myślniku} | Zaznacz jeden powód, dla którego chcesz nowy dowód.
+re:adnotacje urzędowe.* | Adnotacje urzędowe | Wypełnia urząd. Nic tu nie wpisuj. | | urzad
++ 2 75.3 20.5 14.8 13 foto | Miejsce na zdjęcie | Dodaj zdjęcie z galerii, żeby je przyciąć i sprawdzić. Przez internet dołączasz plik, w urzędzie dajesz odbitkę 35 x 45 mm. | zdjęcie 35 x 45 mm
++ 2 12 58.5 33 4 podpis | Podpis wnioskodawcy | Podpis składasz przy urzędniku.
++ 2 60 57.2 33 5.3 podpis | Wzór podpisu do dowodu | Taki podpis będzie w warstwie elektronicznej. Składasz go w urzędzie i nie może dotykać ramki.
+data urodzenia dzień | Data urodzenia: dzień | Dwie cyfry. | | liczba
+data urodzenia miesiąc | Data urodzenia: miesiąc | Dwie cyfry. | | liczba
+data urodzenia rok | Data urodzenia: rok | Cztery cyfry. | | liczba
+oświadczenie data - wpisz dzień | Data podpisu: dzień | Dwie cyfry. | | liczba
+oświadczenie data - wpisz miesiąc | Data podpisu: miesiąc | Dwie cyfry. | | liczba
+oświadczenie data - wpisz rok | Data podpisu: rok | Cztery cyfry. | | liczba

@@ -1,0 +1,80 @@
+nazwa: Wniosek o prawo jazdy
+skrot: Prawo jazdy
+krotko: Pierwsze prawo jazdy, wymiana, wtórnik, międzynarodowe
+kategoria: Auto
+wersja: Dz.U. 2026 poz. 1162
+tryb: oryginal
+tryb_opis: Urzędowy druk to składana kartka, którą dostaniesz w wydziale komunikacji. Tu wypełnisz wersję próbną i przepiszesz ją na miejscu. Zapytaj swój urząd, czy przyjmie własny wydruk.
+kiedy: Przed kursem (numer PKK), przy zmianie danych, utracie dokumentu lub końcu ważności.
+gdzie: Starostwo powiatowe, miasto na prawach powiatu, w Warszawie urząd dzielnicy
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1162/text.pdf#4-5@ksiazeczka
+strona: https://www.gov.pl/web/gov/uzyskaj-prawo-jazdy
+akt: w sprawie wydawania dokumentów stwierdzających uprawnienia do kierowania pojazdami
+kotwica: PRAWO JAZDY - POZWOLENIE
+sposob: zw
+linie: kwadraty
+przygotuj: zdjęcie 35 x 45 mm; dowód osobisty; orzeczenie lekarskie; dowód opłaty 100 zł
+==
+1:0-1:5 | Wypełnia urząd | Wypełnia urząd. Nic tu nie wpisuj. | | urzad
+1:6 | PESEL | Jedenaście cyfr numeru PESEL. Datę urodzenia wpisują tylko osoby bez tego numeru. | numer PESEL | pesel
+1:12 | Obywatelstwo (skrót kraju) | Dla obywatelstwa polskiego wpisz PL. | | tekst
+1:19 | Kategorie posiadanego prawa jazdy | Np. „B”. Wypełnij tylko, jeśli masz już prawo jazdy. | dotychczasowe prawo jazdy
+1:20,1:26,1:30 | Numer dokumentu | Numer z dokumentu, który już masz. | dotychczasowy dokument
+1:21,1:27,1:31 | Numer druku | Numer blankietu z dokumentu, który już masz. | dotychczasowy dokument
+1:23,1:28,1:33 | Data wydania | Data wydania posiadanego dokumentu. | dotychczasowy dokument
+1:24,1:29,1:34 | Organ wydający | Kto wydał dokument, np. „Prezydent Miasta Krakowa”. | dotychczasowy dokument
+1:22 | Mam prawo jazdy | Zaznacz, jeśli masz już wydane prawo jazdy.
+1:25 | Mam pozwolenie na tramwaj | Zaznacz, jeśli masz takie pozwolenie.
+1:32 | Mam kartę motorowerową | Zaznacz, jeśli masz kartę motorowerową.
+1:35 | Wydanie prawa jazdy | Zaznacz przy pierwszym prawie jazdy albo nowej kategorii.
+1:38 | Zwrot zatrzymanego prawa jazdy | Zaznacz, jeśli urząd lub policja zatrzymały Twój dokument.
+1:39 | Przywrócenie cofniętego uprawnienia | Zaznacz, jeśli wcześniej cofnięto Ci uprawnienia.
+1:44 | Wymiana dokumentu z części B | Zaznacz, gdy wymieniasz obecny dokument, np. bo kończy się jego ważność.
+1:47 | Wymiana dokumentu wojskowego | Dla osób z wojskowym uprawnieniem do kierowania.
+1:50 | Międzynarodowe prawo jazdy (Genewa 1949) | Wybierz ten wzór, jeśli wymaga go kraj, do którego jedziesz.
+1:53 | Międzynarodowe prawo jazdy (Wiedeń 1968) | Wybierz ten wzór, jeśli wymaga go kraj, do którego jedziesz.
+1:58 | Wymiana zagranicznego prawa jazdy | Zaznacz, jeśli masz prawo jazdy z innego kraju.
+1:36 | Kategoria AM | Motorowery i czterokołowce lekkie. Zaznacz, jeśli o nią wnioskujesz.
+1:37 | Kategoria T | Ciągniki rolnicze. Zaznacz, jeśli o nią wnioskujesz.
+1:40 | Kategoria A1 | Motocykle do 125 cm³. Zaznacz, jeśli o nią wnioskujesz.
+1:41 | Kategoria D | Autobusy. Zaznacz, jeśli o nią wnioskujesz.
+1:42 | Kategoria A2 | Motocykle do 35 kW. Zaznacz, jeśli o nią wnioskujesz.
+1:43 | Kategoria D1 | Autobusy do 16 pasażerów. Zaznacz, jeśli o nią wnioskujesz.
+1:45 | Kategoria A | Wszystkie motocykle. Zaznacz, jeśli o nią wnioskujesz.
+1:46 | Kategoria B+E | Samochód osobowy z ciężką przyczepą. Zaznacz, jeśli o nią wnioskujesz.
+1:48 | Kategoria B | Samochody osobowe do 3,5 t. Zaznacz, jeśli o nią wnioskujesz.
+1:49 | Kategoria D+E | Zestaw pojazdów z ciężką przyczepą. Zaznacz, jeśli o nią wnioskujesz.
+1:51 | Kategoria B1 | Czterokołowce. Zaznacz, jeśli o nią wnioskujesz.
+1:52 | Kategoria D1+E | Zestaw pojazdów z ciężką przyczepą. Zaznacz, jeśli o nią wnioskujesz.
+1:54 | Kategoria C | Ciężarówki powyżej 3,5 t. Zaznacz, jeśli o nią wnioskujesz.
+1:55 | Kategoria C+E | Zestaw pojazdów z ciężką przyczepą. Zaznacz, jeśli o nią wnioskujesz.
+1:56 | Kategoria C1 | Ciężarówki do 7,5 t. Zaznacz, jeśli o nią wnioskujesz.
+1:57 | Kategoria C1+E | Zestaw pojazdów z ciężką przyczepą. Zaznacz, jeśli o nią wnioskujesz.
+2:0,2:15,2:26 | Załączam zdjęcie | Zaznacz i dołącz kolorowe zdjęcie 35 x 45 mm. | zdjęcie 35 x 45 mm
+2:1 | Załączam orzeczenie lekarskie | Zaznacz i dołącz orzeczenie od lekarza uprawnionego do badań kierowców. | orzeczenie lekarskie
+2:2 | Numer orzeczenia lekarskiego | Numer z orzeczenia. | orzeczenie lekarskie
+2:3 | Załączam orzeczenie psychologiczne | Potrzebne tylko w niektórych przypadkach, np. przy kategoriach C i D.
+2:4 | Numer orzeczenia psychologicznego | Numer z orzeczenia. | orzeczenie psychologiczne
+2:5,2:16,2:27 | Załączam dowód opłaty | Zaznacz i dołącz potwierdzenie przelewu. | potwierdzenie opłaty
+2:6,2:17,2:28 | Kwota opłaty | Kwota, którą zapłaciłeś. Za prawo jazdy 100 zł. | potwierdzenie opłaty | tekst
+2:7 | Załączam kopię prawa jazdy | Zaznacz, jeśli dokładasz kopię obecnego prawa jazdy. | kopia prawa jazdy
+2:8 | Załączam wniosek MSZ | Dotyczy dyplomatów. Zwykle puste.
+2:9,2:29 | Załączam inne dokumenty | Zaznacz, jeśli dokładasz coś jeszcze.
+2:10 | Jakie inne dokumenty | Wypisz je krótko, np. „zgoda rodzica”.
+2:18 | Dokument utracony | Zaznacz przy zgubieniu lub kradzieży prawa jazdy.
+2:19 | Zagubienie | Zaznacz, jeśli dokument zginął.
+2:20 | Kradzież | Zaznacz, jeśli dokument skradziono.
+2:21 | Dokument zniszczony | Zaznacz, jeśli nie da się go odczytać.
+2:22,2:24 | Zmiana danych: było | Poprzednie dane, np. „nazwisko Nowak”.
+2:23,2:25 | Zmiana danych: jest | Nowe dane, np. „nazwisko Kowalska”.
+-2:30-2:53
+2:54 | Odbiorę osobiście | Zaznacz, jeśli przyjdziesz po dokument do urzędu.
+2:55 | Proszę wysłać pocztą | Zaznacz, jeśli wolisz przesyłkę.
+3:8 | Miejsce na zdjęcie | Dodaj zdjęcie z galerii, żeby zobaczyć je na wniosku. Do urzędu i tak weź prawdziwą odbitkę 35 x 45 mm, bo wydruk na zwykłym papierze raczej nie wystarczy. | zdjęcie 35 x 45 mm (odbitka) | foto
+3:9 | Podpis | Podpis z tego pola znajdzie się na prawie jazdy. Nie wychodź poza ramkę. | | podpis
+3:0-3:7 | =Oświadczam: {pełny} | Przeczytaj punkt i zaznacz, jeśli jest prawdziwy. Za fałszywe oświadczenie grozi odpowiedzialność karna.
+3:10-3:15 | =Zamieszkanie: {pełny} | Zaznacz sytuację, która pasuje do Ciebie. Większość osób wybiera punkt a) i pierwszą możliwość pod nim.
+-4:*
+1:9 | Imię (imiona) | Imiona drukowanymi literami, jedna litera w kratce.
+
++ 3 56 75.3 29 3.6 podpis | Data i podpis pod oświadczeniem | Data i czytelny podpis. To osobny podpis, oprócz tego w ramce.

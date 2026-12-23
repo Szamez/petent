@@ -1,0 +1,41 @@
+nazwa: CEIDG-1
+krotko: Rejestracja, zmiana, zawieszenie i zamknięcie firmy
+kategoria: Firma
+wersja: CEIDG-1 wersja 3.3
+tryb: online
+tryb_opis: Osoba pełnoletnia zakłada firmę tylko przez internet, bo od 1 listopada 2026 papierowy wniosek o wpis zostaje bez rozpoznania. Na papierze złożysz np. zmianę, zawieszenie lub wykreślenie. Wzór pomoże Ci przygotować dane.
+kiedy: Najlepiej w dniu rozpoczęcia działalności lub zmiany danych.
+gdzie: biznes.gov.pl, a dla zmian także dowolny urząd gminy
+wzor: https://pliki.biznes.gov.pl/akademia/20260914/CEIDG-1_3.3_14102026.pdf
+strona: https://www.biznes.gov.pl/pl/portal/ou736
+link: Wzór wniosku o wpis do Centralnej Ewidencji.*CEIDG-1
+sposob: zw
+linie: tak
+uwaga: Wpis do CEIDG jest bezpłatny. Płatne „rejestry firm” to nie urząd.
+przygotuj: profil zaufany; adres firmy; kody PKD; forma podatku; numer konta
+==
+1:0-1:2 | Wypełnia urząd | Wypełnia urząd. Nic tu nie wpisuj. | | urzad
+1:3 | Rejestracja firmy | Na papierze tylko dla osób niepełnoletnich. Dorośli rejestrują firmę online.
+1:4 | Zawieszenie firmy | Zaznacz i wypełnij też sekcję 12.
+1:5 | Zmiana danych firmy | Zaznacz, gdy zmienia się np. adres lub PKD. Podaj datę zmiany.
+1:6 | Wznowienie firmy | Zaznacz i wypełnij też sekcję 13.
+1:8 | Zamknięcie firmy | Zaznacz i wypełnij też sekcję 14.
+1:10 | NIP | Dziesięć cyfr NIP, bez kresek. | numer NIP | nip
+1:12 | Mężczyzna
+1:20 | Inne obywatelstwo | Nazwa kraju, jeśli masz obywatelstwo inne niż polskie.
+1:28 | Nie posiadam numeru PESEL
+1:33 | Pełnoletność przez małżeństwo | Dotyczy tylko osób niepełnoletnich, które uzyskały pełnoletność, np. przez ślub.
+2:14,2:18,2:21,2:24 | Zgoda na pokazanie w CEIDG | Zaznacz, jeśli ten kontakt ma być widoczny publicznie w internecie.
+2:15,2:19,2:22,2:25 | Sprzeciw wobec pokazania w CEIDG | Zaznacz, jeśli ten kontakt ma pozostać ukryty. To chroni przed spamem.
+2:17 | Nie posiadam adresu e-mail
+2:38,2:40,2:42,2:44,2:46,2:48,2:50,2:52 | Dodatkowy kod PKD | Kolejny rodzaj działalności, pięć znaków. | kody PKD
+2:39,2:41,2:43,2:45,2:47,2:49,2:51,2:53 | Wykreślenie kodu PKD | Zaznacz, jeśli chcesz usunąć kod wpisany obok.
+3:27-3:30,3:36,3:38 | Dodatkowy kod PKD | Kolejny rodzaj działalności w tym miejscu, pięć znaków. | kody PKD
+4:28 | Urząd skarbowy (ciąg dalszy) | Druga linia na nazwę urzędu.
+5:5 | NIP biura rachunkowego | Wypełnij, jeśli księgowość prowadzi biuro. | NIP biura | nip
+5:6 | Księgi rachunkowe (ciąg dalszy) | Zwykle puste. Dotyczy firm, które wybierają pełną księgowość.
+5:8 | Nazwa biura rachunkowego (ciąg dalszy) | Druga linia na nazwę.
+5:23 | Zagraniczny numer identyfikacyjny | Tylko jeśli masz numer podatkowy lub ubezpieczeniowy z innego kraju.
++ 6 2.7 85.3 45 6.5 podpis | Miejscowość i data | Gdzie i kiedy podpisujesz wniosek. | | tekst
++ 6 52 85.3 43 6.5 podpis | Podpis | Własnoręczny podpis przedsiębiorcy lub pełnomocnika.
+5:52 | Wznowiłem działalność w spółce | Data wznowienia: dzień, miesiąc, rok. Tylko dla wspólników spółki cywilnej. | | data
