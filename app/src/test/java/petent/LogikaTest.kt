@@ -39,6 +39,7 @@ class LogikaTest {
         val bez = T.filter { it.length > 12 && u.tlumacz(it) == it }; assertTrue("${bez.size} ${bez.take(8)}", bez.size < 15); println("bez uk: $bez")
         assertNotNull(blad(pole("tekst"), "Шевченко")); assertNull(blad(pole("tekst"), "Shevchenko"))
     }
+    @Test fun szukanie() { val d = probne(tmp); for (w in listOf("meldunek", "samochód", "urodzenie", "pojazd")) assertTrue(w, d.indeks.dokumenty.any { pasuje(temat(w), doSzukania("${it.nazwa} ${it.krotko} ${it.kategoria}")) } || d.sprawy().any { pasuje(temat(w), doSzukania("${it.nazwa} ${it.kto} ${it.kategoria}")) }) }
     @Test fun stany() {
         val d = DokInfo("a", "A", "k", "x"); assertEquals(Stan.AKTUALNY, d.stan()); assertEquals(Stan.NIEAKTUALNY, d.copy(nieaktualny = "2026-12-01").stan())
         val t = LocalDate.of(2027, 1, 18); assertEquals(Stan.WYGASL, d.copy(waznyDo = "2027-01-17").stan(t)); assertEquals(Stan.AKTUALNY, d.copy(waznyDo = "2027-01-17").stan(t.minusDays(1)))

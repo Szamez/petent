@@ -62,4 +62,8 @@ val RODZAJE = linkedMapOf(
 fun uprosc(s: String): String = buildString(s.length) {
     for (c in s.lowercase()) append(when (c) { 'ą' -> 'a'; 'ć' -> 'c'; 'ę' -> 'e'; 'ł' -> 'l'; 'ń' -> 'n'; 'ó' -> 'o'; 'ś' -> 's'; 'ż', 'ź' -> 'z'; else -> c })
 }
+/** Urzędy piszą „pojazd”, a ludzie szukają „samochód”. */
+fun doSzukania(s: String) = uprosc(s).let { if ("pojazd" in it || "auto" in it) "$it samochod" else it }
+/** Bez końcówki, żeby „urodzenie” trafiało w „akt urodzenia”. */
+fun temat(w: String) = w.split(" ").joinToString(" ") { if (it.length >= 6 && it.all(Char::isLetter)) it.dropLast(2) else it }
 fun pasuje(szukane: String, w: String) = uprosc(szukane).split(" ").filter { it.isNotBlank() }.all { it in w }

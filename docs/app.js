@@ -1,0 +1,234 @@
+// Petent w przeglądarce. Te same dane, wzory i tłumaczenia co w aplikacji na Androida; wpisy zostają na urządzeniu.
+import * as L from './logika.js';
+
+const ONLINE = location.hostname.endsWith('.github.io');
+const BAZA = ONLINE ? 'https://raw.githubusercontent.com/Szamez/petent/main/dane/' : new URL('../dane/', location.href).href;
+const DRUK_PO_POLSKU = 'Druk zostaje po polsku, bo taki przyjmuje urząd. Przetłumaczone są objaśnienia.';
+
+// --- pamięć urządzenia
+const P = {
+  czytaj(k, d = null) { try { return JSON.parse(localStorage.getItem('petent.' + k)) ?? d; } catch { return d; } },
+  /** false, gdy przeglądarka nie pozwala zapisać (tryb prywatny, brak miejsca). */
+  zapisz(k, v) { try { if (v == null) localStorage.removeItem('petent.' + k); else localStorage.setItem('petent.' + k, JSON.stringify(v)); return true; } catch { return false; } },
+  klucze(p) { return Object.keys(localStorage).filter(k => k.startsWith('petent.' + p)).map(k => k.slice(7 + p.length)); },
+};
+const zaczete = () => P.klucze('szkic.').map(id => [id, P.czytaj('szkic.' + id)?.kiedy ?? 0]).sort((a, b) => b[1] - a[1]).map(x => x[0]);
+const usunSzkic = id => { P.zapisz('szkic.' + id, null); P.zapisz('foto.' + id, null); import('./formularz.js').then(m => m.zapomnij()); };
+
+// --- dane: każdy plik sprawdzamy z sumą z indeksu i trzymamy pod nią na urządzeniu, więc działa też bez internetu
+const D = {
+  ix: null, sprawy: [], zmiany: [], urz: null, trwa: false,
+  adres: suma => new URL('./dane/' + suma, location.href).href,
+  async schowek() { try { return await caches.open('petent-dane'); } catch { return null; } },
+  async plik(p, ix = D.ix) {
+    const suma = ix.pliki[p]?.[0]; if (!suma) throw new Error('Brak pliku ' + p);
+    const c = await D.schowek(), z = await c?.match(D.adres(suma)); if (z) return z;
+    const r = await fetch(`${BAZA}${p}?${suma.slice(0, 12)}`, {credentials: 'omit'}); if (!r.ok) throw new Error(p + ' ' + r.status);
+    const b = await r.arrayBuffer(), s = [...new Uint8Array(await crypto.subtle.digest('SHA-256', b))].map(x => x.toString(16).padStart(2, '0')).join('');
+    if (s !== suma) throw new Error('Plik ' + p + ' jest uszkodzony');
+    try { await c?.put(D.adres(suma), new Response(b)); } catch { /* brak miejsca: plik działa, tylko się nie zapisze */ }
+    return new Response(b);
+  },
+  json: async (p, ix) => (await D.plik(p, ix)).json(),
+  dokument: (id, ix) => D.json(`dokumenty/${id}.json`, ix),
+  async urzedy() { return D.urz ??= (await D.json('urzedy.json')).map(L.naUrzad); },
+  async przyjmij(ix) {
+    if (ix.format !== 1 || !ix.dokumenty?.length) throw new Error('Zły indeks');
+    const [s, z, j] = await Promise.all([D.json('sprawy.json', ix), D.json('zmiany.json', ix), slownik(J.kod, ix)]);
+    if (!s.length) throw new Error('Brak spraw'); Object.assign(D, {ix, sprawy: s, zmiany: z, urz: null}); J = j;
+  },
+  async start() {
+    const c = await D.schowek(), z = await c?.match(D.adres('indeks'));
+    if (z) try { await D.przyjmij(await z.json()); } catch { D.ix = null; }
+    if (!D.ix) return D.aktualizuj();
+    const sumy = new Set([...Object.values(D.ix.pliki).map(x => D.adres(x[0])), D.adres('indeks')]); for (const k of await c.keys()) if (!sumy.has(k.url)) c.delete(k);
+  },
+  async aktualizuj() {
+    D.trwa = true;
+    try {
+      const r = await fetch(BAZA + 'indeks.json', {cache: 'no-cache', credentials: 'omit'}); if (!r.ok) throw new Error('indeks ' + r.status); const t = await r.text(), ix = JSON.parse(t);
+      if (D.ix && Date.parse(ix.sprawdzono) <= Date.parse(D.ix.sprawdzono)) return false;
+      await D.przyjmij(ix); try { await (await D.schowek())?.put(D.adres('indeks'), new Response(t)); } catch { /* jak wyżej */ } return true;
+    } finally { D.trwa = false; }
+  },
+  dniOdSprawdzenia: () => Math.floor((Date.now() - Date.parse(D.ix.sprawdzono)) / 864e5),
+};
+
+// --- język
+let J = new L.Jezyk(P.czytaj('jezyk') ?? [navigator.language.slice(0, 2)].find(x => x in L.JEZYKI) ?? 'en');
+const slownik = async (kod, ix = D.ix) => new L.Jezyk(kod, kod === 'pl' ? {} : await D.json(`jezyki/${kod}.json`, ix));
+const t = (s, ...nazwy) => nazwy.reduce((x, n, i) => x.replace(`{${i}}`, () => n), J.tlumacz(s));
+
+// --- budowanie ekranu. Napisy w h() są tłumaczone; wpisy użytkownika i nazwy urzędów przechodzą przez surowy().
+const surowy = s => document.createTextNode(s);
+function h(tag, a, ...dzieci) {
+  const [nazwa, ...klasy] = tag.split('.'), e = document.createElement(nazwa || 'div'); if (klasy.length) e.className = klasy.join(' ');
+  for (const [k, v] of Object.entries(a ?? {})) {
+    if (v == null || v === false) continue;
+    if (k.startsWith('on')) e.addEventListener(k.slice(2), v); else if (k === 'aria-label' || k === 'placeholder') e.setAttribute(k, t(v)); else if (k in e && k !== 'list' && typeof v !== 'string') e[k] = v; else e.setAttribute(k, v === true ? '' : v);
+  }
+  if (nazwa === 'button') e.type = 'button';
+  for (const d of dzieci.flat(9)) if (d != null && d !== false) e.append(typeof d === 'string' ? t(d) : d); return e;
+}
+const IKONY = {
+  wstecz: 'M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20z', dalej: 'M8.6 16.6L13.2 12 8.6 7.4 10 6l6 6-6 6z', szukaj: 'M15.5 14h-.8l-.3-.3a6.5 6.5 0 1 0-.7.7l.3.3v.8l5 5 1.5-1.5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z',
+  info: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2zm0-8h-2V7h2z', uwaga: 'M1 21h22L12 2zm12-3h-2v-2h2zm0-4h-2v-4h2z', ok: 'M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z', zamknij: 'M19 6.4L17.6 5 12 10.6 6.4 5 5 6.4 10.6 12 5 17.6 6.4 19 12 13.4 17.6 19 19 17.6 13.4 12z',
+  dokument: 'M14 2H6a2 2 0 0 0-2 2v16c0 1.1.9 2 2 2h12a2 2 0 0 0 2-2V8zm2 16H8v-2h8zm0-4H8v-2h8zm-3-5V3.5L18.5 9z', lista: 'M3 13h2v-2H3zm0 4h2v-2H3zm0-8h2V7H3zm4 4h14v-2H7zm0 4h14v-2H7zM7 7v2h14V7z', punkt: 'M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.700 7-13a7 7 0 0 0-7-7zm0 9.500a2.500 2.500 0 1 1 0-5 2.500 2.500 0 0 1 0 5z',
+  dzwonek: 'M12 22a2 2 0 0 0 2-2h-4c0 1.100.9 2 2 2zm6-6v-5c0-3.100-1.600-5.600-4.500-6.300V4a1.500 1.500 0 0 0-3 0v.7C7.600 5.400 6 7.900 6 11v5l-2 2v1h16v-1z', odswiez: 'M17.700 6.300A8 8 0 1 0 19.700 14h-2.100A6 6 0 1 1 12 6c1.700 0 3.100.7 4.200 1.800L13 11h7V4z', plus: 'M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6z', minus: 'M19 13H5v-2h14z',
+};
+function ik(n, k = '') { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('aria-hidden', 'true'); s.setAttribute('class', 'ik ' + k); const p = document.createElementNS('http://www.w3.org/2000/svg', 'path'); p.setAttribute('d', IKONY[n]); s.append(p); return s; }
+const przyciskIk = (n, opis, klik, a) => h('button.okragly', {'aria-label': opis, onclick: klik, ...a}, ik(n));
+const link = (adres, tekst, klasa = 'tekstowy') => /^(https|mailto|tel):/.test(adres) && h('a.' + klasa, {href: adres, ...(adres.startsWith('https') && {target: '_blank', rel: 'noopener noreferrer'})}, tekst);
+const idz = x => { location.hash = x; };
+const ramka = (...x) => h('div.ramka', null, x), naglowek = x => h('h2', null, x);
+const punkty = l => h('ul.punkty', null, l.map(x => h('li', null, ik('ok'), h('span', null, surowy(L.duza(t(x)))))));
+const para = (n, x) => x?.trim() && h('div', null, h('div.etykieta', null, n), h('div', null, x));
+const uwaga = (x, grozna, ...akcja) => h('div.uwaga' + (grozna ? '.grozna' : ''), null, h('div', null, ik(grozna ? 'uwaga' : 'info'), h('span', null, x)), akcja);
+const pasek = (tytul, ...akcje) => h('header.pasek', null, przyciskIk('wstecz', 'Wróć', wroc), h('h1', {hidden: !tytul}, tytul), !tytul && h('span.reszta'), akcje);
+const strona = (...x) => h('main', null, x);
+/** Pytanie z dwoma przyciskami albo sam komunikat. */
+function okno(tytul, tresc, tak, akcja) {
+  const o = h('dialog', null, tytul && h('h2', null, tytul), typeof tresc === 'string' ? h('p', null, tresc) : tresc, h('div.wiersz.prawo', null, akcja && h('button.tekstowy', {onclick: () => o.close()}, 'Anuluj'), h(akcja ? 'button.glowny' : 'button.tekstowy', {onclick: () => { o.close(); akcja?.(); }}, tak ?? 'Rozumiem')));
+  o.addEventListener('close', () => o.remove()); document.body.append(o); o.showModal(); return o;
+}
+function wyborJezyka() {
+  const s = h('select.jezyk', {'aria-label': 'Język', onchange: async () => { try { J = await slownik(s.value); P.zapisz('jezyk', s.value); } catch { okno(null, 'Nie udało się pobrać danych. Sprawdź połączenie z internetem.'); } rysuj(true); }}, Object.entries(L.JEZYKI).map(([k, n]) => h('option', {value: k}, surowy(n)))); s.value = J.kod; return s;
+}
+
+// --- wspólne części ekranów
+function numerek(d) {
+  const s = L.stan(d), zly = s === 'NIEAKTUALNY' || s === 'WYGASL', to = L.uprosc(d.skrot || '') === L.uprosc(d.nazwa), zacz = zaczete().includes(d.id);
+  const st = {NIEAKTUALNY: 'Urząd zmienił wzór', WYGASL: 'Wzór już nie obowiązuje', PRZYSZLY: `Obowiązuje od ${L.dataPl(d.waznyOd)}`, AKTUALNY: zacz ? 'Zaczęty, dokończ' : ''}[s];
+  return h('a.numerek' + (zly ? '.zly' : ''), {href: '#dok:' + d.id}, odcinek(d, 88, 18, 25), h('span.opis', null, h('b', null, to ? d.krotko : d.nazwa), !to && h('small', null, d.krotko), st && h('small.stan', null, st)));
+}
+function odcinek(d, szer, maly, duzy) {
+  const n = t(d.skrot || d.nazwa), zw = n.length > 8 ? maly : duzy, e = h('span.odcinek', null, surowy(n));
+  // Cyrylica nie ma wąskiej czcionki numerka, więc najdłuższe słowo zmniejszamy do szerokości odcinka.
+  e.style.fontSize = (/[\u0400-\u04FF]/.test(n) ? Math.min(zw, szer / (.66 * Math.max(...n.split(/[ -]/).map(x => x.length)))) : zw) + 'px'; return e;
+}
+function wierszSprawy(s) {
+  const pl = s.koszt.split('.')[0].split(', a')[0]; let k = t(pl); if (k === pl && t(s.koszt) !== s.koszt) k = t(s.koszt).split('. ')[0].replace(/\.$/, ''); if (k.length > 42) k = k.slice(0, 40).replace(/ \S*$/, '') + '…';
+  return h('a.ramka.wiersz', {href: '#sprawa:' + s.id}, h('span.reszta', null, h('b', null, s.nazwa), s.nieaktualna ? h('small.blad', null, 'Urząd zmienił informacje, sprawdź u źródła') : h('small', null, surowy(L.duza([t(s.online ? 'Online' : 'Bez drogi online'), /^.\p{Lu}/u.test(k) ? k : k.charAt(0).toLowerCase() + k.slice(1)].filter(Boolean).join(', '))))), ik('dalej'));
+}
+async function sprawdz() { try { await D.aktualizuj(); komunikat = 'Sprawdzone. Masz najnowsze dane, jakie przygotował Petent.'; } catch { komunikat = 'Nie udało się połączyć. Zostają dane zapisane w telefonie.'; } rysuj(true); }
+let komunikat = null;
+const pokazKomunikat = () => { const k = komunikat; komunikat = null; return k && uwaga(k); };
+const sprawdzTeraz = () => h('button.obrys', {disabled: D.trwa, onclick: e => { e.currentTarget.disabled = true; e.currentTarget.textContent = t('Sprawdzam…'); sprawdz(); }}, D.trwa ? 'Sprawdzam…' : 'Sprawdź teraz');
+const stareDane = () => { const n = D.dniOdSprawdzenia(); return n > 3 && uwaga(`Dane sprawdzono ${L.ile(n, 'dzień', 'dni', 'dni')} temu. Połącz się z internetem, żeby mieć pewność, że wzory są aktualne.`, false, sprawdzTeraz()); };
+const nowe = () => { const c = P.czytaj('czytane', []); return D.zmiany.filter(z => !c.includes(z.id)); };
+const szukajka = (w, zmien, podpowiedz) => { const i = h('input', {type: 'search', placeholder: podpowiedz, 'aria-label': podpowiedz, enterkeyhint: 'search', autocomplete: 'off', oninput: () => zmien(i.value)}); i.value = w; return h('label.szukajka', null, ik('szukaj'), i); };
+const naTelefonie = () => navigator.standalone === false && !matchMedia('(display-mode: standalone)').matches && !P.czytaj('bezInstalacji');
+const teksty = (...x) => L.doSzukania(x.join(' ') + ' ' + x.map(y => t(y)).join(' '));
+
+// --- ekrany
+const pamiec = {szukaj: '', sprawy: '', kat: 'Popularne', urzad: '', rodzaj: 'gmina'};
+const EKRANY = {
+  '': () => {
+    const kat = Map.groupBy ? Map.groupBy(D.ix.dokumenty, d => d.kategoria) : D.ix.dokumenty.reduce((m, d) => m.set(d.kategoria, [...(m.get(d.kategoria) ?? []), d]), new Map()), z = zaczete().map(id => D.ix.dokumenty.find(d => d.id === id)).filter(Boolean);
+    return strona(h('div.tytul', null, h('h1', null, surowy('Petent')), wyborJezyka(), h('a.okragly', {href: '#szukaj', 'aria-label': 'Szukaj'}, ik('szukaj')), h('a.okragly', {href: '#o', 'aria-label': 'O aplikacji'}, ik('info'))),
+      naTelefonie() && h('div.uwaga', null, h('b', null, 'Zainstaluj Petenta na iPhonie'), h('span', null, 'W Safari dotknij przycisku udostępniania (kwadrat ze strzałką w górę), a potem „Do ekranu początkowego”. Petent będzie działał jak zwykła aplikacja, a zaczęte formularze nie znikną po kilku dniach.'), h('button.obrys', {onclick: e => { P.zapisz('bezInstalacji', true); e.currentTarget.parentNode.remove(); }}, 'Rozumiem')),
+      stareDane(), z.length > 0 && [naglowek('Zaczęte'), z.map(numerek)], naglowek('Wybierz rodzaj dokumentu'),
+      [...new Set([...Object.keys(L.KATEGORIE), ...kat.keys()])].filter(k => kat.has(k)).map(k => h('a.ramka.wiersz', {href: '#kat:' + encodeURIComponent(k)}, h('span.reszta', null, h('span.duzy', null, k), h('small', null, L.KATEGORIE[k] ?? '')), h('span.ile', null, surowy('' + kat.get(k).length)), ik('dalej'))));
+  },
+  kat: k => [pasek(k), strona(D.ix.dokumenty.filter(d => d.kategoria === k).map(numerek))],
+  szukaj: () => {
+    const wyniki = h('div.lista'), pokaz = w => {
+      pamiec.szukaj = w; if (!w.trim()) return wyniki.replaceChildren();
+      const d = D.ix.dokumenty.filter(x => L.pasuje(L.temat(w), teksty(x.nazwa, x.krotko, x.kategoria, x.skrot))), s = D.sprawy.filter(x => L.pasuje(L.temat(w), teksty(x.nazwa, x.kto, x.kategoria)));
+      wyniki.replaceChildren(...[!d.length && !s.length && h('p', null, surowy(t('Nic nie pasuje do „{0}”. Spróbuj innego słowa, np. nazwy formularza albo urzędu.', w))), d.length && naglowek('Dokumenty'), ...d.map(numerek), s.length && naglowek('Sprawy'), ...s.map(wierszSprawy)].filter(Boolean));
+    };
+    pokaz(pamiec.szukaj); const pole = szukajka(pamiec.szukaj, pokaz, 'Np. meldunek, samochód, urodzenie'); setTimeout(() => !pamiec.szukaj && pole.querySelector('input').focus()); return [pasek('Szukaj'), strona(pole, wyniki)];
+  },
+  dok: async id => {
+    const i = D.ix.dokumenty.find(d => d.id === id); if (!i) return EKRANY[''](); const d = await D.dokument(id), s = L.stan(i), zly = s === 'NIEAKTUALNY' || s === 'WYGASL', zacz = zaczete().includes(id), sp = D.sprawy.filter(x => x.dokumenty?.includes(id));
+    return [pasek(''), strona(
+      zly && uwaga(s === 'WYGASL' ? `Ten wzór obowiązywał do ${L.dataPl(i.waznyDo)}. Urząd nie przyjmie już takiego druku.` : 'Ten wzór jest nieaktualny. Urząd go zmienił, a aplikacja nie zdążyła jeszcze przygotować nowego. Nie korzystaj z niego, bo wrócisz z niczym.', true, i.nastepca ? h('a.obrys', {href: '#dok:' + i.nastepca}, 'Przejdź do nowego wzoru') : link(d.strona, 'Pobierz aktualny ze strony urzędu', 'obrys')),
+      h('div.numerek.wielki' + (zly ? '.zly' : ''), null, odcinek(i, 112, 26, 38), h('span.opis', null, L.uprosc(i.skrot || '') !== L.uprosc(d.nazwa) && h('h1.duzy', null, d.nazwa), h('span', null, d.krotko))),
+      !zly && h('div.aktualny', null, ik('ok'), h('span', null, s === 'PRZYSZLY' ? `Ten wzór obowiązuje dopiero od ${L.dataPl(i.waznyOd)}.` : 'Wzór aktualny' + (i.sprawdzono ? `, sprawdzony ${L.dataPl(i.sprawdzono)}` : ''))),
+      h('a.' + (zly ? 'obrys' : 'glowny'), {href: '#druk:' + id}, zly ? 'Pokaż stary wzór mimo to' : zacz ? 'Dokończ wypełnianie' : d.tryb === 'druk' || !d.tryb ? 'Otwórz i wypełnij' : 'Otwórz wzór'),
+      zacz && h('button.tekstowy', {onclick: () => okno('Usunąć wpisane dane?', 'Formularz będzie znowu pusty. Tego nie da się cofnąć.', 'Usuń dane', () => { usunSzkic(id); rysuj(true); })}, 'Usuń wpisane dane'),
+      J.kod !== 'pl' && uwaga(DRUK_PO_POLSKU), d.trybOpis && uwaga(d.trybOpis), d.przygotuj?.length > 0 && ramka(naglowek('Przygotuj, zanim zaczniesz'), punkty(d.przygotuj)),
+      ramka(para('Kiedy', d.kiedy), para('Gdzie', d.gdzie), para('Warto wiedzieć', d.uwaga)), sp.length > 0 && [naglowek('Do jakiej sprawy'), sp.map(wierszSprawy)],
+      h('small', null, `Wzór: ${d.wersja}`), link(d.strona, 'Zobacz stronę urzędu'))];
+  },
+  sprawy: () => {
+    const l = h('div.lista'), kat = h('div.zetony'), pokaz = () => {
+      const w = pamiec.sprawy, x = w.trim() ? D.sprawy.filter(s => L.pasuje(L.temat(w), teksty(s.nazwa, s.kto, s.kategoria) + L.uprosc(' ' + (s.przygotuj ?? []).join(' ')))) : D.sprawy.filter(s => pamiec.kat === 'Popularne' ? s.popularna : s.kategoria === pamiec.kat);
+      kat.hidden = !!w.trim(); kat.replaceChildren(...['Popularne', ...new Set(D.sprawy.map(s => s.kategoria))].map(k => h('button.zeton', {'aria-pressed': '' + (k === pamiec.kat), onclick: () => { pamiec.kat = k; const g = kat.scrollLeft; pokaz(); kat.scrollLeft = g; }}, k)));
+      l.replaceChildren(...(x.length ? x.map(wierszSprawy) : [h('p', null, 'Nie ma takiej sprawy. Spróbuj innego słowa.')]));
+    };
+    pokaz(); return strona(h('h1', null, 'Sprawy urzędowe'), szukajka(pamiec.sprawy, w => { pamiec.sprawy = w; pokaz(); }, 'Co chcesz załatwić?'), kat, l);
+  },
+  sprawa: id => {
+    const s = D.sprawy.find(x => x.id === id); if (!s) return EKRANY.sprawy(); const d = (s.dokumenty ?? []).map(x => D.ix.dokumenty.find(y => y.id === x)).filter(x => x && L.stan(x) !== 'PRZYSZLY'), e = s.email;
+    const droga = (n, tak, opis, akcja) => h('div.droga', null, h('span.znak' + (tak ? '.tak' : ''), {role: 'img', 'aria-label': tak ? 'Tak' : 'Nie'}, ik(tak ? 'ok' : 'zamknij')), h('div', null, h('b', null, n), opis, akcja)), tekst = x => x && h('p', null, x);
+    return [pasek(''), strona(h('h1', null, s.nazwa), s.nieaktualna && uwaga('Urząd zmienił stronę z tą sprawą. Zanim pójdziesz, porównaj kwoty i terminy ze źródłem.', true, link(s.zrodlo, 'Otwórz stronę urzędu', 'obrys')), h('p', null, s.kto ?? ''),
+      ramka(para('Koszt', s.koszt), para('Termin', s.termin), para('Ile się czeka', s.czas)), s.przygotuj?.length > 0 && ramka(naglowek('Co przygotować'), punkty(s.przygotuj)), d.length > 0 && [naglowek('Dokumenty do wypełnienia'), d.map(numerek)],
+      ramka(naglowek('Jak to załatwić'), droga('Przez internet', !!s.online, tekst(s.online ? s.onlineOpis : 'Tej sprawy nie załatwisz online.'), s.online && link(s.online, 'Otwórz stronę')),
+        e?.rodzaj === 'tak' ? droga('E-mailem', true, [h('p', null, surowy(e.adres)), tekst(e.opis)], link('mailto:' + e.adres, 'Napisz wiadomość')) : e?.rodzaj === 'opis' ? droga('E-mailem', true, tekst(e.opis)) : e?.rodzaj === 'pytania' ? droga('E-mailem', false, h('p', null, surowy(t('Tylko pytania: {0}. Wniosku tak nie złożysz.', e.adres))), link('mailto:' + e.adres, 'Zadaj pytanie')) : droga('E-mailem', false, tekst('Zwykły e-mail nie wystarczy, urząd zostawi taki wniosek bez rozpoznania.')),
+        droga('Osobiście lub pocztą', !!s.gdzie, s.gdzie || s.osobiscie ? [tekst(s.gdzie), tekst(s.osobiscie)] : tekst('Tej sprawy nie załatwia się w okienku.'), s.urzad in L.RODZAJE && h('button.tekstowy', {onclick: () => { pamiec.rodzaj = s.urzad; pamiec.urzad = ''; idz('urzedy'); }}, 'Znajdź urząd'))),
+      s.uwaga && uwaga(s.uwaga), s.sprawdzono && h('small', null, `Sprawdzone ze źródłem ${L.dataPl(s.sprawdzono)}`), link(s.zrodlo, 'Źródło: strona urzędu'))];
+  },
+  urzedy: async () => {
+    const wsz = await D.urzedy(), {Mapa} = await import('./mapa.js'), miejsce = h('div.miejsce'), zet = h('div.zetony'), mapa = new Mapa({h, ik, t, surowy, link, P, L, okno, przyciskIk, kod: () => J.kod});
+    const pokaz = () => {
+      const w = pamiec.urzad, tego = wsz.filter(u => u.rodzaj === pamiec.rodzaj);
+      zet.replaceChildren(...Object.entries(L.RODZAJE).map(([k, n]) => h('button.zeton', {'aria-pressed': '' + (k === pamiec.rodzaj), onclick: () => { pamiec.rodzaj = k; const g = zet.scrollLeft; pokaz(); zet.scrollLeft = g; }}, n)));
+      const pasz = pamiec.rodzaj === 'paszporty' && h('small', null, 'Paszport wyrobisz też w terenowych punktach paszportowych. Ich adresy są na stronie urzędu wojewódzkiego.');
+      if (!w.trim()) { miejsce.className = 'miejsce'; miejsce.replaceChildren(...[pasz, mapa.e].filter(Boolean)); mapa.pokaz(tego); return; }
+      const x = tego.filter(u => L.pasuje(w, u.szukane)).sort((a, b) => L.uprosc(b.miasto).startsWith(L.uprosc(w.trim())) - L.uprosc(a.miasto).startsWith(L.uprosc(w.trim())));
+      miejsce.className = 'lista'; miejsce.replaceChildren(...[pasz, !x.length && h('p', null, 'Nie ma tu takiego urzędu. Sprawdź pisownię albo wpisz nazwę powiatu, bo niektóre urzędy obsługują kilka gmin.'), ...x.slice(0, 60).map(u => ramka(h('b', null, surowy(u.nazwa)), h('div', null, surowy(L.adresPocztowy(u))), u.ade && h('small', null, surowy('e-Doręczenia: ' + u.ade)), mapa.przyciski(u))), x.length > 60 && h('small', null, `Pokazuję 60 z ${x.length}. Doprecyzuj miejscowość.`), h('small', null, 'Dane: Katalog Podmiotów Publicznych, dane.gov.pl. Przed wizytą zadzwoń i sprawdź godziny przyjęć.')].filter(Boolean));
+    };
+    pokaz(); return Object.assign(h('main.mapowy', null, h('h1', null, 'Znajdź urząd'), szukajka(pamiec.urzad, w => { pamiec.urzad = w; pokaz(); }, 'Miasto, gmina lub kod pocztowy'), zet, miejsce), {koniec: () => mapa.koniec()});
+  },
+  powiadomienia: () => {
+    const n = nowe().map(z => z.id); P.zapisz('czytane', D.zmiany.map(z => z.id)); const R = {nieaktualny: ['Nieaktualny', 'zly'], naprawiony: ['Znowu aktualny', 'dobry'], zmiana: ['Co się zmieniło', 'zmiana'], zapowiedz: ['Zapowiedź', 'zapowiedz']};
+    return strona(h('div.tytul', null, h('h1', null, 'Powiadomienia'), sprawdzTeraz()), pokazKomunikat(), stareDane(), h('small', null, 'Ta wersja nie wysyła powiadomień. Zmiany zobaczysz tu po otwarciu Petenta.'),
+      !D.zmiany.length && h('p', null, 'Na razie nic się nie zmieniło. Gdy urząd zmieni wzór, przeczytasz tu, co dokładnie i czy aplikacja ma już nowy.'),
+      D.zmiany.map(z => h(z.cel ? 'a.ramka' : 'div.ramka', z.cel ? {href: `#${z.typ === 'sprawa' ? 'sprawa' : 'dok'}:${z.cel}`} : null, h('div.wiersz', null, h('span.plakietka.' + (R[z.rodzaj] ?? R.zapowiedz)[1], null, (R[z.rodzaj] ?? R.zapowiedz)[0]), h('small', null, L.dataPl(z.data)), n.includes(z.id) && h('small.stan', null, 'Nowe')), h('b', null, z.tytul), h('div', null, z.tresc), z.lista?.length > 0 && punkty(z.lista))));
+  },
+  o: () => [pasek('O aplikacji'), strona(pokazKomunikat(), h('p.haslo', null, 'Znasz to: brakuje jednego załącznika, rubryka wypełniona nie tak, proszę wrócić jutro.', surowy(' '), h('b', null, 'Urzędniczy ping-pong.')),
+    h('p', null, 'Petent powstał po to, żeby już nigdy nie trzeba było niepotrzebnie wracać do urzędu i znowu stać w tych kolejkach. Sprawdź przed wyjściem z domu, co wypełnić, co zabrać i czy w ogóle trzeba tam jechać.'), uwaga('Petent to nieoficjalna aplikacja. Nie jest powiązana z żadnym urzędem i nie zastępuje porady prawnej ani podatkowej.'),
+    ramka(naglowek('Język'), wyborJezyka(), h('div', null, DRUK_PO_POLSKU)),
+    ramka(naglowek('Skąd wiadomo, że wzory są aktualne'), h('div', null, 'Dwa razy dziennie automat porównuje wzory i opisy spraw ze stronami urzędów. Gdy coś się zmieni, przygotowuje nową wersję i daje znać w powiadomieniach.'), h('div', null, `Ostatnie sprawdzenie: ${L.dataPl(D.ix.sprawdzono)}`), sprawdzTeraz()),
+    ramka(naglowek('Twoje dane'), h('div', null, 'To, co wpisujesz, zostaje na tym urządzeniu i nigdzie nie jest wysyłane. Petent nie ma kont, reklam ani śledzenia. Kto dostanie gotowy PDF, decydujesz Ty.'), h('button.obrys', {onclick: () => okno('Usunąć wszystkie wpisane dane?', 'Znikną wszystkie zaczęte formularze i zdjęcia. Tego nie da się cofnąć.', 'Usuń wszystko', () => { zaczete().forEach(usunSzkic); P.klucze('foto.').forEach(usunSzkic); P.zapisz('adresy', null); komunikat = 'Wszystkie wpisane dane zostały usunięte z telefonu.'; rysuj(); })}, 'Usuń wszystkie wpisane dane')),
+    ramka(naglowek('Mapa i lokalizacja'), h('div', null, 'Aplikacja czyta położenie telefonu tylko na ekranie mapy, żeby pokazać najbliższe urzędy. Nie zapisuje go i nikomu nie wysyła. Serwer mapy widzi, który fragment mapy oglądasz, a usługa adresowa GUGiK, o które urzędy pyta aplikacja.'), h('small', null, 'Mapa: OpenFreeMap, © OpenMapTiles, dane © autorzy OpenStreetMap. Urzędy: Katalog Podmiotów Publicznych, dane.gov.pl. Punkty adresowe: GUGiK. Miejscowości: GeoNames, CC BY 4.0.')),
+    h('small', null, 'Wersja w przeglądarce. Czcionka Barlow, licencja OFL 1.1. Mapa: MapLibre, licencja BSD.'), link('https://github.com/Szamez/petent', 'Kod i dane źródłowe'))],
+  druk: async id => { const m = await import('./formularz.js'); return m.formularz(await doDruku(id)); },
+  gotowe: async id => { const m = await import('./formularz.js'); return m.gotowe(await doDruku(id)); },
+};
+
+const doDruku = async (id, ix = D.ix) => ({h, ik, t, surowy, okno, przyciskIk, P, L, naglowek, punkty, ramka, uwaga, wroc, kod: () => J.kod, d: await D.dokument(id, ix), plik: p => D.plik('dokumenty/' + p, ix)});
+
+// --- nawigacja: adres po „#” to ekran, więc działa gest cofania
+const ZAKLADKI = [['', 'Dokumenty', 'dokument'], ['sprawy', 'Sprawy', 'lista'], ['urzedy', 'Urzędy', 'punkt'], ['powiadomienia', 'Powiadomienia', 'dzwonek']];
+const app = document.getElementById('app'), przewin = {}; let nr = 0, ostatni = '', glebokosc = 0, sprzatnij = null;
+let kierunek = 'dalej'; function wroc() { if (glebokosc > 0) history.back(); else { cofam = true; idz(''); } } let cofam = false;
+async function rysuj(wMiejscu = false) {
+  const n = ++nr, adres = location.hash.slice(1), [e, ...r] = adres.split(':'), id = decodeURIComponent(r.join(':')); if (ostatni !== adres) przewin[ostatni] = wys; const y = wMiejscu ? scrollY : przewin[adres] ?? 0;
+  let x; try { x = await (EKRANY[e] ?? EKRANY[''])(id); } catch (b) { console.error(b); x = strona(uwaga('Nie udało się pobrać danych. Sprawdź połączenie z internetem.', true, h('button.obrys', {onclick: () => (D.ix ? rysuj() : start())}, 'Spróbuj jeszcze raz')), D.ix && h('a.tekstowy', {href: '#'}, 'Dokumenty')); }
+  if (n !== nr) return; sprzatnij?.(); x = [x].flat(); sprzatnij = x.map(q => q?.koniec).find(Boolean);
+  document.documentElement.lang = J.kod; const zak = ZAKLADKI.some(z => z[0] === e), ile = nowe().length;
+  const z = x => ZAKLADKI.findIndex(q => q[0] === x.split(':')[0]), ruch = z(adres) >= 0 && z(ostatni) >= 0 ? (z(adres) < z(ostatni) ? 'wstecz' : 'dalej') : kierunek;
+  if (!wMiejscu && n > 1 && adres !== ostatni) x.filter(Boolean).forEach(q => q.classList.add('wejscie', ruch)); app.className = e; app.replaceChildren(...x.filter(Boolean), ...(zak ? [h('nav', {'aria-label': 'Menu główne'}, ZAKLADKI.map(([k, naz, i]) => h('a', {href: '#' + k, 'aria-current': k === e && 'page'}, h('span.kapsulka', null, ik(i), k === 'powiadomienia' && ile > 0 && h('span.liczba', null, surowy('' + ile))), h('span', null, naz))))] : []));
+  ostatni = adres; scrollTo(0, y); if (!wMiejscu && n > 1) { const g = [...app.querySelectorAll('h1')].find(q => q.textContent); if (g && !app.contains(document.activeElement)) { g.tabIndex = -1; g.focus({preventScroll: true}); } }
+}
+let wys = 0; addEventListener('scroll', () => { wys = scrollY; }, {passive: true});
+history.scrollRestoration = 'manual'; addEventListener('popstate', () => { const g = history.state?.g; kierunek = g != null && g < glebokosc || cofam ? 'wstecz' : 'dalej'; cofam = false; glebokosc = g ?? glebokosc; });
+addEventListener('hashchange', () => { if (history.state?.g == null) history.replaceState({g: ++glebokosc}, ''); rysuj(); });
+
+// Klawiatura iPhone'a zasłania dół strony, więc ekran formularza dopasowujemy do widocznego kawałka.
+const okienko = () => { const v = visualViewport; document.documentElement.style.setProperty('--wys', v.height + 'px'); document.documentElement.style.setProperty('--gora', v.offsetTop + 'px'); };
+visualViewport.addEventListener('resize', okienko); visualViewport.addEventListener('scroll', okienko); okienko();
+
+async function start() {
+  history.replaceState({g: 0}, '');
+  try { await D.start(); } catch (b) { console.error(b); }
+  if (!D.ix) { nr++; return app.replaceChildren(strona(uwaga('Nie udało się pobrać danych. Sprawdź połączenie z internetem.', true, h('button.obrys', {onclick: start}, 'Spróbuj jeszcze raz')))); }
+  if (J.kod !== 'pl' && !J.s.size) try { J = await slownik(J.kod); } catch { J = new L.Jezyk('pl'); }
+  await rysuj();
+  // Świeższe dane odświeżają ekran tylko wtedy, gdy nikt nie wypełnia formularza ani nie szuka.
+  if (D.dniOdSprawdzenia() >= 0) D.aktualizuj().then(z => z && !/^#(druk|gotowe|szukaj|urzedy)/.test(location.hash) && !app.contains(document.activeElement?.closest?.('input')) && rysuj(true)).catch(() => {});
+}
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+start();

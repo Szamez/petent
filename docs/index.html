@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<!-- Tylko własne skrypty; sieć: dane Petenta, mapa i adresy urzędów. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; manifest-src 'self'; img-src 'self' blob: data: https://tiles.openfreemap.org; connect-src 'self' https://raw.githubusercontent.com https://tiles.openfreemap.org https://services.gugik.gov.pl; worker-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Petent</title>
+<meta name="theme-color" content="#EEF1F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12181A" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Petent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikona.svg">
+<link rel="apple-touch-icon" href="ikona-180.png">
+<link rel="stylesheet" href="styl.css">
+</head>
+<body><div id="app"><div class="kolko" role="status" aria-label="Petent"></div></div><noscript>Petent potrzebuje włączonego JavaScriptu.</noscript><script type="module" src="app.js"></script></body>
+</html>

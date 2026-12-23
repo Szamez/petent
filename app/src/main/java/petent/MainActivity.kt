@@ -6,6 +6,10 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.EaseOut
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -30,8 +34,10 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -78,31 +84,36 @@ enum class Zakladka(val nazwa: String, val ikona: ImageVector) { DOKUMENTY("Doku
     var zakladka by rememberSaveable { mutableStateOf(poczatkowa) }
     var stos by rememberSaveable(stateSaver = listSaver<List<String>, String>({ it }, { it })) { mutableStateOf(start) }
     var rodzajUrzedu by rememberSaveable { mutableStateOf("gmina") }
-    val pamiec = rememberSaveableStateHolder()
+    val pamiec = rememberSaveableStateHolder(); var ruch by remember { mutableIntStateOf(0) }
     LaunchedEffect(Unit) { if (sprawdzaj) m.aktualizuj(false) }
-    LaunchedEffect(otworz) { if (otworz == "powiadomienia") { zakladka = Zakladka.POWIADOMIENIA; stos = emptyList(); otwarto() } }
-    val idz: (String) -> Unit = { stos = stos + it }
-    val wroc = { pamiec.removeState(stos.last()); stos = stos.dropLast(1) }
-    BackHandler(stos.isNotEmpty() || zakladka != Zakladka.DOKUMENTY) { if (stos.isNotEmpty()) wroc() else zakladka = Zakladka.DOKUMENTY }
+    LaunchedEffect(otworz) { if (otworz == "powiadomienia") { ruch = 1; zakladka = Zakladka.POWIADOMIENIA; stos = emptyList(); otwarto() } }
+    // Nowy ekran łagodnie się pojawia: z prawej, gdy idziemy dalej, i z lewej, gdy wracamy. Pierwszy ekran stoi od razu.
+    val gdzie = stos.lastOrNull() ?: zakladka.name; val wejscie = remember(gdzie) { Animatable(if (ruch == 0) 1f else 0f) }
+    LaunchedEffect(gdzie) { wejscie.animateTo(1f, tween(320, easing = EaseOut)) }
+    val pojawianie = Modifier.graphicsLayer { alpha = wejscie.value; translationX = (1 - wejscie.value) * ruch * 10.dp.toPx() }
+    val naZakladke: (Zakladka) -> Unit = { ruch = if (it < zakladka) -1 else 1; zakladka = it }
+    val idz: (String) -> Unit = { ruch = 1; stos = stos + it }
+    val wroc = { ruch = -1; pamiec.removeState(stos.last()); stos = stos.dropLast(1) }
+    BackHandler(stos.isNotEmpty() || zakladka != Zakladka.DOKUMENTY) { if (stos.isNotEmpty()) wroc() else naZakladke(Zakladka.DOKUMENTY) }
     val e = stos.lastOrNull()
-    if (e != null) pamiec.SaveableStateProvider(e) {
+    Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) { if (e != null) Box(pojawianie) { pamiec.SaveableStateProvider(e) {
         val id = e.substringAfter(':')
         when (e.substringBefore(':')) {
             "kat" -> EkranKategorii(m, id, idz, wroc)
             "dok" -> EkranDokumentu(m, id, idz, wroc)
             "druk" -> EkranFormularza(m, id, wroc)
-            "sprawa" -> EkranSprawy(m, id, idz, { rodzajUrzedu = it; stos = emptyList(); zakladka = Zakladka.URZEDY }, wroc)
+            "sprawa" -> EkranSprawy(m, id, idz, { ruch = 1; rodzajUrzedu = it; stos = emptyList(); zakladka = Zakladka.URZEDY }, wroc)
             "szukaj" -> EkranSzukania(m, idz, wroc)
             else -> EkranOAplikacji(m, wroc)
         }
-    } else Scaffold(bottomBar = {
+    } } else Scaffold(bottomBar = {
         NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceContainer) {
             Zakladka.entries.forEach { z ->
-                NavigationBarItem(z == zakladka, { zakladka = z }, { BadgedBox({ if (z == Zakladka.POWIADOMIENIA && m.nowe > 0) Badge { Surowy("${m.nowe}") } }) { Icon(z.ikona, null) } }, label = { Text(z.nazwa, style = MaterialTheme.typography.labelSmall, fontSize = 12.sp, maxLines = 1, softWrap = false, overflow = androidx.compose.ui.text.style.TextOverflow.Visible) })
+                NavigationBarItem(z == zakladka, { naZakladke(z) }, { BadgedBox({ if (z == Zakladka.POWIADOMIENIA && m.nowe > 0) Badge { Surowy("${m.nowe}") } }) { Icon(z.ikona, null) } }, label = { Text(z.nazwa, style = MaterialTheme.typography.labelSmall, fontSize = 12.sp, maxLines = 1, softWrap = false, overflow = androidx.compose.ui.text.style.TextOverflow.Visible) })
             }
         }
     }) { p ->
-        Box(Modifier.fillMaxSize().padding(p)) {
+        Box(Modifier.fillMaxSize().padding(p).then(pojawianie)) {
             pamiec.SaveableStateProvider(zakladka.name) {
                 when (zakladka) {
                     Zakladka.DOKUMENTY -> EkranGlowny(m, idz)
@@ -112,5 +123,5 @@ enum class Zakladka(val nazwa: String, val ikona: ImageVector) { DOKUMENTY("Doku
                 }
             }
         }
-    }
+    } }
 }

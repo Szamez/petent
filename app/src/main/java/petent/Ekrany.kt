@@ -198,7 +198,7 @@ private fun rozmiar(s: String, szer: Int, zwykly: Int) = if (s.none { it in '\u0
     Scaffold(topBar = { Pasek("Szukaj", wroc) }) { p ->
         Column(Modifier.padding(p).padding(horizontal = 20.dp)) {
             Szukajka(w, { w = it }, "Np. meldunek, samochód, urodzenie", Modifier.focusRequester(fokus))
-            val d = m.dokumenty.filter { pasuje(w, uprosc("${it.nazwa} ${it.krotko} ${it.kategoria} ${it.skrot} ${t(it.nazwa)} ${t(it.krotko)} ${t(it.kategoria)}")) }; val s = m.sprawy.filter { pasuje(w, uprosc("${it.nazwa} ${it.kto} ${it.kategoria} ${t(it.nazwa)} ${t(it.kto)} ${t(it.kategoria)}")) }
+            val d = m.dokumenty.filter { pasuje(temat(w), doSzukania("${it.nazwa} ${it.krotko} ${it.kategoria} ${it.skrot} ${t(it.nazwa)} ${t(it.krotko)} ${t(it.kategoria)}")) }; val s = m.sprawy.filter { pasuje(temat(w), doSzukania("${it.nazwa} ${it.kto} ${it.kategoria} ${t(it.nazwa)} ${t(it.kto)} ${t(it.kategoria)}")) }
             LazyColumn(contentPadding = PaddingValues(0.dp, 16.dp, 0.dp, 32.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 if (w.isBlank()) return@LazyColumn
                 if (d.isEmpty() && s.isEmpty()) item { Surowy(t("Nic nie pasuje do „{0}”. Spróbuj innego słowa, np. nazwy formularza albo urzędu.", w), style = MaterialTheme.typography.bodyMedium) }
@@ -256,7 +256,7 @@ private fun krotkiKoszt(k: String): String { val pl = k.substringBefore('.').sub
     Row(verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
             Text(s.nazwa, style = MaterialTheme.typography.titleSmall)
-            Text(if (s.nieaktualna.isNotEmpty()) "Urząd zmienił informacje, sprawdź u źródła" else listOf(t(if (s.online.isNotEmpty()) "Online" else "Bez drogi online"), krotkiKoszt(s.koszt).let { if (it.length > 42) it.take(40).substringBeforeLast(' ') + "…" else it }.replaceFirstChar { it.lowercase() }).filter { it.isNotEmpty() }.joinToString(", ") { it }.replaceFirstChar { it.uppercase() }, style = MaterialTheme.typography.bodySmall, color = if (s.nieaktualna.isNotEmpty()) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(if (s.nieaktualna.isNotEmpty()) "Urząd zmienił informacje, sprawdź u źródła" else listOf(t(if (s.online.isNotEmpty()) "Online" else "Bez drogi online"), krotkiKoszt(s.koszt).let { if (it.length > 42) it.take(40).substringBeforeLast(' ') + "…" else it }.let { k -> if (k.getOrNull(1)?.isUpperCase() == true) k else k.replaceFirstChar { it.lowercase() } }).filter { it.isNotEmpty() }.joinToString(", ") { it }.replaceFirstChar { it.uppercase() }, style = MaterialTheme.typography.bodySmall, color = if (s.nieaktualna.isNotEmpty()) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurfaceVariant)
         }
         Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
     }
@@ -268,7 +268,7 @@ private fun krotkiKoszt(k: String): String { val pl = k.substringBefore('.').sub
         item { Text("Sprawy urzędowe", Modifier.padding(vertical = 7.dp).semantics { heading() }, style = MaterialTheme.typography.headlineMedium) }
         item { Szukajka(w, { w = it }, "Co chcesz załatwić?") }
         if (w.isBlank()) item { Row(Modifier.horizontalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp)) { (listOf("Popularne") + sprawy.map { it.kategoria }.distinct()).forEach { FilterChip(it == k, { k = it }, { Text(it) }) } } }
-        val l = if (w.isBlank()) sprawy.filter { if (k == "Popularne") it.popularna else it.kategoria == k } else sprawy.filter { pasuje(w, uprosc("${it.nazwa} ${it.kto} ${it.kategoria} ${it.przygotuj} ${t(it.nazwa)} ${t(it.kto)} ${t(it.kategoria)}")) }
+        val l = if (w.isBlank()) sprawy.filter { if (k == "Popularne") it.popularna else it.kategoria == k } else sprawy.filter { pasuje(temat(w), doSzukania("${it.nazwa} ${it.kto} ${it.kategoria} ${it.przygotuj} ${t(it.nazwa)} ${t(it.kto)} ${t(it.kategoria)}")) }
         if (l.isEmpty()) item { Text("Nie ma takiej sprawy. Spróbuj innego słowa.", style = MaterialTheme.typography.bodyMedium) }
         items(l, { it.id }) { WierszSprawy(it) { idz("sprawa:${it.id}") } }
     }
