@@ -10,6 +10,7 @@ link: wniosek-wzza\.pdf
 sposob: zw
 czysto: 1
 przygotuj: AKC-US z wpisanym tytułem zwolnienia; dowód rejestracyjny; umowa lub faktura; dowody mieszkania za granicą; potwierdzenie opłaty 17 zł
+razem: akc-us; pojazd
 ==
 
 + 1 57.9 3.2 25.6 6 | Urząd skarbowy | Urząd właściwy dla akcyzy w miejscu, gdzie mieszkasz. | podatki.gov.pl

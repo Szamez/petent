@@ -1,6 +1,6 @@
 nazwa: ZNp-7
 krotko: Świadczenie rehabilitacyjne po końcu zasiłku chorobowego
-kategoria: ZUS i zdrowie
+kategoria: ZUS i świadczenia
 wersja: wzór z zus.pl
 kiedy: Co najmniej 6 tygodni przed końcem 182 dni zwolnienia.
 gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
@@ -9,6 +9,7 @@ link: Pobierz plik "Wniosek ZNp-7
 sposob: zw
 uwaga: Świadczenie trwa najwyżej 12 miesięcy. Trzecią i czwartą stronę wypełnia pracodawca lub inny płatnik składek.
 przygotuj: PESEL; numer konta; zaświadczenie o stanie zdrowia OL-9 od lekarza; wywiad zawodowy OL-10 od pracodawcy
+razem: zas-53
 ==
 2:6,2:9 | Kto i od kiedy przyznał | Nazwa instytucji i data. Jeśli zaznaczyłeś „nie”, zostaw puste. | decyzja o przyznaniu
 2:18 | Data złożenia wniosku | Kiedy złożyłeś tamten wniosek. Jeśli zaznaczyłeś „nie”, zostaw puste. | | data

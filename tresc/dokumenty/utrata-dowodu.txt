@@ -11,6 +11,7 @@ link: zgłoszenia utraty lub uszkodzenia
 sposob: widg
 uwaga: Online unieważnisz dowód od razu, także w nocy. To bezpieczniejsze niż czekanie na otwarcie urzędu.
 przygotuj: numer dowodu, jeśli go pamiętasz; uszkodzony dowód
+razem: dowod; pesel-zastrzezenie
 ==
 utrata dowodu | Utrata dowodu | Zaznacz, jeśli dowód zginął.
 uszkodzenie dowodu | Uszkodzenie dowodu | Zaznacz, jeśli dowód jest zniszczony lub nieczytelny.

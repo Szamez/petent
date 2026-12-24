@@ -1,6 +1,6 @@
 nazwa: EMP
 krotko: Wniosek o emeryturę
-kategoria: ZUS i zdrowie
+kategoria: ZUS i świadczenia
 wersja: wzór z zus.pl
 kiedy: Najwcześniej 30 dni przed osiągnięciem wieku emerytalnego albo przed ustaniem pracy.
 gdzie: Dowolna placówka ZUS, poczta albo konto PUE/eZUS
@@ -9,6 +9,7 @@ link: Pobierz plik "Wniosek EMP
 sposob: zw
 
 przygotuj: świadectwa pracy; dokumenty o zarobkach; numer konta; wypełniony ERP-6
+razem: erp-6
 ==
 -1:0
 6:6 | Emerytura z innego państwa: odroczenie | Nazwa państwa, z którego emeryturę chcesz dostać później. Jeśli nie pracowałeś za granicą, zostaw puste.

@@ -51,7 +51,7 @@ class LogikaTest {
             val d = dane.dokument(i.id); assertEquals(d.pola.size, d.pola.map { it.id }.toSet().size); d.strony.forEach { assertTrue(it.plik, dane.indeks.pliki.containsKey("dokumenty/${it.plik}")) }
             d.pola.forEach { p -> assertTrue("${d.id} ${p.id}", p.s in d.strony.indices && p.t.isNotBlank() && p.o.isNotBlank()); if (p.typ == "opcje" || p.typ == "skresl") assertTrue("${d.id} ${p.id}", p.op.isNotEmpty()) }
         }
-        val s = dane.sprawy(); assertTrue(s.size >= 50); s.forEach { x -> assertTrue(x.id, x.zrodlo.startsWith("https://") && x.koszt + x.gdzie + x.online != ""); assertTrue(x.id, x.dokumenty.all { it in ids }); assertTrue(x.id, x.urzad.isEmpty() || x.urzad in RODZAJE || x.urzad == "nfz") }
+        val s = dane.sprawy(); assertTrue(s.size >= 50); s.forEach { x -> assertTrue(x.id, x.zrodlo.startsWith("https://") && x.koszt + x.gdzie + x.online != ""); assertTrue(x.id, x.dokumenty.all { it in ids }); assertTrue(x.id, x.urzad.isEmpty() || x.urzad in RODZAJE) }
         val u = dane.urzedy(); assertTrue(u.size > 6000); assertTrue(u.all { it.punkt != null && it.punkt!!.lat in 48.9..55.0 && it.punkt!!.lon in 14.0..24.3 })
     }
 

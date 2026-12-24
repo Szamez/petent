@@ -158,7 +158,7 @@ gdzie: Urząd gminy, w której mieszkasz.
 online: https://www.gov.pl/gov/zglos-wyjazd-za-granice
 uwaga: Zgłoszenie wyjazdu na stałe kończy meldunek stały i czasowy.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/384/text.pdf
-@ pobyt-obywatel-ue | Pobyt w Polsce obywatela Unii | Dokumenty i meldunek | 0 | -
+@ pobyt-obywatel-ue | Pobyt w Polsce obywatela Unii | Dokumenty i meldunek | 0 | paszporty
 kto: Obywatel Unii, Norwegii, Islandii, Liechtensteinu lub Szwajcarii, który zostaje w Polsce dłużej niż 3 miesiące.
 kroki: Zamelduj się w gminie, jeśli zostajesz dłużej niż 3 miesiące. Numer PESEL dostaniesz przy tym od razu.; Wypełnij wniosek o zarejestrowanie pobytu, po polsku.; Złóż go osobiście w urzędzie wojewódzkim.; Odbierz zaświadczenie. Jest ważne 10 lat.
 przygotuj: ważny paszport lub dowód; zaświadczenie od pracodawcy, z uczelni albo dowód ubezpieczenia i oszczędności
@@ -168,7 +168,7 @@ termin: Najpóźniej dzień po upływie 3 miesięcy od przyjazdu.
 gdzie: Urząd wojewódzki właściwy dla miejsca, w którym mieszkasz. Zapytaj o wydział spraw cudzoziemców.
 online: nie
 zrodlo: https://mos.cudzoziemcy.gov.pl/kategorie-informacji/dokumenty/dokumenty-ue/zaswiadczenie-o-zarejestrowaniu-pobytu-obywatela-ue/
-@ pobyt-rodzina-ue | Pobyt członka rodziny spoza Unii | Dokumenty i meldunek | 0 | -
+@ pobyt-rodzina-ue | Pobyt członka rodziny spoza Unii | Dokumenty i meldunek | 0 | paszporty
 kto: Mąż, żona, dziecko lub rodzic obywatela Unii albo Polski, który sam nie ma obywatelstwa Unii i zostaje dłużej niż 3 miesiące.
 kroki: Zbierz dokumenty, które potwierdzają rodzinę, np. akt małżeństwa z tłumaczeniem.; Wypełnij wniosek o kartę pobytową, po polsku.; Złóż go osobiście w urzędzie wojewódzkim i zostaw odciski palców.; Odbierz kartę.
 przygotuj: ważny paszport; aktualne zdjęcie; akt małżeństwa lub urodzenia; dokument osoby, z którą mieszkasz
@@ -405,7 +405,7 @@ online: https://puesc.gov.pl/uslugi/uzyskaj-zaswiadczenie-o-zwolnieniu-z-zaplaty
 online-opis: Cały wniosek WZZA złożysz na puesc.gov.pl.
 uwaga: Przez 12 miesięcy od przywozu nie wolno auta sprzedać, wynająć ani pożyczyć. Inaczej zapłacisz akcyzę.
 zrodlo: https://podatki.gov.pl/media/sj4bua3a/wniosek-wzza.pdf
-@ auto-przeprowadzka-poza-ue | Przeprowadzka do Polski z autem spoza Unii | Auto i prawo jazdy | 0 | -
+@ auto-przeprowadzka-poza-ue | Przeprowadzka do Polski z autem spoza Unii | Auto i prawo jazdy | 0 | celny
 kto: Osoba, która mieszkała poza Unią co najmniej 12 miesięcy, np. w Wielkiej Brytanii, USA lub Kanadzie, i miała auto co najmniej 6 miesięcy przed przeprowadzką.
 kroki: Na granicy Unii zgłoś auto do tranzytu, jeśli odprawa ma być w Polsce.; Złóż w urzędzie celno-skarbowym zgłoszenie celne z prośbą o zwolnienie z cła.; Dołącz spis rzeczy w dwóch egzemplarzach i dowody pobytu za granicą.; Zarejestruj auto w starostwie z dowodem odprawy celnej.
 przygotuj: spis przywożonych rzeczy z ilością i wartością; dowód rejestracyjny na Twoje nazwisko; umowa o pracę, zaświadczenie podatkowe lub rachunki z 12 miesięcy; dowód zakupu auta
@@ -543,7 +543,7 @@ zrodlo: wyznacz-pelnomocnika-do-podpisywania-elektronicznej-deklaracji-podatkowe
 @ nieruchomosc | Podatek od nieruchomości po zakupie | Podatki | 0 | gmina
 kto: Nowy właściciel, użytkownik wieczysty lub posiadacz mieszkania, domu albo działki.
 przygotuj: druk IN-1; załącznik ZIN-1, a przy zwolnieniach lub współwłasności ZIN-2 i ZIN-3; akt notarialny
-dokumenty: in-1
+dokumenty: in-1; zin-1; zin-3
 koszt: Złożenie bezpłatne. Wysokość podatku ustala gmina w decyzji.
 termin: 14 dni od zakupu lub innej zmiany.
 gdzie: Urząd gminy, w której leży nieruchomość: osobiście, pocztą lub przez internet.
@@ -591,7 +591,7 @@ gdzie: Urząd skarbowy właściwy dla nowego miejsca zamieszkania.
 online: https://www.podatki.gov.pl/formularze-rejestracja
 uwaga: Nowy numer konta możesz też wpisać w rocznym PIT.
 zrodlo: https://www.podatki.gov.pl/formularze-rejestracja
-@ urzad-pracy | Rejestracja w urzędzie pracy | Praca, ZUS i zdrowie | 1 | pup
+@ urzad-pracy | Rejestracja w urzędzie pracy | Praca i ZUS | 1 | pup
 kto: Osoba pełnoletnia przed wiekiem emerytalnym, która nie pracuje i jest gotowa podjąć pracę.
 przygotuj: dokument tożsamości; dyplom lub świadectwo szkolne; wszystkie świadectwa pracy; zaświadczenia o kursach
 koszt: Bezpłatnie
@@ -599,7 +599,7 @@ czas: Decyzja do 7 dni.
 gdzie: Powiatowy urząd pracy.
 online: https://www.praca.gov.pl/
 zrodlo: zglos-sie-do-urzedu-pracy
-@ chorobowy | Zasiłek chorobowy | Praca, ZUS i zdrowie | 1 | zus
+@ chorobowy | Zasiłek chorobowy | Praca i ZUS | 1 | zus
 kto: Osoba z ubezpieczeniem chorobowym, która ma zwolnienie lekarskie e-ZLA.
 przygotuj: przy dużym pracodawcy zwykle nic, bo widzi zwolnienie w systemie; jeśli płaci ZUS, dokumenty od płatnika składek
 dokumenty: zas-53
@@ -609,7 +609,7 @@ termin: 6 miesięcy od ostatniego dnia zwolnienia.
 gdzie: Dokumenty przekazujesz płatnikowi składek, czyli zwykle pracodawcy.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: uzyskaj-zasilek-chorobowy
-@ opiekunczy | Zasiłek opiekuńczy na chore dziecko | Praca, ZUS i zdrowie | 1 | zus
+@ opiekunczy | Zasiłek opiekuńczy na chore dziecko | Praca i ZUS | 1 | zus
 kto: Ubezpieczony rodzic, który nie pracuje, bo opiekuje się chorym dzieckiem do 14 lat (z niepełnosprawnością do 18 lat).
 przygotuj: zwolnienie lekarskie e-ZLA; numer PESEL dziecka
 dokumenty: z-15
@@ -619,7 +619,7 @@ termin: 6 miesięcy od ostatniego dnia, za który przysługuje zasiłek.
 gdzie: U pracodawcy, a jeśli zatrudnia do 20 osób, także w dowolnej jednostce ZUS.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: uzyskaj-zasilek-opiekunczy-na-opieke-nad-chorym-dzieckiem
-@ pogrzebowy | Zasiłek pogrzebowy | Praca, ZUS i zdrowie | 0 | zus
+@ pogrzebowy | Zasiłek pogrzebowy | Praca i ZUS | 0 | zus
 kto: Osoba, która zapłaciła za pogrzeb ubezpieczonego, emeryta lub rencisty albo członka jego rodziny.
 przygotuj: wniosek Z-12; odpis aktu zgonu albo dane, z którymi ZUS pobierze go sam; rachunki za pogrzeb
 dokumenty: z-12
@@ -629,7 +629,7 @@ termin: 12 miesięcy od dnia śmierci.
 gdzie: Oddział ZUS, który wypłacał świadczenie zmarłemu, albo właściwy dla Twojego miejsca zamieszkania.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: uzyskaj-zasilek-pogrzebowy
-@ zus-zaswiadczenie | Zaświadczenie z ZUS | Praca, ZUS i zdrowie | 0 | zus
+@ zus-zaswiadczenie | Zaświadczenie z ZUS | Praca i ZUS | 0 | zus
 kto: Osoba, która ma konto ubezpieczonego w ZUS.
 przygotuj: numer PESEL; okres, którego ma dotyczyć zaświadczenie
 dokumenty: us-7
@@ -637,7 +637,7 @@ koszt: Bezpłatnie
 gdzie: Dowolna placówka ZUS albo pocztą.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://www.zus.pl/-/wniosek-us-7
-@ emerytura | Emerytura | Praca, ZUS i zdrowie | 0 | zus
+@ emerytura | Emerytura | Praca i ZUS | 0 | zus
 kto: Osoba, która osiągnęła wiek emerytalny lub zbliża się do niego.
 przygotuj: świadectwa pracy i dokumenty o stażu; zaświadczenia o zarobkach sprzed 1999 roku; numer rachunku
 dokumenty: emp; erp-6
@@ -645,7 +645,7 @@ koszt: Bezpłatnie
 gdzie: Oddział ZUS, osobiście lub pocztą.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://www.zus.pl/-/wniosek-zus-rp-1
-@ renta | Renta z tytułu niezdolności do pracy | Praca, ZUS i zdrowie | 0 | zus
+@ renta | Renta z tytułu niezdolności do pracy | Praca i ZUS | 0 | zus
 kto: Osoba z orzeczoną przez ZUS niezdolnością do pracy i odpowiednim stażem ubezpieczeniowym.
 przygotuj: świadectwa pracy; dokumentacja medyczna i zaświadczenie o stanie zdrowia; dokumenty o zarobkach
 dokumenty: ern; erp-6
@@ -654,10 +654,10 @@ czas: ZUS przyjmie wniosek od razu i wyznaczy termin badania u lekarza orzecznik
 gdzie: ZUS w miejscu zamieszkania, osobiście lub pocztą.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: uzyskaj-rente-z-tytulu-niezdolnosci-do-pracy
-@ ekuz | Karta EKUZ na wyjazd | Praca, ZUS i zdrowie | 1 | nfz
+@ ekuz | Karta EKUZ na wyjazd | Zdrowie i ubezpieczenie | 1 | nfz
 kto: Osoba ubezpieczona w NFZ albo mająca prawo do opieki zdrowotnej w Polsce.
 przygotuj: numer PESEL; upoważnienie, jeśli odbiera ktoś inny
-dokumenty: ekuz
+dokumenty: ekuz; cert-ekuz
 koszt: Bezpłatnie
 czas: Do 5 dni, a w wakacje i ferie do 10 dni.
 gdzie: Dowolny oddział lub delegatura NFZ.
@@ -665,7 +665,7 @@ online: https://pacjent.gov.pl/internetowe-konto-pacjenta
 online-opis: Wniosek turystyczny złożysz przez Internetowe Konto Pacjenta.
 email: tak | ekuz.praca@nfz.gov.pl | Tylko wyjazd związany z pracą i tylko z podpisem elektronicznym. Wniosku turystycznego NFZ mailem nie przyjmie.
 zrodlo: uzyskaj-europejska-karte-ubezpieczenia-zdrowotnego-ekuz
-@ niepelnosprawnosc | Orzeczenie o stopniu niepełnosprawności | Praca, ZUS i zdrowie | 0 | orzekanie
+@ niepelnosprawnosc | Orzeczenie o stopniu niepełnosprawności | Praca i ZUS | 0 | orzekanie
 kto: Osoba, która ma więcej niż 16 lat i naruszoną sprawność organizmu.
 przygotuj: wniosek ze strony zespołu; zaświadczenie lekarskie, ważne 3 miesiące; dokumentacja medyczna
 koszt: Bezpłatnie
@@ -675,7 +675,7 @@ gdzie: Powiatowy zespół do spraw orzekania o niepełnosprawności w miejscu st
 online: nie
 uwaga: Wzory wniosku różnią się między zespołami, więc pobierz go ze strony swojego.
 zrodlo: uzyskaj-orzeczenie-o-stopniu-niepelnosprawnosci
-@ macierzynski | Zasiłek macierzyński i rodzicielski | Praca, ZUS i zdrowie | 1 | zus
+@ macierzynski | Zasiłek macierzyński i rodzicielski | Praca i ZUS | 1 | zus
 kto: Rodzic objęty ubezpieczeniem chorobowym, który urodził lub przyjął dziecko. Ojciec dostaje zasiłek za 2 tygodnie urlopu ojcowskiego.
 kroki: Zdecyduj, czy bierzesz od razu cały rok. Wniosek w 21 dni po porodzie daje 81,5% przez cały okres.; Złóż wniosek ZAM u pracodawcy albo w ZUS, jeśli prowadzisz firmę lub pracodawca zatrudnia do 20 osób.; Dołącz zaświadczenie Z-3 od pracodawcy, a przy zleceniu Z-3a.
 przygotuj: numer PESEL dziecka; numer konta; zaświadczenie od pracodawcy
@@ -686,7 +686,7 @@ gdzie: U pracodawcy albo w dowolnej placówce ZUS.
 online: https://www.zus.pl/portal/logowanie.npi
 uwaga: Przy jednym dziecku macierzyński trwa 20 tygodni, a rodzicielski 41 tygodni. 9 tygodni z tego jest tylko dla drugiego rodzica.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/854/text.pdf
-@ rehabilitacyjne | Świadczenie rehabilitacyjne | Praca, ZUS i zdrowie | 0 | zus
+@ rehabilitacyjne | Świadczenie rehabilitacyjne | Praca i ZUS | 0 | zus
 kto: Osoba, której kończy się zasiłek chorobowy, a leczenie może przywrócić zdolność do pracy.
 kroki: Poproś lekarza o zaświadczenie OL-9.; Poproś pracodawcę o wywiad zawodowy OL-10.; Wypełnij swoją część ZNp-7, a resztę wypełni pracodawca.; Złóż całość w ZUS i przyjdź na badanie, jeśli ZUS wezwie.
 przygotuj: zaświadczenie lekarskie OL-9; wywiad zawodowy OL-10; dokumentacja leczenia
@@ -696,7 +696,7 @@ termin: Najpóźniej 6 tygodni przed końcem zasiłku chorobowego.
 gdzie: Dowolna placówka ZUS.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/854/text.pdf
-@ renta-rodzinna | Renta rodzinna | Praca, ZUS i zdrowie | 0 | zus
+@ renta-rodzinna | Renta rodzinna | Praca i ZUS | 0 | zus
 kto: Dziecko do 16 lat, uczące się do 25 lat, a także wdowa, wdowiec lub rodzic osoby zmarłej, jeśli spełniają warunki wieku lub zdrowia.
 kroki: Zbierz akt zgonu i świadectwa pracy osoby zmarłej.; Wypełnij ERR, a okresy pracy osoby zmarłej wpisz w ERP-6.; Złóż wniosek w ZUS. Zrób to jeszcze w miesiącu śmierci albo w następnym, żeby nie stracić pieniędzy.
 przygotuj: akt zgonu; akt małżeństwa lub urodzenia; zaświadczenie ze szkoły lub uczelni; świadectwa pracy osoby zmarłej
@@ -705,7 +705,7 @@ koszt: Bezpłatnie. Jedna osoba dostaje 85% świadczenia zmarłego, dwie 90%, a 
 gdzie: Dowolna placówka ZUS.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1533/text.pdf
-@ renta-wdowia | Renta wdowia | Praca, ZUS i zdrowie | 0 | zus
+@ renta-wdowia | Renta wdowia | Praca i ZUS | 0 | zus
 kto: Wdowa od 60 lat lub wdowiec od 65 lat, kto ma prawo do własnej emerytury lub renty i do renty po małżonku.
 kroki: Sprawdź w kalkulatorze na zus.pl, który wariant jest wyższy.; Wypełnij ERWD i zaznacz wariant. Możesz też zostawić wybór ZUS.; Jeśli nie masz jeszcze renty rodzinnej, dołącz wniosek ERR.
 przygotuj: numery obu świadczeń; numer konta
@@ -715,7 +715,7 @@ gdzie: Dowolna placówka ZUS.
 online: https://www.zus.pl/portal/logowanie.npi
 uwaga: Razem nie dostaniesz więcej niż trzy najniższe emerytury. Nowy ślub kończy wypłatę.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1533/text.pdf
-@ kapital | Kapitał początkowy | Praca, ZUS i zdrowie | 0 | zus
+@ kapital | Kapitał początkowy | Praca i ZUS | 0 | zus
 kto: Osoba urodzona po 1948 roku, która pracowała przed 1999 rokiem.
 kroki: Zbierz świadectwa pracy sprzed 1999 roku. Jeśli zakładu już nie ma, ZUS podpowie, gdzie są dokumenty.; Wypełnij EKP, a okresy pracy i nauki wpisz w ERP-6.; Złóż wniosek w ZUS.
 przygotuj: świadectwa pracy; zaświadczenia o zarobkach; książeczka wojskowa; dyplom
@@ -724,7 +724,7 @@ koszt: Bezpłatnie
 gdzie: Dowolna placówka ZUS.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://www.zus.pl/swiadczenia/kapital-poczatkowy
-@ przeliczenie | Przeliczenie emerytury lub renty | Praca, ZUS i zdrowie | 0 | zus
+@ przeliczenie | Przeliczenie emerytury lub renty | Praca i ZUS | 0 | zus
 kto: Emeryt lub rencista, który dalej pracował albo znalazł nowe dokumenty o pracy lub zarobkach.
 kroki: Zbierz nowe dokumenty.; Wypełnij ERPO i zaznacz, co ZUS ma przeliczyć.; Złóż wniosek w ZUS i poczekaj na decyzję.
 przygotuj: numer świadczenia; nowe świadectwa pracy lub zaświadczenia o zarobkach
@@ -733,7 +733,7 @@ koszt: Bezpłatnie
 gdzie: Dowolna placówka ZUS.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://www.zus.pl/-/wniosek-zus-er-wps-01
-@ uzupelniajace | 500+ dla osoby niesamodzielnej | Praca, ZUS i zdrowie | 0 | zus
+@ uzupelniajace | 500+ dla osoby niesamodzielnej | Praca i ZUS | 0 | zus
 kto: Osoba, która skończyła 18 lat i nie może samodzielnie funkcjonować.
 kroki: Zdobądź orzeczenie o niezdolności do samodzielnej egzystencji albo zaświadczenie OL-9 od lekarza.; Wypełnij ESUN.; Złóż wniosek w ZUS. Osoby z KRUS składają go w KRUS.
 przygotuj: orzeczenie lub zaświadczenie OL-9; decyzje o innych świadczeniach; numer konta
@@ -742,7 +742,7 @@ koszt: Bezpłatnie. Dostajesz najwyżej 500 zł miesięcznie, zależnie od innyc
 gdzie: Dowolna placówka ZUS.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://www.zus.pl/-/wniosek-es-1
-@ rehabilitacja | Bezpłatna rehabilitacja z ZUS | Praca, ZUS i zdrowie | 0 | zus
+@ rehabilitacja | Bezpłatna rehabilitacja z ZUS | Praca i ZUS | 0 | zus
 kto: Osoba ubezpieczona, która może stracić zdolność do pracy, a rehabilitacja może temu zapobiec.
 kroki: Poproś lekarza, który Cię leczy, o wypełnienie wniosku PR-4.; Uzupełnij i podpisz swoją część.; Złóż wniosek w ZUS i przyjdź na badanie.; Czekaj na zawiadomienie z miejscem i terminem.
 przygotuj: wyniki badań; dokumentacja leczenia
@@ -751,7 +751,7 @@ koszt: Bezpłatnie, razem z dojazdem, noclegiem i jedzeniem
 gdzie: Dowolna placówka ZUS.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://www.zus.pl/-/wniosek-zus-pr-4
-@ zus-pelnomocnictwo | Pełnomocnik w ZUS | Praca, ZUS i zdrowie | 0 | zus
+@ zus-pelnomocnictwo | Pełnomocnik w ZUS | Praca i ZUS | 0 | zus
 kto: Osoba, która chce, żeby ktoś inny załatwiał jej sprawy w ZUS, np. dziecko za rodzica.
 kroki: Wypełnij PEL i zaznacz zakres pełnomocnictwa.; Złóż druk w ZUS albo przez konto eZUS.
 przygotuj: PESEL obu osób; dokument tożsamości
@@ -760,7 +760,7 @@ koszt: Bezpłatnie
 gdzie: Dowolna placówka ZUS.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://www.zus.pl/-/pelnomocnictwo-zus-pel
-@ lekarz-rodzinny | Wybór lekarza rodzinnego | Praca, ZUS i zdrowie | 1 | -
+@ lekarz-rodzinny | Wybór lekarza rodzinnego | Zdrowie i ubezpieczenie | 1 | -
 kto: Każda osoba ubezpieczona. Osobno wybierasz lekarza, pielęgniarkę i położną.
 kroki: Zadzwoń do przychodni i zapytaj, czy przyjmuje nowych pacjentów.; Wypełnij deklarację wyboru lekarza, a osobno pielęgniarki i położnej.; Oddaj je w rejestracji. Ze starej przychodni nie musisz się wypisywać.
 przygotuj: numer PESEL; dokument tożsamości
@@ -834,7 +834,7 @@ czas: Termin podaje urząd.
 gdzie: Starostwo powiatowe lub urząd miasta, na którego terenie leży nieruchomość.
 online: https://www.gov.pl/web/gov/uzyskaj-wypis-i-wyrys-z-ewidencji-gruntow-i-budynkow
 zrodlo: uzyskaj-wypis-i-wyrys-z-ewidencji-gruntow-i-budynkow
-@ koniec-budowy | Zakończenie budowy domu | Dom i nieruchomości | 0 | -
+@ koniec-budowy | Zakończenie budowy domu | Dom i nieruchomości | 0 | nadzor
 kto: Inwestor, który skończył budowę i chce się wprowadzić.
 kroki: Zamów mapę powykonawczą u geodety.; Zbierz protokoły badań instalacji i oświadczenie kierownika budowy.; Złóż PB-16a w powiatowym nadzorze budowlanym.; Poczekaj 14 dni. Jeśli nie ma sprzeciwu, możesz się wprowadzić.; Zgłoś dom do podatku od nieruchomości na IN-1.
 przygotuj: dziennik budowy; mapa powykonawcza; protokoły badań; oświadczenie kierownika budowy
@@ -920,3 +920,106 @@ online-opis: Strona UOKiK wyjaśnia, kiedy masz prawo do zwrotu. Samo pismo wysy
 email: opis | | Tak. Wyślij pismo na adres e-mail sklepu i zachowaj kopię.
 uwaga: Nie zwrócisz m.in. rzeczy robionych na zamówienie, szybko psujących się i rozpakowanych kosmetyków. Ta zasada nie działa przy zakupie w sklepie stacjonarnym ani od osoby prywatnej.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf
+@ ubezpieczenie-dobrowolne | Dobrowolne ubezpieczenie zdrowotne | Zdrowie i ubezpieczenie | 1 | nfz
+kto: Osoba, która mieszka w Polsce i nie ma ubezpieczenia z pracy, firmy, urzędu pracy, studiów ani od rodziny.
+kroki: Wypełnij wniosek do NFZ w dwóch egzemplarzach.; Złóż go w swoim oddziale wojewódzkim NFZ i podpisz umowę.; Zgłoś się w ZUS na druku ZUS ZZA, a rodzinę na druku ZUS ZCNA.; Co miesiąc składaj deklarację ZUS DRA i płać składkę.
+przygotuj: dowód osobisty lub paszport; dokument ostatniego ubezpieczenia, np. świadectwo pracy; potwierdzenie opłaty dodatkowej, jeśli ją płacisz
+dokumenty: wduz; zza; zcna
+koszt: 844,77 zł składki miesięcznie. Tyle wynosi najniższa składka do grudnia 2026. Przy przerwie dłuższej niż 3 miesiące dochodzi jednorazowa opłata od 1877,26 zł. Studenci spoza Unii płacą 55,80 zł miesięcznie.
+czas: Ochrona działa najwcześniej od dnia złożenia wniosku.
+termin: Składkę płacisz do 20. dnia następnego miesiąca.
+gdzie: Oddział wojewódzki NFZ dla miejsca, w którym mieszkasz. Zgłoszenia ZUS ZZA i ZUS ZCNA składasz w ZUS.
+online: nie
+osobiscie: Wniosek wyślesz też pocztą albo przez e-Doręczenia.
+uwaga: Umowa wygasa po miesiącu niepłacenia składek. Opłatę dodatkową NFZ może rozłożyć na raty.
+zrodlo: https://www.nfz.gov.pl/dla-pacjenta/zalatw-sprawe-krok-po-kroku/jak-ubezpieczyc-sie-dobrowolnie
+@ ubezpieczenie-rodzina | Zgłoszenie dziecka lub małżonka do ubezpieczenia | Zdrowie i ubezpieczenie | 1 | zus
+kto: Osoba ubezpieczona, której dziecko, małżonek lub rodzic nie ma własnego ubezpieczenia. Dziecko zgłosisz do 18 lat, a gdy się uczy, do 26 lat.
+kroki: Podaj pracodawcy dane bliskich. To on wysyła zgłoszenie do ZUS.; Masz firmę albo ubezpieczasz się dobrowolnie? Złóż druk ZUS ZCNA sam.; Po zmianie pracy zgłoś rodzinę od nowa.; Gdy bliski zacznie pracować, wyrejestruj go tym samym drukiem.
+przygotuj: PESEL bliskich; adres, jeśli mieszkają gdzie indziej; orzeczenie o niepełnosprawności, jeśli je mają
+dokumenty: zcna
+koszt: Bezpłatnie
+termin: 7 dni, np. od narodzin dziecka lub zmiany pracy.
+gdzie: U pracodawcy. Jeśli sam płacisz składki, w dowolnej placówce ZUS.
+online: https://www.zus.pl/portal/logowanie.npi
+online-opis: Kto sam płaci składki, zgłosi rodzinę na koncie eZUS.
+uwaga: Rodzica lub dziadka zgłosisz tylko wtedy, gdy mieszkacie i gospodarujecie razem.
+zrodlo: https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/e-wus/co-zrobic-gdy-ewus-wyswietli-nas-na-czerwono/
+@ ubezpieczenie-emeryt | Ubezpieczenie rodziny emeryta lub rencisty | Zdrowie i ubezpieczenie | 0 | zus
+kto: Osoba z emeryturą lub rentą z ZUS, której małżonek, dziecko lub wnuk nie ma ubezpieczenia.
+kroki: Wypełnij druk EUZ i wpisz do trzech bliskich.; Złóż go w ZUS.; Gdy bliski zacznie pracować, wyrejestruj go tym samym drukiem.
+przygotuj: numer świadczenia z decyzji ZUS; PESEL bliskich
+dokumenty: euz
+koszt: Bezpłatnie
+termin: 7 dni od zmiany, np. gdy bliski znajdzie pracę.
+gdzie: Dowolna placówka ZUS.
+online: https://www.zus.pl/portal/logowanie.npi
+online-opis: Wniosek złożysz też na koncie eZUS.
+uwaga: Druk EUZ zastąpił dawny ZUS Rp-13.
+zrodlo: https://www.zus.pl/-/zgloszenie-zus-rp-1
+@ brak-potwierdzenia | Przychodnia nie widzi mojego ubezpieczenia | Zdrowie i ubezpieczenie | 0 | nfz
+kto: Osoba, której system eWUŚ pokazał się na czerwono, chociaż ma prawo do leczenia.
+kroki: Podpisz w rejestracji oświadczenie, że masz ubezpieczenie. Lekarz musi Cię wtedy przyjąć.; Możesz też pokazać dokument, np. zaświadczenie od pracodawcy.; Zapytaj pracodawcę, czy zgłosił Ciebie i rodzinę.; Jeśli to nie pomoże, wyjaśnij sprawę w NFZ.
+przygotuj: dokument tożsamości; dokument ubezpieczenia, jeśli go masz
+koszt: Bezpłatnie
+czas: Od razu, na podstawie oświadczenia.
+gdzie: Rejestracja w przychodni, a potem oddział NFZ.
+online: https://pacjent.gov.pl/internetowe-konto-pacjenta
+online-opis: Na Internetowym Koncie Pacjenta sprawdzisz, czy masz ubezpieczenie i kto Cię zgłosił.
+uwaga: Podpisz oświadczenie tylko wtedy, gdy masz prawo do leczenia. Inaczej zapłacisz za wizytę.
+zrodlo: https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/e-wus/co-zrobic-gdy-ewus-wyswietli-nas-na-czerwono/
+@ ubezpieczenie-po-pracy | Ubezpieczenie zdrowotne po końcu pracy | Zdrowie i ubezpieczenie | 1 | pup
+kto: Osoba, której skończyła się umowa, która zamknęła firmę albo jest na urlopie bezpłatnym.
+kroki: Zarejestruj się w urzędzie pracy. Wtedy urząd opłaca Twoją składkę.; Zamiast tego może Cię zgłosić małżonek albo rodzic, jeśli się uczysz i nie masz 26 lat.; Nie pasuje żadna z tych dróg? Podpisz umowę dobrowolną z NFZ.
+przygotuj: świadectwo pracy; dokument tożsamości
+dokumenty: zcna; wduz
+koszt: Bezpłatnie, a umowa dobrowolna z NFZ jest płatna.
+termin: 30 dni. Tyle zwykle działa ubezpieczenie po końcu pracy. Po studiach masz 4 miesiące, a po szkole średniej 6 miesięcy.
+gdzie: Powiatowy urząd pracy.
+online: https://www.praca.gov.pl
+online-opis: Zarejestrujesz się przez internet z profilem zaufanym.
+zrodlo: https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/
+@ leczenie-bez-ubezpieczenia | Leczenie bez ubezpieczenia przy niskich dochodach | Zdrowie i ubezpieczenie | 0 | gmina
+kto: Osoba bez ubezpieczenia, której dochód mieści się w progu pomocy społecznej.
+kroki: Zgłoś się do ośrodka pomocy społecznej w swojej gminie.; Złóż wniosek o decyzję, że masz prawo do leczenia.; Pracownik socjalny przyjdzie na wywiad.; Z decyzją idź do lekarza.
+przygotuj: dokument tożsamości; dokumenty o dochodach rodziny
+koszt: Bezpłatnie
+czas: Decyzja działa 90 dni od złożenia wniosku. Potem możesz złożyć kolejny.
+gdzie: Ośrodek pomocy społecznej albo urząd gminy, w której mieszkasz.
+online: nie
+uwaga: W nagłym wypadku wniosek może złożyć szpital. Dzieci do 18 lat i kobiety w ciąży z polskim obywatelstwem leczą się bezpłatnie bez tej decyzji.
+zrodlo: https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/
+@ ubezpieczenie-student | Ubezpieczenie zdrowotne studenta | Zdrowie i ubezpieczenie | 0 | -
+kto: Student, którego nie ubezpiecza praca. Do 26 lat zgłasza Cię rodzic, a potem uczelnia.
+kroki: Nie masz 26 lat? Poproś rodzica, żeby zgłosił Cię u swojego pracodawcy.; Masz 26 lat albo rodzice nie mają ubezpieczenia? Złóż wniosek w dziekanacie.; Po pracy na etacie, np. wakacyjnej, zgłoszenie trzeba powtórzyć.
+przygotuj: legitymacja studencka; PESEL
+dokumenty: zcna
+koszt: Bezpłatnie
+termin: Od razu po 26. urodzinach albo po końcu pracy.
+gdzie: Dziekanat uczelni albo pracodawca rodzica.
+online: nie
+uwaga: Uczelnia nie zgłasza Cię sama z siebie, trzeba złożyć wniosek. Student spoza Unii podpisuje zwykle umowę dobrowolną z NFZ.
+zrodlo: https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/poradnik-pacjenta-studencie-pamietaj-o-ubezpieczeniu,8478.html
+@ leczenie-za-granica | Rachunek za leczenie za granicą | Zdrowie i ubezpieczenie | 1 | -
+kto: Osoba ubezpieczona w Polsce, która zachorowała w Unii, Norwegii, Islandii, Liechtensteinie, Szwajcarii lub Wielkiej Brytanii.
+kroki: Nie miałeś karty EKUZ? Poproś NFZ o certyfikat z datą wsteczną i wyślij go placówce. Może anulować rachunek.; Jeśli placówka odmówi, zapłać rachunek.; Wyślij wniosek o zwrot z rachunkami i potwierdzeniem zapłaty.
+przygotuj: oryginały rachunków; potwierdzenia zapłaty; kopie recept; numer konta
+dokumenty: zwrot-leczenia; cert-ekuz; ekuz
+koszt: Bezpłatnie
+termin: 6 miesięcy od wystawienia rachunku, jeśli leczyłeś się prywatnie.
+gdzie: Lubuski Oddział NFZ, ulica Pionierów 8, 66-400 Gorzów Wielkopolski. Obsługuje całą Polskę, wniosek wyślij pocztą.
+online: nie
+osobiscie: Przez e-Doręczenia wyślij na adres AE:PL-69367-14105-JDWJJ-25.
+uwaga: Dostaniesz zwrot według zasad kraju, w którym się leczyłeś. Część kosztów mogła zostać po Twojej stronie. Poza Europą EKUZ nie działa, potrzebujesz prywatnej polisy.
+zrodlo: https://www.nfz.gov.pl/dla-pacjenta/nasze-zdrowie-w-ue/zwrot-kosztow-leczenia-w-panstwach-ueefta-
+@ sanatorium | Sanatorium z NFZ | Zdrowie i ubezpieczenie | 1 | nfz
+kto: Osoba ubezpieczona, której lekarz zaleci leczenie w uzdrowisku.
+kroki: Poproś lekarza, który leczy na NFZ, o e-skierowanie do sanatorium.; NFZ sprawdzi skierowanie i wpisze Cię na listę oczekujących.; Termin i miejsce przyjdą na Internetowe Konto Pacjenta i pocztą.
+przygotuj: PESEL; wyniki badań dla lekarza
+koszt: Leczenie jest bezpłatne. Za pokój i wyżywienie płacisz od 10,60 zł do 40,90 zł dziennie, zależnie od pokoju i pory roku.
+czas: Zależy od kolejki w Twoim oddziale NFZ.
+gdzie: Lekarz wystawia skierowanie, a sprawę prowadzi oddział NFZ.
+online: https://pacjent.gov.pl/internetowe-konto-pacjenta
+online-opis: Stan skierowania sprawdzisz na Internetowym Koncie Pacjenta.
+uwaga: Kolejne skierowanie dostaniesz najwcześniej po 12 miesiącach od poprzedniego pobytu. Dojazd opłacasz sam.
+zrodlo: https://www.nfz.gov.pl/dla-pacjenta/leczenie-uzdrowiskowe1/

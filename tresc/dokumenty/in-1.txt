@@ -9,8 +9,9 @@ strona: https://eli.gov.pl/eli/DU/2019/1104/ogl
 akt: w sprawie wzorów informacji o nieruchomościach i obiektach budowlanych
 kotwica: INFORMACJA O NIERUCHOMOŚCIACH I OBIEKTACH BUDOWLANYCH
 sposob: num
-uwaga: Do IN-1 dołącza się wykaz ZIN-1 z adresem i powierzchnią każdej nieruchomości. Weź go z urzędu gminy. Kwotę podatku przyśle gmina.
+uwaga: Do IN-1 dołącz wykaz ZIN-1 z adresem i powierzchnią każdej nieruchomości. Masz współwłaściciela? Dołącz też ZIN-3. Kwotę podatku przyśle gmina.
 przygotuj: akt notarialny lub postanowienie o spadku; powierzchnia użytkowa; numer działki i księgi wieczystej
+razem: zin-1; zin-3
 ==
 3 | Nazwa i adres urzędu | Np. „Wójt Gminy Wieliczka” i adres urzędu gminy.
 5 | Od kiedy | Miesiąc i rok, od których dane są aktualne, zwykle miesiąc po zakupie. | akt notarialny | tekst

@@ -1,0 +1,48 @@
+nazwa: Certyfikat zamiast karty EKUZ
+skrot: Certyfikat EKUZ
+krotko: Gdy jesteś za granicą bez karty EKUZ
+kategoria: Zdrowie i ubezpieczenie
+wersja: wzór z NFZ
+kiedy: Gdy zachorowałeś w Unii, EFTA lub Wielkiej Brytanii i nie masz przy sobie karty. NFZ wyda go też z datą wsteczną.
+gdzie: Dowolny oddział NFZ
+strona: https://www.nfz.gov.pl/dla-pacjenta/nasze-zdrowie-w-ue/leczenie-w-krajach-unii-europejskiej-i-efta/dokumenty-do-pobrania/
+wzor: https://www.nfz.gov.pl/gfx/nfz/userfiles/_public/dla_pacjenta/leczenie_za_granica_ekuz/2021/wzor_wniosku_o_certyfikat_tymczasowo_zastepujacy_ekuz.pdf
+link: wzor_wniosku_o_certyfikat_tymczasowo_zastepujacy_ekuz\.pdf
+sposob: zw
+czysto: 1
+uwaga: Certyfikat działa tak samo jak karta EKUZ. Z nim placówka może anulować rachunek i rozliczyć się z NFZ.
+przygotuj: PESEL; kraj i daty leczenia; upoważnienie, jeśli składasz za kogoś
+razem: ekuz; zwrot-leczenia
+==
+-2:0,2:2,2:3
+1:0 | PESEL | Numer osoby, która była leczona. | | pesel
+1:1 | Seria i numer dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL.
+1:2 | Data urodzenia | Dzień, miesiąc i rok. | | data
+1:3 | Imię lub imiona | Imiona osoby, która była leczona.
+1:4 | Nazwisko | Nazwisko osoby, która była leczona.
+1:5 | Podstawa prawa do świadczeń | Tylko dla osób nieubezpieczonych: numer od 1 do 10 z listy na drugiej stronie.
+1:6 | Inny cel pobytu | Wypełnij tylko, jeśli zaznaczyłeś „inny”.
+1:7 | Kraj | Kraj, w którym byłeś leczony.
+1:8 | Leczenie od | Pierwszy dzień leczenia. | | data
+1:9 | Leczenie do | Ostatni dzień leczenia. | | data
+1:10 | E-mail | Na ten adres przyjdzie certyfikat, jeśli wybierzesz e-mail. | | email
+1:11 | Telefon | Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje. | | tel
+1:12 | Ulica | Wypełnij tylko, jeśli certyfikat ma przyjść pocztą.
+1:13 | Numer domu | Wypełnij tylko, jeśli certyfikat ma przyjść pocztą. | | tekst
+1:14 | Numer mieszkania | Wypełnij tylko, jeśli certyfikat ma przyjść pocztą. | | tekst
+1:15 | Kod pocztowy | Wypełnij tylko, jeśli certyfikat ma przyjść pocztą. | | kod
+1:16 | Miejscowość | Wypełnij tylko, jeśli certyfikat ma przyjść pocztą. | | tekst
+1:17 | Państwo | Wypełnij tylko, jeśli certyfikat ma przyjść pocztą. | | tekst
+2:1 | Podpis | Czytelny podpis długopisem. | | podpis
++ 2 29.4 5.8 15.3 1.95 k=8 | Data | Dzień podpisania wniosku. | | data
++ 1 9.4 38.7 1.1 0.8 ptak | Osoba ubezpieczona | Zaznacz, jeśli masz ubezpieczenie, np. z pracy, firmy lub urzędu pracy.
++ 1 9.4 40.2 1.1 0.8 ptak | Członek rodziny osoby ubezpieczonej | Zaznacz, jeśli zgłosił Cię do ubezpieczenia rodzic lub małżonek.
++ 1 9.4 41.7 1.1 0.8 ptak | Osoba nieubezpieczona z prawem do świadczeń | Zaznacz np. dla dziecka bez zgłoszenia lub absolwenta. Obok wpisz numer podstawy ze strony 2.
++ 1 9.4 48.3 1.1 0.8 ptak | Pobyt czasowy | Zaznacz przy wakacjach, studiach lub nauce.
++ 1 54.4 48.3 1.1 0.8 ptak | Leczenie planowane | Zaznacz, jeśli wyjechałeś po to, żeby się leczyć.
++ 1 9.4 50.5 1.1 0.8 ptak | Praca w innym kraju | Zaznacz, jeśli wyjechałeś do pracy. Dołącz zaświadczenie A1.
++ 1 54.4 50.5 1.1 0.8 ptak | Inny cel | Zaznacz, jeśli nie pasuje żaden z punktów wyżej. Opisz go obok.
++ 1 9.4 66.4 1.1 0.8 ptak | Odbiorę osobiście | Zaznacz jeden sposób odbioru.
++ 1 9.4 67.9 1.1 0.8 ptak | Wyślijcie e-mailem | Najszybszy sposób, gdy jesteś za granicą. Wpisz adres e-mail obok.
++ 1 9.4 69.35 1.1 0.8 ptak | Odbierze ktoś inny | Ta osoba musi mieć Twoje upoważnienie.
++ 1 9.4 70.8 1.1 0.8 ptak | Wyślijcie pocztą | Wypełnij adres poniżej.

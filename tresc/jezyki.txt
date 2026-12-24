@@ -4624,3 +4624,480 @@ Paszport lub inny dokument pełnomocnika|Representative’s passport or other do
 Gmina, w której mieszkasz|The gmina where you live
 Miejscowość, w której mieszkasz|The town where you live
 Koniec po # dniach|End after # days
+Certyfikat zamiast karty EKUZ|Certificate instead of the EHIC card|Bescheinigung statt der EHIC-Karte|Сертифікат замість карти EKUZ|Сертификат вместо карты EKUZ
+Gdy jesteś za granicą bez karty EKUZ|When you are abroad without an EHIC card|Wenn Sie ohne EHIC im Ausland sind|Коли ви за кордоном без карти EKUZ|Когда вы за границей без карты EKUZ
+Zdrowie i ubezpieczenie|Health and insurance|Gesundheit und Versicherung|Здоров'я і страхування|Здоровье и страхование
+Gdy zachorowałeś w Unii, EFTA lub Wielkiej Brytanii i nie masz przy sobie karty|When you fell ill in the EU, EFTA or the UK and do not have the card with you|Wenn Sie in der EU, EFTA oder Großbritannien krank wurden und die Karte nicht dabeihaben|Коли ви захворіли в ЄС, ЄАВТ чи Великій Британії й не маєте карти з собою|Когда вы заболели в ЕС, ЕАСТ или Великобритании и карты нет с собой
+NFZ wyda go też z datą wsteczną|The NFZ can also issue it with an earlier date|Der NFZ stellt sie auch rückwirkend aus|NFZ видасть його і заднім числом|NFZ выдаст его и задним числом
+Dowolny oddział NFZ|Any NFZ branch|Jede NFZ-Stelle|Будь-яке відділення NFZ|Любое отделение NFZ
+Certyfikat działa tak samo jak karta EKUZ|The certificate works the same as the EHIC card|Die Bescheinigung gilt wie die EHIC-Karte|Сертифікат діє так само, як карта EKUZ|Сертификат действует так же, как карта EKUZ
+Z nim placówka może anulować rachunek i rozliczyć się z NFZ|With it, the clinic can cancel the bill and settle with the NFZ|Damit kann die Praxis die Rechnung stornieren und mit dem NFZ abrechnen|З ним заклад може скасувати рахунок і розрахуватися з NFZ|С ним клиника может отменить счёт и рассчитаться с NFZ
+kraj i daty leczenia|country and dates of treatment|Land und Daten der Behandlung|країна і дати лікування|страна и даты лечения
+ZUS i świadczenia|ZUS and benefits|ZUS und Leistungen|ZUS і виплати|ZUS и выплаты
+Rodzina emeryta lub rencisty w ubezpieczeniu|A pensioner’s family in the insurance|Familie von Rentnern in der Versicherung|Родина пенсіонера у страхуванні|Семья пенсионера в страховании
+Gdy masz emeryturę lub rentę z ZUS i chcesz ubezpieczyć bliskich|When you have a ZUS pension and want to insure your family|Wenn Sie eine ZUS-Rente haben und Angehörige versichern wollen|Коли маєте пенсію із ZUS і хочете застрахувати близьких|Когда у вас пенсия из ZUS и вы хотите застраховать близких
+Zmiany zgłaszasz w ciągu # dni|Report changes within # days|Änderungen melden Sie binnen # Tagen|Про зміни повідомляйте протягом # днів|О изменениях сообщайте в течение # дней
+Dziecko zgłosisz do # lat, a gdy się uczy, do # lat|You can register a child up to #, or up to # if studying|Ein Kind melden Sie bis # Jahre an, in Ausbildung bis #|Дитину зареєструєте до # років, а якщо навчається, до #|Ребёнка зарегистрируете до # лет, а если учится, до #
+Ten druk zastąpił dawny ZUS Rp-#|This form replaced the old ZUS Rp-#|Dieses Formular ersetzt das alte ZUS Rp-#|Цей бланк замінив старий ZUS Rp-#|Этот бланк заменил старый ZUS Rp-#
+PESEL swój i bliskich|PESEL of you and your family|PESEL von Ihnen und den Angehörigen|PESEL свій і близьких|PESEL свой и близких
+numer świadczenia z decyzji ZUS|benefit number from the ZUS decision|Leistungsnummer aus dem ZUS-Bescheid|номер виплати з рішення ZUS|номер выплаты из решения ZUS
+orzeczenie o niepełnosprawności, jeśli bliski je ma|disability certificate, if the relative has one|Behindertenbescheid, falls vorhanden|висновок про інвалідність, якщо він є|заключение об инвалидности, если оно есть
+Dobrowolne ubezpieczenie w NFZ|Voluntary NFZ insurance|Freiwillige Versicherung beim NFZ|Добровільне страхування в NFZ|Добровольное страхование в NFZ
+Gdy nikt nie opłaca Ci składki zdrowotnej|When nobody pays your health contribution|Wenn niemand Ihren Krankenbeitrag zahlt|Коли ніхто не платить за вас медичний внесок|Когда никто не платит за вас медицинский взнос
+Gdy nie masz ubezpieczenia z pracy, z urzędu pracy, ze studiów ani od rodziny|When you have no insurance from work, the job centre, studies or family|Wenn Sie nicht über Arbeit, Arbeitsamt, Studium oder Familie versichert sind|Коли не маєте страхування з роботи, центру зайнятості, навчання чи від родини|Когда нет страховки от работы, центра занятости, учёбы или семьи
+Ochrona działa najwcześniej od dnia złożenia wniosku|Cover starts on the day you apply at the earliest|Der Schutz beginnt frühestens am Tag des Antrags|Захист діє щонайраніше з дня подання заяви|Защита действует не раньше дня подачи заявления
+Oddział wojewódzki NFZ, osobiście, pocztą albo przez e-Doręczenia|NFZ voivodeship branch, in person, by post or via e-Doręczenia|NFZ-Woiwodschaftsstelle, persönlich, per Post oder e-Doręczenia|Воєводське відділення NFZ, особисто, поштою або через e-Doręczenia|Воеводское отделение NFZ, лично, почтой или через e-Doręczenia
+Złóż dwa egzemplarze|File two copies|Reichen Sie zwei Exemplare ein|Подайте два примірники|Подайте два экземпляра
+Po podpisaniu umowy zgłoś się jeszcze w ZUS na druku ZUS ZZA|After signing the contract, register at ZUS on the ZUS ZZA form|Melden Sie sich nach Vertragsabschluss mit ZUS ZZA bei der ZUS an|Після підписання договору зареєструйтеся в ZUS на бланку ZUS ZZA|После подписания договора зарегистрируйтесь в ZUS на бланке ZUS ZZA
+dowód ostatniego ubezpieczenia, np. świadectwo pracy|proof of your last insurance, e.g. employment certificate|Nachweis der letzten Versicherung, z. B. Arbeitszeugnis|доказ останнього страхування, напр. трудова довідка|доказательство последней страховки, напр. справка о работе
+potwierdzenie opłaty dodatkowej, jeśli miałeś przerwę dłuższą niż # miesiące|proof of the extra fee, if your gap was longer than # months|Nachweis der Zusatzgebühr bei einer Lücke von mehr als # Monaten|підтвердження додаткової оплати, якщо перерва була довша за # місяці|подтверждение доплаты, если перерыв был дольше # месяцев
+Zgłoszenie rodziny do ubezpieczenia zdrowotnego|Registering family for health insurance|Anmeldung der Familie zur Krankenversicherung|Реєстрація родини в медичному страхуванні|Регистрация семьи в медицинском страховании
+W ciągu # dni, np. od narodzin dziecka albo od zmiany pracy|Within # days, e.g. of a child’s birth or a job change|Binnen # Tagen, z. B. nach Geburt oder Jobwechsel|Протягом # днів, напр. після народження дитини або зміни роботи|В течение # дней, напр. после рождения ребёнка или смены работы
+Pracodawca, a jeśli sam opłacasz składki, dowolna placówka ZUS albo konto eZUS|Your employer, or if you pay contributions yourself, any ZUS branch or your eZUS account|Arbeitgeber, bei eigenen Beiträgen jede ZUS-Stelle oder eZUS|Роботодавець, а якщо платите внески самі, будь-яке відділення ZUS або акаунт eZUS|Работодатель, а если платите взносы сами, любое отделение ZUS или аккаунт eZUS
+Jeśli pracujesz na etacie, druk składa za Ciebie pracodawca|If you are employed, your employer files the form for you|Bei Angestellten reicht der Arbeitgeber das Formular ein|Якщо ви працюєте за трудовим договором, бланк подає роботодавець|Если вы работаете по трудовому договору, бланк подаёт работодатель
+Wystarczy, że podasz mu dane bliskich|You only need to give them your family’s details|Sie müssen ihm nur die Daten der Angehörigen geben|Достатньо дати йому дані близьких|Достаточно дать ему данные близких
+Emeryt używa druku EUZ|A pensioner uses the EUZ form|Rentner verwenden EUZ|Пенсіонер використовує бланк EUZ|Пенсионер использует бланк EUZ
+Zwrot kosztów leczenia za granicą|Refund of treatment costs abroad|Erstattung von Behandlungskosten im Ausland|Повернення витрат на лікування за кордоном|Возврат расходов на лечение за границей
+Rachunek za leczenie w Unii, EFTA lub Wielkiej Brytanii|A bill for treatment in the EU, EFTA or the UK|Rechnung für Behandlung in EU, EFTA oder Großbritannien|Рахунок за лікування в ЄС, ЄАВТ чи Великій Британії|Счёт за лечение в ЕС, ЕАСТ или Великобритании
+Po powrocie, gdy sam zapłaciłeś za nagłe leczenie w publicznej placówce|After you return, if you paid yourself for urgent treatment in a public clinic|Nach der Rückkehr, wenn Sie eine Notfallbehandlung in einer öffentlichen Einrichtung selbst bezahlt haben|Після повернення, якщо ви самі заплатили за невідкладне лікування в державному закладі|После возвращения, если вы сами заплатили за срочное лечение в государственной клинике
+Za leczenie w prywatnej placówce obowiązują inne zasady i osobny wniosek|Private clinics have different rules and a separate application|Für private Einrichtungen gelten andere Regeln und ein eigener Antrag|Для приватних закладів діють інші правила й окрема заява|Для частных клиник действуют другие правила и отдельное заявление
+Na jego złożenie masz # miesięcy od wystawienia rachunku|You have # months from the date of the bill to file it|Dafür haben Sie # Monate ab Rechnungsdatum|На її подання маєте # місяців від дати рахунку|На его подачу есть # месяцев с даты счёта
+oryginały rachunków|original bills|Originalrechnungen|оригінали рахунків|оригиналы счетов
+potwierdzenia zapłaty|proof of payment|Zahlungsnachweise|підтвердження оплати|подтверждения оплаты
+kopie recept|copies of prescriptions|Kopien der Rezepte|копії рецептів|копии рецептов
+Zgłoszenie do ubezpieczenia zdrowotnego|Registration for health insurance|Anmeldung zur Krankenversicherung|Реєстрація в медичному страхуванні|Регистрация в медицинском страховании
+Po podpisaniu umowy z NFZ|After signing a contract with the NFZ|Nach dem Vertrag mit dem NFZ|Після підписання договору з NFZ|После подписания договора с NFZ
+Składa go też osoba z firmą, która płaci tylko składkę zdrowotną|Business owners who pay only the health contribution also file it|Auch Selbstständige, die nur den Krankenbeitrag zahlen, reichen es ein|Його подає також підприємець, який платить лише медичний внесок|Его подаёт и предприниматель, который платит только медицинский взнос
+Masz na to # dni|You have # days|Sie haben # Tage|Маєте на це # днів|На это # дней
+Rodzinę zgłaszasz osobno, na druku ZUS ZCNA|You register your family separately, on ZUS ZCNA|Die Familie melden Sie getrennt mit ZUS ZCNA an|Родину реєструєте окремо, на бланку ZUS ZCNA|Семью регистрируете отдельно, на бланке ZUS ZCNA
+Pracownika zgłasza pracodawca|An employee is registered by the employer|Angestellte meldet der Arbeitgeber an|Працівника реєструє роботодавець|Работника регистрирует работодатель
+umowa z NFZ, jeśli ubezpieczasz się dobrowolnie|contract with the NFZ, if you insure yourself voluntarily|Vertrag mit dem NFZ bei freiwilliger Versicherung|договір з NFZ, якщо страхуєтеся добровільно|договор с NFZ, если страхуетесь добровольно
+adres zameldowania|registered address|Meldeadresse|адреса реєстрації|адрес регистрации
+Certyfikat EKUZ|EHIC certificate|EHIC-Ersatz|Сертифікат EKUZ|Сертификат EKUZ
+Umowa z NFZ|NFZ contract|NFZ-Vertrag|Договір з NFZ|Договор с NFZ
+Zwrot za leczenie|Treatment refund|Erstattung|Повернення за лікування|Возврат за лечение
+Praca i ZUS|Work and ZUS|Arbeit und ZUS|Робота і ZUS|Работа и ZUS
+Dobrowolne ubezpieczenie zdrowotne|Voluntary health insurance|Freiwillige Krankenversicherung|Добровільне медичне страхування|Добровольное медицинское страхование
+Osoba, która mieszka w Polsce i nie ma ubezpieczenia z pracy, firmy, urzędu pracy, studiów ani od rodziny|A person living in Poland without insurance from work, a business, the job centre, studies or family|Wer in Polen wohnt und nicht über Arbeit, Firma, Arbeitsamt, Studium oder Familie versichert ist|Особа, яка живе в Польщі й не має страхування з роботи, фірми, центру зайнятості, навчання чи від родини|Человек, который живёт в Польше и не застрахован через работу, фирму, центр занятости, учёбу или семью
+# zł składki miesięcznie|PLN # contribution a month|# zł Beitrag im Monat|# zł внеску на місяць|# zł взноса в месяц
+Tyle wynosi najniższa składka do grudnia #|That is the lowest contribution until December #|So hoch ist der Mindestbeitrag bis Dezember #|Це найнижчий внесок до грудня #|Это минимальный взнос до декабря #
+Przy przerwie dłuższej niż # miesiące dochodzi jednorazowa opłata od # zł|After a gap longer than # months there is a one-off fee from PLN #|Bei einer Lücke von mehr als # Monaten kommt eine einmalige Gebühr ab # zł hinzu|При перерві понад # місяці додається одноразова оплата від # zł|При перерыве более # месяцев добавляется разовая плата от # zł
+Studenci spoza Unii płacą # zł miesięcznie|Students from outside the EU pay PLN # a month|Studierende von außerhalb der EU zahlen # zł im Monat|Студенти не з ЄС платять # zł на місяць|Студенты не из ЕС платят # zł в месяц
+Składkę płacisz do #. dnia następnego miesiąca|Pay the contribution by the #th of the next month|Der Beitrag ist bis zum #. des Folgemonats fällig|Внесок платите до # числа наступного місяця|Взнос платите до # числа следующего месяца
+Oddział wojewódzki NFZ dla miejsca, w którym mieszkasz|NFZ voivodeship branch for the place where you live|NFZ-Woiwodschaftsstelle Ihres Wohnorts|Воєводське відділення NFZ за місцем проживання|Воеводское отделение NFZ по месту проживания
+Zgłoszenia ZUS ZZA i ZUS ZCNA składasz w ZUS|You file ZUS ZZA and ZUS ZCNA at ZUS|ZUS ZZA und ZUS ZCNA reichen Sie bei der ZUS ein|ZUS ZZA і ZUS ZCNA подаєте в ZUS|ZUS ZZA и ZUS ZCNA подаёте в ZUS
+Wniosek wyślesz też pocztą albo przez e-Doręczenia|You can also send the application by post or via e-Doręczenia|Den Antrag können Sie auch per Post oder e-Doręczenia senden|Заяву можна надіслати й поштою або через e-Doręczenia|Заявление можно отправить и почтой или через e-Doręczenia
+Umowa wygasa po miesiącu niepłacenia składek|The contract ends after a month of unpaid contributions|Der Vertrag endet nach einem Monat ohne Beiträge|Договір припиняється після місяця несплати внесків|Договор прекращается после месяца неуплаты взносов
+Opłatę dodatkową NFZ może rozłożyć na raty|The NFZ can spread the extra fee into instalments|Die Zusatzgebühr kann der NFZ in Raten aufteilen|Додаткову оплату NFZ може розкласти на частини|Доплату NFZ может разбить на части
+dokument ostatniego ubezpieczenia, np. świadectwo pracy|document of your last insurance, e.g. employment certificate|Nachweis der letzten Versicherung, z. B. Arbeitszeugnis|документ останнього страхування, напр. трудова довідка|документ последней страховки, напр. справка о работе
+potwierdzenie opłaty dodatkowej, jeśli ją płacisz|proof of the extra fee, if you pay it|Nachweis der Zusatzgebühr, falls Sie sie zahlen|підтвердження додаткової оплати, якщо її платите|подтверждение доплаты, если вы её платите
+Wypełnij wniosek do NFZ w dwóch egzemplarzach|Fill in the NFZ application in two copies|Füllen Sie den NFZ-Antrag in zwei Exemplaren aus|Заповніть заяву до NFZ у двох примірниках|Заполните заявление в NFZ в двух экземплярах
+Złóż go w swoim oddziale wojewódzkim NFZ i podpisz umowę|File it at your NFZ voivodeship branch and sign the contract|Reichen Sie ihn bei Ihrer NFZ-Stelle ein und unterschreiben Sie den Vertrag|Подайте її у своє воєводське відділення NFZ і підпишіть договір|Подайте его в своё воеводское отделение NFZ и подпишите договор
+Zgłoś się w ZUS na druku ZUS ZZA, a rodzinę na druku ZUS ZCNA|Register at ZUS on ZUS ZZA, and your family on ZUS ZCNA|Melden Sie sich mit ZUS ZZA bei der ZUS an, die Familie mit ZUS ZCNA|Зареєструйтеся в ZUS на ZUS ZZA, а родину на ZUS ZCNA|Зарегистрируйтесь в ZUS на ZUS ZZA, а семью на ZUS ZCNA
+Co miesiąc składaj deklarację ZUS DRA i płać składkę|Every month file a ZUS DRA declaration and pay the contribution|Reichen Sie jeden Monat ZUS DRA ein und zahlen Sie den Beitrag|Щомісяця подавайте декларацію ZUS DRA і платіть внесок|Каждый месяц подавайте декларацию ZUS DRA и платите взнос
+Zgłoszenie dziecka lub małżonka do ubezpieczenia|Registering a child or spouse for insurance|Kind oder Ehepartner zur Versicherung anmelden|Реєстрація дитини чи подружжя у страхуванні|Регистрация ребёнка или супруга в страховании
+Osoba ubezpieczona, której dziecko, małżonek lub rodzic nie ma własnego ubezpieczenia|An insured person whose child, spouse or parent has no insurance of their own|Versicherte, deren Kind, Ehepartner oder Elternteil nicht selbst versichert ist|Застрахована особа, чия дитина, чоловік, дружина чи батьки не мають власного страхування|Застрахованный, чей ребёнок, супруг или родитель не имеет своей страховки
+# dni, np. od narodzin dziecka lub zmiany pracy|# days, e.g. from a child’s birth or a job change|# Tage, z. B. ab Geburt oder Jobwechsel|# днів, напр. від народження дитини або зміни роботи|# дней, напр. с рождения ребёнка или смены работы
+U pracodawcy|At your employer|Beim Arbeitgeber|У роботодавця|У работодателя
+Jeśli sam płacisz składki, w dowolnej placówce ZUS|If you pay contributions yourself, at any ZUS branch|Bei eigenen Beiträgen in jeder ZUS-Stelle|Якщо платите внески самі, у будь-якому відділенні ZUS|Если платите взносы сами, в любом отделении ZUS
+Kto sam płaci składki, zgłosi rodzinę na koncie eZUS|If you pay contributions yourself, register your family in your eZUS account|Wer Beiträge selbst zahlt, meldet die Familie über eZUS an|Хто сам платить внески, зареєструє родину в акаунті eZUS|Кто сам платит взносы, зарегистрирует семью в аккаунте eZUS
+Rodzica lub dziadka zgłosisz tylko wtedy, gdy mieszkacie i gospodarujecie razem|You can register a parent or grandparent only if you live and keep house together|Eltern oder Großeltern melden Sie nur an, wenn Sie gemeinsam wohnen und wirtschaften|Батьків чи дідусів зареєструєте, лише якщо живете і господарюєте разом|Родителя или дедушку с бабушкой зарегистрируете, только если живёте и ведёте хозяйство вместе
+PESEL bliskich|PESEL of your family|PESEL der Angehörigen|PESEL близьких|PESEL близких
+adres, jeśli mieszkają gdzie indziej|address, if they live elsewhere|Adresse, falls sie woanders wohnen|адреса, якщо живуть деінде|адрес, если живут в другом месте
+orzeczenie o niepełnosprawności, jeśli je mają|disability certificate, if they have one|Behindertenbescheid, falls vorhanden|висновок про інвалідність, якщо мають|заключение об инвалидности, если есть
+Podaj pracodawcy dane bliskich|Give your employer your family’s details|Geben Sie dem Arbeitgeber die Daten der Angehörigen|Дайте роботодавцю дані близьких|Дайте работодателю данные близких
+To on wysyła zgłoszenie do ZUS|The employer sends the registration to ZUS|Er sendet die Anmeldung an die ZUS|Саме він надсилає заявку до ZUS|Именно он отправляет заявку в ZUS
+Masz firmę albo ubezpieczasz się dobrowolnie?|Do you run a business or insure yourself voluntarily?|Sind Sie selbstständig oder freiwillig versichert?|Маєте фірму або страхуєтеся добровільно?|У вас фирма или добровольная страховка?
+Złóż druk ZUS ZCNA sam|File ZUS ZCNA yourself|Reichen Sie ZUS ZCNA selbst ein|Подайте ZUS ZCNA самі|Подайте ZUS ZCNA сами
+Po zmianie pracy zgłoś rodzinę od nowa|After changing jobs, register your family again|Melden Sie die Familie nach einem Jobwechsel neu an|Після зміни роботи зареєструйте родину знову|После смены работы зарегистрируйте семью заново
+Gdy bliski zacznie pracować, wyrejestruj go tym samym drukiem|When the relative starts working, deregister them on the same form|Wenn der Angehörige arbeitet, melden Sie ihn mit demselben Formular ab|Коли близький почне працювати, зніміть його з обліку тим самим бланком|Когда близкий начнёт работать, снимите его с учёта тем же бланком
+Ubezpieczenie rodziny emeryta lub rencisty|Insurance for a pensioner’s family|Versicherung der Familie von Rentnern|Страхування родини пенсіонера|Страхование семьи пенсионера
+Osoba z emeryturą lub rentą z ZUS, której małżonek, dziecko lub wnuk nie ma ubezpieczenia|A person with a ZUS pension whose spouse, child or grandchild has no insurance|Rentner der ZUS, deren Ehepartner, Kind oder Enkel nicht versichert ist|Особа з пенсією ZUS, чиї чоловік, дружина, дитина чи онук не мають страхування|Человек с пенсией ZUS, чей супруг, ребёнок или внук не застрахован
+# dni od zmiany, np. gdy bliski znajdzie pracę|# days from the change, e.g. when the relative finds a job|# Tage ab Änderung, z. B. bei neuer Arbeit des Angehörigen|# днів від зміни, напр. коли близький знайде роботу|# дней с изменения, напр. когда близкий найдёт работу
+Wniosek złożysz też na koncie eZUS|You can also apply through your eZUS account|Der Antrag geht auch über eZUS|Заяву подасте й через акаунт eZUS|Заявление подадите и через аккаунт eZUS
+Druk EUZ zastąpił dawny ZUS Rp-#|The EUZ form replaced the old ZUS Rp-#|EUZ ersetzt das alte ZUS Rp-#|Бланк EUZ замінив старий ZUS Rp-#|Бланк EUZ заменил старый ZUS Rp-#
+Wypełnij druk EUZ i wpisz do trzech bliskich|Fill in EUZ and enter up to three relatives|Füllen Sie EUZ mit bis zu drei Angehörigen aus|Заповніть EUZ і впишіть до трьох близьких|Заполните EUZ и впишите до трёх близких
+Złóż go w ZUS|File it at ZUS|Reichen Sie es bei der ZUS ein|Подайте його в ZUS|Подайте его в ZUS
+Przychodnia nie widzi mojego ubezpieczenia|The clinic cannot see my insurance|Die Praxis sieht meine Versicherung nicht|Поліклініка не бачить мого страхування|Поликлиника не видит мою страховку
+Osoba, której system eWUŚ pokazał się na czerwono, chociaż ma prawo do leczenia|A person shown in red in the eWUŚ system although they have the right to treatment|Wer im eWUŚ-System rot erscheint, obwohl er Anspruch auf Behandlung hat|Особа, яку система eWUŚ показує червоним, хоча вона має право на лікування|Человек, которого система eWUŚ показывает красным, хотя право на лечение есть
+Od razu, na podstawie oświadczenia|At once, on the basis of a statement|Sofort, aufgrund einer Erklärung|Одразу, на підставі заяви|Сразу, на основании заявления
+Rejestracja w przychodni, a potem oddział NFZ|Clinic reception, then an NFZ branch|Anmeldung der Praxis, dann NFZ-Stelle|Реєстратура поліклініки, а потім відділення NFZ|Регистратура поликлиники, а потом отделение NFZ
+Na Internetowym Koncie Pacjenta sprawdzisz, czy masz ubezpieczenie i kto Cię zgłosił|The Internet Patient Account shows whether you are insured and who registered you|Im Patientenkonto sehen Sie, ob Sie versichert sind und wer Sie angemeldet hat|В онлайн-кабінеті пацієнта побачите, чи маєте страхування і хто вас зареєстрував|В онлайн-кабинете пациента увидите, есть ли страховка и кто вас зарегистрировал
+Podpisz oświadczenie tylko wtedy, gdy masz prawo do leczenia|Sign the statement only if you have the right to treatment|Unterschreiben Sie die Erklärung nur, wenn Sie Anspruch auf Behandlung haben|Підписуйте заяву, лише якщо маєте право на лікування|Подписывайте заявление, только если у вас есть право на лечение
+Inaczej zapłacisz za wizytę|Otherwise you will pay for the visit|Sonst zahlen Sie den Besuch|Інакше заплатите за візит|Иначе заплатите за приём
+dokument ubezpieczenia, jeśli go masz|insurance document, if you have one|Versicherungsnachweis, falls vorhanden|документ страхування, якщо він є|документ о страховке, если есть
+Podpisz w rejestracji oświadczenie, że masz ubezpieczenie|At reception, sign a statement that you are insured|Unterschreiben Sie an der Anmeldung, dass Sie versichert sind|Підпишіть у реєстратурі заяву, що маєте страхування|Подпишите в регистратуре заявление, что вы застрахованы
+Lekarz musi Cię wtedy przyjąć|The doctor must then see you|Dann muss der Arzt Sie behandeln|Тоді лікар мусить вас прийняти|Тогда врач обязан вас принять
+Możesz też pokazać dokument, np. zaświadczenie od pracodawcy|You can also show a document, e.g. a certificate from your employer|Sie können auch ein Dokument zeigen, z. B. vom Arbeitgeber|Можете також показати документ, напр. довідку від роботодавця|Можно также показать документ, напр. справку от работодателя
+Zapytaj pracodawcę, czy zgłosił Ciebie i rodzinę|Ask your employer whether they registered you and your family|Fragen Sie den Arbeitgeber, ob er Sie und die Familie angemeldet hat|Запитайте роботодавця, чи зареєстрував він вас і родину|Спросите работодателя, зарегистрировал ли он вас и семью
+Jeśli to nie pomoże, wyjaśnij sprawę w NFZ|If that does not help, clear it up with the NFZ|Hilft das nicht, klären Sie es beim NFZ|Якщо це не допоможе, з’ясуйте справу в NFZ|Если это не поможет, выясните дело в NFZ
+Ubezpieczenie zdrowotne po końcu pracy|Health insurance after your job ends|Krankenversicherung nach dem Job-Ende|Медичне страхування після закінчення роботи|Медицинская страховка после окончания работы
+Osoba, której skończyła się umowa, która zamknęła firmę albo jest na urlopie bezpłatnym|A person whose contract ended, who closed a business or is on unpaid leave|Wer nach Vertragsende, Firmenschließung oder in unbezahltem Urlaub ist|Особа, у якої закінчився договір, яка закрила фірму або у відпустці без збереження зарплати|Человек, у которого закончился договор, который закрыл фирму или в неоплачиваемом отпуске
+Bezpłatnie, a umowa dobrowolna z NFZ jest płatna|Free, but a voluntary NFZ contract is paid|Kostenlos, der freiwillige NFZ-Vertrag kostet etwas|Безкоштовно, а добровільний договір з NFZ платний|Бесплатно, а добровольный договор с NFZ платный
+# dni|# days|# Tage|# днів|# дней
+Tyle zwykle działa ubezpieczenie po końcu pracy|That is how long insurance usually lasts after a job ends|So lange gilt die Versicherung meist nach dem Job-Ende|Стільки зазвичай діє страхування після закінчення роботи|Столько обычно действует страховка после окончания работы
+Po studiach masz # miesiące, a po szkole średniej # miesięcy|After university you have # months, after secondary school # months|Nach dem Studium haben Sie # Monate, nach der Oberschule # Monate|Після університету маєте # місяці, а після середньої школи # місяців|После вуза есть # месяца, а после средней школы # месяцев
+Zarejestrujesz się przez internet z profilem zaufanym|You register online with a trusted profile|Sie melden sich online mit Vertrauensprofil an|Зареєструєтеся онлайн із довіреним профілем|Зарегистрируетесь онлайн с доверенным профилем
+świadectwo pracy|employment certificate|Arbeitszeugnis|трудова довідка|справка о работе
+Zarejestruj się w urzędzie pracy|Register at the job centre|Melden Sie sich beim Arbeitsamt|Зареєструйтеся в центрі зайнятості|Зарегистрируйтесь в центре занятости
+Wtedy urząd opłaca Twoją składkę|The office then pays your contribution|Dann zahlt das Amt Ihren Beitrag|Тоді центр платить ваш внесок|Тогда центр платит ваш взнос
+Zamiast tego może Cię zgłosić małżonek albo rodzic, jeśli się uczysz i nie masz # lat|Instead, your spouse can register you, or a parent if you study and are under #|Alternativ meldet Sie der Ehepartner an, oder ein Elternteil, wenn Sie studieren und unter # sind|Натомість вас може зареєструвати чоловік, дружина або хтось із батьків, якщо навчаєтеся і не маєте # років|Вместо этого вас может зарегистрировать супруг или родитель, если вы учитесь и вам нет # лет
+Nie pasuje żadna z tych dróg?|None of these fits?|Passt nichts davon?|Жоден шлях не підходить?|Ни один путь не подходит?
+Podpisz umowę dobrowolną z NFZ|Sign a voluntary contract with the NFZ|Schließen Sie einen freiwilligen Vertrag mit dem NFZ|Підпишіть добровільний договір з NFZ|Подпишите добровольный договор с NFZ
+Leczenie bez ubezpieczenia przy niskich dochodach|Treatment without insurance on a low income|Behandlung ohne Versicherung bei geringem Einkommen|Лікування без страхування при низьких доходах|Лечение без страховки при низких доходах
+Osoba bez ubezpieczenia, której dochód mieści się w progu pomocy społecznej|An uninsured person whose income is within the social assistance limit|Nicht Versicherte mit Einkommen unter der Sozialhilfegrenze|Особа без страхування, чий дохід у межах порогу соціальної допомоги|Человек без страховки, чей доход в пределах порога соцпомощи
+Decyzja działa # dni od złożenia wniosku|The decision is valid for # days from filing the application|Der Bescheid gilt # Tage ab Antrag|Рішення діє # днів від подання заяви|Решение действует # дней с подачи заявления
+Potem możesz złożyć kolejny|After that you can apply again|Danach können Sie erneut beantragen|Потім можете подати наступну|Потом можно подать следующее
+Ośrodek pomocy społecznej albo urząd gminy, w której mieszkasz|Social welfare centre or office of the gmina where you live|Sozialhilfezentrum oder Amt Ihrer Wohngemeinde|Центр соціальної допомоги або уряд ґміни, де ви живете|Центр соцпомощи или уряд гмины, где вы живёте
+W nagłym wypadku wniosek może złożyć szpital|In an emergency the hospital can apply|Im Notfall kann das Krankenhaus den Antrag stellen|У невідкладному випадку заяву може подати лікарня|В экстренном случае заявление может подать больница
+Dzieci do # lat i kobiety w ciąży z polskim obywatelstwem leczą się bezpłatnie bez tej decyzji|Children under # and pregnant women with Polish citizenship are treated free without this decision|Kinder unter # Jahren und Schwangere mit polnischer Staatsangehörigkeit werden auch ohne Bescheid kostenlos behandelt|Діти до # років і вагітні з польським громадянством лікуються безкоштовно без цього рішення|Дети до # лет и беременные с польским гражданством лечатся бесплатно без этого решения
+dokumenty o dochodach rodziny|documents on family income|Unterlagen zum Familieneinkommen|документи про доходи родини|документы о доходах семьи
+Zgłoś się do ośrodka pomocy społecznej w swojej gminie|Go to the social welfare centre in your gmina|Gehen Sie zum Sozialhilfezentrum Ihrer Gemeinde|Зверніться до центру соціальної допомоги у своїй ґміні|Обратитесь в центр соцпомощи в своей гмине
+Złóż wniosek o decyzję, że masz prawo do leczenia|Apply for a decision that you have the right to treatment|Beantragen Sie den Bescheid über den Anspruch auf Behandlung|Подайте заяву на рішення, що маєте право на лікування|Подайте заявление на решение, что у вас есть право на лечение
+Pracownik socjalny przyjdzie na wywiad|A social worker will visit you for an interview|Ein Sozialarbeiter kommt zum Gespräch|Соціальний працівник прийде на розмову|Социальный работник придёт для беседы
+Z decyzją idź do lekarza|Take the decision to a doctor|Gehen Sie mit dem Bescheid zum Arzt|З рішенням ідіть до лікаря|С решением идите к врачу
+Ubezpieczenie zdrowotne studenta|Student health insurance|Krankenversicherung für Studierende|Медичне страхування студента|Медицинская страховка студента
+Student, którego nie ubezpiecza praca|A student not insured through work|Studierende ohne Versicherung über die Arbeit|Студент, якого не страхує робота|Студент, не застрахованный через работу
+Do # lat zgłasza Cię rodzic, a potem uczelnia|Up to # a parent registers you, then the university|Bis # Jahre melden Sie die Eltern an, danach die Hochschule|До # років вас реєструє хтось із батьків, а потім університет|До # лет вас регистрирует родитель, а потом вуз
+Od razu po #. urodzinach albo po końcu pracy|Right after your #th birthday or when a job ends|Gleich nach dem #. Geburtstag oder nach Job-Ende|Одразу після #-річчя або закінчення роботи|Сразу после #-летия или окончания работы
+Dziekanat uczelni albo pracodawca rodzica|University dean’s office or the parent’s employer|Dekanat der Hochschule oder Arbeitgeber der Eltern|Деканат університету або роботодавець батьків|Деканат вуза или работодатель родителя
+Uczelnia nie zgłasza Cię sama z siebie, trzeba złożyć wniosek|The university does not register you by itself, you must apply|Die Hochschule meldet Sie nicht von selbst an, Sie müssen es beantragen|Університет не реєструє вас сам, треба подати заяву|Вуз не регистрирует вас сам, нужно подать заявление
+Student spoza Unii podpisuje zwykle umowę dobrowolną z NFZ|A student from outside the EU usually signs a voluntary contract with the NFZ|Studierende von außerhalb der EU schließen meist einen freiwilligen NFZ-Vertrag|Студент не з ЄС зазвичай підписує добровільний договір з NFZ|Студент не из ЕС обычно подписывает добровольный договор с NFZ
+legitymacja studencka|student card|Studierendenausweis|студентський квиток|студенческий билет
+Nie masz # lat?|Under #?|Unter # Jahre?|Не маєте # років?|Вам нет # лет?
+Poproś rodzica, żeby zgłosił Cię u swojego pracodawcy|Ask a parent to register you with their employer|Bitten Sie die Eltern, Sie beim Arbeitgeber anzumelden|Попросіть батьків зареєструвати вас у свого роботодавця|Попросите родителя зарегистрировать вас у своего работодателя
+Masz # lat albo rodzice nie mają ubezpieczenia?|Are you # or are your parents uninsured?|Sind Sie # oder sind die Eltern nicht versichert?|Маєте # років або батьки не застраховані?|Вам # лет или родители не застрахованы?
+Złóż wniosek w dziekanacie|Apply at the dean’s office|Stellen Sie den Antrag im Dekanat|Подайте заяву в деканаті|Подайте заявление в деканате
+Po pracy na etacie, np. wakacyjnej, zgłoszenie trzeba powtórzyć|After employment, e.g. a summer job, you must be registered again|Nach einer Anstellung, z. B. einem Ferienjob, ist eine neue Anmeldung nötig|Після роботи за трудовим договором, напр. літньої, реєстрацію треба повторити|После работы по трудовому договору, напр. летней, регистрацию нужно повторить
+Rachunek za leczenie za granicą|A bill for treatment abroad|Rechnung für eine Behandlung im Ausland|Рахунок за лікування за кордоном|Счёт за лечение за границей
+Osoba ubezpieczona w Polsce, która zachorowała w Unii, Norwegii, Islandii, Liechtensteinie, Szwajcarii lub Wielkiej Brytanii|A person insured in Poland who fell ill in the EU, Norway, Iceland, Liechtenstein, Switzerland or the UK|In Polen Versicherte, die in der EU, Norwegen, Island, Liechtenstein, der Schweiz oder Großbritannien krank wurden|Застрахована в Польщі особа, яка захворіла в ЄС, Норвегії, Ісландії, Ліхтенштейні, Швейцарії чи Великій Британії|Застрахованный в Польше, который заболел в ЕС, Норвегии, Исландии, Лихтенштейне, Швейцарии или Великобритании
+# miesięcy od wystawienia rachunku, jeśli leczyłeś się prywatnie|# months from the date of the bill, if you were treated privately|# Monate ab Rechnungsdatum bei privater Behandlung|# місяців від дати рахунку, якщо лікувалися приватно|# месяцев с даты счёта, если лечились частно
+Obsługuje całą Polskę, wniosek wyślij pocztą|It serves all of Poland, send the application by post|Zuständig für ganz Polen, senden Sie den Antrag per Post|Обслуговує всю Польщу, заяву надішліть поштою|Обслуживает всю Польшу, заявление отправьте почтой
+Przez e-Doręczenia wyślij na adres AE:PL-#-#-JDWJJ-#|Via e-Doręczenia send it to AE:PL-#-#-JDWJJ-#|Über e-Doręczenia senden Sie an AE:PL-#-#-JDWJJ-#|Через e-Doręczenia надсилайте на адресу AE:PL-#-#-JDWJJ-#|Через e-Doręczenia отправляйте на адрес AE:PL-#-#-JDWJJ-#
+Dostaniesz zwrot według zasad kraju, w którym się leczyłeś|The refund follows the rules of the country where you were treated|Die Erstattung richtet sich nach den Regeln des Behandlungslandes|Повернення буде за правилами країни, де ви лікувалися|Возврат будет по правилам страны, где вы лечились
+Część kosztów mogła zostać po Twojej stronie|Part of the cost may remain yours|Einen Teil der Kosten tragen Sie eventuell selbst|Частина витрат може залишитися за вами|Часть расходов может остаться за вами
+Poza Europą EKUZ nie działa, potrzebujesz prywatnej polisy|Outside Europe the EHIC does not work, you need private insurance|Außerhalb Europas gilt die EHIC nicht, Sie brauchen eine private Versicherung|Поза Європою EKUZ не діє, потрібен приватний поліс|Вне Европы EKUZ не действует, нужен частный полис
+Nie miałeś karty EKUZ?|Did you not have an EHIC card?|Hatten Sie keine EHIC-Karte?|Не мали карти EKUZ?|Не было карты EKUZ?
+Poproś NFZ o certyfikat z datą wsteczną i wyślij go placówce|Ask the NFZ for a certificate with an earlier date and send it to the clinic|Bitten Sie den NFZ um eine rückwirkende Bescheinigung und senden Sie sie der Praxis|Попросіть у NFZ сертифікат заднім числом і надішліть його закладу|Попросите у NFZ сертификат задним числом и отправьте его клинике
+Może anulować rachunek|It may cancel the bill|Sie kann die Rechnung stornieren|Він може скасувати рахунок|Она может отменить счёт
+Jeśli placówka odmówi, zapłać rachunek|If the clinic refuses, pay the bill|Lehnt die Praxis ab, zahlen Sie die Rechnung|Якщо заклад відмовить, оплатіть рахунок|Если клиника откажет, оплатите счёт
+Wyślij wniosek o zwrot z rachunkami i potwierdzeniem zapłaty|Send the refund application with the bills and proof of payment|Senden Sie den Erstattungsantrag mit Rechnungen und Zahlungsnachweis|Надішліть заяву на повернення з рахунками й підтвердженням оплати|Отправьте заявление на возврат со счетами и подтверждением оплаты
+Sanatorium z NFZ|Sanatorium paid by the NFZ|Kur über den NFZ|Санаторій від NFZ|Санаторий от NFZ
+Osoba ubezpieczona, której lekarz zaleci leczenie w uzdrowisku|An insured person whose doctor recommends spa treatment|Versicherte, denen der Arzt eine Kur empfiehlt|Застрахована особа, якій лікар порадить санаторне лікування|Застрахованный, которому врач рекомендует санаторное лечение
+Leczenie jest bezpłatne|Treatment is free|Die Behandlung ist kostenlos|Лікування безкоштовне|Лечение бесплатное
+Za pokój i wyżywienie płacisz od # zł do # zł dziennie, zależnie od pokoju i pory roku|For the room and meals you pay PLN # to # a day, depending on the room and season|Für Zimmer und Essen zahlen Sie # bis # zł pro Tag, je nach Zimmer und Saison|За кімнату й харчування платите від # zł до # zł на день, залежно від кімнати й сезону|За комнату и питание платите от # zł до # zł в день, в зависимости от комнаты и сезона
+Zależy od kolejki w Twoim oddziale NFZ|Depends on the waiting list in your NFZ branch|Hängt von der Warteliste Ihrer NFZ-Stelle ab|Залежить від черги у вашому відділенні NFZ|Зависит от очереди в вашем отделении NFZ
+Lekarz wystawia skierowanie, a sprawę prowadzi oddział NFZ|The doctor issues the referral and the NFZ branch handles the case|Der Arzt überweist, die NFZ-Stelle bearbeitet den Fall|Лікар виписує направлення, а справу веде відділення NFZ|Врач выписывает направление, а дело ведёт отделение NFZ
+Stan skierowania sprawdzisz na Internetowym Koncie Pacjenta|You can check the referral status in the Internet Patient Account|Den Stand der Überweisung sehen Sie im Patientenkonto|Стан направлення перевірите в онлайн-кабінеті пацієнта|Статус направления проверите в онлайн-кабинете пациента
+Kolejne skierowanie dostaniesz najwcześniej po # miesiącach od poprzedniego pobytu|You can get the next referral # months after your last stay at the earliest|Die nächste Überweisung gibt es frühestens # Monate nach dem letzten Aufenthalt|Наступне направлення отримаєте щонайраніше через # місяців після попереднього перебування|Следующее направление получите не раньше чем через # месяцев после прошлого пребывания
+Dojazd opłacasz sam|You pay for travel yourself|Die Anreise zahlen Sie selbst|Дорогу оплачуєте самі|Дорогу оплачиваете сами
+wyniki badań dla lekarza|test results for the doctor|Untersuchungsergebnisse für den Arzt|результати обстежень для лікаря|результаты обследований для врача
+Poproś lekarza, który leczy na NFZ, o e-skierowanie do sanatorium|Ask a doctor who works with the NFZ for an e-referral to a sanatorium|Bitten Sie einen NFZ-Arzt um eine elektronische Kur-Überweisung|Попросіть лікаря, який лікує від NFZ, про електронне направлення до санаторію|Попросите врача, который лечит по NFZ, об электронном направлении в санаторий
+NFZ sprawdzi skierowanie i wpisze Cię na listę oczekujących|The NFZ checks the referral and puts you on the waiting list|Der NFZ prüft die Überweisung und setzt Sie auf die Warteliste|NFZ перевірить направлення і внесе вас у список очікування|NFZ проверит направление и внесёт вас в список ожидания
+Termin i miejsce przyjdą na Internetowe Konto Pacjenta i pocztą|You will get the date and place in the Internet Patient Account and by post|Termin und Ort kommen über das Patientenkonto und per Post|Дата й місце прийдуть в онлайн-кабінет пацієнта та поштою|Дата и место придут в онлайн-кабинет пациента и по почте
+Numer osoby, która była leczona|Number of the person who was treated
+Seria i numer dokumentu|Document series and number
+Tylko jeśli ta osoba nie ma numeru PESEL|Only if this person has no PESEL number
+Imiona osoby, która była leczona|First names of the person who was treated
+Nazwisko osoby, która była leczona|Surname of the person who was treated
+Zaznacz przy wakacjach, studiach lub nauce|Tick for a holiday, studies or education
+Leczenie planowane|Planned treatment
+Zaznacz, jeśli wyjechałeś po to, żeby się leczyć|Tick if you travelled in order to be treated
+Praca w innym kraju|Work in another country
+Zaznacz, jeśli wyjechałeś do pracy|Tick if you travelled for work
+Dołącz zaświadczenie A#|Attach the A# certificate
+Inny cel|Another purpose
+Opisz go obok|Describe it next to the box
+Inny cel pobytu|Other purpose of the stay
+Wypełnij tylko, jeśli zaznaczyłeś „inny”|Fill in only if you ticked “inny” (other)
+Kraj, w którym byłeś leczony|The country where you were treated
+Leczenie od|Treatment from
+Pierwszy dzień leczenia|First day of treatment
+Leczenie do|Treatment until
+Ostatni dzień leczenia|Last day of treatment
+Zaznacz jeden sposób odbioru|Tick one way of collection
+Na ten adres przyjdzie certyfikat, jeśli wybierzesz e-mail|The certificate will be sent to this address if you choose e-mail
+Wyślijcie e-mailem|Send it by e-mail
+Najszybszy sposób, gdy jesteś za granicą|The fastest way when you are abroad
+Wpisz adres e-mail obok|Enter the e-mail address next to it
+Odbierze ktoś inny|Someone else will collect it
+Ta osoba musi mieć Twoje upoważnienie|This person must have your authorisation
+Wyślijcie pocztą|Send it by post
+Wypełnij adres poniżej|Fill in the address below
+Wypełnij tylko, jeśli certyfikat ma przyjść pocztą|Fill in only if the certificate should be sent by post
+Twój numer, czyli osoby z emeryturą lub rentą|Your number, as the person receiving the pension
+Rodzaj, seria i numer dokumentu|Type, series and number of the document
+Tylko jeśli nie masz numeru PESEL|Only if you have no PESEL number
+Wpisz K (kobieta) lub M (mężczyzna)|Enter K (female) or M (male)
+Oddział NFZ|NFZ branch
+Tylko przy adresie za granicą|Only for an address abroad
+W Polsce zostaw puste|In Poland leave it empty
+Placówka ZUS i numer sprawy|ZUS branch and case number
+Przepisz z decyzji o emeryturze lub rencie|Copy from the pension decision
+Zgłaszam bliskich|I am registering relatives
+Zaznacz, jeśli chcesz ich ubezpieczyć|Tick if you want to insure them
+Wyrejestrowuję bliskich|I am deregistering relatives
+Zaznacz, jeśli stracili prawo do ubezpieczenia, np. zaczęli pracę|Tick if they lost the right to insurance, e.g. started work
+Dane bliskiego, którego zgłaszasz|Details of the relative you are registering
+Kim jest dla Ciebie|Who they are to you
+„żona”, „syn” albo „matka”|“żona” (wife), “syn” (son) or “matka” (mother)
+Dzień, od którego bliski ma być ubezpieczony|The day from which the relative should be insured
+Nie wcześniej niż od początku Twojej emerytury lub renty|Not earlier than the start of your pension
+Data wyrejestrowania|Deregistration date
+Tylko przy wyrejestrowaniu: dzień, w którym bliski stracił prawo do ubezpieczenia, np. zaczął pracę|Only when deregistering: the day the relative lost the right to insurance, e.g. started work
+Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty|Fill in only if the relative lives somewhere other than you
+Znaczny stopień niepełnosprawności|Severe disability
+Zaznacz, jeśli bliski ma ważne orzeczenie o znacznym stopniu|Tick if the relative has a valid certificate of severe disability
+Drugi bliski|Second relative
+Jeśli zgłaszasz jedną osobę, zostaw puste|If you are registering one person, leave empty
+Trzeci bliski|Third relative
+Jeśli go nie zgłaszasz, zostaw puste|If you are not registering one, leave empty
+Jedenaście cyfr z dowodu|Eleven digits from your ID card
+Tylko jeśli masz firmę|Only if you have a business
+W innym razie zostaw puste|Otherwise leave empty
+Seria i numer dowodu lub paszportu|Series and number of the ID card or passport
+Przepisz z dokumentu|Copy from the document
+Imię, nazwisko i obywatelstwo|First name, surname and citizenship
+„Anna Nowak, polskie”|“Anna Nowak, polskie”
+Adres, pod którym mieszkasz w Polsce|The address where you live in Poland
+Telefon i e-mail|Phone and e-mail
+Podaj oba, żeby NFZ mógł się z Tobą skontaktować|Give both so that the NFZ can contact you
+PESEL członka rodziny|Family member’s PESEL
+Wypełnij tylko, jeśli zgłaszasz rodzinę|Fill in only if you are registering family
+Imię i nazwisko członka rodziny|Family member’s first name and surname
+„syn”, „córka”, „żona”|“syn” (son), “córka” (daughter), “żona” (wife)
+Od kiedy chcesz być ubezpieczony|From when you want to be insured
+Najwcześniej dzień złożenia wniosku|The day you file the application at the earliest
+Długość przerwy|Length of the gap
+Bez ubezpieczenia krócej niż # miesiące?|Uninsured for less than # months?
+Wybierz pierwszą odpowiedź|Choose the first answer
+Druga zostanie przekreślona|The second will be crossed out
+mniej niż # miesiące|less than # months
+ wynosi|is
+Ile miesięcy trwa przerwa|How many months the gap lasts
+Wpisz tylko, jeśli nie masz ubezpieczenia od # miesięcy lub dłużej|Enter only if you have been uninsured for # months or longer
+Miesięczny dochód|Monthly income
+Twój miesięczny dochód w złotych|Your monthly income in złoty
+Od niego liczy się składka, ale nie mniej niż od średniej płacy|The contribution is calculated from it, but from no less than the average wage
+Miesięczny dochód słownie|Monthly income in words
+Ta sama kwota zapisana słowami|The same amount written in words
+Nazwa Twojego oddziału, np.|Name of your branch, e.g.
+„Mazowieckiego”|“Mazowieckiego”
+Siedziba oddziału|Branch city
+Miasto, w którym jest oddział, np.|The city where the branch is, e.g.
+„Warszawie”|“Warszawie”
+Ulica oddziału|Branch street
+Adres oddziału znajdziesz w zakładce Urzędy|You will find the branch address in the Offices tab
+Dane osoby lub firmy, która opłaca składki|Details of the person or company that pays the contributions
+Tylko jeśli płatnik ma NIP|Only if the payer has a NIP
+Tylko dla firmy|Only for a company
+Wpisz #, jeśli to dowód osobisty, albo #, jeśli to paszport|Enter # for an ID card or # for a passport
+Tylko dla firmy: nazwa skrócona z CEIDG lub KRS|Only for a company: the short name from CEIDG or KRS
+Firma, która jest spółką, zostawia puste|A company that is a partnership or corporation leaves it empty
+Dane osoby ubezpieczonej, czyli tej, która zgłasza rodzinę|Details of the insured person, the one who registers the family
+Zgłoszenie czy wyrejestrowanie|Registration or deregistration
+Wpisz #, jeśli zgłaszasz bliskiego, albo #, jeśli go wyrejestrowujesz|Enter # if you are registering a relative or # if you are deregistering them
+Data zmiany|Date of the change
+Dzień, od którego bliski ma być ubezpieczony albo przestał nim być, np. data urodzenia dziecka|The day from which the relative should be insured or stopped being insured, e.g. the child’s date of birth
+Kod pokrewieństwa|Relationship code
+Wspólne gospodarstwo|Shared household
+Zaznacz, jeśli mieszkacie i gospodarujecie razem|Tick if you live and keep house together
+Rodzica lub dziadka zgłosisz tylko wtedy|You can register a parent or grandparent only then
+Kod niepełnosprawności|Disability code
+Symbol państwa|Country symbol
+Zagraniczny kod pocztowy|Foreign postcode
+Podpis płatnika składek|Contribution payer’s signature
+Podpisuje pracodawca|The employer signs
+Sam opłacasz składki?|Do you pay the contributions yourself?
+Podpisz tu i w polu obok|Sign here and in the box next to it
+Podpis osoby ubezpieczonej|Insured person’s signature
+Kraj leczenia|Country of treatment
+Wpisz wszystkie, jeśli masz więcej niż jedno|Enter all, if you have more than one
+Tylko dla osób nieubezpieczonych: numer od # do # z listy na piątej stronie|Only for uninsured people: a number from # to # from the list on page five
+Osoba nieubezpieczona|Uninsured person
+Zaznacz, jeśli w czasie leczenia nie miałeś ubezpieczenia|Tick if you were not insured during the treatment
+Adres, pod którym mieszkałeś w czasie leczenia|The address where you lived during the treatment
+„Polska”|“Polska”
+Wypełnij tylko, jeśli listy mają przychodzić pod inny adres|Fill in only if letters should go to a different address
+PESEL osoby ubezpieczonej|Insured person’s PESEL
+Wypełnij tylko, jeśli leczony był członek rodziny osoby ubezpieczonej|Fill in only if a family member of the insured person was treated
+Data urodzenia osoby ubezpieczonej|Insured person’s date of birth
+Imię lub imiona osoby ubezpieczonej|Insured person’s first name or names
+Nazwisko osoby ubezpieczonej|Insured person’s surname
+Telefon osoby ubezpieczonej|Insured person’s phone
+E-mail osoby ubezpieczonej|Insured person’s e-mail
+Ulica, numer domu i mieszkania osoby ubezpieczonej|Insured person’s street, house and flat number
+Kod i miejscowość osoby ubezpieczonej|Insured person’s postcode and town
+Państwo osoby ubezpieczonej|Insured person’s country
+Pobyt turystyczny|Tourist stay
+Zaznacz, jeśli byłeś na wakacjach|Tick if you were on holiday
+Pobyt związany z pracą|Work-related stay
+Praca najemna lub własna firma|Employment or own business
+Zaznacz tylko przy pobycie związanym z pracą|Tick only for a work-related stay
+Praca sezonowa|Seasonal work
+Studia|Studies
+Zaznacz, jeśli byłeś na studiach|Tick if you were studying
+Dzień przyjazdu do tego kraju|The day you arrived in that country
+bilet|ticket
+Dzień wyjazdu z tego kraju|The day you left that country
+Leczenie nagłe|Urgent treatment
+Zaznacz, jeśli potrzeba leczenia pojawiła się dopiero na miejscu, np. po wypadku|Tick if the need for treatment arose only there, e.g. after an accident
+Choroba przewlekła|Chronic illness
+Zaznacz np. przy dializach lub chemioterapii w czasie pobytu|Tick e.g. for dialysis or chemotherapy during the stay
+Wypadek przy pracy lub choroba zawodowa|Accident at work or occupational disease
+Zaznacz tylko, jeśli leczenie dotyczyło takiego wypadku lub choroby|Tick only if the treatment concerned such an accident or disease
+Co się stało|What happened
+Opisz, dlaczego potrzebowałeś lekarza i co rozpoznał|Describe why you needed a doctor and what they diagnosed
+dokumenty od lekarza|documents from the doctor
+Prywatna placówka|Private clinic
+Zaznacz, jeśli w pobliżu nie było publicznego lekarza|Tick if there was no public doctor nearby
+Brak dokumentu ubezpieczenia|No insurance document
+Zaznacz, jeśli nie miałeś przy sobie karty EKUZ ani certyfikatu|Tick if you did not have the EHIC card or certificate with you
+Jakiego dokumentu nie uznano|Which document was not accepted
+„karta EKUZ”|“karta EKUZ” (EHIC card)
+Nie uznano dokumentu|Document not accepted
+Zaznacz, jeśli placówka nie przyjęła Twojej karty|Tick if the clinic did not accept your card
+Obok wpisz jakiej|Enter which one next to it
+Inny powód zapłaty|Another reason for payment
+Zaznacz i opisz go obok|Tick and describe it next to the box
+Leczenie w przychodni: zapłacone|Outpatient treatment: paid
+Zaznacz, jeśli zapłaciłeś cały rachunek|Tick if you paid the whole bill
+Leczenie w przychodni: niezapłacone|Outpatient treatment: unpaid
+Zaznacz, jeśli rachunek nie jest jeszcze zapłacony|Tick if the bill has not been paid yet
+Leczenie w przychodni: częściowo|Outpatient treatment: partly
+Zaznacz, jeśli zapłaciłeś część rachunku|Tick if you paid part of the bill
+częściowo|partly
+Leczenie w przychodni: kwota|Outpatient treatment: amount
+Kwota w walucie z rachunku, np.|Amount in the currency of the bill, e.g.
+rachunek|bill
+Leczenie dentystyczne: zapłacone|Dental treatment: paid
+Leczenie dentystyczne: niezapłacone|Dental treatment: unpaid
+Leczenie dentystyczne: częściowo|Dental treatment: partly
+Leczenie dentystyczne: kwota|Dental treatment: amount
+Leki i wyroby medyczne: zapłacone|Medicines and medical devices: paid
+Leki i wyroby medyczne: niezapłacone|Medicines and medical devices: unpaid
+Leki i wyroby medyczne: częściowo|Medicines and medical devices: partly
+Leki i wyroby medyczne: kwota|Medicines and medical devices: amount
+Pobyt w szpitalu: zapłacone|Hospital stay: paid
+Pobyt w szpitalu: niezapłacone|Hospital stay: unpaid
+Pobyt w szpitalu: częściowo|Hospital stay: partly
+Pobyt w szpitalu: kwota|Hospital stay: amount
+Inne świadczenia, np. karetka: zapłacone|Other services, e.g. ambulance: paid
+Inne świadczenia, np. karetka: niezapłacone|Other services, e.g. ambulance: unpaid
+Inne świadczenia, np. karetka: częściowo|Other services, e.g. ambulance: partly
+Inne świadczenia, np. karetka: kwota|Other services, e.g. ambulance: amount
+Razem wydatki|Total expenses
+Suma kwot z tabeli, z walutą|Sum of the amounts in the table, with the currency
+Liczba dokumentów|Number of documents
+Ile rachunków i potwierdzeń zapłaty dołączasz|How many bills and proofs of payment you attach
+Właściciel konta|Account holder
+Imię i nazwisko osoby, która dostanie pieniądze|First name and surname of the person who will get the money
+Numer konta w Polsce|Account number in Poland
+Dwadzieścia sześć cyfr konta w złotych|Twenty-six digits of a złoty account
+Numer konta za granicą (IBAN)|Account number abroad (IBAN)
+Razem z literami kraju|Including the country letters
+Masz konto w Polsce?|Do you have an account in Poland?
+Tylko przy koncie za granicą|Only for an account abroad
+Imię i nazwisko właściciela konta|Account holder’s first name and surname
+Wypełnij tylko, jeśli konto należy do kogoś innego niż osoba leczona|Fill in only if the account belongs to someone other than the person treated
+Ulica, numer domu i mieszkania właściciela konta|Account holder’s street, house and flat number
+Kod i miejscowość właściciela konta|Account holder’s postcode and town
+Państwo właściciela konta|Account holder’s country
+Przekaz pocztowy: ulica i numer|Postal order: street and number
+Wypełnij tylko, jeśli wolisz przekaz pocztowy niż przelew|Fill in only if you prefer a postal order to a bank transfer
+Przekaz pocztowy: kod i miejscowość|Postal order: postcode and town
+Zgłoszenie do ubezpieczenia|Registration for insurance
+Zaznacz, jeśli zgłaszasz się pierwszy raz albo po przerwie|Tick if you are registering for the first time or after a break
+Zmiana lub poprawka danych|Change or correction of data
+Wpisz #, jeśli dane się zmieniły, albo #, jeśli poprawiasz błąd|Enter # if the data have changed or # if you are correcting an error
+Przy pierwszym zgłoszeniu zostaw puste|For a first registration leave empty
+Dane osoby, która ma być ubezpieczona|Details of the person to be insured
+Nazwisko, z którym się urodziłeś|The surname you were born with
+„polskie”|“polskie” (Polish)
+Kod tytułu ubezpieczenia|Insurance title code
+Przy umowie dobrowolnej z NFZ wpisz # # # #, razem z odstępami|For a voluntary NFZ contract enter # # # #, including the spaces
+Piąta cyfra to # przy emeryturze albo # przy rencie|The fifth digit is # with a retirement pension or # with a disability pension
+Szósta to stopień niepełnosprawności: # brak, # lekki, # umiarkowany, # znaczny|The sixth is the degree of disability: # none, # light, # moderate, # severe
+Przy firmie kod sprawdzisz na zus.pl|For a business, check the code at zus.pl
+umowa z NFZ|contract with the NFZ
+Przy ubezpieczeniu dobrowolnym zostaw puste|For voluntary insurance leave empty
+Data obowiązkowego ubezpieczenia|Date of compulsory insurance
+Tylko dla osób, które muszą się ubezpieczyć, np. z firmą|Only for people who must be insured, e.g. with a business
+Przy umowie dobrowolnej zostaw puste|For a voluntary contract leave empty
+Kod oddziału NFZ przy ubezpieczeniu obowiązkowym|NFZ branch code for compulsory insurance
+Data dobrowolnego ubezpieczenia|Date of voluntary insurance
+Dzień, od którego działa umowa z NFZ|The day your NFZ contract starts
+Kod oddziału NFZ przy ubezpieczeniu dobrowolnym|NFZ branch code for voluntary insurance
+Adres stałego zameldowania|Address of permanent registration
+Wypełnij tylko, jeśli mieszkasz gdzie indziej niż w miejscu zameldowania|Fill in only if you live somewhere other than your registered address
+Podpis osoby zgłaszanej|Signature of the person being registered
+Dwie cyfry Twojego województwa|Two digits of your voivodeship
+Kody: # dolnośląskie, # kujawsko-pomorskie, # lubelskie, # lubuskie, # łódzkie, # małopolskie, # mazowieckie, # opolskie, # podkarpackie, # podlaskie, # pomorskie, # śląskie, # świętokrzyskie, # warmińsko-mazurskie, # wielkopolskie, # zachodniopomorskie|Codes: # dolnośląskie, # kujawsko-pomorskie, # lubelskie, # lubuskie, # łódzkie, # małopolskie, # mazowieckie, # opolskie, # podkarpackie, # podlaskie, # pomorskie, # śląskie, # świętokrzyskie, # warmińsko-mazurskie, # wielkopolskie, # zachodniopomorskie
+Kody: # małżonek, # dziecko, także małżonka lub przysposobione, # wnuk lub dziecko pod opieką, # matka, # ojciec, # macocha, # ojczym, # babka, # dziadek|Codes: # spouse, # child, also a spouse’s or adopted child, # grandchild or child in care, # mother, # father, # stepmother, # stepfather, # grandmother, # grandfather
+Kody: # brak orzeczenia, # stopień lekki, # umiarkowany, # znaczny|Codes: # no certificate, # light degree, # moderate, # severe
+Dwie cyfry województwa i litera R, np. #R|Two digits of the voivodeship and the letter R, e.g. #R
+Lubuski Oddział NFZ, ulica Pionierów #, #-# Gorzów Wielkopolski, pocztą albo przez e-Doręczenia|Lubuski NFZ branch, ulica Pionierów #, #-# Gorzów Wielkopolski, by post or via e-Doręczenia|NFZ-Stelle Lubuski, ulica Pionierów #, #-# Gorzów Wielkopolski, per Post oder e-Doręczenia|Любуське відділення NFZ, ulica Pionierów #, #-# Gorzów Wielkopolski, поштою або через e-Doręczenia|Любушское отделение NFZ, ulica Pionierów #, #-# Gorzów Wielkopolski, почтой или через e-Doręczenia
+Lubuski Oddział NFZ, ulica Pionierów #, #-# Gorzów Wielkopolski|Lubuski NFZ branch, ulica Pionierów #, #-# Gorzów Wielkopolski|NFZ-Stelle Lubuski, ulica Pionierów #, #-# Gorzów Wielkopolski|Любуське відділення NFZ, ulica Pionierów #, #-# Gorzów Wielkopolski|Любушское отделение NFZ, ulica Pionierów #, #-# Gorzów Wielkopolski
+Może się też przydać|You may also need|Das brauchen Sie vielleicht auch|Може теж знадобитися|Может тоже понадобиться
+Otwórz {0}|Open {0}|{0} öffnen|Відкрити {0}|Открыть {0}
+Ubezpieczenie zdrowotne, lekarz, EKUZ|Health insurance, doctor, EHIC|Krankenversicherung, Arzt, EHIC|Медичне страхування, лікар, EKUZ|Медицинская страховка, врач, EKUZ
+Zasiłki, emerytura, renta, rehabilitacja|Benefits, pension, rehabilitation|Leistungen, Rente, Reha|Допомоги, пенсія, реабілітація|Пособия, пенсия, реабилитация
+Urząd wojewódzki|Voivodeship office|Woiwodschaftsamt|Воєводське управління|Воеводское управление
+Nadzór budowlany|Building supervision|Bauaufsicht|Будівельний нагляд|Строительный надзор
+Urząd celno-skarbowy|Customs and tax office|Zoll- und Finanzamt|Митно-податкове управління|Таможенно-налоговое управление
+Do IN-# dołącz wykaz ZIN-# z adresem i powierzchnią każdej nieruchomości|Attach ZIN-# to IN-#, listing the address and area of each property|Legen Sie zu IN-# die Liste ZIN-# mit Adresse und Fläche jeder Immobilie bei|До IN-# додайте перелік ZIN-# з адресою і площею кожної нерухомості|К IN-# приложите перечень ZIN-# с адресом и площадью каждой недвижимости
+Masz współwłaściciela?|Do you have a co-owner?|Haben Sie einen Miteigentümer?|Маєте співвласника?|Есть совладелец?
+Dołącz też ZIN-#|Attach ZIN-# too|Legen Sie auch ZIN-# bei|Додайте також ZIN-#|Приложите также ZIN-#
+Załącznik do IN-#: wykaz działek, domów i mieszkań|Attachment to IN-#: list of plots, houses and flats|Anlage zu IN-#: Liste der Grundstücke, Häuser und Wohnungen|Додаток до IN-#: перелік ділянок, будинків і квартир|Приложение к IN-#: перечень участков, домов и квартир
+Razem z IN-#|Together with IN-#|Zusammen mit IN-#|Разом з IN-#|Вместе с IN-#
+Składasz go zawsze razem z IN-#|You always file it together with IN-#|Sie reichen es immer zusammen mit IN-# ein|Подаєте його завжди разом з IN-#|Подаёте его всегда вместе с IN-#
+Masz więcej nieruchomości, niż jest wierszy?|More properties than rows?|Mehr Immobilien als Zeilen?|Нерухомості більше, ніж рядків?|Недвижимости больше, чем строк?
+Dołącz drugi egzemplarz|Attach a second copy|Legen Sie ein zweites Exemplar bei|Додайте другий примірник|Приложите второй экземпляр
+numer działki i obrębu|plot and precinct number|Flurstück- und Gemarkungsnummer|номер ділянки й обренбу|номер участка и обреба
+powierzchnia|area|Fläche|площа|площадь
+Załącznik do IN-#: dane współwłaścicieli|Attachment to IN-#: co-owners’ details|Anlage zu IN-#: Daten der Miteigentümer|Додаток до IN-#: дані співвласників|Приложение к IN-#: данные совладельцев
+Dołączasz go, gdy nieruchomość ma kilku właścicieli, np. należy też do małżonka|Attach it when the property has several owners, e.g. also your spouse|Sie legen es bei, wenn mehrere Eigentümer da sind, z. B. auch der Ehepartner|Додаєте його, коли нерухомість має кількох власників, напр. належить і подружжю|Прилагаете его, когда у недвижимости несколько владельцев, напр. и супруг
+PESEL i adres współwłaścicieli|PESEL and address of the co-owners|PESEL und Adresse der Miteigentümer|PESEL і адреса співвласників|PESEL и адрес совладельцев
+Wpisz #, a przy kolejnym egzemplarzu #|Enter #, and # for the next copy
+Twoje nazwisko, takie jak w IN-#|Your surname, as in IN-#
+Twoje imię, takie jak w IN-#|Your first name, as in IN-#
+Grunt #: adres|Land #: address
+Ulica, numer i miejscowość działki|Street, number and town of the plot
+Grunt #: księga wieczysta|Land #: land register
+Grunt #: numer obrębu|Land #: precinct number
+Znajdziesz go w wypisie z rejestru gruntów|You will find it in the land register extract
+wypis z rejestru gruntów|land register extract
+Grunt #: numer działki|Land #: plot number
+Znajdziesz go w akcie notarialnym lub wypisie|You will find it in the notarial deed or the extract
+Grunt #: powierzchnia|Land #: area
+W metrach kwadratowych|In square metres
+Przy mieszkaniu wpisz swój udział w gruncie|For a flat enter your share in the land
+Grunt #: prawo do gruntu|Land #: right to the land
+Wpisz „własność”, a przy innym prawie „użytkowanie wieczyste” albo „posiadanie”|Enter “własność” (ownership), or “użytkowanie wieczyste” (perpetual usufruct) or “posiadanie” (possession) for another right
+Wypełnij tylko, jeśli masz kolejną działkę|Fill in only if you have another plot
+Budynek #: adres|Building #: address
+Ulica, numer domu, numer mieszkania i miejscowość|Street, house number, flat number and town
+Budynek #: księga wieczysta|Building #: land register
+Budynek #: numer obrębu|Building #: precinct number
+Budynek #: numer działki|Building #: plot number
+Budynek #: powierzchnia użytkowa|Building #: usable area
+Ta sama co w IN-#|The same as in IN-#
+Budynek #: prawo do budynku|Building #: right to the building
+Wypełnij tylko, jeśli masz kolejny budynek lub mieszkanie|Fill in only if you have another building or flat
+Budowla firmowa: nazwa|Business structure: name
+Tylko dla firm|Only for businesses
+parking, ogrodzenie lub sieć|car park, fence or network
+Budowla firmowa: numer inwentarzowy|Business structure: inventory number
+Z ewidencji środków trwałych|From the fixed assets register
+Budowla firmowa: adres|Business structure: address
+Ulica, numer i miejscowość|Street, number and town
+Budowla firmowa: numer obrębu|Business structure: precinct number
+Budowla firmowa: numer działki|Business structure: plot number
+Budowla firmowa: wartość w zł|Business structure: value in PLN
+Budowla firmowa: prawo do budowli|Business structure: right to the structure
+Dane drugiego właściciela, np. małżonka|Details of the second owner, e.g. your spouse
+Tylko jeśli ma firmę lub płaci VAT|Only if they run a business or pay VAT
+Tylko jeśli ma firmę|Only if they run a business
+Adres zamieszkania drugiego właściciela|Second owner’s home address
+Trzeci właściciel|Third owner
+Jeśli go nie ma, zostaw puste|If there is none, leave empty

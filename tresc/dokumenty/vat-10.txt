@@ -11,6 +11,7 @@ kotwica: VAT-10
 uwaga: Razem z VAT-10 składasz VAT-23 z kopią faktury. Przy używanym aucie nie składasz żadnego z nich.
 sposob: num
 przygotuj: faktura za auto; kurs euro z tabeli NBP; PESEL
+razem: akc-us; pojazd
 ==
 
 -4,24

@@ -13,6 +13,7 @@ uwaga: Wyjazd na stałe wymeldowuje Cię z pobytu stałego i czasowego. Do każd
 sposob: zw
 czysto: 1
 przygotuj: dowód osobisty lub paszport; pełnomocnictwo, jeśli działasz za kogoś
+razem: ekuz
 ==
 
 1:0 | Nazwisko | Nazwisko osoby, która wyjeżdża. | | tekst

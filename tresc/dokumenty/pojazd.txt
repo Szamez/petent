@@ -14,6 +14,7 @@ kotwica: Wnoszę o rejestrację
 sposob: zw
 uwaga: Ten sam druk służy do rejestracji, wyrejestrowania i zawiadomienia o zbyciu. Od 18 stycznia 2027 obowiązuje nowy wzór.
 przygotuj: umowa lub faktura; dowód rejestracyjny; tablice; dokument tożsamości; dowód opłat
+razem: akc-us; pcc-3
 ==
 1:0 | Imię i nazwisko lub nazwa właściciela | Właściciel pojazdu tak jak na umowie. Przy współwłaścicielach wpisz wszystkich.
 1:2 | Imię i nazwisko (ciąg dalszy) | Druga linia na długie nazwy lub współwłaściciela.

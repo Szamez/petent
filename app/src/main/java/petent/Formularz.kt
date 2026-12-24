@@ -108,7 +108,7 @@ import kotlin.math.roundToInt
 
 private val BEZ_WPISU = setOf("podpis", "urzad")
 
-@Composable fun EkranFormularza(m: Magazyn, id: String, wroc: () -> Unit) {
+@Composable fun EkranFormularza(m: Magazyn, id: String, idz: (String) -> Unit, wroc: () -> Unit) {
     val ix = remember(id) { m.dane.indeks }; val d = remember(id) { m.dane.dokument(id, ix) }; val zakres = rememberCoroutineScope(); val ctx = LocalContext.current
     val w = remember(id) { mutableStateMapOf<String, String>().apply { try { val (wpisy, bezMiejsca) = Schowek.przenies(d, m.schowek.wczytaj(id)); putAll(wpisy)
         if (bezMiejsca >= 0) m.komunikat = "Urząd zmienił ten druk, odkąd zaczęto go wypełniać. Wpisy przeniesione do nowego wzoru, sprawdź każdą rubrykę." + if (bezMiejsca > 0) " Do wpisania od nowa: $bezMiejsca." else ""  } catch (_: Exception) { m.komunikat = "Nie udało się odczytać zaczętego formularza." } } }
@@ -118,17 +118,17 @@ private val BEZ_WPISU = setOf("podpis", "urzad")
     // Zapis po krótkiej przerwie w pisaniu oraz przy wyjściu.
     val zapisz = { try { m.schowek.zapisz(id, Schowek.zOpisem(d, w.toMap())); m.odswiezSzkice() } catch (_: Exception) { m.komunikat = "Nie udało się zapisać wpisanych danych." } }
     LaunchedEffect(w.toMap()) { delay(600); withContext(Dispatchers.IO) { zapisz() } }
-    val wyjdz = { zapisz(); wroc() }
+    val wyjdz = { zapisz(); wroc() }; val inny: (String) -> Unit = { zapisz(); idz(it) }
     fun skocz(o: Int) { val i = doWypelnienia.indexOfFirst { it.id == wybrane } + o; doWypelnienia.getOrNull(i)?.let { wybrane = it.id; nr = it.s } }
     m.komunikat?.let { k -> AlertDialog({ m.komunikat = null }, { TextButton({ m.komunikat = null }) { Text("Rozumiem") } }, text = { Text(k) }) }
     BackHandler { if (gotowe) gotowe = false else if (wybrane != null) wybrane = null else if (lista) lista = false else wyjdz() }
 
-    if (gotowe) { zapisz(); return EkranGotowe(m, d, ix, w, foto, { gotowe = false }) { wybrane = it.id; nr = it.s; gotowe = false; lista = false } }
+    if (gotowe) { zapisz(); return EkranGotowe(m, d, ix, w, foto, inny, { gotowe = false }) { wybrane = it.id; nr = it.s; gotowe = false; lista = false } }
     Scaffold(Modifier.imePadding(), topBar = {
         Pasek(d.nazwa, wyjdz) { IconButton({ lista = !lista; wybrane = null }) { Icon(if (lista) IkonaDokument else Icons.AutoMirrored.Filled.List, if (lista) "Pokaż formularz" else "Pokaż listę rubryk") }; TextButton({ gotowe = true }) { Text("Gotowe") } }
     }, bottomBar = {
         Surface(color = MaterialTheme.colorScheme.surfaceContainerHigh, shadowElevation = 6.dp) {
-            if (pole != null) Rubryka(d, pole, w[pole.id].orEmpty(), foto, { v -> if (v.isEmpty()) w.remove(pole.id) else w[pole.id] = v }, { b -> foto = b; m.schowek.zapiszFoto(id, b); if (b != null) w[pole.id] = "zdjęcie" else w.remove(pole.id) }, { wybrane = null }, { skocz(-1) }, { skocz(1) })
+            if (pole != null) Rubryka(d, pole, w[pole.id].orEmpty(), foto, { v -> if (v.isEmpty()) w.remove(pole.id) else w[pole.id] = v }, { b -> foto = b; m.schowek.zapiszFoto(id, b); if (b != null) w[pole.id] = "zdjęcie" else w.remove(pole.id) }, { wybrane = null }, { skocz(-1) }, { skocz(1) }, m.zNim(d).filter { wymienia("${pole.t} ${pole.o}", it) }, inny)
             else if (!lista) Row(Modifier.fillMaxWidth().navigationBarsPadding().padding(8.dp, 6.dp), Arrangement.SpaceBetween, Alignment.CenterVertically) {
                 IconButton({ nr-- }, enabled = nr > 0) { Icon(Icons.AutoMirrored.Filled.KeyboardArrowLeft, "Poprzednia strona") }
                 Column(horizontalAlignment = Alignment.CenterHorizontally) { Text("Strona ${nr + 1} z ${d.strony.size}", style = MaterialTheme.typography.labelLarge); Text(if (d.pola.any { it.s == nr && it.typ != "urzad" }) "Dotknij żółtej rubryki" else "Na tej stronie nic nie wpisujesz", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
@@ -211,7 +211,7 @@ private object KropkiWDacie : VisualTransformation {
 }
 
 /** Dolny panel: co to za rubryka, co przygotować i miejsce na wpis. */
-@Composable fun Rubryka(d: Dokument, p: Pole, w: String, foto: Bitmap?, zmien: (String) -> Unit, zmienFoto: (Bitmap?) -> Unit, zamknij: () -> Unit, wstecz: () -> Unit, dalej: () -> Unit) {
+@Composable fun Rubryka(d: Dokument, p: Pole, w: String, foto: Bitmap?, zmien: (String) -> Unit, zmienFoto: (Bitmap?) -> Unit, zamknij: () -> Unit, wstecz: () -> Unit, dalej: () -> Unit, inne: List<DokInfo> = emptyList(), idz: (String) -> Unit = {}) {
     var wzor by remember(p.id) { mutableStateOf(false) }
     // Przy pisaniu klawiatura zostaje otwarta i następna rubryka od razu przyjmuje tekst.
     var pisze by remember { mutableStateOf(false) }; val klawiatura = WindowInsets.ime.getBottom(LocalDensity.current) > 0; val nast = { pisze = klawiatura; dalej() }; val poprz = { pisze = klawiatura; wstecz() }
@@ -222,6 +222,7 @@ private object KropkiWDacie : VisualTransformation {
             if (p.p.isNotEmpty()) Text("Przygotuj: ${p.p}", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
             key(p.id) { Wpis(d, p, w, foto, zmien, zmienFoto, pisze, nast) }
             blad(p, w)?.let { Text(it, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodyMedium) }
+            inne.forEach { x -> OutlinedButton({ idz("dok:${x.id}") }) { Surowy(t("Otwórz {0}", t(x.skrot.ifEmpty { x.nazwa }))) } }
             if (p.wz.isNotEmpty()) { TextButton({ wzor = !wzor }, contentPadding = PaddingValues(0.dp, 4.dp)) { Text(if (wzor) "Ukryj tekst ze wzoru" else "Pokaż tekst ze wzoru") }; if (wzor) Surowy(p.wz, style = MaterialTheme.typography.bodySmall) }
         }
         Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween) { TextButton(poprz) { Text("Poprzednia") }; Button(nast) { Text("Następna rubryka") } }
@@ -298,7 +299,7 @@ fun wytnij(b: Bitmap, z: Float, dx: Float, dy: Float): Bitmap {
 }
 
 // --- gotowy dokument
-@Composable fun EkranGotowe(m: Magazyn, d: Dokument, ix: Indeks, w: Map<String, String>, foto: Bitmap?, wroc: () -> Unit, popraw: (Pole) -> Unit) {
+@Composable fun EkranGotowe(m: Magazyn, d: Dokument, ix: Indeks, w: Map<String, String>, foto: Bitmap?, idz: (String) -> Unit, wroc: () -> Unit, popraw: (Pole) -> Unit) {
     val ctx = LocalContext.current; val zakres = rememberCoroutineScope(); var robi by remember { mutableStateOf(false) }; var blad by remember { mutableStateOf<String?>(null) }
     val zle = d.pola.mapNotNull { p -> blad(p, w[p.id].orEmpty())?.let { p to it } }; val ile = d.pola.count { !w[it.id].isNullOrBlank() }; val podpisy = d.pola.filter { it.typ == "podpis" }
     fun zPdf(co: (File) -> Unit) { robi = true; blad = null; zakres.launch { val f = withContext(Dispatchers.IO) { try { plikGotowy(ctx, nazwaPliku(d)).also { f -> f.outputStream().use { zapiszPdf(d, w, foto, { m.dane.obraz(it, ix) }, it) } } } catch (_: Exception) { null } }; robi = false; if (f == null) blad = "Nie udało się przygotować pliku. Sprawdź, czy w telefonie jest wolne miejsce." else co(f) } }
@@ -316,6 +317,7 @@ fun wytnij(b: Bitmap, z: Float, dx: Float, dy: Float): Bitmap {
                 Naglowek("Zanim pójdziesz"); Punkty(listOfNotNull("Wydrukuj w skali 100%, na białym papierze A4", if (podpisy.isNotEmpty()) "Podpisz długopisem w ${if (podpisy.size == 1) "jednym miejscu" else "${podpisy.size} miejscach"}: ${podpisy.joinToString { t(it.t).let { x -> if (Jezyk.teraz.kod == "de") x else x.lowercase() } }}" else null, if (d.kreskuj) "Puste rubryki są już przekreślone, bo tak każe ten druk" else null) + d.przygotuj.map { "Zabierz: $it" })
                 Text("Nie wysyłaj tego pliku do urzędu zwykłym e-mailem. Bez podpisu elektronicznego urząd go nie rozpatrzy.", style = MaterialTheme.typography.bodyMedium)
             }
+            Razem(m, d, idz)
         }
     }
 }

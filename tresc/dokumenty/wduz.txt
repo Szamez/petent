@@ -1,0 +1,38 @@
+nazwa: Dobrowolne ubezpieczenie w NFZ
+skrot: Umowa z NFZ
+krotko: Gdy nikt nie opłaca Ci składki zdrowotnej
+kategoria: Zdrowie i ubezpieczenie
+wersja: wzór z NFZ
+kiedy: Gdy nie masz ubezpieczenia z pracy, z urzędu pracy, ze studiów ani od rodziny. Ochrona działa najwcześniej od dnia złożenia wniosku.
+gdzie: Oddział wojewódzki NFZ, osobiście, pocztą albo przez e-Doręczenia
+strona: https://www.nfz.gov.pl/dla-pacjenta/zalatw-sprawe-krok-po-kroku/jak-ubezpieczyc-sie-dobrowolnie
+wzor: https://www.nfz.gov.pl/gfx/nfz/userfiles/_public/dla_pacjenta/ubezpieczenie_w_nfz/wniosek_o_objecie_dobrowolnym_ubezpieczeniem_zdrowotnym.pdf
+link: wniosek_o_objecie_dobrowolnym_ubezpieczeniem_zdrowotnym\.pdf
+sposob: zw
+czysto: 1
+uwaga: Złóż dwa egzemplarze. Po podpisaniu umowy zgłoś się jeszcze w ZUS na druku ZUS ZZA.
+przygotuj: dowód osobisty lub paszport; dowód ostatniego ubezpieczenia, np. świadectwo pracy; potwierdzenie opłaty dodatkowej, jeśli miałeś przerwę dłuższą niż 3 miesiące
+razem: zza; zcna
+==
+1:0 | PESEL | Jedenaście cyfr z dowodu. Bez numeru wpisz serię i numer dokumentu. | | pesel
+1:1 | NIP | Tylko jeśli masz firmę. W innym razie zostaw puste. | | nip
+1:2 | Seria i numer dowodu lub paszportu | Przepisz z dokumentu.
+1:3 | Kto wydał dokument | Nazwa urzędu z paszportu lub dowodu. | | tekst
+1:4 | Imię, nazwisko i obywatelstwo | Np. „Anna Nowak, polskie”. | | tekst
+1:5 | Data urodzenia | Dzień, miesiąc i rok. | | data
+1:6 | Ulica, numer domu i mieszkania | Adres, pod którym mieszkasz w Polsce. | | tekst
+1:7 | Kod i miejscowość | Np. „00-001 Warszawa”. | | tekst
+1:8 | Telefon i e-mail | Podaj oba, żeby NFZ mógł się z Tobą skontaktować. | | tekst
+1:9,1:12,2:0,2:3,2:6 | PESEL członka rodziny | Wypełnij tylko, jeśli zgłaszasz rodzinę. | | pesel
+1:10,1:13,2:1,2:4,2:7 | Imię i nazwisko członka rodziny | Wypełnij tylko, jeśli zgłaszasz rodzinę.
+1:11,1:14,2:2,2:5,2:8 | Stopień pokrewieństwa | Np. „syn”, „córka”, „żona”.
+2:9 | Od kiedy chcesz być ubezpieczony | Najwcześniej dzień złożenia wniosku. | | data
+~2 | mniej niż 3 miesiące; wynosi@2 | Długość przerwy | Bez ubezpieczenia krócej niż 3 miesiące? Wybierz pierwszą odpowiedź. Druga zostanie przekreślona.
+2:10 | Ile miesięcy trwa przerwa | Wpisz tylko, jeśli nie masz ubezpieczenia od 3 miesięcy lub dłużej.
++ 2 41.5 51.9 39 1.4 | Miesięczny dochód | Twój miesięczny dochód w złotych. Od niego liczy się składka, ale nie mniej niż od średniej płacy.
++ 2 18.2 53.5 61 1.4 | Miesięczny dochód słownie | Ta sama kwota zapisana słowami.
++ 3 17.7 8.3 8.7 1.4 | Oddział NFZ | Nazwa Twojego oddziału, np. „Mazowieckiego”.
++ 3 60.3 8.3 20.5 1.4 | Siedziba oddziału | Miasto, w którym jest oddział, np. „Warszawie”.
++ 3 11.9 10.1 31.2 1.4 | Ulica oddziału | Adres oddziału znajdziesz w zakładce Urzędy.
+3:0 | Miejscowość i data | Gdzie i kiedy podpisujesz.
+3:1 | Podpis | Czytelny podpis długopisem. | | podpis

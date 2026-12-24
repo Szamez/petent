@@ -1,6 +1,6 @@
 nazwa: ZAM
 krotko: Zasiłek macierzyński, rodzicielski i ojcowski
-kategoria: ZUS i zdrowie
+kategoria: ZUS i świadczenia
 wersja: wzór z zus.pl
 kiedy: Do 21 dni po porodzie, jeśli chcesz od razu cały rok w równej kwocie. Najpóźniej przed każdą częścią urlopu.
 gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl

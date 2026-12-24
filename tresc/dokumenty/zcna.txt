@@ -1,0 +1,72 @@
+nazwa: ZUS ZCNA
+skrot: ZCNA
+krotko: Zgłoszenie rodziny do ubezpieczenia zdrowotnego
+kategoria: Zdrowie i ubezpieczenie
+wersja: wzór z zus.pl
+kiedy: W ciągu 7 dni, np. od narodzin dziecka albo od zmiany pracy.
+gdzie: Pracodawca, a jeśli sam opłacasz składki, dowolna placówka ZUS albo konto eZUS
+strona: https://www.zus.pl/-/zgloszenie-zus-zcna
+link: Pobierz plik "Formularz ZUS ZCNA
+sposob: zw
+uwaga: Jeśli pracujesz na etacie, druk składa za Ciebie pracodawca. Wystarczy, że podasz mu dane bliskich. Emeryt używa druku EUZ.
+przygotuj: PESEL swój i bliskich; NIP pracodawcy lub swojej firmy; orzeczenie o niepełnosprawności, jeśli bliski je ma
+razem: zza; euz
+==
++ 1 7.13 15.53 23.81 1.85 k=10 nip | NIP | Dane osoby lub firmy, która opłaca składki. Tylko jeśli płatnik ma NIP. |  | nip
++ 1 47.60 15.53 33.33 1.85 k=14 regon | REGON | Dane osoby lub firmy, która opłaca składki. Tylko dla firmy. |  | regon
++ 1 7.13 18.40 26.19 1.85 k=11 pesel | PESEL | Dane osoby lub firmy, która opłaca składki. |  | pesel
++ 1 54.74 18.40 2.38 1.85 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. |  | tekst
++ 1 59.51 18.40 21.43 1.85 k=9 tekst | Seria i numer dokumentu | Dane osoby lub firmy, która opłaca składki. Tylko jeśli ta osoba nie ma numeru PESEL. |  | tekst
++ 1 7.13 21.20 73.81 1.85 k=31 tekst | Nazwa skrócona | Dane osoby lub firmy, która opłaca składki. Tylko dla firmy: nazwa skrócona z CEIDG lub KRS. |  | tekst
++ 1 7.13 24.07 73.81 1.85 k=31 tekst | Nazwisko | Dane osoby lub firmy, która opłaca składki. Firma, która jest spółką, zostawia puste. |  | tekst
++ 1 7.13 26.93 52.38 1.85 k=22 tekst | Pierwsze imię | Dane osoby lub firmy, która opłaca składki. |  | tekst
++ 1 61.89 26.93 19.05 1.85 k=8 data | Data urodzenia | Dane osoby lub firmy, która opłaca składki. Dzień, miesiąc i rok. |  | data
++ 1 7.13 31.20 26.19 1.85 k=11 pesel | PESEL | Dane osoby ubezpieczonej, czyli tej, która zgłasza rodzinę. |  | pesel
++ 1 66.65 31.20 2.38 1.85 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. |  | tekst
++ 1 71.41 31.20 21.43 1.85 k=9 tekst | Seria i numer dokumentu | Dane osoby ubezpieczonej, czyli tej, która zgłasza rodzinę. Tylko jeśli ta osoba nie ma numeru PESEL. |  | tekst
++ 1 7.13 34.07 73.81 1.85 k=31 tekst | Nazwisko | Dane osoby ubezpieczonej, czyli tej, która zgłasza rodzinę. |  | tekst
++ 1 7.13 36.93 52.38 1.85 k=22 tekst | Pierwsze imię | Dane osoby ubezpieczonej, czyli tej, która zgłasza rodzinę. |  | tekst
++ 1 61.89 36.93 19.05 1.85 k=8 data | Data urodzenia | Dane osoby ubezpieczonej, czyli tej, która zgłasza rodzinę. Dzień, miesiąc i rok. |  | data
++ 1 7.13 41.13 2.38 1.85 tekst | Zgłoszenie czy wyrejestrowanie | Dane bliskiego, którego zgłaszasz. Wpisz 1, jeśli zgłaszasz bliskiego, albo 2, jeśli go wyrejestrowujesz. |  | tekst
++ 1 40.46 41.13 19.05 1.85 k=8 data | Data zmiany | Dane bliskiego, którego zgłaszasz. Dzień, od którego bliski ma być ubezpieczony albo przestał nim być, np. data urodzenia dziecka. |  | data
++ 1 7.13 45.47 26.19 1.85 k=11 pesel | PESEL | Dane bliskiego, którego zgłaszasz. |  | pesel
++ 1 66.65 45.47 2.38 1.85 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. |  | tekst
++ 1 71.41 45.47 21.43 1.85 k=9 tekst | Seria i numer dokumentu | Dane bliskiego, którego zgłaszasz. Tylko jeśli ta osoba nie ma numeru PESEL. |  | tekst
++ 1 7.13 48.27 73.81 1.85 k=31 tekst | Nazwisko | Dane bliskiego, którego zgłaszasz. |  | tekst
++ 1 7.13 51.13 52.38 1.85 k=22 tekst | Pierwsze imię | Dane bliskiego, którego zgłaszasz. |  | tekst
++ 1 61.89 51.13 19.05 1.85 k=8 data | Data urodzenia | Dane bliskiego, którego zgłaszasz. Dzień, miesiąc i rok. |  | data
++ 1 7.13 54.00 4.76 1.85 k=2 tekst | Kod pokrewieństwa | Dane bliskiego, którego zgłaszasz. Kody: 01 małżonek, 11 dziecko, także małżonka lub przysposobione, 21 wnuk lub dziecko pod opieką, 30 matka, 31 ojciec, 32 macocha, 33 ojczym, 40 babka, 41 dziadek. |  | tekst
++ 1 48.54 54.00 2.38 1.85 ptak | Wspólne gospodarstwo | Dane bliskiego, którego zgłaszasz. Zaznacz, jeśli mieszkacie i gospodarujecie razem. Rodzica lub dziadka zgłosisz tylko wtedy. |  | ptak
++ 1 7.13 56.93 2.38 1.85 tekst | Kod niepełnosprawności | Dane bliskiego, którego zgłaszasz. Kody: 0 brak orzeczenia, 1 stopień lekki, 2 umiarkowany, 3 znaczny. |  | tekst
++ 1 7.13 61.33 14.29 1.85 k=6 kod | Kod pocztowy | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. Pięć cyfr. |  | kod
++ 1 23.79 61.33 61.90 1.85 k=26 tekst | Miejscowość | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. |  | tekst
++ 1 7.13 64.20 61.90 1.85 k=26 tekst | Gmina lub dzielnica | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. |  | tekst
++ 1 7.13 67.00 71.43 1.85 k=30 tekst | Ulica | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. Bez skrótu „ul.”. |  | tekst
++ 1 7.13 69.87 16.67 1.85 k=7 tekst | Numer domu | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. |  | tekst
++ 1 26.17 69.87 16.67 1.85 k=7 tekst | Numer mieszkania | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. |  | tekst
++ 1 7.13 72.73 28.57 1.85 k=12 tel | Telefon | Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje. |  | tel
++ 1 40.46 72.73 4.76 1.85 k=2 tekst | Symbol państwa | Tylko przy adresie za granicą. W Polsce zostaw puste. |  | tekst
++ 1 47.60 72.73 21.43 1.85 k=9 tekst | Zagraniczny kod pocztowy | Tylko przy adresie za granicą. W Polsce zostaw puste. |  | tekst
++ 2 7.20 9.80 2.38 1.85 tekst | Zgłoszenie czy wyrejestrowanie | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. Wpisz 1, jeśli zgłaszasz bliskiego, albo 2, jeśli go wyrejestrowujesz. |  | tekst
++ 2 40.53 9.80 19.05 1.85 k=8 data | Data zmiany | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. Dzień, od którego bliski ma być ubezpieczony albo przestał nim być, np. data urodzenia dziecka. |  | data
++ 2 7.20 14.07 26.19 1.85 k=11 pesel | PESEL | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. |  | pesel
++ 2 66.72 14.07 2.38 1.85 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. |  | tekst
++ 2 71.49 14.07 21.43 1.85 k=9 tekst | Seria i numer dokumentu | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. Tylko jeśli ta osoba nie ma numeru PESEL. |  | tekst
++ 2 7.20 16.93 73.81 1.85 k=31 tekst | Nazwisko | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. |  | tekst
++ 2 7.20 19.73 52.38 1.85 k=22 tekst | Pierwsze imię | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. |  | tekst
++ 2 61.96 19.73 19.05 1.85 k=8 data | Data urodzenia | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. Dzień, miesiąc i rok. |  | data
++ 2 7.20 22.60 4.76 1.85 k=2 tekst | Kod pokrewieństwa | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. Kody: 01 małżonek, 11 dziecko, także małżonka lub przysposobione, 21 wnuk lub dziecko pod opieką, 30 matka, 31 ojciec, 32 macocha, 33 ojczym, 40 babka, 41 dziadek. |  | tekst
++ 2 48.63 22.60 2.38 1.85 ptak | Wspólne gospodarstwo | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. Zaznacz, jeśli mieszkacie i gospodarujecie razem. Rodzica lub dziadka zgłosisz tylko wtedy. |  | ptak
++ 2 7.20 25.47 2.38 1.85 tekst | Kod niepełnosprawności | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. Kody: 0 brak orzeczenia, 1 stopień lekki, 2 umiarkowany, 3 znaczny. |  | tekst
++ 2 7.20 29.93 14.29 1.85 k=6 kod | Kod pocztowy | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. Pięć cyfr. |  | kod
++ 2 23.87 29.93 61.90 1.85 k=26 tekst | Miejscowość | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. |  | tekst
++ 2 7.20 32.73 61.90 1.85 k=26 tekst | Gmina lub dzielnica | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. |  | tekst
++ 2 7.20 35.60 71.43 1.85 k=30 tekst | Ulica | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. Bez skrótu „ul.”. |  | tekst
++ 2 7.20 38.47 16.67 1.85 k=7 tekst | Numer domu | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. |  | tekst
++ 2 26.25 38.47 16.67 1.85 k=7 tekst | Numer mieszkania | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. |  | tekst
++ 2 7.20 41.33 28.57 1.85 k=12 tel | Telefon | Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje. |  | tel
++ 2 40.53 41.33 4.76 1.85 k=2 tekst | Symbol państwa | Tylko przy adresie za granicą. W Polsce zostaw puste. |  | tekst
++ 2 47.68 41.33 21.43 1.85 k=9 tekst | Zagraniczny kod pocztowy | Tylko przy adresie za granicą. W Polsce zostaw puste. |  | tekst
++ 2 7.20 45.60 19.05 1.85 k=8 data | Data wypełnienia | Dzisiejsza data. |  | data
++ 2 7.1 58 40.5 5.8 podpis | Podpis płatnika składek | Podpisuje pracodawca. Sam opłacasz składki? Podpisz tu i w polu obok. | | podpis
++ 2 54.7 58 38.1 5.8 podpis | Podpis osoby ubezpieczonej | Czytelny podpis długopisem. | | podpis

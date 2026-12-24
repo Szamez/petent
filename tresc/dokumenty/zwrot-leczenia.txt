@@ -1,0 +1,101 @@
+nazwa: Zwrot kosztów leczenia za granicą
+skrot: Zwrot za leczenie
+krotko: Rachunek za leczenie w Unii, EFTA lub Wielkiej Brytanii
+kategoria: Zdrowie i ubezpieczenie
+wersja: wzór z NFZ
+kiedy: Po powrocie, gdy sam zapłaciłeś za nagłe leczenie w publicznej placówce.
+gdzie: Lubuski Oddział NFZ, ulica Pionierów 8, 66-400 Gorzów Wielkopolski, pocztą albo przez e-Doręczenia
+strona: https://www.nfz.gov.pl/dla-pacjenta/nasze-zdrowie-w-ue/leczenie-w-krajach-unii-europejskiej-i-efta/dokumenty-do-pobrania/
+wzor: https://www.nfz.gov.pl/gfx/nfz/userfiles/_public/bip/leczenie_poza_granicami_kraju/zalacznik_do_wniosku_-_wzor_wniosku_o_refundacje.pdf
+link: wzor_wniosku_o_refundacje\.pdf
+sposob: zw
+czysto: 1
+uwaga: Za leczenie w prywatnej placówce obowiązują inne zasady i osobny wniosek. Na jego złożenie masz 6 miesięcy od wystawienia rachunku.
+przygotuj: oryginały rachunków; potwierdzenia zapłaty; kopie recept; numer konta
+razem: ekuz; cert-ekuz
+==
+-3:3,3:4,3:5,3:6,3:7,3:12,3:13,3:18,3:19,3:24,3:25,3:30,3:31,3:36,3:37,3:38
+& 3:42-3:45 | Numer konta w Polsce | Dwadzieścia sześć cyfr konta w złotych. | numer konta | konto
+& 3:46-3:49 | Numer konta za granicą (IBAN) | Razem z literami kraju. Masz konto w Polsce? Zostaw puste. | | tekst
+1:0 | Kraj leczenia | Kraj, w którym byłeś leczony. | | tekst
+1:1 | PESEL | Numer osoby, która była leczona. | | pesel
+1:2 | Data urodzenia | Dzień, miesiąc i rok. | | data
+1:3 | Imię lub imiona | Imiona osoby, która była leczona.
+1:4 | Nazwisko | Nazwisko osoby, która była leczona.
+1:5 | Telefon | Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje. | | tel
+1:6 | E-mail | Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje. | | email
+1:7 | Obywatelstwo | Wpisz wszystkie, jeśli masz więcej niż jedno.
+1:8 | Podstawa prawa do świadczeń | Tylko dla osób nieubezpieczonych: numer od 1 do 10 z listy na piątej stronie. | | tekst
+1:9 | Ulica, numer domu i mieszkania | Adres, pod którym mieszkałeś w czasie leczenia. | | tekst
+1:10 | Kod i miejscowość | Np. „00-001 Warszawa”. | | tekst
+1:11 | Państwo | Np. „Polska”. | | tekst
+2:0 | Ulica, numer domu i mieszkania | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres. | | tekst
+2:1 | Kod i miejscowość | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres. | | tekst
+2:2 | Państwo | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres. | | tekst
+2:3 | PESEL osoby ubezpieczonej | Wypełnij tylko, jeśli leczony był członek rodziny osoby ubezpieczonej. | | pesel
+2:4 | Data urodzenia osoby ubezpieczonej | Wypełnij tylko, jeśli leczony był członek rodziny osoby ubezpieczonej. | | data
+2:5 | Imię lub imiona osoby ubezpieczonej | Wypełnij tylko, jeśli leczony był członek rodziny osoby ubezpieczonej.
+2:6 | Nazwisko osoby ubezpieczonej | Wypełnij tylko, jeśli leczony był członek rodziny osoby ubezpieczonej.
+2:7 | Telefon osoby ubezpieczonej | Wypełnij tylko, jeśli leczony był członek rodziny osoby ubezpieczonej. | | tel
+2:8 | E-mail osoby ubezpieczonej | Wypełnij tylko, jeśli leczony był członek rodziny osoby ubezpieczonej. | | email
+2:9 | Ulica, numer domu i mieszkania osoby ubezpieczonej | Wypełnij tylko, jeśli leczony był członek rodziny osoby ubezpieczonej. | | tekst
+2:10 | Kod i miejscowość osoby ubezpieczonej | Wypełnij tylko, jeśli leczony był członek rodziny osoby ubezpieczonej. | | tekst
+2:11 | Państwo osoby ubezpieczonej | Wypełnij tylko, jeśli leczony był członek rodziny osoby ubezpieczonej. | | tekst
+2:12 | Inny cel pobytu | Wypełnij tylko, jeśli zaznaczyłeś „inny”. | | tekst
+2:13 | Pobyt od | Dzień przyjazdu do tego kraju. | bilet | data
+2:14 | Pobyt do | Dzień wyjazdu z tego kraju. | bilet | data
+2:15 | Leczenie od | Pierwszy dzień leczenia. | | data
+2:16 | Leczenie do | Ostatni dzień leczenia. | | data
+3:0 | Co się stało | Opisz, dlaczego potrzebowałeś lekarza i co rozpoznał. | dokumenty od lekarza | tekst
+3:1 | Jakiego dokumentu nie uznano | Np. „karta EKUZ”. Wypełnij tylko, jeśli zaznaczyłeś kwadrat obok. | | tekst
+3:2 | Inny powód | Wypełnij tylko, jeśli zaznaczyłeś „inny”. | | tekst
+3:8 | Leczenie w przychodni: zapłacone | Zaznacz, jeśli zapłaciłeś cały rachunek. | | opcje
+3:9 | Leczenie w przychodni: niezapłacone | Zaznacz, jeśli rachunek nie jest jeszcze zapłacony. | | opcje
+3:10 | Leczenie w przychodni: częściowo | Zaznacz, jeśli zapłaciłeś część rachunku. | | opcje
+3:11 | Leczenie w przychodni: kwota | Kwota w walucie z rachunku, np. „120 EUR”. | rachunek | tekst
+3:14 | Leczenie dentystyczne: zapłacone | Zaznacz, jeśli zapłaciłeś cały rachunek. | | opcje
+3:15 | Leczenie dentystyczne: niezapłacone | Zaznacz, jeśli rachunek nie jest jeszcze zapłacony. | | opcje
+3:16 | Leczenie dentystyczne: częściowo | Zaznacz, jeśli zapłaciłeś część rachunku. | | opcje
+3:17 | Leczenie dentystyczne: kwota | Kwota w walucie z rachunku, np. „120 EUR”. | rachunek | tekst
+3:20 | Leki i wyroby medyczne: zapłacone | Zaznacz, jeśli zapłaciłeś cały rachunek. | | opcje
+3:21 | Leki i wyroby medyczne: niezapłacone | Zaznacz, jeśli rachunek nie jest jeszcze zapłacony. | | opcje
+3:22 | Leki i wyroby medyczne: częściowo | Zaznacz, jeśli zapłaciłeś część rachunku. | | opcje
+3:23 | Leki i wyroby medyczne: kwota | Kwota w walucie z rachunku, np. „120 EUR”. | rachunek | tekst
+3:26 | Pobyt w szpitalu: zapłacone | Zaznacz, jeśli zapłaciłeś cały rachunek. | | opcje
+3:27 | Pobyt w szpitalu: niezapłacone | Zaznacz, jeśli rachunek nie jest jeszcze zapłacony. | | opcje
+3:28 | Pobyt w szpitalu: częściowo | Zaznacz, jeśli zapłaciłeś część rachunku. | | opcje
+3:29 | Pobyt w szpitalu: kwota | Kwota w walucie z rachunku, np. „120 EUR”. | rachunek | tekst
+3:32 | Inne świadczenia, np. karetka: zapłacone | Zaznacz, jeśli zapłaciłeś cały rachunek. | | opcje
+3:33 | Inne świadczenia, np. karetka: niezapłacone | Zaznacz, jeśli rachunek nie jest jeszcze zapłacony. | | opcje
+3:34 | Inne świadczenia, np. karetka: częściowo | Zaznacz, jeśli zapłaciłeś część rachunku. | | opcje
+3:35 | Inne świadczenia, np. karetka: kwota | Kwota w walucie z rachunku, np. „120 EUR”. | rachunek | tekst
+3:39 | Razem wydatki | Suma kwot z tabeli, z walutą. | kalkulator | tekst
+3:40 | Liczba dokumentów | Ile rachunków i potwierdzeń zapłaty dołączasz. | | tekst
+3:41 | Właściciel konta | Imię i nazwisko osoby, która dostanie pieniądze. | | tekst
+3:50 | Kod SWIFT | Tylko przy koncie za granicą. | | tekst
+4:0 | Imię i nazwisko właściciela konta | Wypełnij tylko, jeśli konto należy do kogoś innego niż osoba leczona. | | tekst
+4:1 | Ulica, numer domu i mieszkania właściciela konta | Wypełnij tylko, jeśli konto należy do kogoś innego niż osoba leczona. | | tekst
+4:2 | Kod i miejscowość właściciela konta | Wypełnij tylko, jeśli konto należy do kogoś innego niż osoba leczona. | | tekst
+4:3 | Państwo właściciela konta | Wypełnij tylko, jeśli konto należy do kogoś innego niż osoba leczona. | | tekst
+4:4 | Przekaz pocztowy: ulica i numer | Wypełnij tylko, jeśli wolisz przekaz pocztowy niż przelew. | | tekst
+4:5 | Przekaz pocztowy: kod i miejscowość | Wypełnij tylko, jeśli wolisz przekaz pocztowy niż przelew. | | tekst
+4:6 | Podpis | Czytelny podpis długopisem. | | podpis
+4:7 | Data | Dzień podpisania wniosku. | | data
++ 1 12 72.4 1.1 0.8 ptak | Osoba ubezpieczona | Zaznacz, jeśli masz ubezpieczenie, np. z pracy, firmy lub urzędu pracy.
++ 1 41.8 72.4 1.1 0.8 ptak | Osoba nieubezpieczona z prawem do świadczeń | Zaznacz np. dla dziecka bez zgłoszenia lub absolwenta. Obok wpisz numer podstawy ze strony 5.
++ 1 12 75 1.1 0.8 ptak | Członek rodziny osoby ubezpieczonej | Zaznacz, jeśli zgłosił Cię do ubezpieczenia rodzic lub małżonek.
++ 1 41.8 75 1.1 0.8 ptak | Osoba nieubezpieczona | Zaznacz, jeśli w czasie leczenia nie miałeś ubezpieczenia.
++ 2 12 61.6 1.1 0.8 ptak | Pobyt turystyczny | Zaznacz, jeśli byłeś na wakacjach.
++ 2 23.2 61.6 1.1 0.8 ptak | Pobyt związany z pracą | Zaznacz, jeśli wyjechałeś do pracy. Dołącz zaświadczenie A1.
++ 2 38.1 61.6 1.1 0.8 ptak | Praca najemna lub własna firma | Zaznacz tylko przy pobycie związanym z pracą.
++ 2 71.9 61.6 1.1 0.8 ptak | Praca sezonowa | Zaznacz tylko przy pobycie związanym z pracą.
++ 2 11.9 65.1 1.1 0.8 ptak | Studia | Zaznacz, jeśli byłeś na studiach.
++ 2 23 65.1 1.1 0.8 ptak | Inny cel | Zaznacz, jeśli nie pasuje żaden z punktów wyżej. Opisz go obok.
++ 2 6 87.7 1.1 0.8 ptak | Leczenie nagłe | Zaznacz, jeśli potrzeba leczenia pojawiła się dopiero na miejscu, np. po wypadku.
++ 2 6 91.15 1.1 0.8 ptak | Leczenie planowane | Zaznacz, jeśli wyjechałeś po to, żeby się leczyć.
++ 2 6 93.2 1.1 0.8 ptak | Choroba przewlekła | Zaznacz np. przy dializach lub chemioterapii w czasie pobytu.
++ 2 29.9 93.2 1.1 0.8 ptak | Wypadek przy pracy lub choroba zawodowa | Zaznacz tylko, jeśli leczenie dotyczyło takiego wypadku lub choroby.
++ 3 6 32.3 1.1 0.8 ptak | Prywatna placówka | Zaznacz, jeśli w pobliżu nie było publicznego lekarza.
++ 3 6 34.6 1.1 0.8 ptak | Brak dokumentu ubezpieczenia | Zaznacz, jeśli nie miałeś przy sobie karty EKUZ ani certyfikatu.
++ 3 6 36.9 1.1 0.8 ptak | Nie uznano dokumentu | Zaznacz, jeśli placówka nie przyjęła Twojej karty. Obok wpisz jakiej.
++ 3 6 39.3 1.1 0.8 ptak | Inny powód zapłaty | Zaznacz i opisz go obok.

@@ -1,0 +1,72 @@
+nazwa: ZUS ZZA
+skrot: ZZA
+krotko: Zgłoszenie do ubezpieczenia zdrowotnego
+kategoria: Zdrowie i ubezpieczenie
+wersja: wzór z zus.pl
+kiedy: Po podpisaniu umowy z NFZ. Składa go też osoba z firmą, która płaci tylko składkę zdrowotną. Masz na to 7 dni.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zgloszenie-do-ubezpieczenia-zza
+link: Pobierz plik "Formularz ZUS ZZA
+sposob: zw
+uwaga: Rodzinę zgłaszasz osobno, na druku ZUS ZCNA. Pracownika zgłasza pracodawca.
+przygotuj: PESEL; umowa z NFZ, jeśli ubezpieczasz się dobrowolnie; adres zameldowania
+razem: wduz; zcna
+==
++ 1 7.13 9.13 2.38 1.85 ptak | Zgłoszenie do ubezpieczenia | Zaznacz, jeśli zgłaszasz się pierwszy raz albo po przerwie. |  | ptak
++ 1 33.32 9.13 2.38 1.85 tekst | Zmiana lub poprawka danych | Wpisz 1, jeśli dane się zmieniły, albo 2, jeśli poprawiasz błąd. Przy pierwszym zgłoszeniu zostaw puste. |  | tekst
++ 1 7.13 18.00 23.81 1.85 k=10 nip | NIP | Dane osoby lub firmy, która opłaca składki. Tylko jeśli płatnik ma NIP. |  | nip
++ 1 47.61 18.00 33.33 1.85 k=14 regon | REGON | Dane osoby lub firmy, która opłaca składki. Tylko dla firmy. |  | regon
++ 1 7.13 20.87 26.19 1.85 k=11 pesel | PESEL | Dane osoby lub firmy, która opłaca składki. |  | pesel
++ 1 54.75 20.87 2.38 1.85 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. |  | tekst
++ 1 59.51 20.87 21.43 1.85 k=9 tekst | Seria i numer dokumentu | Dane osoby lub firmy, która opłaca składki. Tylko jeśli ta osoba nie ma numeru PESEL. |  | tekst
++ 1 7.13 23.73 73.81 1.85 k=31 tekst | Nazwa skrócona | Dane osoby lub firmy, która opłaca składki. Tylko dla firmy: nazwa skrócona z CEIDG lub KRS. |  | tekst
++ 1 7.13 26.60 73.81 1.85 k=31 tekst | Nazwisko | Dane osoby lub firmy, która opłaca składki. Firma, która jest spółką, zostawia puste. |  | tekst
++ 1 7.13 29.47 52.38 1.85 k=22 tekst | Pierwsze imię | Dane osoby lub firmy, która opłaca składki. |  | tekst
++ 1 61.89 29.47 19.05 1.85 k=8 data | Data urodzenia | Dane osoby lub firmy, która opłaca składki. Dzień, miesiąc i rok. |  | data
++ 1 7.13 35.13 26.19 1.85 k=11 pesel | PESEL | Dane osoby, która ma być ubezpieczona. |  | pesel
++ 1 66.65 35.13 2.38 1.85 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. |  | tekst
++ 1 71.42 35.13 21.43 1.85 k=9 tekst | Seria i numer dokumentu | Dane osoby, która ma być ubezpieczona. Tylko jeśli ta osoba nie ma numeru PESEL. |  | tekst
++ 1 7.13 38.00 73.81 1.85 k=31 tekst | Nazwisko | Dane osoby, która ma być ubezpieczona. |  | tekst
++ 1 7.13 40.87 52.38 1.85 k=22 tekst | Pierwsze imię | Dane osoby, która ma być ubezpieczona. |  | tekst
++ 1 61.89 40.87 19.05 1.85 k=8 data | Data urodzenia | Dane osoby, która ma być ubezpieczona. Dzień, miesiąc i rok. |  | data
++ 1 7.13 45.13 52.38 1.85 k=22 tekst | Drugie imię | Jeśli go nie masz, zostaw puste. |  | tekst
++ 1 7.13 48.00 73.81 1.85 k=31 tekst | Nazwisko rodowe | Nazwisko, z którym się urodziłeś. |  | tekst
++ 1 7.13 50.80 52.38 1.85 k=22 tekst | Obywatelstwo | Np. „polskie”. |  | tekst
++ 1 90.46 50.80 2.38 1.85 tekst | Płeć | Wpisz K (kobieta) lub M (mężczyzna). |  | tekst
++ 1 16.65 55.07 21.43 1.85 k=9 tekst | Kod tytułu ubezpieczenia | Przy umowie dobrowolnej z NFZ wpisz 24 10 0 0, razem z odstępami. Piąta cyfra to 1 przy emeryturze albo 2 przy rencie. Szósta to stopień niepełnosprawności: 0 brak, 1 lekki, 2 umiarkowany, 3 znaczny. Przy firmie kod sprawdzisz na zus.pl. | umowa z NFZ | tekst
++ 1 55.89 55.07 14.29 1.85 k=6 tekst | Kod zawodu | Przy ubezpieczeniu dobrowolnym zostaw puste. |  | tekst
++ 1 23.80 59.40 19.05 1.85 k=8 data | Data obowiązkowego ubezpieczenia | Tylko dla osób, które muszą się ubezpieczyć, np. z firmą. Przy umowie dobrowolnej zostaw puste. |  | data
++ 1 63.34 59.40 7.14 1.85 k=3 tekst | Kod oddziału NFZ przy ubezpieczeniu obowiązkowym | Przy umowie dobrowolnej zostaw puste. Dwie cyfry województwa i litera R, np. 07R. Kody: 01 dolnośląskie, 02 kujawsko-pomorskie, 03 lubelskie, 04 lubuskie, 05 łódzkie, 06 małopolskie, 07 mazowieckie, 08 opolskie, 09 podkarpackie, 10 podlaskie, 11 pomorskie, 12 śląskie, 13 świętokrzyskie, 14 warmińsko-mazurskie, 15 wielkopolskie, 16 zachodniopomorskie. |  | tekst
++ 1 23.80 63.67 19.05 1.85 k=8 data | Data dobrowolnego ubezpieczenia | Dzień, od którego działa umowa z NFZ. | umowa z NFZ | data
++ 1 63.34 63.67 7.14 1.85 k=3 tekst | Kod oddziału NFZ przy ubezpieczeniu dobrowolnym | Dwie cyfry województwa i litera R, np. 07R. Kody: 01 dolnośląskie, 02 kujawsko-pomorskie, 03 lubelskie, 04 lubuskie, 05 łódzkie, 06 małopolskie, 07 mazowieckie, 08 opolskie, 09 podkarpackie, 10 podlaskie, 11 pomorskie, 12 śląskie, 13 świętokrzyskie, 14 warmińsko-mazurskie, 15 wielkopolskie, 16 zachodniopomorskie. |  | tekst
++ 1 7.13 68.00 14.29 1.85 k=6 kod | Kod pocztowy | Adres stałego zameldowania. Pięć cyfr. |  | kod
++ 1 23.80 68.00 61.90 1.85 k=26 tekst | Miejscowość | Adres stałego zameldowania. |  | tekst
++ 1 7.13 70.87 61.90 1.85 k=26 tekst | Gmina lub dzielnica | Adres stałego zameldowania. |  | tekst
++ 1 7.13 73.73 71.43 1.85 k=30 tekst | Ulica | Adres stałego zameldowania. Bez skrótu „ul.”. |  | tekst
++ 1 7.13 76.60 16.67 1.85 k=7 tekst | Numer domu | Adres stałego zameldowania. |  | tekst
++ 1 26.18 76.60 16.67 1.85 k=7 tekst | Numer mieszkania | Adres stałego zameldowania. |  | tekst
++ 1 7.13 79.40 28.57 1.85 k=12 tel | Telefon | Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje. |  | tel
++ 1 40.46 79.40 4.76 1.85 k=2 tekst | Symbol państwa | Tylko przy adresie za granicą. W Polsce zostaw puste. |  | tekst
++ 1 47.61 79.40 21.43 1.85 k=9 tekst | Zagraniczny kod pocztowy | Tylko przy adresie za granicą. W Polsce zostaw puste. |  | tekst
++ 2 7.14 9.73 14.29 1.85 k=6 kod | Kod pocztowy | Wypełnij tylko, jeśli mieszkasz gdzie indziej niż w miejscu zameldowania. Pięć cyfr. |  | kod
++ 2 23.81 9.73 61.90 1.85 k=26 tekst | Miejscowość | Wypełnij tylko, jeśli mieszkasz gdzie indziej niż w miejscu zameldowania. |  | tekst
++ 2 7.14 12.60 61.90 1.85 k=26 tekst | Gmina lub dzielnica | Wypełnij tylko, jeśli mieszkasz gdzie indziej niż w miejscu zameldowania. |  | tekst
++ 2 7.14 15.47 71.43 1.85 k=30 tekst | Ulica | Wypełnij tylko, jeśli mieszkasz gdzie indziej niż w miejscu zameldowania. Bez skrótu „ul.”. |  | tekst
++ 2 7.14 18.33 16.67 1.85 k=7 tekst | Numer domu | Wypełnij tylko, jeśli mieszkasz gdzie indziej niż w miejscu zameldowania. |  | tekst
++ 2 26.19 18.33 16.67 1.85 k=7 tekst | Numer mieszkania | Wypełnij tylko, jeśli mieszkasz gdzie indziej niż w miejscu zameldowania. |  | tekst
++ 2 7.14 21.13 28.57 1.85 k=12 tel | Telefon | Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje. |  | tel
++ 2 40.47 21.13 4.76 1.85 k=2 tekst | Symbol państwa | Tylko przy adresie za granicą. W Polsce zostaw puste. |  | tekst
++ 2 47.61 21.13 21.43 1.85 k=9 tekst | Zagraniczny kod pocztowy | Tylko przy adresie za granicą. W Polsce zostaw puste. |  | tekst
++ 2 7.14 25.53 14.29 1.85 k=6 kod | Kod pocztowy | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres. Pięć cyfr. |  | kod
++ 2 23.81 25.53 61.90 1.85 k=26 tekst | Miejscowość | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres. |  | tekst
++ 2 7.14 28.40 71.43 1.85 k=30 tekst | Ulica | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres. Bez skrótu „ul.”. |  | tekst
++ 2 7.14 31.27 16.67 1.85 k=7 tekst | Numer domu | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres. |  | tekst
++ 2 26.19 31.27 16.67 1.85 k=7 tekst | Numer mieszkania | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres. |  | tekst
++ 2 7.14 34.07 11.90 1.85 k=5 tekst | Skrytka pocztowa | Tylko jeśli odbierasz listy w skrytce na poczcie. W innym razie zostaw puste. |  | tekst
++ 2 23.81 34.07 28.57 1.85 k=12 tel | Telefon | Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje. |  | tel
++ 2 57.14 34.07 4.76 1.85 k=2 tekst | Symbol państwa | Tylko przy adresie za granicą. W Polsce zostaw puste. |  | tekst
++ 2 64.28 34.07 21.43 1.85 k=9 tekst | Zagraniczny kod pocztowy | Tylko przy adresie za granicą. W Polsce zostaw puste. |  | tekst
++ 2 7.14 36.93 71.43 1.85 k=30 email | E-mail | Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje. |  | email
++ 2 7.14 41.33 19.05 1.85 k=8 data | Data wypełnienia | Dzisiejsza data. |  | data
++ 2 7.1 51 40.5 6.2 podpis | Podpis płatnika składek | Sam opłacasz składki? Podpisz tu i w polu obok. | | podpis
++ 2 52.4 51 40.5 6.2 podpis | Podpis osoby zgłaszanej | Czytelny podpis długopisem. | | podpis

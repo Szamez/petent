@@ -1,7 +1,7 @@
 nazwa: Wniosek o kartę EKUZ
 skrot: EKUZ
 krotko: Bezpłatna karta na leczenie w Unii i EFTA
-kategoria: ZUS i zdrowie
+kategoria: Zdrowie i ubezpieczenie
 wersja: wzór z NFZ
 kiedy: Przed wyjazdem. Karta jest gotowa do 5 dni, w wakacje i ferie do 10 dni.
 gdzie: Dowolny oddział NFZ, poczta, ePUAP albo Internetowe Konto Pacjenta
@@ -11,6 +11,7 @@ link: wniosek o wydanie EKUZ.*attachment
 sposob: zw
 uwaga: Tego wniosku NFZ nie przyjmie zwykłym e-mailem. Najszybciej załatwisz sprawę w aplikacji mojeIKP.
 przygotuj: PESEL; legitymacja studencka przy nauce po 18. roku życia; upoważnienie, jeśli składasz za kogoś
+razem: cert-ekuz; zwrot-leczenia
 ==
 -1:1,1:2,1:6,1:16,1:17,2:0,2:1
 + 1 30.4 18.5 23 2.6 k=8 | Data urodzenia | Data urodzenia: dzień, miesiąc, rok. | | data

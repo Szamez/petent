@@ -11,6 +11,7 @@ rozbij: 51,56,61,66,72,78
 sposob: num
 uwaga: Podatku nie liczysz sam. Urząd przyśle decyzję z kwotą. Przy majątku od małżonka, rodziców, dzieci lub rodzeństwa użyj SD-Z2.
 przygotuj: PESEL swój i darczyńcy lub zmarłego; umowa darowizny albo postanowienie o spadku; wartość majątku; dowody długów i kosztów pogrzebu
+razem: sd-z2
 ==
 4 | Data powstania obowiązku podatkowego | Przy darowiźnie zwykle dzień jej otrzymania, przy spadku dzień uprawomocnienia się postanowienia sądu lub rejestracji aktu poświadczenia.
 7 | Rodzaj zeznania | Składasz tylko za siebie? Zaznacz „odrębne”.

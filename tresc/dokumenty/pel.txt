@@ -1,6 +1,6 @@
 nazwa: PEL
 krotko: Pełnomocnictwo do spraw w ZUS
-kategoria: ZUS i zdrowie
+kategoria: ZUS i świadczenia
 wersja: wzór z zus.pl
 kiedy: Gdy ktoś ma załatwiać za Ciebie sprawy w ZUS, np. rodzic, dziecko lub księgowa.
 gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl

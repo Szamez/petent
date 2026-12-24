@@ -12,6 +12,7 @@ uwaga: Do rozpoczęcia budowy potrzebujesz też dziennika budowy i kierownika bu
 sposob: zw
 linie: etykiety
 przygotuj: numer i data pozwolenia lub zgłoszenia; dane kierownika budowy i jego uprawnienia; oświadczenie projektanta o projekcie technicznym
+razem: pb-16a
 ==
 
 1:0 | Urząd | Nazwa inspektoratu, np. „Powiatowy Inspektor Nadzoru Budowlanego w Piasecznie”.

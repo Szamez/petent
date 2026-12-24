@@ -10,6 +10,7 @@ link: media/[^ ]*pps-1
 sposob: num
 uwaga: Opłata skarbowa wynosi 17 zł. Nie płacisz, jeśli pełnomocnikiem jest małżonek, rodzic, dziadek, dziecko, wnuk albo rodzeństwo.
 przygotuj: PESEL swój i pełnomocnika; adres pełnomocnika; dowód opłaty 17 zł, jeśli jest wymagana
+razem: upl-1
 ==
 2,E/71-E/72,E/73,E/74 | | Wypełnia się tylko przy kilku egzemplarzach albo gdy podpisuje więcej osób. Zwykle puste.
 3 | Organ, do którego składasz pełnomocnictwo | Urząd, który prowadzi sprawę, np. „Naczelnik Urzędu Skarbowego Kraków-Krowodrza”.

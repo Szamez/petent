@@ -1,0 +1,72 @@
+nazwa: EUZ
+krotko: Rodzina emeryta lub rencisty w ubezpieczeniu
+kategoria: Zdrowie i ubezpieczenie
+wersja: wzór z zus.pl
+kiedy: Gdy masz emeryturę lub rentę z ZUS i chcesz ubezpieczyć bliskich. Zmiany zgłaszasz w ciągu 7 dni.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zgloszenie-zus-rp-1
+link: Pobierz plik "Wniosek EUZ
+sposob: zw
+uwaga: Dziecko zgłosisz do 18 lat, a gdy się uczy, do 26 lat. Ten druk zastąpił dawny ZUS Rp-13.
+przygotuj: PESEL swój i bliskich; numer świadczenia z decyzji ZUS; orzeczenie o niepełnosprawności, jeśli bliski je ma
+razem: zcna
+==
+-5:*
+1:6 | Oddział NFZ | Dwie cyfry Twojego województwa. Kody: 01 dolnośląskie, 02 kujawsko-pomorskie, 03 lubelskie, 04 lubuskie, 05 łódzkie, 06 małopolskie, 07 mazowieckie, 08 opolskie, 09 podkarpackie, 10 podlaskie, 11 pomorskie, 12 śląskie, 13 świętokrzyskie, 14 warmińsko-mazurskie, 15 wielkopolskie, 16 zachodniopomorskie. | | tekst
+1:0 | PESEL | Twój numer, czyli osoby z emeryturą lub rentą. | | pesel
+1:1 | Rodzaj, seria i numer dokumentu | Tylko jeśli nie masz numeru PESEL.
+1:4 | Data urodzenia | Dzień, miesiąc i rok. | | data
+1:5 | Płeć | Wpisz K (kobieta) lub M (mężczyzna). | | tekst
+1:10 | Kod pocztowy | Pięć cyfr. | | kod
+1:12 | Państwo | Tylko przy adresie za granicą. W Polsce zostaw puste. | | tekst
+1:13 | Telefon | Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje. | | tel
+2:0 | Placówka ZUS i numer sprawy | Przepisz z decyzji o emeryturze lub rencie. | decyzja ZUS | tekst
+2:1 | Zgłaszam bliskich | Zaznacz, jeśli chcesz ich ubezpieczyć.
+2:2 | Wyrejestrowuję bliskich | Zaznacz, jeśli stracili prawo do ubezpieczenia, np. zaczęli pracę.
+2:3 | PESEL | Dane bliskiego, którego zgłaszasz. | | pesel
+2:4 | Rodzaj, seria i numer dokumentu | Dane bliskiego, którego zgłaszasz. Tylko jeśli ta osoba nie ma numeru PESEL. | | tekst
+2:5 | Imię | Dane bliskiego, którego zgłaszasz. | | tekst
+2:6 | Nazwisko | Dane bliskiego, którego zgłaszasz. | | tekst
+2:7 | Data urodzenia | Dane bliskiego, którego zgłaszasz. Dzień, miesiąc i rok. | | data
+2:8 | Kim jest dla Ciebie | Dane bliskiego, którego zgłaszasz. Np. „żona”, „syn” albo „matka”. | | tekst
+2:9 | Data zgłoszenia | Dane bliskiego, którego zgłaszasz. Dzień, od którego bliski ma być ubezpieczony. Nie wcześniej niż od początku Twojej emerytury lub renty. | | data
+2:10 | Data wyrejestrowania | Dane bliskiego, którego zgłaszasz. Tylko przy wyrejestrowaniu: dzień, w którym bliski stracił prawo do ubezpieczenia, np. zaczął pracę. | | data
+2:11 | Ulica | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. | | tekst
+2:12 | Numer domu | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. | | tekst
+2:13 | Numer mieszkania | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. | | tekst
+2:14 | Kod pocztowy | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. | | kod
+2:15 | Miejscowość | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. | | tekst
+2:16 | Państwo | Tylko przy adresie za granicą. W Polsce zostaw puste. | | tekst
+2:17 | Znaczny stopień niepełnosprawności | Dane bliskiego, którego zgłaszasz. Zaznacz, jeśli bliski ma ważne orzeczenie o znacznym stopniu. | | ptak
+3:0 | PESEL | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. | | pesel
+3:1 | Rodzaj, seria i numer dokumentu | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. Tylko jeśli ta osoba nie ma numeru PESEL. | | tekst
+3:2 | Imię | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. | | tekst
+3:3 | Nazwisko | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. | | tekst
+3:4 | Data urodzenia | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. Dzień, miesiąc i rok. | | data
+3:5 | Kim jest dla Ciebie | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. Np. „żona”, „syn” albo „matka”. | | tekst
+3:6 | Data zgłoszenia | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. Dzień, od którego bliski ma być ubezpieczony. Nie wcześniej niż od początku Twojej emerytury lub renty. | | data
+3:7 | Data wyrejestrowania | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. Tylko przy wyrejestrowaniu: dzień, w którym bliski stracił prawo do ubezpieczenia, np. zaczął pracę. | | data
+3:8 | Ulica | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. | | tekst
+3:9 | Numer domu | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. | | tekst
+3:10 | Numer mieszkania | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. | | tekst
+3:11 | Kod pocztowy | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. | | kod
+3:12 | Miejscowość | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. | | tekst
+3:13 | Państwo | Tylko przy adresie za granicą. W Polsce zostaw puste. | | tekst
+3:14 | Znaczny stopień niepełnosprawności | Drugi bliski. Jeśli zgłaszasz jedną osobę, zostaw puste. Zaznacz, jeśli bliski ma ważne orzeczenie o znacznym stopniu. | | ptak
+3:15 | PESEL | Trzeci bliski. Jeśli go nie zgłaszasz, zostaw puste. | | pesel
+3:16 | Rodzaj, seria i numer dokumentu | Trzeci bliski. Jeśli go nie zgłaszasz, zostaw puste. Tylko jeśli ta osoba nie ma numeru PESEL. | | tekst
+3:17 | Imię | Trzeci bliski. Jeśli go nie zgłaszasz, zostaw puste. | | tekst
+3:18 | Nazwisko | Trzeci bliski. Jeśli go nie zgłaszasz, zostaw puste. | | tekst
+3:19 | Data urodzenia | Trzeci bliski. Jeśli go nie zgłaszasz, zostaw puste. Dzień, miesiąc i rok. | | data
+3:20 | Kim jest dla Ciebie | Trzeci bliski. Jeśli go nie zgłaszasz, zostaw puste. Np. „żona”, „syn” albo „matka”. | | tekst
+4:0 | Data zgłoszenia | Trzeci bliski. Jeśli go nie zgłaszasz, zostaw puste. Dzień, od którego bliski ma być ubezpieczony. Nie wcześniej niż od początku Twojej emerytury lub renty. | | data
+4:1 | Data wyrejestrowania | Trzeci bliski. Jeśli go nie zgłaszasz, zostaw puste. Tylko przy wyrejestrowaniu: dzień, w którym bliski stracił prawo do ubezpieczenia, np. zaczął pracę. | | data
+4:2 | Ulica | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. | | tekst
+4:3 | Numer domu | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. | | tekst
+4:4 | Numer mieszkania | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. | | tekst
+4:5 | Kod pocztowy | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. | | kod
+4:6 | Miejscowość | Wypełnij tylko, jeśli bliski mieszka gdzie indziej niż Ty. | | tekst
+4:7 | Państwo | Tylko przy adresie za granicą. W Polsce zostaw puste. | | tekst
+4:8 | Znaczny stopień niepełnosprawności | Trzeci bliski. Jeśli go nie zgłaszasz, zostaw puste. Zaznacz, jeśli bliski ma ważne orzeczenie o znacznym stopniu. | | ptak
+4:9 | Data | Dzień podpisania wniosku. | | data
++ 4 43 56.5 49.5 3 podpis | Podpis | Czytelny podpis długopisem. | | podpis

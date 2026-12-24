@@ -10,6 +10,7 @@ link: media/[^ ]*pit_zg
 sposob: num
 uwaga: Kwoty przelicz na złote po średnim kursie NBP z ostatniego dnia roboczego przed dniem wypłaty lub zapłaty.
 przygotuj: zagraniczne rozliczenie roczne; paski wypłat; tabela kursów NBP
+razem: pit-36; pit-38; pit-39
 ==
 6 | Państwo | Kraj, w którym zarobiłeś, np. SZWECJA.
 7 | Kod kraju | Dwie litery, np. SE dla Szwecji albo DE dla Niemiec. | | tekst

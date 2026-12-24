@@ -15,6 +15,7 @@ linie: tak
 czysto: 1
 daty: rmd
 przygotuj: ważny paszport lub dowód; zaświadczenie od pracodawcy, z uczelni albo dowód ubezpieczenia i oszczędności
+razem: pobyt-czasowy
 ==
 
 -1:0-1:5

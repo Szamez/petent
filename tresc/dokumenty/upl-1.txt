@@ -10,6 +10,7 @@ link: media/[^ ]*upl-1_
 sposob: num
 uwaga: To pełnomocnictwo jest bezpłatne. Działa, dopóki go nie odwołasz, chyba że wpiszesz datę końcową.
 przygotuj: PESEL swój i pełnomocnika; adres pełnomocnika
+razem: pps-1
 ==
 2 | Numer podmiotu zagranicznego | Tylko dla firm zagranicznych. Zostaw puste.
 3 | Numer egzemplarza | Tylko gdy składasz kilka egzemplarzy naraz. Zwykle puste.

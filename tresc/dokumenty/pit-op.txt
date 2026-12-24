@@ -9,5 +9,6 @@ strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
 link: media/[^ ]*pit-op
 sposob: num
 przygotuj: PESEL; numer KRS organizacji
+razem: pit-37
 ==
 12 | Wycofuję zgodę | Zaznacz, jeśli nie chcesz już, żeby organizacja poznała Twoje dane.

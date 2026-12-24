@@ -1,6 +1,6 @@
 nazwa: ERR
 krotko: Renta rodzinna po zmarłym rodzicu lub małżonku
-kategoria: ZUS i zdrowie
+kategoria: ZUS i świadczenia
 wersja: wzór z zus.pl
 kiedy: Jak najszybciej po śmierci bliskiego.
 gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
@@ -9,6 +9,7 @@ link: Pobierz plik "Wniosek ERR
 sposob: zw
 uwaga: Dziecko dostaje rentę do 16 lat, a gdy się uczy, do 25 lat. Dołącz ERP-6 z okresami pracy osoby zmarłej.
 przygotuj: PESEL swój i osoby zmarłej; zaświadczenie ze szkoły lub uczelni po skończeniu 16 lat; świadectwa pracy osoby zmarłej; numer konta
+razem: erp-6; erwd
 ==
 12:8 | Jakie dokumenty doniesiesz | Wypisz to, czego jeszcze nie masz. Na doniesienie jest 14 dni.
 + 12 43 78 49.5 4.3 podpis | Podpis | Czytelny podpis długopisem.

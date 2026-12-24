@@ -1,8 +1,10 @@
 // Zasady wspólne z aplikacją na Androida (Walidacja.kt, Jezyk.kt, Rysuj.kt, Polozenie.kt). Zmiana tam wymaga zmiany tutaj.
 export const MIES = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
 export const JEZYKI = {pl: 'Polski', en: 'English', de: 'Deutsch', uk: 'Українська', ru: 'Русский'};
-export const KATEGORIE = {'Podatki': 'PIT-y, ulgi, kupno auta, darowizny', 'Meldunek i dowód': 'Zameldowanie, dowód, wyjazd, cudzoziemcy', 'Auto': 'Rejestracja, auto z zagranicy, prawo jazdy', 'ZUS i zdrowie': 'Zasiłki, emerytura, renta, lekarz rodzinny', 'Sąd i zaświadczenia': 'Księgi wieczyste, niekaralność', 'Dom i budowa': 'Pozwolenie, zgłoszenie robót, koniec budowy', 'Zakupy i długi': 'Zwrot zakupów, komornik', 'Firma': 'Rejestracja i zmiany w CEIDG'};
-export const RODZAJE = {gmina: 'Urząd gminy lub miasta', usc: 'Urząd stanu cywilnego', starostwo: 'Starostwo powiatowe', us: 'Urząd skarbowy', zus: 'ZUS', pup: 'Urząd pracy', sad: 'Sąd rejonowy', paszporty: 'Urząd wojewódzki (paszporty)', orzekanie: 'Orzekanie o niepełnosprawności'};
+export const KATEGORIE = {'Podatki': 'PIT-y, ulgi, kupno auta, darowizny', 'Meldunek i dowód': 'Zameldowanie, dowód, wyjazd, cudzoziemcy', 'Auto': 'Rejestracja, auto z zagranicy, prawo jazdy', 'Zdrowie i ubezpieczenie': 'Ubezpieczenie zdrowotne, lekarz, EKUZ', 'ZUS i świadczenia': 'Zasiłki, emerytura, renta, rehabilitacja', 'Sąd i zaświadczenia': 'Księgi wieczyste, niekaralność', 'Dom i budowa': 'Pozwolenie, zgłoszenie robót, koniec budowy', 'Zakupy i długi': 'Zwrot zakupów, komornik', 'Firma': 'Rejestracja i zmiany w CEIDG'};
+export const RODZAJE = {gmina: 'Urząd gminy lub miasta', usc: 'Urząd stanu cywilnego', starostwo: 'Starostwo powiatowe', us: 'Urząd skarbowy', zus: 'ZUS', pup: 'Urząd pracy', sad: 'Sąd rejonowy', nfz: 'NFZ', paszporty: 'Urząd wojewódzki', orzekanie: 'Orzekanie o niepełnosprawności', nadzor: 'Nadzór budowlany', celny: 'Urząd celno-skarbowy'};
+/** Czy tekst wymienia ten druk z nazwy, np. „PIT/O”. */
+export const wymienia = (tekst, d) => new RegExp(`(?<![\\p{L}\\d/-])${(d.skrot || d.nazwa).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\d/-])`, 'u').test(tekst);
 
 // --- tekst
 const OGONKI = {ą: 'a', ć: 'c', ę: 'e', ł: 'l', ń: 'n', ó: 'o', ś: 's', ż: 'z', ź: 'z'};

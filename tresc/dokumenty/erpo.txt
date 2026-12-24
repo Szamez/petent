@@ -1,6 +1,6 @@
 nazwa: ERPO
 krotko: Ponowne przeliczenie emerytury lub renty
-kategoria: ZUS i zdrowie
+kategoria: ZUS i świadczenia
 wersja: wzór z zus.pl
 kiedy: Gdy pracowałeś po przyznaniu świadczenia albo znalazłeś stare dokumenty o pracy lub zarobkach.
 gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
@@ -9,6 +9,7 @@ link: Pobierz plik "Wniosek ERPO
 sposob: zw
 uwaga: Złożenie wniosku nie obniży świadczenia. Jeśli wyjdzie mniej, ZUS zostawi dotychczasową kwotę.
 przygotuj: PESEL; numer świadczenia; nowe dokumenty o pracy lub zarobkach
+razem: erp-6
 ==
 2:10 | Rodzaj i numer świadczenia | Przepisz z decyzji ZUS, np. „emerytura” i numer. | decyzja ZUS
 2:17 | Lata do przeliczenia | Np. „10 kolejnych lat 1985–1994”.

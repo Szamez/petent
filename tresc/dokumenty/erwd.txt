@@ -1,6 +1,6 @@
 nazwa: ERWD
 krotko: Renta wdowia: własna emerytura razem z rentą po małżonku
-kategoria: ZUS i zdrowie
+kategoria: ZUS i świadczenia
 wersja: wzór z zus.pl
 kiedy: Gdy masz już 60 lat (kobieta) lub 65 lat (mężczyzna) i prawo do renty rodzinnej po małżonku.
 gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
@@ -9,6 +9,7 @@ link: Pobierz plik "Wniosek ERWD
 sposob: zw
 uwaga: Dostajesz jedno świadczenie w całości i 15% drugiego, a od 1 stycznia 2027 roku 25%. Po nowym ślubie wypłata się kończy.
 przygotuj: PESEL; numery obu świadczeń; numer konta
+razem: err
 ==
 4:0 | Wybieram rentę rodzinną w całości | Dostaniesz pełną rentę rodzinną i część własnego świadczenia.
 4:1 | Wybieram swoje świadczenie w całości | Dostaniesz pełne własne świadczenie i część renty rodzinnej.

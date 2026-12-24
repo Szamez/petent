@@ -9,6 +9,7 @@ strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
 link: PIT/O \(\d+\) Informacja o odliczeniach.{0,260}(attachment|pit-o_)
 sposob: num
 przygotuj: PESEL-e dzieci; faktury i potwierdzenia przelewów; orzeczenie o niepełnosprawności przy uldze rehabilitacyjnej
+razem: pit-37; pit-36; pit-28
 ==
 4 | Numer załącznika | Wpisz 1. Kolejny numer tylko wtedy, gdy składasz więcej niż jeden PIT/O. | | liczba
 39,54 | Rodzaj innej ulgi | Nazwa ulgi, której nie ma na liście powyżej. Zwykle puste.

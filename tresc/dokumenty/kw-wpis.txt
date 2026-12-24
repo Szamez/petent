@@ -12,6 +12,7 @@ kreskuj: 1
 kwadraty: 1
 uwaga: Pustych rubryk nie zostawia się pustych. Trzeba je przekreślić i aplikacja robi to sama w gotowym PDF.
 przygotuj: numer księgi wieczystej; oryginał aktu lub innego dokumentu; dowód opłaty
+razem: koszty-sadowe
 ==
 1 | Sąd rejonowy | Miejscowość sądu, który prowadzi księgę, np. „dla Krakowa-Podgórza w Krakowie”.
 2 | Wydział ksiąg wieczystych | Numer wydziału, np. „IV”.

@@ -1,7 +1,7 @@
 nazwa: Z-15
 skrot: Z-15
 krotko: Zasiłek opiekuńczy na chore dziecko lub bliskiego
-kategoria: ZUS i zdrowie
+kategoria: ZUS i świadczenia
 wersja: wzór z zus.pl
 kiedy: Gdy zostajesz w domu z chorym dzieckiem lub członkiem rodziny.
 gdzie: Dowolna placówka ZUS, poczta albo konto PUE/eZUS

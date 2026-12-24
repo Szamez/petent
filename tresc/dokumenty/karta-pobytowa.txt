@@ -15,6 +15,7 @@ linie: tak
 czysto: 1
 daty: rmd
 przygotuj: ważny paszport; akt małżeństwa lub urodzenia; aktualne zdjęcie; dokument osoby, z którą mieszkasz
+razem: pobyt-czasowy
 ==
 
 -1:0-1:4

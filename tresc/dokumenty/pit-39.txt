@@ -10,6 +10,7 @@ link: media/[^ ]*pit-39_
 sposob: num
 uwaga: Pięć lat liczy się od końca roku, w którym kupiłeś. Jeśli wydasz pieniądze na własne mieszkanie w ciągu 3 lat od końca roku sprzedaży, nie zapłacisz podatku od tej części.
 przygotuj: akty notarialne kupna i sprzedaży; faktury za remont; numer KRS organizacji, której chcesz przekazać 1,5%
+razem: pit-zg
 ==
 20 | Przychód ze sprzedaży | Cena z aktu notarialnego pomniejszona o koszty sprzedaży, np. pośrednika. | akt notarialny sprzedaży
 21 | Koszty | Cena zakupu i udokumentowane wydatki, które podniosły wartość, np. remont na faktury. | akt notarialny kupna i faktury

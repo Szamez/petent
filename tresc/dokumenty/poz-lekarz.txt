@@ -1,6 +1,6 @@
 nazwa: Wybór lekarza rodzinnego
 krotko: Zapis do lekarza podstawowej opieki zdrowotnej
-kategoria: ZUS i zdrowie
+kategoria: Zdrowie i ubezpieczenie
 wersja: Dz.U. 2020 poz. 1143
 kiedy: Gdy wybierasz lub zmieniasz lekarza rodzinnego. Dwa razy w roku robisz to za darmo.
 gdzie: Wybrana przychodnia albo Internetowe Konto Pacjenta na pacjent.gov.pl
@@ -12,6 +12,7 @@ uwaga: Lekarza, pielęgniarkę i położną wybierasz osobno, każde na innej de
 sposob: zw
 czysto: 1
 przygotuj: PESEL; dane przychodni
+razem: poz-pielegniarka; poz-polozna
 ==
 
 -1:0,1:1,1:4-1:6,1:18-1:20,1:24,1:38,1:40-1:42,1:46-1:49,1:53-1:55,1:59-1:62,2:0,2:2,2:4-2:6,2:8,2:9,2:10-2:12,2:14

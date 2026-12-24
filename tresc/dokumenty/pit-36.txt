@@ -10,6 +10,7 @@ link: PIT-36 \(\d+\).*attachment
 sposob: num
 uwaga: Przy firmie potrzebny jest zwykle także załącznik PIT/B.
 przygotuj: PIT-11 od płatników; podsumowanie księgi przychodów i rozchodów; potwierdzenia zaliczek; numer konta
+razem: pit-o; pit-zg
 ==
 6 | Sposób rozliczenia podatku | Zaznacz jeden sposób: indywidualnie, wspólnie z małżonkiem albo jako osoba samotnie wychowująca dziecko.
 7,8 | Rozliczenie według art. 29 ust. 4 | Dotyczy osób mieszkających za granicą. Większość osób zostawia puste.

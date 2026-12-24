@@ -24,7 +24,7 @@ val JSON = Json { ignoreUnknownKeys = true; coerceInputValues = true }
     val id: String, val nazwa: String, val krotko: String, val kategoria: String, val wersja: String, val kiedy: String, val gdzie: String,
     val tryb: String = "druk", val trybOpis: String = "", val uwaga: String = "", val przygotuj: List<String> = emptyList(), val strona: String,
     val waznyOd: String = "", val waznyDo: String = "", val nastepca: String = "", val nieaktualny: String = "", val kreskuj: Boolean = false,
-    val plik: String = "", val wydawca: String = "",
+    val plik: String = "", val wydawca: String = "", val razem: List<String> = emptyList(),
     val strony: List<Strona>, val pola: List<Pole>,
 )
 @Serializable data class DokInfo(
@@ -58,8 +58,11 @@ data class Urzad(val rodzaj: String, val nazwa: String, val miasto: String, val 
 }
 val RODZAJE = linkedMapOf(
     "gmina" to "Urząd gminy lub miasta", "usc" to "Urząd stanu cywilnego", "starostwo" to "Starostwo powiatowe", "us" to "Urząd skarbowy", "zus" to "ZUS",
-    "pup" to "Urząd pracy", "sad" to "Sąd rejonowy", "paszporty" to "Urząd wojewódzki (paszporty)", "orzekanie" to "Orzekanie o niepełnosprawności",
+    "pup" to "Urząd pracy", "sad" to "Sąd rejonowy", "nfz" to "NFZ", "paszporty" to "Urząd wojewódzki", "orzekanie" to "Orzekanie o niepełnosprawności", "nadzor" to "Nadzór budowlany", "celny" to "Urząd celno-skarbowy",
 )
+
+/** Czy tekst wymienia ten druk z nazwy, np. „PIT/O”. */
+fun wymienia(tekst: String, d: DokInfo) = Regex("(?<![\\w/-])${Regex.escape(d.skrot.ifEmpty { d.nazwa })}(?![\\w/-])").containsMatchIn(tekst)
 
 /** Do wyszukiwania: małe litery, bez polskich znaków. */
 fun uprosc(s: String): String = buildString(s.length) {

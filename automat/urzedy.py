@@ -1,14 +1,17 @@
 """Adresy urzędów z Katalogu Podmiotów Publicznych (dane.gov.pl) w skróconej postaci dla aplikacji. Użycie: urzedy.py [plik.csv]"""
-import csv, sys, json, re, subprocess, tempfile
+import collections, csv, html, sys, json, re, subprocess, tempfile
 from pathlib import Path
 D = Path(__file__).resolve().parent.parent/"dane"
 API = "https://api.dane.gov.pl/1.4/datasets/3520/resources?per_page=2&sort=-data_date&lang=pl"
+NFZ = "https://www.nfz.gov.pl/kontakt/oddzialy-nfz/"
 def rodzaj(r):
     t, n = r["Typ podmiotu"].strip(), r["Nazwa podmiotu"].upper()
     if t in ("urzędy miast i gmin", "urzędy dzielnicowe m. st. Warszawy"): return "gmina"
     if t == "starostwa powiatowe": return "starostwo"
     if t == "urzędy stanu cywilnego": return "usc"
     if t.startswith("jednostki Krajowej Administracji Skarbowej") and "URZĄD SKARBOWY" in n: return "us"
+    if t.startswith("jednostki Krajowej Administracji Skarbowej") and "CELNO" in n: return "celny"
+    if t == "inspektoraty nadzoru budowlanego" and "POWIATOWY" in n: return "nadzor"
     if t.startswith("placówki Zakładu Ubezpieczeń"): return "zus"
     if t == "urzędy pracy" and "WOJEW" not in n: return "pup"
     if t == "sądy rejonowe": return "sad"
@@ -29,8 +32,24 @@ def adres(www):
 def polozenia(out):
     """Dopisuje położenie miejscowości (GeoNames, CC BY 4.0); trzecia liczba 1 znaczy, że to tylko środek powiatu. Dokładny punkt aplikacja ustala z adresu."""
     m = json.loads((Path(__file__).parent/"miejscowosci.json").read_text())
-    return [u[:10]+m.get(f"{u[2]}|{u[3]}", []) for u in out]
-def skrot(f):
+    pow = {k.split("|")[1]: v[:2]+[1] for k, v in m.items()}             # nieznana wieś: pokazujemy powiat
+    return [u[:10]+(m.get(f"{u[2]}|{u[3]}") or pow.get(u[3], [])) for u in out]
+def nfz(strona, out):
+    """Oddziałów i delegatur NFZ nie ma w katalogu, więc bierzemy je ze strony NFZ. Powiat i gminę podpowiadają inne urzędy z tego miasta."""
+    t = html.unescape(re.sub(r"<[^>]+>", "\n", re.sub(r"(?s)<(script|style).*?</\1>", "", strona))); w = [x for x in (re.sub(r"[\s\u200b]+", " ", l).strip() for l in t.split("\n")) if x]
+    gdzie, nowe, tel, www = collections.defaultdict(collections.Counter), [], "", ""
+    for u in out: gdzie[u[2]][u[3], u[4]] += 1
+    for a, b in zip(w, w[1:]):
+        if a.endswith("Oddział Wojewódzki NFZ"): tel = www = ""
+        if m := re.match(r"(?:tel|.*, tel)[^\d(]*([\d() ]{9,})", a): tel = re.sub(r"\D", "", m[1])[:9]
+        if a.startswith("www.nfz"): www = "https://"+a
+        m = re.fullmatch(r"(.+?) ?, (\d\d) ?- ?(\d{3}) (.+)", b)
+        if not (m and re.match("Sala Obs|Delegatura|Punkt Obs", a)): continue
+        assert m[4] in gdzie, f"nieznane miasto {m[4]}"
+        pow, gm = gdzie[m[4]].most_common(1)[0][0]; nowe.append(["nfz", "NFZ, "+re.sub(" w siedzibie głównej", "", a), m[4], pow, gm, re.sub(r" \(.*\)", "", m[1]).replace("Ul.", "ul."), f"{m[2]}-{m[3]}", tel, www, ""])
+    assert len(nowe) > 60 and len({u[7] for u in nowe}) > 10, f"podejrzanie mało placówek NFZ: {len(nowe)}"
+    return nowe
+def skrot(f, strona):
     csv.field_size_limit(10**9); out = []
     for r in csv.DictReader(open(f, encoding="utf-8-sig"), delimiter=";"):
         k = r["Status"] == "ACTIVE" and rodzaj(r)
@@ -39,10 +58,11 @@ def skrot(f):
         www = r["Strona www"].strip().split(",")[0].split(" ")[0]; www = www if www.startswith("http") else "https://"+www if "." in www else ""; www = adres(www)
         out.append([k, ladnie(r["Nazwa podmiotu"].strip()), r["Miasto siedziby"], r["Powiat siedziby"], r["Gmina siedziby"], ul, r["Kod pocztowy siedziby"], re.sub(r"\D", "", r["Telefon"].split(",")[0])[-9:], www, r["Adres do e-doręczeń (ADE)"].split(",")[0].strip()])
     assert len(out) > 6000, "podejrzanie mało urzędów"
+    out += nfz(strona, out)
     return polozenia(sorted(out, key=lambda x: (x[2], x[1])))
 if __name__ == "__main__":
     f = sys.argv[1] if len(sys.argv) > 1 else None
     if not f:
         j = json.loads(subprocess.run(["curl", "-sL", "--fail", "-m", "90", API], capture_output=True, check=True).stdout); u = next(a["attributes"]["csv_download_url"] or a["attributes"]["download_url"] for a in j["data"] if "csv" in str(a["attributes"].get("format", "")).lower() or "csv" in str(a["attributes"].get("download_url", "")))
         f = tempfile.mkstemp(suffix=".csv")[1]; subprocess.run(["curl", "-sL", "--fail", "--retry", "5", "-C", "-", "-m", "600", "-o", f, u], check=True)
-    o = skrot(f); (D/"urzedy.json").write_text(json.dumps(o, ensure_ascii=False, separators=(",", ":"))); print(len(o))
+    o = skrot(f, subprocess.run(["curl", "-sL", "--fail", "-m", "90", NFZ], capture_output=True, check=True).stdout.decode()); (D/"urzedy.json").write_text(json.dumps(o, ensure_ascii=False, separators=(",", ":"))); print(len(o))

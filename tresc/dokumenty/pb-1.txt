@@ -12,6 +12,7 @@ uwaga: Dom jednorodzinny często wystarczy zgłosić, bez pozwolenia. Służy do
 sposob: zw
 linie: etykiety
 przygotuj: projekt od architekta w 3 egzemplarzach; oświadczenie PB-5 o prawie do działki; decyzja o warunkach zabudowy, jeśli nie ma planu miejscowego; identyfikator działki
+razem: pb-5; pb-12
 ==
 
 1:0 | Urząd | Starosta albo prezydent miasta na prawach powiatu, np. „Starosta Piaseczyński”.

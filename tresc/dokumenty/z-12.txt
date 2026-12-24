@@ -1,6 +1,6 @@
 nazwa: Z-12
 krotko: Zasiłek pogrzebowy
-kategoria: ZUS i zdrowie
+kategoria: ZUS i świadczenia
 wersja: wzór z zus.pl
 kiedy: Do 12 miesięcy od dnia śmierci.
 gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl

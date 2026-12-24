@@ -9,6 +9,7 @@ strona: https://www.podatki.gov.pl/podatki-osobiste/pcc/formularze-pcc/
 link: /pcc-3-\d
 sposob: num
 przygotuj: umowa sprzedaży lub pożyczki; wartość rynkowa rzeczy; PESEL
+razem: pojazd
 ==
 4 | Data umowy | Dzień, w którym podpisałeś umowę. | umowa
 7 | Kto składa deklarację | Kupujesz sam? Zaznacz „inny podmiot”. Kupujących jest kilku? Zaznacz „podmiot zobowiązany solidarnie”, a pozostali dopisują się na załączniku PCC-3/A.

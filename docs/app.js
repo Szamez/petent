@@ -123,14 +123,18 @@ const naTelefonie = () => navigator.standalone === false && !matchMedia('(displa
 const teksty = (...x) => L.doSzukania(x.join(' ') + ' ' + x.map(y => t(y)).join(' '));
 
 // --- ekrany
+const gora = (tytul, jezyk) => h('div.tytul', null, h('h1', null, tytul), jezyk && wyborJezyka(), h('a.okragly', {href: '#szukaj', 'aria-label': 'Szukaj'}, ik('szukaj')), h('a.okragly', {href: '#o', 'aria-label': 'O aplikacji'}, ik('info')));
+const instalacja = () => naTelefonie() && h('div.uwaga', null, h('b', null, 'Zainstaluj Petenta na iPhonie'), h('span', null, 'W Safari dotknij przycisku udostępniania (kwadrat ze strzałką w górę), a potem „Do ekranu początkowego”. Petent będzie działał jak zwykła aplikacja, a zaczęte formularze nie znikną po kilku dniach.'), h('button.obrys', {onclick: e => { P.zapisz('bezInstalacji', true); e.currentTarget.parentNode.remove(); }}, 'Rozumiem'));
+/** Druki, które często składa się razem z tym. */
+const zNim = d => (d.razem ?? []).map(x => D.ix.dokumenty.find(y => y.id === x)).filter(x => x && L.stan(x) === 'AKTUALNY');
+const razem = d => { const r = zNim(d); return r.length > 0 && [naglowek('Może się też przydać'), r.map(numerek)]; };
 /** Skąd pochodzi wzór albo opis sprawy: kto go wydał i gdzie to sprawdzić u źródła. */
 const zrodlo = (tytul, wydawca, wersja, sprawdzono, plik, adres) => ramka(naglowek(tytul), wydawca && h('div', null, h('small', null, 'Źródło'), h('div', null, surowy(wydawca))), para('Wersja', wersja), para('Ostatnio porównane ze źródłem', sprawdzono && L.dataPl(sprawdzono)), plik && link(plik, 'Otwórz oryginalny druk', 'obrys'), link(adres, 'Otwórz stronę urzędu', 'obrys'));
 const pamiec = {szukaj: '', sprawy: '', kat: 'Popularne', urzad: '', rodzaj: 'gmina'};
 const EKRANY = {
   start: () => {
     const kat = Map.groupBy ? Map.groupBy(D.ix.dokumenty, d => d.kategoria) : D.ix.dokumenty.reduce((m, d) => m.set(d.kategoria, [...(m.get(d.kategoria) ?? []), d]), new Map()), z = zaczete().map(id => D.ix.dokumenty.find(d => d.id === id)).filter(Boolean);
-    return strona(h('div.tytul', null, h('h1', null, surowy('Petent')), wyborJezyka(), h('a.okragly', {href: '#szukaj', 'aria-label': 'Szukaj'}, ik('szukaj')), h('a.okragly', {href: '#o', 'aria-label': 'O aplikacji'}, ik('info'))),
-      naTelefonie() && h('div.uwaga', null, h('b', null, 'Zainstaluj Petenta na iPhonie'), h('span', null, 'W Safari dotknij przycisku udostępniania (kwadrat ze strzałką w górę), a potem „Do ekranu początkowego”. Petent będzie działał jak zwykła aplikacja, a zaczęte formularze nie znikną po kilku dniach.'), h('button.obrys', {onclick: e => { P.zapisz('bezInstalacji', true); e.currentTarget.parentNode.remove(); }}, 'Rozumiem')),
+    return strona(gora('Dokumenty'),
       stareDane(), z.length > 0 && [naglowek('Zaczęte'), z.map(numerek)], naglowek('Wybierz rodzaj dokumentu'),
       [...new Set([...Object.keys(L.KATEGORIE), ...kat.keys()])].filter(k => kat.has(k)).map(k => h('a.ramka.wiersz', {href: '#kat:' + encodeURIComponent(k)}, h('span.reszta', null, h('span.duzy', null, k), h('small', null, L.KATEGORIE[k] ?? '')), h('span.ile', null, surowy('' + kat.get(k).length)), ik('dalej'))));
   },
@@ -153,15 +157,15 @@ const EKRANY = {
       zacz && h('button.tekstowy', {onclick: () => okno('Usunąć wpisane dane?', 'Formularz będzie znowu pusty. Tego nie da się cofnąć.', 'Usuń dane', () => { usunSzkic(id); rysuj(true); })}, 'Usuń wpisane dane'),
       J.kod !== 'pl' && uwaga(DRUK_PO_POLSKU), d.trybOpis && uwaga(d.trybOpis), d.przygotuj?.length > 0 && ramka(naglowek('Przygotuj, zanim zaczniesz'), punkty(d.przygotuj)),
       ramka(para('Kiedy', d.kiedy), para('Gdzie', d.gdzie), para('Warto wiedzieć', d.uwaga)), sp.length > 0 && [naglowek('Do jakiej sprawy'), sp.map(wierszSprawy)],
-      zrodlo('Skąd jest ten wzór', d.wydawca, d.wersja, i.sprawdzono, d.plik, d.strona))];
+      razem(d), zrodlo('Skąd jest ten wzór', d.wydawca, d.wersja, i.sprawdzono, d.plik, d.strona))];
   },
   sprawy: () => {
-    const l = h('div.lista'), kat = h('div.zetony'), pokaz = () => {
+    const l = h('div.lista'), ost = D.ix.dokumenty.find(d => d.id === zaczete()[0]), kat = h('div.zetony'), pokaz = () => {
       const w = pamiec.sprawy, x = w.trim() ? D.sprawy.filter(s => L.pasuje(L.temat(w), teksty(s.nazwa, s.kto, s.kategoria) + L.uprosc(' ' + (s.przygotuj ?? []).join(' ')))) : D.sprawy.filter(s => pamiec.kat === 'Popularne' ? s.popularna : s.kategoria === pamiec.kat);
       kat.hidden = !!w.trim(); kat.replaceChildren(...['Popularne', ...new Set(D.sprawy.map(s => s.kategoria))].map(k => h('button.zeton', {'aria-pressed': '' + (k === pamiec.kat), onclick: () => { pamiec.kat = k; const g = kat.scrollLeft; pokaz(); kat.scrollLeft = g; }}, k)));
       l.replaceChildren(...(x.length ? x.map(wierszSprawy) : [h('p', null, 'Nie ma takiej sprawy. Spróbuj innego słowa.')]));
     };
-    pokaz(); return strona(h('h1', null, 'Sprawy urzędowe'), szukajka(pamiec.sprawy, w => { pamiec.sprawy = w; pokaz(); }, 'Co chcesz załatwić?'), kat, l);
+    pokaz(); return strona(gora('Petent', true), instalacja(), stareDane(), ost && [naglowek('Zaczęte'), numerek(ost)], szukajka(pamiec.sprawy, w => { pamiec.sprawy = w; pokaz(); }, 'Co chcesz załatwić?'), kat, l);
   },
   sprawa: id => {
     const s = D.sprawy.find(x => x.id === id); if (!s) return EKRANY.sprawy(); const d = (s.dokumenty ?? []).map(x => D.ix.dokumenty.find(y => y.id === x)).filter(x => x && L.stan(x) !== 'PRZYSZLY'), e = s.email;
@@ -184,7 +188,7 @@ const EKRANY = {
       const x = tego.filter(u => L.pasuje(w, u.szukane)).sort((a, b) => L.uprosc(b.miasto).startsWith(L.uprosc(w.trim())) - L.uprosc(a.miasto).startsWith(L.uprosc(w.trim())));
       miejsce.className = 'lista'; miejsce.replaceChildren(...[pasz, !x.length && h('p', null, 'Nie ma tu takiego urzędu. Sprawdź pisownię albo wpisz nazwę powiatu, bo niektóre urzędy obsługują kilka gmin.'), ...x.slice(0, 60).map(u => ramka(h('b', null, surowy(u.nazwa)), h('div', null, surowy(L.adresPocztowy(u))), u.ade && h('small', null, surowy('e-Doręczenia: ' + u.ade)), mapa.przyciski(u))), x.length > 60 && h('small', null, `Pokazuję 60 z ${x.length}. Doprecyzuj miejscowość.`), h('small', null, 'Dane: Katalog Podmiotów Publicznych, dane.gov.pl. Przed wizytą zadzwoń i sprawdź godziny przyjęć.')].filter(Boolean));
     };
-    if (pamiec.wPoblizu) { pamiec.wPoblizu = false; mapa.lokalizuj(); }
+    if (pamiec.wPoblizu) { pamiec.wPoblizu = false; mapa.lokalizuj(); requestAnimationFrame(() => { const w = zet.querySelector('[aria-pressed=true]'); if (w) zet.scrollLeft = w.offsetLeft - zet.offsetLeft - 20; }); }   // wybrany rodzaj ma być widać od razu
     pokaz(); return Object.assign(h('main.mapowy', null, h('h1', null, 'Znajdź urząd'), szukajka(pamiec.urzad, w => { pamiec.urzad = w; pokaz(); }, 'Miasto, gmina lub kod pocztowy'), zet, miejsce), {koniec: () => mapa.koniec()});
   },
   powiadomienia: () => {
@@ -204,13 +208,13 @@ const EKRANY = {
   gotowe: async id => { const m = await import('./formularz.js'); return m.gotowe(await doDruku(id)); },
 };
 
-const doDruku = async (id, ix = D.ix) => ({h, ik, t, surowy, okno, przyciskIk, P, L, naglowek, punkty, ramka, uwaga, wroc, kod: () => J.kod, d: await D.dokument(id, ix), plik: p => D.plik('dokumenty/' + p, ix)});
+const doDruku = async (id, ix = D.ix) => ({h, ik, t, surowy, okno, przyciskIk, P, L, zNim, razem, naglowek, punkty, ramka, uwaga, wroc, kod: () => J.kod, d: await D.dokument(id, ix), plik: p => D.plik('dokumenty/' + p, ix)});
 
 // --- nawigacja: adres po „#” to ekran, więc działa gest cofania
-const ZAKLADKI = [['start', 'Dokumenty', 'dokument'], ['sprawy', 'Sprawy', 'lista'], ['urzedy', 'Urzędy', 'punkt'], ['powiadomienia', 'Powiadomienia', 'dzwonek']];
+const ZAKLADKI = [['sprawy', 'Sprawy', 'lista'], ['start', 'Dokumenty', 'dokument'], ['urzedy', 'Urzędy', 'punkt'], ['powiadomienia', 'Powiadomienia', 'dzwonek']];
 const app = document.getElementById('app'), nav = document.createElement('nav'), przewin = {}; let nr = 0, ostatni = '', glebokosc = 0, kierunek = 1, bezRuchu = false, cofam = false;
 let rzad = new Map();   // ekrany leżące obok siebie: adres → {el, miejsce, gora, koniec}
-function wroc() { if (glebokosc > 0) history.back(); else { cofam = true; idz('start'); } }
+function wroc() { if (glebokosc > 0) history.back(); else { cofam = true; idz('sprawy'); } }
 const nrZakladki = q => ZAKLADKI.findIndex(z => z[0] === q.split(':')[0]), przesuniecie = el => new DOMMatrix(getComputedStyle(el).transform).e / (el.offsetWidth || 1);
 const RUCH = {duration: 240, easing: 'cubic-bezier(.25,.46,.45,.94)', fill: 'both'}, jedz = (el, z, d) => { el.getAnimations().forEach(a => a.cancel()); return el.animate([{transform: `translateX(${z * 100}%)`}, {transform: `translateX(${d * 100}%)`}], RUCH); };
 /** Zwykłe przesunięcie: nowy ekran staje obok i od razu wjeżdża. Kliknięcie w trakcie ruchu tylko zmienia miejsce, do którego jedziemy. */
@@ -222,9 +226,9 @@ function przesun(adres, el, koniec, y, st) {
   a.onfinish = () => { a.cancel(); for (const [k, x] of rzad) if (x !== nowy) { x.el.remove(); x.koniec?.(); rzad.delete(k); } };
 }
 async function rysuj(wMiejscu = false) {
-  const n = ++nr, adres = location.hash.slice(1) || 'start', /* samo „#” przewija stronę na górę */ [e, ...r] = adres.split(':'), id = decodeURIComponent(r.join(':')), zak = nrZakladki(adres), zmiana = ostatni !== adres;
+  const n = ++nr, adres = location.hash.slice(1) || 'sprawy', /* samo „#” przewija stronę na górę */ [e, ...r] = adres.split(':'), id = decodeURIComponent(r.join(':')), zak = nrZakladki(adres), zmiana = ostatni !== adres;
   for (const a of nav.children) if (zak >= 0) a.hash === '#' + adres ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');   // podświetlenie od razu, także gdy ekran dopiero się wczytuje
-  let x; try { x = await (EKRANY[e] ?? EKRANY.start)(id); } catch (b) { console.error(b); x = strona(uwaga('Nie udało się pobrać danych. Sprawdź połączenie z internetem.', true, h('button.obrys', {onclick: () => (D.ix ? rysuj() : start())}, 'Spróbuj jeszcze raz')), D.ix && h('a.tekstowy', {href: '#start'}, 'Dokumenty')); }
+  let x; try { x = await (EKRANY[e] ?? EKRANY.sprawy)(id); } catch (b) { console.error(b); x = strona(uwaga('Nie udało się pobrać danych. Sprawdź połączenie z internetem.', true, h('button.obrys', {onclick: () => (D.ix ? rysuj() : start())}, 'Spróbuj jeszcze raz')), D.ix && h('a.tekstowy', {href: '#sprawy'}, 'Sprawy')); }
   x = [x].flat().filter(Boolean); if (n !== nr) return x.forEach(q => q.koniec?.());
   if (zmiana) przewin[ostatni] = scrollY; const y = wMiejscu ? scrollY : przewin[adres] ?? 0, el = h('div.ekran' + (zak >= 0 ? '.zakladka' : ''), null, x), koniec = x.map(q => q.koniec).find(Boolean), poprz = nrZakladki(ostatni), st = zak >= 0 && poprz >= 0 ? Math.sign(zak - poprz) : kierunek, ile = nowe().length;
   document.documentElement.lang = J.kod; nav.setAttribute('aria-label', t('Menu główne')); nav.replaceChildren(...ZAKLADKI.map(([k, naz, i]) => h('a', {href: '#' + k, 'aria-current': k === e && 'page'}, h('span.kapsulka', null, ik(i), k === 'powiadomienia' && ile > 0 && h('span.liczba', null, surowy('' + ile))), h('span', null, naz))));

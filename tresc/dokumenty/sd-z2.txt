@@ -11,6 +11,7 @@ rozbij: 53,57,61,65,70,75
 sposob: num
 uwaga: Darowizna pieniędzy musi przejść przelewem lub przekazem pocztowym. Potwierdzenie dołącz do zgłoszenia.
 przygotuj: PESEL swój i darczyńcy lub zmarłego; dowód przelewu; wartość majątku; postanowienie o spadku albo akt poświadczenia
+razem: sd-3
 ==
 4 | Data nabycia | Dzień, w którym dostałeś pieniądze lub rzecz. | potwierdzenie przelewu lub postanowienie sądu
 5 | Data powstania obowiązku podatkowego | Przy darowiźnie zwykle dzień jej otrzymania, przy spadku dzień uprawomocnienia się postanowienia sądu lub rejestracji aktu poświadczenia.

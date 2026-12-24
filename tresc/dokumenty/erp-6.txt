@@ -1,6 +1,6 @@
 nazwa: ERP-6
 krotko: Lista okresów pracy i nauki do emerytury lub renty
-kategoria: ZUS i zdrowie
+kategoria: ZUS i świadczenia
 wersja: wzór z zus.pl
 kiedy: Dołączasz do wniosku o emeryturę lub rentę.
 gdzie: Dowolna placówka ZUS, poczta albo konto PUE/eZUS
@@ -9,6 +9,7 @@ link: Pobierz plik "Informacja ERP-6
 sposob: zw
 
 przygotuj: świadectwa pracy; dyplom; książeczka wojskowa; zaświadczenia o zarobkach
+razem: emp; ern; ekp
 ==
 -1:4-1:7
 1:8,1:9 | Okres: od lub do | W lewej kolumnie data rozpoczęcia, w prawej data zakończenia. Każdy okres w nowej linii, zaczynając od ukończenia 15 lat. | świadectwa pracy | tekst

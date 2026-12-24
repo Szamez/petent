@@ -9,6 +9,7 @@ strona: https://www.gov.pl/web/gunb/wzory-wnioskow-zgloszen-i-zawiadomien
 link: prawie do dysponowania nieruchomością
 sposob: zw
 przygotuj: numer działki; akt własności lub umowa; zgoda współwłaścicieli
+razem: pb-1; pb-2
 ==
 1:29 | Identyfikator działki | Długi numer działki, np. 126101_1.0005.123/4. Znajdziesz go na geoportal.gov.pl. | geoportal.gov.pl
 1:30 | Liczba dodatkowych stron | Wypełnij, jeśli działek jest więcej i dopisujesz je na osobnych kartkach. | | liczba

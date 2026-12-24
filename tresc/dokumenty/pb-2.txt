@@ -11,6 +11,7 @@ sposob: zw
 linie: etykiety
 uwaga: PB-2 nie dotyczy budowy ani przebudowy domu jednorodzinnego. Do tego jest PB-2a.
 przygotuj: numer działki; opis robót; szkic; wypełniony PB-5
+razem: pb-5
 ==
 1:0 | Nazwa urzędu | Np. „Starosta Wielicki” albo „Prezydent Miasta Krakowa”.
 2:11 | Opis robót | Napisz, co budujesz, jakie ma wymiary i z czego. Np. „wolnostojący garaż 6 x 5 m, murowany, dach jednospadowy”.

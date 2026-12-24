@@ -1,6 +1,6 @@
 nazwa: PR-4
 krotko: Bezpłatna rehabilitacja z ZUS
-kategoria: ZUS i zdrowie
+kategoria: ZUS i świadczenia
 wersja: wzór z zus.pl
 kiedy: Gdy choroba grozi utratą zdolności do pracy, a leczenie może to odwrócić.
 gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl

@@ -9,6 +9,7 @@ strona: https://www.gov.pl/web/finanse/pit-38
 link: PIT-38 \(\d+\).*attachment
 sposob: num
 przygotuj: PIT-8C z biura maklerskiego; historia transakcji z giełdy; potwierdzenia zakupów
+razem: pit-zg
 ==
 53-64 | Podatek od zysków zagranicznej jednostki za miesiąc | Dotyczy tylko osób rozliczających zagraniczną jednostkę kontrolowaną lub podobne dochody miesięczne. Zwykle puste.
 46-49 | =Ryczałt: {pełny} | Dotyczy np. odsetek i dywidend zza granicy. Działanie opisuje treść wiersza. | wyciąg od zagranicznego brokera

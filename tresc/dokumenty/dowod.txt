@@ -12,6 +12,7 @@ strona: https://www.gov.pl/web/gov/uzyskaj-dowod-osobisty
 sposob: widg
 uwaga: Zabierz zdjęcie 35 x 45 mm. Raz trzeba przyjść osobiście, bo urząd pobiera odciski palców.
 przygotuj: zdjęcie 35 x 45 mm; ważny dowód lub paszport
+razem: utrata-dowodu
 ==
 zaznacz, jeśli chcesz mieć certyfikat podpisu osobistego | Certyfikat podpisu osobistego | Pozwala podpisywać dokumenty w internecie za pomocą dowodu. Bezpłatny i nieobowiązkowy.
 re:powód ubiegania się o wydanie dowodu - .* | =Powód: {po myślniku} | Zaznacz jeden powód, dla którego chcesz nowy dowód.

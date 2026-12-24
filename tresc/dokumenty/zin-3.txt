@@ -1,0 +1,69 @@
+nazwa: ZIN-3
+krotko: Załącznik do IN-1: dane współwłaścicieli
+kategoria: Podatki
+wersja: ZIN-3(1), Dz.U. 2019 poz. 1104
+kiedy: Razem z IN-1.
+gdzie: Urząd gminy lub miasta, w którym leży nieruchomość
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2019/1104/text.pdf#11-12
+strona: https://eli.gov.pl/eli/DU/2019/1104/ogl
+akt: w sprawie wzorów informacji o nieruchomościach i obiektach budowlanych
+kotwica: DANE POZOSTAŁYCH PODATNIKÓW
+sposob: num
+uwaga: Dołączasz go, gdy nieruchomość ma kilku właścicieli, np. należy też do małżonka.
+przygotuj: PESEL i adres współwłaścicieli
+razem: in-1; zin-1
+==
+3 | Nazwisko | Twoje nazwisko, takie jak w IN-1.
+4 | Pierwsze imię | Twoje imię, takie jak w IN-1.
+5 | Nazwisko | Dane drugiego właściciela, np. małżonka.
+6 | Pierwsze imię | Dane drugiego właściciela, np. małżonka.
+7 | NIP | Dane drugiego właściciela, np. małżonka. Tylko jeśli ma firmę lub płaci VAT. | | nip
+8 | PESEL | Dane drugiego właściciela, np. małżonka. | | pesel
+9 | REGON | Dane drugiego właściciela, np. małżonka. Tylko jeśli ma firmę. | | regon
+10 | Data urodzenia | Tylko jeśli ta osoba nie ma numeru PESEL. | | data
+11 | Imię ojca | Tylko jeśli ta osoba nie ma numeru PESEL.
+12 | Imię matki | Tylko jeśli ta osoba nie ma numeru PESEL.
+13 | Kraj | Adres zamieszkania drugiego właściciela.
+14 | Województwo | Adres zamieszkania drugiego właściciela.
+15 | Powiat | Adres zamieszkania drugiego właściciela.
+16 | Gmina | Adres zamieszkania drugiego właściciela.
+17 | Ulica | Adres zamieszkania drugiego właściciela.
+18 | Numer domu | Adres zamieszkania drugiego właściciela.
+19 | Numer mieszkania | Adres zamieszkania drugiego właściciela.
+20 | Miejscowość | Adres zamieszkania drugiego właściciela.
+21 | Kod pocztowy | Adres zamieszkania drugiego właściciela.
+22 | Kraj | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+23 | Województwo | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+24 | Powiat | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+25 | Gmina | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+26 | Ulica | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+27 | Numer domu | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+28 | Numer mieszkania | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+29 | Miejscowość | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+30 | Kod pocztowy | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+31 | Nazwisko | Trzeci właściciel. Jeśli go nie ma, zostaw puste.
+32 | Pierwsze imię | Trzeci właściciel. Jeśli go nie ma, zostaw puste.
+33 | NIP | Trzeci właściciel. Jeśli go nie ma, zostaw puste. Tylko jeśli ma firmę lub płaci VAT. | | nip
+34 | PESEL | Trzeci właściciel. Jeśli go nie ma, zostaw puste. | | pesel
+35 | REGON | Trzeci właściciel. Jeśli go nie ma, zostaw puste. Tylko jeśli ma firmę. | | regon
+36 | Data urodzenia | Tylko jeśli ta osoba nie ma numeru PESEL. | | data
+37 | Imię ojca | Tylko jeśli ta osoba nie ma numeru PESEL.
+38 | Imię matki | Tylko jeśli ta osoba nie ma numeru PESEL.
+39 | Kraj | Trzeci właściciel. Jeśli go nie ma, zostaw puste.
+40 | Województwo | Trzeci właściciel. Jeśli go nie ma, zostaw puste.
+41 | Powiat | Trzeci właściciel. Jeśli go nie ma, zostaw puste.
+42 | Gmina | Trzeci właściciel. Jeśli go nie ma, zostaw puste.
+43 | Ulica | Trzeci właściciel. Jeśli go nie ma, zostaw puste.
+44 | Numer domu | Trzeci właściciel. Jeśli go nie ma, zostaw puste.
+45 | Numer mieszkania | Trzeci właściciel. Jeśli go nie ma, zostaw puste.
+46 | Miejscowość | Trzeci właściciel. Jeśli go nie ma, zostaw puste.
+47 | Kod pocztowy | Trzeci właściciel. Jeśli go nie ma, zostaw puste.
+48 | Kraj | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+49 | Województwo | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+50 | Powiat | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+51 | Gmina | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+52 | Ulica | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+53 | Numer domu | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+54 | Numer mieszkania | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+55 | Miejscowość | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.
+56 | Kod pocztowy | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres.

@@ -65,6 +65,8 @@ class Magazyn(val dane: Dane, val schowek: Schowek, val polozenia: Polozenia, pr
     val dokumenty get() = wersja.let { dane.indeks.dokumenty }
     private var spr: Pair<Int, List<Sprawa>>? = null; private var zm: Pair<Int, List<Zmiana>>? = null; private var urz: List<Urzad>? = null
     val sprawy: List<Sprawa> get() = spr?.takeIf { it.first == wersja }?.second ?: dane.sprawy().also { spr = wersja to it }
+    /** Aktualne druki, które często składa się razem z tym. */
+    fun zNim(d: Dokument) = d.razem.mapNotNull { x -> dokumenty.find { it.id == x } }.filter { it.stan() == Stan.AKTUALNY }
     val zmiany: List<Zmiana> get() = zm?.takeIf { it.first == wersja }?.second ?: dane.zmiany().also { zm = wersja to it }
     val nowe get() = zmiany.count { it.id !in przeczytane }
     suspend fun urzedy(): List<Urzad> = urz ?: withContext(Dispatchers.Default) { dane.urzedy() }.also { urz = it }
@@ -81,10 +83,10 @@ class Magazyn(val dane: Dane, val schowek: Schowek, val polozenia: Polozenia, pr
     }
 }
 
-enum class Zakladka(val nazwa: String, val ikona: ImageVector) { DOKUMENTY("Dokumenty", IkonaDokument), SPRAWY("Sprawy", Icons.AutoMirrored.Filled.List), URZEDY("Urzędy", Icons.Filled.LocationOn), POWIADOMIENIA("Powiadomienia", Icons.Filled.Notifications) }
+enum class Zakladka(val nazwa: String, val ikona: ImageVector) { SPRAWY("Sprawy", Icons.AutoMirrored.Filled.List), DOKUMENTY("Dokumenty", IkonaDokument), URZEDY("Urzędy", Icons.Filled.LocationOn), POWIADOMIENIA("Powiadomienia", Icons.Filled.Notifications) }
 
 /** Własny, prosty stos ekranów: „dok:pit-37”, „sprawa:dowod”. */
-@Composable fun Petent(m: Magazyn, otworz: String? = null, start: List<String> = emptyList(), poczatkowa: Zakladka = Zakladka.DOKUMENTY, sprawdzaj: Boolean = true, otwarto: () -> Unit = {}) {
+@Composable fun Petent(m: Magazyn, otworz: String? = null, start: List<String> = emptyList(), poczatkowa: Zakladka = Zakladka.SPRAWY, sprawdzaj: Boolean = true, otwarto: () -> Unit = {}) {
     var zakladka by rememberSaveable { mutableStateOf(poczatkowa) }
     var stos by rememberSaveable(stateSaver = listSaver<List<String>, String>({ it }, { it })) { mutableStateOf(start) }
     var rodzajUrzedu by rememberSaveable { mutableStateOf("gmina") }; var wPoblizu by remember { mutableStateOf(false) }
@@ -93,13 +95,13 @@ enum class Zakladka(val nazwa: String, val ikona: ImageVector) { DOKUMENTY("Doku
     LaunchedEffect(otworz) { if (otworz == "powiadomienia") { ruch = 1; zakladka = Zakladka.POWIADOMIENIA; stos = emptyList(); otwarto() } }
     val idz: (String) -> Unit = { if (stos.lastOrNull() != it) { ruch = 1; stos = stos + it } }
     val wroc = { if (stos.isNotEmpty()) { ruch = -1; pamiec.removeState(stos.last()); stos = stos.dropLast(1) } }
-    BackHandler(stos.isNotEmpty() || zakladka != Zakladka.DOKUMENTY) { if (stos.isNotEmpty()) wroc() else zakladka = Zakladka.DOKUMENTY }
+    BackHandler(stos.isNotEmpty() || zakladka != Zakladka.SPRAWY) { if (stos.isNotEmpty()) wroc() else zakladka = Zakladka.SPRAWY }
     Przejscie(stos.lastOrNull(), { _, _ -> ruch }, Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) { e -> if (e != null) { pamiec.SaveableStateProvider(e) {
         val id = e.substringAfter(':')
         when (e.substringBefore(':')) {
             "kat" -> EkranKategorii(m, id, idz, wroc)
             "dok" -> EkranDokumentu(m, id, idz, wroc)
-            "druk" -> EkranFormularza(m, id, wroc)
+            "druk" -> EkranFormularza(m, id, idz, wroc)
             "sprawa" -> EkranSprawy(m, id, idz, { ruch = 1; rodzajUrzedu = it; wPoblizu = true; stos = emptyList(); zakladka = Zakladka.URZEDY }, wroc)
             "szukaj" -> EkranSzukania(m, idz, wroc)
             else -> EkranOAplikacji(m, wroc)

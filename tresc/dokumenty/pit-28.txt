@@ -9,6 +9,7 @@ strona: https://www.gov.pl/web/finanse/pit-28
 link: PIT-28 \(\d+\).*attachment
 sposob: num
 przygotuj: ewidencja przychodów; potwierdzenia wpłat ryczałtu; umowa najmu; zestawienie składek
+razem: pit-o
 ==
 225 | Doliczenia do ryczałtu | Kwota, o którą rośnie ryczałt, np. po utracie prawa do ulgi. Zwykle puste.
 228 | Ryczałt | Ryczałt po uwzględnieniu wcześniejszych rubryk. | kalkulator

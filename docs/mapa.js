@@ -82,5 +82,5 @@ export class Mapa {
     const {h, link, L} = this, g = link('https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(L.adresPocztowy(u)), duzy ? 'Prowadź w Google Maps' : 'Google Maps', duzy ? 'glowny' : 'obrys');
     return [duzy && g, h('div.wiersz.zawijany', null, !duzy && g, u.tel.length >= 7 && link('tel:' + u.tel.replace(/[^\d+]/g, ''), 'Zadzwoń', 'obrys'), u.www && link(u.www.replace(/^http:/, 'https:'), 'Strona', 'obrys'))];
   }
-  koniec() { this.zyje = false; clearTimeout(this.czeka); this.m?.remove(); this.m = null; }
+  koniec() { this.zyje = this.gotowa = false; clearTimeout(this.czeka); this.m?.remove(); this.m = null; }
 }

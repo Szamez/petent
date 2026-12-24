@@ -1,6 +1,6 @@
 nazwa: EKP
 krotko: Kapitał początkowy za pracę przed 1999 rokiem
-kategoria: ZUS i zdrowie
+kategoria: ZUS i świadczenia
 wersja: wzór z zus.pl
 kiedy: Jeśli pracowałeś przed 1 stycznia 1999 roku. Zrób to przed emeryturą, bo wtedy szukanie dokumentów trwa najdłużej.
 gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
@@ -9,6 +9,7 @@ link: Pobierz plik "Wniosek EKP
 sposob: zw
 uwaga: Kapitał początkowy podnosi emeryturę. Dołącz ERP-6 z okresami pracy i nauki.
 przygotuj: PESEL; świadectwa pracy sprzed 1999 roku; zaświadczenia o zarobkach ERP-7; książeczka wojskowa; dyplom lub zaświadczenie z uczelni
+razem: erp-6
 ==
 2:16 | Dokumenty są już w ZUS | Wpisz rok, jeśli dokumenty złożyłeś wcześniej razem z innym wnioskiem. | | tekst
 + 3 43 37.7 49.5 4.3 podpis | Podpis | Czytelny podpis długopisem.

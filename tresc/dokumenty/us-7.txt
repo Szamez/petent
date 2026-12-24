@@ -1,6 +1,6 @@
 nazwa: US-7
 krotko: Wniosek o zaświadczenie z ZUS
-kategoria: ZUS i zdrowie
+kategoria: ZUS i świadczenia
 wersja: wzór z zus.pl
 kiedy: Gdy bank, urząd lub pracodawca chce potwierdzenia okresów ubezpieczenia.
 gdzie: Dowolna placówka ZUS, poczta albo konto PUE/eZUS

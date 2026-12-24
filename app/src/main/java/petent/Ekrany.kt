@@ -29,7 +29,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.KeyboardOptions
@@ -110,7 +112,7 @@ val IkonaDokument: ImageVector = ImageVector.Builder("Dokument", 24.dp, 24.dp, 2
 /** Kolejność i krótki opis rodzajów dokumentów w menu głównym. */
 val KATEGORIE = linkedMapOf(
     "Podatki" to "PIT-y, ulgi, kupno auta, darowizny", "Meldunek i dowód" to "Zameldowanie, dowód, wyjazd, cudzoziemcy", "Auto" to "Rejestracja, auto z zagranicy, prawo jazdy",
-    "ZUS i zdrowie" to "Zasiłki, emerytura, renta, lekarz rodzinny", "Sąd i zaświadczenia" to "Księgi wieczyste, niekaralność", "Dom i budowa" to "Pozwolenie, zgłoszenie robót, koniec budowy", "Zakupy i długi" to "Zwrot zakupów, komornik", "Firma" to "Rejestracja i zmiany w CEIDG",
+    "Zdrowie i ubezpieczenie" to "Ubezpieczenie zdrowotne, lekarz, EKUZ", "ZUS i świadczenia" to "Zasiłki, emerytura, renta, rehabilitacja", "Sąd i zaświadczenia" to "Księgi wieczyste, niekaralność", "Dom i budowa" to "Pozwolenie, zgłoszenie robót, koniec budowy", "Zakupy i długi" to "Zwrot zakupów, komornik", "Firma" to "Rejestracja i zmiany w CEIDG",
 )
 fun ile(n: Int, a: String, b: String, c: String) = "$n " + if (n == 1) a else if (n % 10 in 2..4 && n % 100 !in 12..14) b else c
 
@@ -184,9 +186,11 @@ private fun rozmiar(s: String, szer: Int, zwykly: Int) = if (s.none { it in '\u0
     if (dni > 3) Uwaga(if (dni > 900) "Te dane nie były jeszcze sprawdzane w sieci." else "Dane sprawdzono ${ile(dni.toInt(), "dzień", "dni", "dni")} temu. Połącz się z internetem, żeby mieć pewność, że wzory są aktualne.", akcja = if (m.trwa) "Sprawdzam…" else "Sprawdź teraz") { zakres.launch { m.aktualizuj(true) } }
 }
 
+@Composable private fun Gora(tytul: String, jezyk: Boolean, idz: (String) -> Unit) = Row(verticalAlignment = Alignment.CenterVertically) { Text(tytul, Modifier.weight(1f).semantics { heading() }, style = MaterialTheme.typography.headlineMedium); if (jezyk) WyborJezyka(true); IconButton({ idz("szukaj:") }) { Icon(Icons.Filled.Search, "Szukaj") }; IconButton({ idz("o:") }) { Icon(Icons.Filled.Info, "O aplikacji") } }
+
 // --- zakładka Dokumenty
 @Composable fun EkranGlowny(m: Magazyn, idz: (String) -> Unit) = LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(20.dp, 12.dp, 20.dp, 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-    item { Row(verticalAlignment = Alignment.CenterVertically) { Text("Petent", Modifier.weight(1f).semantics { heading() }, style = MaterialTheme.typography.headlineMedium); WyborJezyka(true); IconButton({ idz("szukaj:") }) { Icon(Icons.Filled.Search, "Szukaj") }; IconButton({ idz("o:") }) { Icon(Icons.Filled.Info, "O aplikacji") } } }
+    item { Gora("Dokumenty", false, idz) }
     item { StareDane(m) }
     val szkice = m.szkice.mapNotNull { s -> m.dokumenty.find { it.id == s } }
     if (szkice.isNotEmpty()) { item { Naglowek("Zaczęte") }; items(szkice, { "s" + it.id }) { Numerek(it, true) { idz("dok:${it.id}") } } }
@@ -224,6 +228,8 @@ private fun rozmiar(s: String, szer: Int, zwykly: Int) = if (s.none { it in '\u0
 }
 
 // --- jeden dokument
+/** Druki, które często składa się razem z tym. */
+@Composable fun ColumnScope.Razem(m: Magazyn, d: Dokument, idz: (String) -> Unit) { val r = m.zNim(d); if (r.isNotEmpty()) { Naglowek("Może się też przydać"); r.forEach { Numerek(it, it.id in m.szkice) { idz("dok:${it.id}") } } } }
 @Composable fun EkranDokumentu(m: Magazyn, id: String, idz: (String) -> Unit, wroc: () -> Unit) {
     val info = m.dokumenty.find { it.id == id } ?: return wroc(); val d = remember(m.wersja, id) { m.dane.dokument(id) }; val www = strona(); val z = LocalZnaki.current; val s = info.stan()
     var usun by remember { mutableStateOf(false) }; val zaczety = id in m.szkice
@@ -258,6 +264,7 @@ private fun rozmiar(s: String, szer: Int, zwykly: Int) = if (s.none { it in '\u0
             Ramka { Para("Kiedy", d.kiedy); Para("Gdzie", d.gdzie); if (d.uwaga.isNotEmpty()) Para("Warto wiedzieć", d.uwaga) }
             val sp = m.sprawy.filter { id in it.dokumenty }
             if (sp.isNotEmpty()) { Naglowek("Do jakiej sprawy"); sp.forEach { WierszSprawy(it) { idz("sprawa:${it.id}") } } }
+            Razem(m, d, idz)
             Zrodlo("Skąd jest ten wzór", d.wydawca, d.wersja, info.sprawdzono, d.plik, d.strona)
         }
     }
@@ -279,7 +286,9 @@ private fun krotkiKoszt(k: String): String { val pl = k.substringBefore('.').sub
 @Composable fun EkranSpraw(m: Magazyn, idz: (String) -> Unit) {
     var w by rememberSaveable { mutableStateOf("") }; var k by rememberSaveable { mutableStateOf("Popularne") }; val sprawy = remember(m.wersja) { m.sprawy }
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(20.dp, 12.dp, 20.dp, 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        item { Text("Sprawy urzędowe", Modifier.padding(vertical = 7.dp).semantics { heading() }, style = MaterialTheme.typography.headlineMedium) }
+        item { Gora("Petent", true, idz) }
+        item { StareDane(m) }
+        m.szkice.firstNotNullOfOrNull { s -> m.dokumenty.find { it.id == s } }?.let { d -> item { Naglowek("Zaczęte") }; item { Numerek(d, true) { idz("dok:${d.id}") } } }
         item { Szukajka(w, { w = it }, "Co chcesz załatwić?") }
         if (w.isBlank()) item { Row(Modifier.horizontalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp)) { (listOf("Popularne") + sprawy.map { it.kategoria }.distinct()).forEach { FilterChip(it == k, { k = it }, { Text(it) }) } } }
         val l = if (w.isBlank()) sprawy.filter { if (k == "Popularne") it.popularna else it.kategoria == k } else sprawy.filter { pasuje(temat(w), doSzukania("${it.nazwa} ${it.kto} ${it.kategoria} ${it.przygotuj} ${t(it.nazwa)} ${t(it.kto)} ${t(it.kategoria)}")) }
@@ -337,7 +346,8 @@ private fun krotkiKoszt(k: String): String { val pl = k.substringBefore('.').sub
     Column(Modifier.fillMaxSize().padding(20.dp, 12.dp, 20.dp, 0.dp), Arrangement.spacedBy(10.dp)) {
         Text("Znajdź urząd", Modifier.padding(vertical = 7.dp).semantics { heading() }, style = MaterialTheme.typography.headlineMedium)
         Szukajka(w, { w = it }, "Miasto, gmina lub kod pocztowy")
-        Row(Modifier.horizontalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp)) { RODZAJE.forEach { (k, n) -> FilterChip(k == rodzaj, { zmien(k) }, { Text(n) }) } }
+        val pasek = rememberLazyListState(); LaunchedEffect(Unit) { if (odRazu) pasek.scrollToItem(RODZAJE.keys.indexOf(rodzaj)) }     // wybrany rodzaj ma być widać od razu
+        LazyRow(state = pasek, horizontalArrangement = Arrangement.spacedBy(8.dp)) { items(RODZAJE.toList(), { it.first }) { (k, n) -> FilterChip(k == rodzaj, { zmien(k) }, { Text(n) }) } }
         if (rodzaj == "paszporty") Text("Paszport wyrobisz też w terenowych punktach paszportowych. Ich adresy są na stronie urzędu wojewódzkiego.", style = MaterialTheme.typography.bodySmall)
         if (tego == null) CircularProgressIndicator() else if (w.isBlank()) MapaUrzedow(m, tego, odRazu, Modifier.weight(1f).padding(bottom = 12.dp)) else LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             val x = tego.filter { pasuje(w, it.szukane) }.sortedBy { if (uprosc(it.miasto).startsWith(uprosc(w.trim()))) 0 else 1 }

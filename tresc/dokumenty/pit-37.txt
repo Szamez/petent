@@ -11,6 +11,7 @@ sposob: num
 prawda: Wypełnij na komputerze lub w aplikacji, wydrukuj dwustronnie i podpisz.
 uwaga: Najszybciej rozliczysz się w usłudze Twój e-PIT, gdzie dane od pracodawcy są już wpisane.
 przygotuj: PIT-11 od każdego płatnika; PESEL swój i małżonka; numer konta; KRS organizacji na 1,5%
+razem: pit-o
 ==
 9 | Sposób rozliczenia podatku | Zaznacz jeden sposób. Indywidualnie, wspólnie z małżonkiem albo jako osoba samotnie wychowująca dziecko.
 7 | Zeznanie czy korekta | Pierwszy raz składasz PIT za ten rok? Zaznacz „zeznanie”. Poprawiasz już wysłany? Zaznacz „korektę”.

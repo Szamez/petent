@@ -67,6 +67,13 @@ def nowszy_akt(h, st):
     o = json.loads(pobierz(f"{ELI}/search?publisher=DU&limit=40&sortBy=ELI&sortDir=desc&title={urllib.parse.quote(h['akt'])}"))
     return [(f"{a['year']}/{a['pos']}", a.get("entryIntoForce") or a["promulgation"], a["title"]) for a in o.get("items", []) if a["announcementDate"] > "2024-11-20" and f"{a['year']}/{a['pos']}" not in st["akty"]]
 
+def obroc(pdf, h):
+    """Druk ułożony na boku stawiamy prosto, żeby dało się go czytać i wypełniać."""
+    if "obrot" not in h: return
+    w = pypdf.PdfWriter(clone_from=str(pdf))
+    for p in w.pages: p.rotate(int(h["obrot"])); p.transfer_rotation_to_content()
+    w.write(str(pdf))
+
 def wzor(id_, h, st, kat):
     """Zwraca (plik, opis źródła). Pusty plik oznacza „bez zmian w źródle”."""
     cel = kat/"wzor.pdf"
@@ -82,10 +89,10 @@ def wzor(id_, h, st, kat):
         if wytnij(pobierz(f"{ELI}/DU/{akt}/text.pdf"), q, h["kotwica"], None, ksiaz, ile): st["czeka"] = dict(akt=akt, od=wchodzi, tytul=tytul); break
     c = st.get("czeka")
     if c and c["od"] <= DZIS and not h.get("nastepca"):
-        wytnij(pobierz(f"{ELI}/DU/{c['akt']}/text.pdf"), cel, h["kotwica"], None, ksiaz, ile); return cel, f"{ELI}/DU/{c['akt']}/text.pdf"
+        wytnij(pobierz(f"{ELI}/DU/{c['akt']}/text.pdf"), cel, h["kotwica"], None, ksiaz, ile); obroc(cel, h); return cel, f"{ELI}/DU/{c['akt']}/text.pdf"
     if st.get("url", "").startswith(ELI) and st["url"] != baza: return None, st["url"]
     a, b = map(int, re.match(r"(\d+)(?:-(\d+))?", ogon+"").group(1, 2)) if "-" in ogon.split("@")[0] else (int(ogon.split("@")[0]),)*2
-    wytnij(pobierz(baza), cel, None, (a, b), ksiaz); return cel, baza
+    wytnij(pobierz(baza), cel, None, (a, b), ksiaz); obroc(cel, h); return cel, baza
 
 def odcisk(pdf):
     """Zmienia się tylko wtedy, gdy zmienia się treść albo układ, a nie sam plik."""
