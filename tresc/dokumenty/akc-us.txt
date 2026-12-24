@@ -11,6 +11,7 @@ kotwica: DEKLARACJA UPROSZCZONA W SPRAWIE PODATKU AKCYZOWEGO OD SAMOCHODÓW OSOB
 sposob: num
 uwaga: Zwykła stawka to 3,1% wartości auta do 2000 cm³ pojemności, a powyżej 18,6%. Hybrydy płacą połowę. Auta elektryczne są zwolnione.
 przygotuj: umowa lub faktura; zagraniczny dowód rejestracyjny; numer VIN; pojemność i moc silnika; przebieg
+czysto: 1
 ==
 4 | Numer formularza | Wypełnij tylko, gdy auto ma więcej niż czterech właścicieli. Zwykle puste.
 5 | Naczelnik urzędu skarbowego | Urząd skarbowy właściwy dla miejsca, do którego trafiło auto, zwykle dla Twojego adresu. | nazwa urzędu skarbowego | tekst
@@ -40,3 +41,12 @@ przygotuj: umowa lub faktura; zagraniczny dowód rejestracyjny; numer VIN; pojem
 52,/52 | Podatek akcyzowy | Podstawa pomnożona przez stawkę, w pełnych złotych. | kalkulator | kwota
 54 | Upoważnienie od współwłaścicieli | Zaznacz tylko, gdy auto ma kilku właścicieli, a deklarację składasz za wszystkich.
 60 | Telefon lub e-mail | Nieobowiązkowe, ale urząd szybciej wyjaśni z Tobą drobny błąd. | | tekst
+2 | Nr dokumentu
+3 | Status
+9 | Twoje dane | Nazwisko i pierwsze imię, a przy firmie pełna nazwa. | dowód osobisty
+32 | Podatek ze wszystkich aut | Przepisz kwotę z pola 53. | | kwota
+53 | Razem podatek akcyzowy
+^ 6 | złożenie deklaracji; korekta deklaracji
+^ 7 | auto kupione w innym kraju Unii; przeróbka pojazdu na auto osobowe; auto w Polsce bez zapłaconej akcyzy
+^ 8 | firma lub organizacja; osoba fizyczna
+^ 10 | współwłaściciel; podmiot z art. 109 ust. 3a ustawy; inny, np. jedyny właściciel

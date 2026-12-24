@@ -99,6 +99,7 @@ def rubryki(pdf, h, linie, wzorzec=None):
         if "k" in q and sposob == "num": p["dol"] = True
         if "k" in q: p["k"] = [[round(float(a), 4), round(float(b), 4)] for a, b in q["k"]]
         if "op" in q: p["op"] = [{z: (round(float(o[z]), 4) if z != "t" else re.sub(r"^\d\.\s*", "", o[z])) for z in ("x", "y", "w", "h", "t")} for o in q["op"]]
+        if "op" in p: p["op"] = [o for i, o in enumerate(p["op"]) if not any(abs(o["x"]-n["x"]) < .006 and abs(o["y"]-n["y"]) < .006 for n in p["op"][:i])]     # kwadrat narysowany na druku podwójnie
         if p["typ"] == "kwota" and "k" in p: p["typ"] = "liczba"
         if "k" not in p and "op" not in p and p["typ"] not in ("ptak", "urzad"):   # gdzie w ramce kończy się drukowana etykieta
             pg = strony[q["s"]]; W, H = float(pg.width), float(pg.height)
@@ -186,6 +187,12 @@ def rubryki(pdf, h, linie, wzorzec=None):
             for z in a[5:]:
                 if z.startswith("k="): n = int(z[2:]); p["k"] = [[round(x+i*w/n, 4), round(w/n, 4)] for i in range(n)]
             out.append(p); continue
+        if l[0] == "^":                           # własne nazwy kwadratów: ^ rubryka | nazwa; nazwa
+            for p in out:
+                if p["id"] == c[0][1:].strip():
+                    n = [x.strip() for x in c[1].split(";")]; assert len(n) == len(p["op"]), l
+                    for o, x in zip(p["op"], n): o["t"] = x
+            continue
         if l[0] == "~":
             s = int(c[0][1:])-1; ta_sama(s); ile += 1; op = []
             for o in c[1].split(";"):
