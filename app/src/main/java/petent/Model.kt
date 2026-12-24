@@ -24,6 +24,7 @@ val JSON = Json { ignoreUnknownKeys = true; coerceInputValues = true }
     val id: String, val nazwa: String, val krotko: String, val kategoria: String, val wersja: String, val kiedy: String, val gdzie: String,
     val tryb: String = "druk", val trybOpis: String = "", val uwaga: String = "", val przygotuj: List<String> = emptyList(), val strona: String,
     val waznyOd: String = "", val waznyDo: String = "", val nastepca: String = "", val nieaktualny: String = "", val kreskuj: Boolean = false,
+    val plik: String = "", val wydawca: String = "",
     val strony: List<Strona>, val pola: List<Pole>,
 )
 @Serializable data class DokInfo(
@@ -46,9 +47,9 @@ object PlikSer : KSerializer<Plik> {
 @Serializable data class Mobywatel(val gdzie: String = "", val opis: String = "")
 @Serializable data class Sprawa(
     val id: String, val nazwa: String, val kategoria: String, val popularna: Boolean = false, val urzad: String = "", val kto: String = "",
-    val przygotuj: List<String> = emptyList(), val dokumenty: List<String> = emptyList(), val koszt: String = "", val czas: String = "", val termin: String = "",
+    val kroki: List<String> = emptyList(), val przygotuj: List<String> = emptyList(), val dokumenty: List<String> = emptyList(), val koszt: String = "", val czas: String = "", val termin: String = "",
     val gdzie: String = "", val online: String = "", val onlineOpis: String = "", val osobiscie: String = "", val uwaga: String = "",
-    val email: Mail? = null, val mobywatel: Mobywatel? = null, val zrodlo: String = "", val nieaktualna: String = "", val sprawdzono: String = "",
+    val email: Mail? = null, val mobywatel: Mobywatel? = null, val zrodlo: String = "", val wydawca: String = "", val nieaktualna: String = "", val sprawdzono: String = "",
 )
 @Serializable data class Zmiana(val id: String, val data: String, val rodzaj: String, val typ: String = "dokument", val cel: String = "", val tytul: String, val tresc: String, val lista: List<String> = emptyList())
 

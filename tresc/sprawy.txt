@@ -113,6 +113,7 @@ zrodlo: uzyskaj-numer-pesel-dla-obywateli-polskich
 @ zastrzez-pesel | Zastrzeżenie numeru PESEL | Dokumenty i meldunek | 1 | gmina
 kto: Każda pełnoletnia osoba, która ma numer PESEL.
 przygotuj: dowód osobisty (może być w aplikacji mObywatel) lub paszport, jeśli idziesz do urzędu
+dokumenty: pesel-zastrzezenie
 koszt: Bezpłatnie
 czas: Od razu.
 gdzie: Dowolny urząd gminy.
@@ -145,6 +146,50 @@ gdzie: Dowolny urząd gminy.
 online: https://www.gov.pl/web/gov/uzyskaj-zaswiadczenie-i-glosuj-tam-gdzie-bedziesz-w-dniu-wyborow
 online-opis: Aktualne drogi złożenia wniosku opisuje karta usługi.
 zrodlo: uzyskaj-zaswiadczenie-i-glosuj-tam-gdzie-bedziesz-w-dniu-wyborow
+@ wyjazd-zagranica | Wyjazd za granicę na stałe lub na dłużej | Dokumenty i meldunek | 0 | gmina
+kto: Obywatel Polski, który wyjeżdża na stałe albo na dłużej niż 6 miesięcy. Kraj nie ma znaczenia.
+kroki: Zgłoś wyjazd w gminie albo przez internet.; W Unii, Norwegii, Islandii, Liechtensteinie i Szwajcarii weź kartę EKUZ na czas podróży.; Jeśli wysyła Cię polska firma, poproś ją o zaświadczenie A1 z ZUS.; Jeśli przenosisz centrum życia, sprawdź, w którym kraju będziesz płacić podatki.
+przygotuj: dowód osobisty lub paszport; kraj i planowany czas wyjazdu
+dokumenty: wyjazd; ekuz
+koszt: Bezpłatnie
+czas: Od razu.
+termin: Najpóźniej w dniu wyjazdu z Polski.
+gdzie: Urząd gminy, w której mieszkasz.
+online: https://www.gov.pl/gov/zglos-wyjazd-za-granice
+uwaga: Zgłoszenie wyjazdu na stałe kończy meldunek stały i czasowy.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/384/text.pdf
+@ pobyt-obywatel-ue | Pobyt w Polsce obywatela Unii | Dokumenty i meldunek | 0 | -
+kto: Obywatel Unii, Norwegii, Islandii, Liechtensteinu lub Szwajcarii, który zostaje w Polsce dłużej niż 3 miesiące.
+kroki: Zamelduj się w gminie, jeśli zostajesz dłużej niż 3 miesiące. Numer PESEL dostaniesz przy tym od razu.; Wypełnij wniosek o zarejestrowanie pobytu, po polsku.; Złóż go osobiście w urzędzie wojewódzkim.; Odbierz zaświadczenie. Jest ważne 10 lat.
+przygotuj: ważny paszport lub dowód; zaświadczenie od pracodawcy, z uczelni albo dowód ubezpieczenia i oszczędności
+dokumenty: pobyt-ue; pobyt-czasowy
+koszt: Bezpłatnie
+termin: Najpóźniej dzień po upływie 3 miesięcy od przyjazdu.
+gdzie: Urząd wojewódzki właściwy dla miejsca, w którym mieszkasz. Zapytaj o wydział spraw cudzoziemców.
+online: nie
+zrodlo: https://mos.cudzoziemcy.gov.pl/kategorie-informacji/dokumenty/dokumenty-ue/zaswiadczenie-o-zarejestrowaniu-pobytu-obywatela-ue/
+@ pobyt-rodzina-ue | Pobyt członka rodziny spoza Unii | Dokumenty i meldunek | 0 | -
+kto: Mąż, żona, dziecko lub rodzic obywatela Unii albo Polski, który sam nie ma obywatelstwa Unii i zostaje dłużej niż 3 miesiące.
+kroki: Zbierz dokumenty, które potwierdzają rodzinę, np. akt małżeństwa z tłumaczeniem.; Wypełnij wniosek o kartę pobytową, po polsku.; Złóż go osobiście w urzędzie wojewódzkim i zostaw odciski palców.; Odbierz kartę.
+przygotuj: ważny paszport; aktualne zdjęcie; akt małżeństwa lub urodzenia; dokument osoby, z którą mieszkasz
+dokumenty: karta-pobytowa
+koszt: Bezpłatnie
+czas: Do 6 miesięcy.
+termin: Najpóźniej dzień po upływie 3 miesięcy od przyjazdu.
+gdzie: Urząd wojewódzki właściwy dla miejsca, w którym mieszka obywatel Unii.
+online: nie
+osobiscie: Wniosku nie złożysz przez system MOS, tylko osobiście.
+zrodlo: https://mos.cudzoziemcy.gov.pl/kategorie-informacji/dokumenty/dokumenty-ue/karta-pobytowa/
+@ pobyt-cudzoziemiec | Pobyt w Polsce cudzoziemca spoza Unii | Dokumenty i meldunek | 0 | -
+kto: Obywatel kraju spoza Unii, np. Ukrainy, Białorusi, Gruzji, Indii, Wielkiej Brytanii lub USA, który chce zostać dłużej, żeby pracować, studiować lub mieszkać z rodziną.
+kroki: Załóż konto w systemie MOS.; Wybierz powód pobytu, np. praca albo studia. System pokaże właściwy wniosek.; Wypełnij i wyślij wniosek, zanim skończy się Twój legalny pobyt.; Przyjdź na wezwanie do urzędu, żeby oddać odciski palców i pokazać dokumenty.; Odbierz kartę pobytu.
+przygotuj: ważny paszport; aktualne zdjęcie; umowa o pracę, zaświadczenie z uczelni albo dokumenty rodziny; ubezpieczenie zdrowotne; profil zaufany lub podpis elektroniczny
+koszt: Opłata zależy od rodzaju zezwolenia. Dokładną kwotę pokaże system.
+termin: Najpóźniej ostatniego dnia legalnego pobytu.
+online: https://mos.cudzoziemcy.gov.pl/
+online-opis: Wnioski o pobyt czasowy, stały i rezydenta Unii składa się tylko przez system MOS. Nie ma do nich papierowego druku.
+uwaga: Osoby z ochroną czasową z Ukrainy mają osobne zasady i kartę „CUKR”, też w systemie MOS.
+zrodlo: https://mos.cudzoziemcy.gov.pl/
 @ urodzenie | Rejestracja urodzenia dziecka | Rodzina i stan cywilny | 1 | usc
 kto: Matka lub ojciec dziecka urodzonego w Polsce. Ojciec, który nie jest mężem matki, musi wcześniej uznać ojcostwo.
 przygotuj: dokument tożsamości albo dane do profilu zaufanego; imię lub imiona dziecka
@@ -225,6 +270,25 @@ gdzie: Urząd gminy lub ośrodek pomocy społecznej w miejscu zamieszkania.
 online: https://wnioski.empatia.gov.pl/
 uwaga: Rodzice mają kartę na całe życie, uczące się dzieci najdłużej do 25. roku życia.
 zrodlo: uzyskaj-karte-duzej-rodziny
+@ dziecko-zagranica | Dziecko urodzone za granicą | Rodzina i stan cywilny | 0 | usc
+kto: Rodzic, który chce wpisać zagraniczny akt urodzenia dziecka do polskiego rejestru. Bez tego dziecko nie dostanie polskiego dowodu ani paszportu.
+kroki: Zdobądź oryginał aktu urodzenia z kraju, w którym dziecko się urodziło.; Oddaj go do tłumacza przysięgłego. Akt na druku wielojęzycznym nie wymaga tłumaczenia.; Złóż w dowolnym urzędzie stanu cywilnego wniosek o transkrypcję. Druk dostaniesz na miejscu.; Złóż wniosek o dowód lub paszport. Numer PESEL dziecko dostanie wtedy samo.
+przygotuj: oryginał zagranicznego aktu urodzenia; tłumaczenie przysięgłe; dokument tożsamości rodzica; dowód opłaty
+dokumenty: dowod
+koszt: 50 zł
+gdzie: Dowolny urząd stanu cywilnego w Polsce, a za granicą polski konsulat.
+online: nie
+uwaga: Zasady są takie same dla wszystkich krajów. Poza Unią akt może wymagać dodatkowo apostille, zapytaj w USC.
+zrodlo: https://powroty.gov.pl/rejestracja-w-polsce-dziecka-urodzonego-za-granica-10056/
+@ slub-zagranica | Ślub zawarty za granicą | Rodzina i stan cywilny | 0 | usc
+kto: Małżonkowie, którzy wzięli ślub w innym kraju i chcą mieć polski akt małżeństwa, np. do zmiany nazwiska w dowodzie.
+kroki: Zdobądź oryginał aktu małżeństwa z zagranicy.; Oddaj go do tłumacza przysięgłego. Akt na druku wielojęzycznym nie wymaga tłumaczenia.; Złóż w dowolnym urzędzie stanu cywilnego wniosek o transkrypcję.; Jeśli zmieniasz nazwisko, wymień dowód.
+przygotuj: oryginał aktu małżeństwa; tłumaczenie przysięgłe; dokument tożsamości; dowód opłaty; oświadczenie o nazwiskach, jeśli nie ma ich w akcie
+dokumenty: dowod
+koszt: 50 zł
+gdzie: Dowolny urząd stanu cywilnego w Polsce, a za granicą polski konsulat.
+online: nie
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/393/text.pdf
 @ rejestracja | Rejestracja auta kupionego w Polsce | Auto i prawo jazdy | 1 | starostwo
 kto: Właściciel. Współwłaściciele powinni przyjść razem albo dać pełnomocnictwo.
 przygotuj: umowa sprzedaży lub faktura; dowód rejestracyjny z ważnym badaniem technicznym; dotychczasowe tablice; dokument tożsamości
@@ -303,6 +367,113 @@ gdzie: Dowolny powiatowy lub miejski zespół do spraw orzekania o niepełnospra
 online: nie
 uwaga: Wniosku nie podpisuj w domu. Podpis składasz przy urzędniku.
 zrodlo: uzyskaj-karte-parkingowa
+@ auto-ue | Rejestracja auta sprowadzonego z Unii | Auto i prawo jazdy | 1 | starostwo
+kto: Właściciel używanego auta przywiezionego z kraju Unii, np. ze Szwecji, Niemiec, Francji, Holandii, Belgii, Danii, Włoch lub Czech. Szwajcaria, Norwegia i Wielka Brytania to już inna sprawa.
+kroki: Złóż deklarację AKC-US i zapłać akcyzę. Zrób to w 14 dni od przywozu, najszybciej na puesc.gov.pl.; Zrób badanie techniczne, jeśli zagraniczne nie jest już ważne.; Oddaj umowę lub fakturę do tłumacza przysięgłego. Dowodu rejestracyjnego z Unii zwykle nie trzeba tłumaczyć.; Kup ubezpieczenie OC.; Złóż wniosek o rejestrację w starostwie, z potwierdzeniem zapłaty akcyzy.
+przygotuj: umowa lub faktura; zagraniczny dowód rejestracyjny; potwierdzenie akcyzy albo zwolnienia; zaświadczenie o badaniu technicznym; tablice rejestracyjne albo oświadczenie o ich braku; dokument tożsamości
+dokumenty: akc-us; pojazd
+koszt: 160 zł za rejestrację, a osobno akcyza. Rejestracja to 66,50 zł za dowód i znaki, 13,50 zł za pozwolenie czasowe i 80 zł za tablice.
+czas: Pozwolenie czasowe zwykle od razu, na 30 dni.
+termin: 30 dni od przywozu auta. Spóźnienie kosztuje 500 zł.
+gdzie: Starostwo powiatowe, urząd miasta na prawach powiatu, a w Warszawie urząd dzielnicy.
+online: https://puesc.gov.pl/uslugi/podatek-akcyzowy-za-sprowadzony-samochod
+online-opis: Przez internet złożysz deklarację AKC-US i zapłacisz akcyzę. Samą rejestrację załatwiasz w starostwie.
+uwaga: Wniosek o rejestrację jest jeden dla wszystkich krajów. Różnią się podatki: z Unii składasz AKC-US, spoza Unii zgłoszenie celne.
+zrodlo: https://powroty.gov.pl/niezbedne-dokumenty-9532/
+@ auto-poza-ue | Rejestracja auta sprowadzonego spoza Unii | Auto i prawo jazdy | 1 | starostwo
+kto: Właściciel używanego auta przywiezionego spoza Unii, np. z Wielkiej Brytanii (Anglii), Szwajcarii, Norwegii, USA, Kanady, Japonii, Ukrainy lub Turcji. Strefa Schengen nie ma tu znaczenia, liczy się Unia.
+kroki: Zgłoś auto do odprawy celnej w urzędzie celno-skarbowym albo przez agencję celną.; Zapłać cło, akcyzę i VAT. Akcyzę wykazujesz w zgłoszeniu celnym, więc nie składasz AKC-US.; Zrób badanie techniczne w Polsce.; Oddaj wszystkie obce dokumenty do tłumacza przysięgłego, także dowód rejestracyjny.; Kup ubezpieczenie OC.; Złóż wniosek o rejestrację w starostwie, z dowodem odprawy celnej.
+przygotuj: dowód odprawy celnej; umowa lub faktura; zagraniczny dowód rejestracyjny; tłumaczenia przysięgłe; zaświadczenie o badaniu technicznym; tablice rejestracyjne albo oświadczenie o ich braku
+dokumenty: pojazd
+koszt: 160 zł za rejestrację, a osobno cło i podatki. Cło na auta osobowe to zwykle 10%, a VAT 23%. Rejestracja to 66,50 zł za dowód i znaki, 13,50 zł za pozwolenie czasowe i 80 zł za tablice.
+czas: Pozwolenie czasowe zwykle od razu, na 30 dni.
+termin: 30 dni od odprawy celnej. Spóźnienie kosztuje 500 zł.
+gdzie: Starostwo powiatowe, urząd miasta na prawach powiatu, a w Warszawie urząd dzielnicy.
+online: nie
+osobiscie: Zgłoszenie celne możesz zlecić agencji celnej.
+uwaga: Auto z kierownicą po prawej stronie zarejestrujesz tylko w niektórych przypadkach. Zapytaj w starostwie, zanim je kupisz.
+zrodlo: https://powroty.gov.pl/procedura-rejestracji-9531/
+@ auto-przeprowadzka-ue | Przeprowadzka do Polski z autem z Unii | Auto i prawo jazdy | 0 | us
+kto: Osoba, która przeprowadza się do Polski na stałe z kraju Unii, Norwegii, Islandii, Liechtensteinu lub Szwajcarii i miała tam auto co najmniej 6 miesięcy. Dotyczy też powrotu z emigracji.
+kroki: Złóż deklarację AKC-US z tytułem zwolnienia „mienie przesiedlenia” w polu 48. Masz na to 14 dni od przywozu auta.; Złóż wniosek WZZA z dowodami, że mieszkałeś za granicą i używałeś tam auta.; Odbierz zaświadczenie o zwolnieniu z akcyzy.; Zarejestruj auto w starostwie. Zaświadczenie dołączasz zamiast dowodu zapłaty akcyzy.
+przygotuj: zagraniczny dowód rejestracyjny; umowa kupna; polisa auta z zagranicy; umowa najmu, rachunki lub świadectwo pracy z zagranicy; dowód powrotu, np. zaświadczenie o zameldowaniu
+dokumenty: akc-us; wzza; pojazd
+koszt: 17 zł za zaświadczenie, bez akcyzy
+termin: Auto przywieź w ciągu 12 miesięcy od przeprowadzki.
+gdzie: Urząd skarbowy właściwy dla akcyzy.
+online: https://puesc.gov.pl/uslugi/uzyskaj-zaswiadczenie-o-zwolnieniu-z-zaplaty-podatku-akcyzowego
+online-opis: Cały wniosek WZZA złożysz na puesc.gov.pl.
+uwaga: Przez 12 miesięcy od przywozu nie wolno auta sprzedać, wynająć ani pożyczyć. Inaczej zapłacisz akcyzę.
+zrodlo: https://podatki.gov.pl/media/sj4bua3a/wniosek-wzza.pdf
+@ auto-przeprowadzka-poza-ue | Przeprowadzka do Polski z autem spoza Unii | Auto i prawo jazdy | 0 | -
+kto: Osoba, która mieszkała poza Unią co najmniej 12 miesięcy, np. w Wielkiej Brytanii, USA lub Kanadzie, i miała auto co najmniej 6 miesięcy przed przeprowadzką.
+kroki: Na granicy Unii zgłoś auto do tranzytu, jeśli odprawa ma być w Polsce.; Złóż w urzędzie celno-skarbowym zgłoszenie celne z prośbą o zwolnienie z cła.; Dołącz spis rzeczy w dwóch egzemplarzach i dowody pobytu za granicą.; Zarejestruj auto w starostwie z dowodem odprawy celnej.
+przygotuj: spis przywożonych rzeczy z ilością i wartością; dowód rejestracyjny na Twoje nazwisko; umowa o pracę, zaświadczenie podatkowe lub rachunki z 12 miesięcy; dowód zakupu auta
+dokumenty: pojazd
+koszt: Bez cła, jeśli spełnisz warunki. Zwolnienie z VAT i akcyzy urząd sprawdza osobno.
+termin: 12 miesięcy od zamieszkania w Polsce.
+gdzie: Urząd celno-skarbowy, w którym odprawiasz auto. Trzeba je tam pokazać.
+online: https://puesc.gov.pl/uslugi
+online-opis: Zgłoszenie elektroniczne może też wysłać za Ciebie agencja celna.
+uwaga: Przez 12 miesięcy nie wolno auta sprzedać, wynająć ani pożyczyć bez zgłoszenia w urzędzie.
+zrodlo: https://powroty.gov.pl/mienie-przesiedlencze-5274/
+@ auto-nowe-ue | Nowe auto kupione w innym kraju Unii | Auto i prawo jazdy | 0 | us
+kto: Osoba, która kupiła w Unii auto mające najwyżej 6 miesięcy albo przejechane najwyżej 6000 km. Od takiego auta VAT płaci się w Polsce, także prywatnie.
+kroki: Poproś sprzedawcę o fakturę z ceną bez zagranicznego VAT.; Złóż w urzędzie skarbowym VAT-10 oraz VAT-23 z kopią faktury i zapłać 23% VAT.; Złóż AKC-US i zapłać akcyzę.; Zarejestruj auto w starostwie.
+przygotuj: faktura; świadectwo zgodności auta (COC); numer PESEL
+dokumenty: vat-10; akc-us; pojazd
+koszt: 23% VAT od ceny auta, a do tego akcyza
+termin: 14 dni od odbioru auta.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania.
+online: https://www.podatki.gov.pl/podatki-firmowe/vat/formularze-vat
+online-opis: VAT-10 i VAT-23 wypełnisz i wyślesz w serwisie e-Formularze.
+uwaga: VAT-23 jest dostępny tylko jako formularz online, dlatego nie ma go w zakładce Dokumenty.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2025/231/text.pdf
+@ auto-darowizna | Auto w darowiźnie | Auto i prawo jazdy | 0 | us
+kto: Osoba, która dostała auto. Od rodziców, dzieci, małżonka, rodzeństwa, dziadków lub wnuków jest bez podatku, jeśli to zgłosisz.
+kroki: Spiszcie umowę darowizny auta.; Zgłoś darowiznę w urzędzie skarbowym: od najbliższej rodziny na SD-Z2, od innych osób na SD-3.; Zarejestruj auto na siebie w starostwie.; Osoba, która dała auto, zawiadamia swoje starostwo i ubezpieczyciela.
+przygotuj: umowa darowizny; dowód rejestracyjny; wartość rynkowa auta; dokument tożsamości
+dokumenty: sd-z2; sd-3; pojazd
+koszt: Zgłoszenie bezpłatne. Od obcej osoby podatek liczy urząd skarbowy. Rejestracja kosztuje tak jak przy zakupie.
+termin: Rejestracja w 30 dni od darowizny. SD-Z2 w 6 miesięcy, a SD-3 w miesiąc.
+gdzie: Zgłoszenie w urzędzie skarbowym, rejestracja w starostwie.
+online: https://www.podatki.gov.pl/podatki-osobiste/sd/formularze-sd/
+online-opis: Przez internet złożysz SD-Z2 i SD-3.
+uwaga: Przy darowiźnie nie płacisz PCC i nie składasz PCC-3.
+zrodlo: https://www.podatki.gov.pl/podatki-osobiste/sd/formularze-sd/
+@ auto-spadek | Auto w spadku | Auto i prawo jazdy | 0 | starostwo
+kto: Spadkobierca, który dostał auto po zmarłej osobie.
+kroki: Potwierdź spadek u notariusza albo w sądzie.; Zgłoś spadek w urzędzie skarbowym: najbliższa rodzina na SD-Z2, inne osoby na SD-3.; Jeśli spadkobierców jest kilku, spiszcie, kto bierze auto.; Złóż w starostwie wniosek o rejestrację.
+przygotuj: akt poświadczenia dziedziczenia lub postanowienie sądu; umowa o dział spadku, jeśli auto bierze jedna osoba; dowód rejestracyjny; ważne ubezpieczenie OC
+dokumenty: pojazd; sd-z2; sd-3
+koszt: Tyle co zwykła rejestracja auta
+termin: 30 dni od aktu notarialnego lub prawomocnego postanowienia sądu. Spóźnienie kosztuje 500 zł.
+gdzie: Starostwo powiatowe, urząd miasta na prawach powiatu, a w Warszawie urząd dzielnicy.
+online: nie
+uwaga: OC zmarłego jest ważne do końca umowy. Potem nie przedłuży się samo.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2024/1251/text.pdf
+@ auto-sprzedaz | Sprzedaż lub oddanie auta | Auto i prawo jazdy | 1 | starostwo
+kto: Osoba, która sprzedała auto albo dała je w darowiźnie. Wystarczy, że zgłosi to jeden ze współwłaścicieli.
+kroki: Spiszcie umowę i zachowaj swój egzemplarz.; Oddaj kupującemu dowód rejestracyjny i polisę OC.; Zawiadom starostwo o sprzedaży. Służy do tego ten sam druk co do rejestracji.; Wyślij kopię umowy ubezpieczycielowi, najlepiej w ciągu 14 dni.
+przygotuj: umowa sprzedaży lub darowizny; dane nowego właściciela
+dokumenty: pojazd
+koszt: Bezpłatnie
+termin: 30 dni od sprzedaży. Za spóźnienie grozi 250 zł kary.
+gdzie: Starostwo właściwe dla miejsca, w którym mieszkasz.
+online: https://www.gov.pl/web/gov/uslugi-dla-obywatela
+online-opis: Wejdź w „Kierowcy i pojazdy”, a potem w „Zgłoś zbycie lub nabycie pojazdu”. Potrzebny jest profil zaufany.
+uwaga: Jeśli sprzedajesz auto przed upływem 6 miesięcy od kupna i zarabiasz na nim, wykaż to w rocznym PIT.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2024/1251/text.pdf
+@ pj-kraje | Zagraniczne prawo jazdy: zasady dla różnych krajów | Auto i prawo jazdy | 0 | starostwo
+kto: Osoba mieszkająca w Polsce co najmniej 185 dni, która ma prawo jazdy z innego kraju. Zasady zależą od tego, gdzie je wydano.
+kroki: Z Unii, Szwajcarii, Norwegii, Islandii lub Liechtensteinu: jeździsz dalej, wymiana nie jest obowiązkowa.; Z Wielkiej Brytanii wydane do 31 grudnia 2020: też nie musisz wymieniać. Wydane później wymieniasz.; Z kraju, który podpisał Konwencję wiedeńską lub genewską, np. z Ukrainy lub USA: wymieniasz bez egzaminu.; Z innego kraju: zdajesz egzamin teoretyczny i dołączasz tłumaczenie prawa jazdy.; W każdym przypadku składasz ten sam wniosek o prawo jazdy.
+przygotuj: zagraniczne prawo jazdy; aktualne zdjęcie; dokument tożsamości, a u cudzoziemca także karta pobytu lub wiza; potwierdzenie opłaty; tłumaczenie przysięgłe, jeśli jest potrzebne
+dokumenty: prawo-jazdy
+koszt: 100 zł
+termin: 6 miesięcy od zamieszkania w Polsce. Potem prawo jazdy spoza Unii przestaje być ważne.
+gdzie: Starostwo powiatowe w miejscu zamieszkania.
+online: nie
+zrodlo: https://powroty.gov.pl/prawo-jazdy-5285/
 @ pit-etat | Roczny PIT z etatu i zlecenia | Podatki | 1 | us
 kto: Każdy, kto w minionym roku miał dochody z pracy lub zlecenia rozliczane przez płatnika.
 przygotuj: PIT-11 od każdego pracodawcy lub zleceniodawcy; numer KRS organizacji, której chcesz przekazać 1,5%; dokumenty do ulg
@@ -345,6 +516,7 @@ zrodlo: zglos-otrzymanie-majatku-ze-spadku-lub-darowizny-formularz-podatkowy-sd-
 @ spadek-obcy | Spadek lub darowizna od dalszych osób | Podatki | 0 | us
 kto: Osoba spoza najbliższej rodziny albo ktoś, kto spóźnił się ze zgłoszeniem SD-Z2.
 przygotuj: formularz SD-3; dokument potwierdzający nabycie, np. orzeczenie, testament, umowa; dokumenty o wartości majątku
+dokumenty: sd-3
 koszt: Złożenie bezpłatne. Podatek oblicza urząd w decyzji.
 termin: Miesiąc od powstania obowiązku podatkowego. Podatek płacisz w 14 dni od dnia, w którym dostaniesz decyzję.
 gdzie: Urząd skarbowy, osobiście lub pocztą.
@@ -362,6 +534,7 @@ zrodlo: przekaz-1-podatku-jako-emeryt-lub-rencista
 @ upl | Pełnomocnik do e-deklaracji (UPL-1) | Podatki | 0 | us
 kto: Podatnik, który chce, żeby ktoś inny podpisywał za niego deklaracje elektroniczne.
 przygotuj: NIP albo PESEL pełnomocnika; jego imię i nazwisko
+dokumenty: upl-1
 koszt: Bezpłatnie
 termin: Najlepiej dzień roboczy przed wysłaniem deklaracji.
 gdzie: Urząd skarbowy właściwy dla danego podatku.
@@ -370,12 +543,54 @@ zrodlo: wyznacz-pelnomocnika-do-podpisywania-elektronicznej-deklaracji-podatkowe
 @ nieruchomosc | Podatek od nieruchomości po zakupie | Podatki | 0 | gmina
 kto: Nowy właściciel, użytkownik wieczysty lub posiadacz mieszkania, domu albo działki.
 przygotuj: druk IN-1; załącznik ZIN-1, a przy zwolnieniach lub współwłasności ZIN-2 i ZIN-3; akt notarialny
+dokumenty: in-1
 koszt: Złożenie bezpłatne. Wysokość podatku ustala gmina w decyzji.
 termin: 14 dni od zakupu lub innej zmiany.
 gdzie: Urząd gminy, w której leży nieruchomość: osobiście, pocztą lub przez internet.
 online: https://www.gov.pl/web/gov/zaplac-podatek-od-nieruchomosci
 uwaga: Nie licz podatku sam. Płacisz dopiero po decyzji gminy.
 zrodlo: zaplac-podatek-od-nieruchomosci
+@ dochody-zagranica | Praca za granicą a polski PIT | Podatki | 0 | us
+kto: Osoba, która mieszka w Polsce, a zarabiała w innym kraju. Kto przeniósł się za granicę na dobre, rozlicza w Polsce tylko polskie dochody.
+kroki: Ustal, gdzie masz miejsce zamieszkania do podatków. Decyduje rodzina i praca albo pobyt powyżej 183 dni w roku.; Sprawdź metodę rozliczenia w umowie z tym krajem.; Wypełnij PIT-36 i dołącz PIT/ZG dla każdego kraju osobno.; Wyślij zeznanie do końca kwietnia.
+przygotuj: roczne zaświadczenie o zarobkach z zagranicy; dowody zapłaty podatku; PIT-11, jeśli pracowałeś też w Polsce
+dokumenty: pit-36; pit-zg
+koszt: Bezpłatnie
+termin: Do 30 kwietnia roku następującego po roku podatkowym.
+gdzie: Urząd skarbowy właściwy dla miejsca zamieszkania.
+online: https://www.podatki.gov.pl/podatki-osobiste/pit/
+uwaga: PIT/ZG jest ten sam dla krajów Unii i spoza niej. Różni się tylko umowa podatkowa z danym krajem.
+zrodlo: https://powroty.gov.pl/miejsce-zamieszkania-do-celow-podatkowych-5307/
+@ sprzedaz-mieszkania | Podatek od sprzedaży mieszkania | Podatki | 0 | us
+kto: Osoba, która sprzedała mieszkanie, dom lub działkę przed upływem 5 lat, licząc od końca roku zakupu.
+kroki: Policz, czy minęło 5 lat od końca roku, w którym kupiłeś. Przy spadku liczy się data zakupu przez zmarłego.; Zbierz rachunki za remont i koszty sprzedaży.; Wypełnij PIT-39.; Jeśli wydasz pieniądze na własne mieszkanie, zaznacz ulgę mieszkaniową.
+przygotuj: akt sprzedaży; akt zakupu; faktury za remont; rachunek od notariusza i pośrednika
+dokumenty: pit-39
+koszt: 19% zysku ze sprzedaży
+termin: Do 30 kwietnia roku po sprzedaży.
+gdzie: Urząd skarbowy właściwy dla miejsca zamieszkania.
+online: https://www.podatki.gov.pl/podatki-osobiste/pit/
+uwaga: Na wydanie pieniędzy na własne mieszkanie masz 3 lata od końca roku sprzedaży. Wtedy podatku od tej części nie ma.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/592/text.pdf
+@ us-pelnomocnictwo | Pełnomocnik w urzędzie skarbowym | Podatki | 0 | us
+kto: Osoba, która chce, żeby ktoś inny załatwiał jej sprawy podatkowe, np. rodzic, dziecko lub księgowa.
+kroki: Wybierz druk: PPS-1 do jednej sprawy, UPL-1 tylko do wysyłania deklaracji przez internet.; Wpisz dane swoje i pełnomocnika.; Złóż druk w urzędzie i zapłać opłatę, jeśli jest potrzebna.
+przygotuj: PESEL lub NIP obu osób; adres pełnomocnika; opis sprawy
+dokumenty: pps-1; upl-1
+koszt: 17 zł za PPS-1, a dla najbliższej rodziny bezpłatnie. UPL-1 jest zawsze bezpłatne.
+gdzie: Urząd, który prowadzi sprawę.
+online: https://www.podatki.gov.pl/pelnomocnictwa/formularze
+zrodlo: https://www.podatki.gov.pl/pelnomocnictwa/formularze
+@ zmiana-danych-us | Zmiana adresu lub konta w urzędzie skarbowym | Podatki | 0 | us
+kto: Osoba z numerem PESEL, która nie prowadzi firmy, a zmieniła adres zamieszkania lub numer konta do zwrotu podatku.
+kroki: Wypełnij ZAP-3 i zaznacz, co się zmieniło.; Wyślij go przez internet, zanieś albo wyślij pocztą.
+przygotuj: numer PESEL; nowy adres; numer konta
+dokumenty: zap-3
+koszt: Bezpłatnie
+gdzie: Urząd skarbowy właściwy dla nowego miejsca zamieszkania.
+online: https://www.podatki.gov.pl/formularze-rejestracja
+uwaga: Nowy numer konta możesz też wpisać w rocznym PIT.
+zrodlo: https://www.podatki.gov.pl/formularze-rejestracja
 @ urzad-pracy | Rejestracja w urzędzie pracy | Praca, ZUS i zdrowie | 1 | pup
 kto: Osoba pełnoletnia przed wiekiem emerytalnym, która nie pracuje i jest gotowa podjąć pracę.
 przygotuj: dokument tożsamości; dyplom lub świadectwo szkolne; wszystkie świadectwa pracy; zaświadczenia o kursach
@@ -387,6 +602,7 @@ zrodlo: zglos-sie-do-urzedu-pracy
 @ chorobowy | Zasiłek chorobowy | Praca, ZUS i zdrowie | 1 | zus
 kto: Osoba z ubezpieczeniem chorobowym, która ma zwolnienie lekarskie e-ZLA.
 przygotuj: przy dużym pracodawcy zwykle nic, bo widzi zwolnienie w systemie; jeśli płaci ZUS, dokumenty od płatnika składek
+dokumenty: zas-53
 koszt: Bezpłatnie
 czas: Do 30 dni od wyjaśnienia ostatniej okoliczności.
 termin: 6 miesięcy od ostatniego dnia zwolnienia.
@@ -406,6 +622,7 @@ zrodlo: uzyskaj-zasilek-opiekunczy-na-opieke-nad-chorym-dzieckiem
 @ pogrzebowy | Zasiłek pogrzebowy | Praca, ZUS i zdrowie | 0 | zus
 kto: Osoba, która zapłaciła za pogrzeb ubezpieczonego, emeryta lub rencisty albo członka jego rodziny.
 przygotuj: wniosek Z-12; odpis aktu zgonu albo dane, z którymi ZUS pobierze go sam; rachunki za pogrzeb
+dokumenty: z-12
 koszt: Bezpłatnie. Od 1 stycznia 2026 rodzina dostaje 7000 zł.
 czas: Do 14 dni od wyjaśnienia ostatniej okoliczności.
 termin: 12 miesięcy od dnia śmierci.
@@ -458,10 +675,108 @@ gdzie: Powiatowy zespół do spraw orzekania o niepełnosprawności w miejscu st
 online: nie
 uwaga: Wzory wniosku różnią się między zespołami, więc pobierz go ze strony swojego.
 zrodlo: uzyskaj-orzeczenie-o-stopniu-niepelnosprawnosci
+@ macierzynski | Zasiłek macierzyński i rodzicielski | Praca, ZUS i zdrowie | 1 | zus
+kto: Rodzic objęty ubezpieczeniem chorobowym, który urodził lub przyjął dziecko. Ojciec dostaje zasiłek za 2 tygodnie urlopu ojcowskiego.
+kroki: Zdecyduj, czy bierzesz od razu cały rok. Wniosek w 21 dni po porodzie daje 81,5% przez cały okres.; Złóż wniosek ZAM u pracodawcy albo w ZUS, jeśli prowadzisz firmę lub pracodawca zatrudnia do 20 osób.; Dołącz zaświadczenie Z-3 od pracodawcy, a przy zleceniu Z-3a.
+przygotuj: numer PESEL dziecka; numer konta; zaświadczenie od pracodawcy
+dokumenty: zam
+koszt: Bezpłatnie. Zasiłek to 100% za urlop macierzyński i 70% za rodzicielski albo 81,5% przez cały czas.
+termin: 21 dni po porodzie, jeśli chcesz 81,5%. Inaczej przed każdą częścią urlopu.
+gdzie: U pracodawcy albo w dowolnej placówce ZUS.
+online: https://www.zus.pl/portal/logowanie.npi
+uwaga: Przy jednym dziecku macierzyński trwa 20 tygodni, a rodzicielski 41 tygodni. 9 tygodni z tego jest tylko dla drugiego rodzica.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/854/text.pdf
+@ rehabilitacyjne | Świadczenie rehabilitacyjne | Praca, ZUS i zdrowie | 0 | zus
+kto: Osoba, której kończy się zasiłek chorobowy, a leczenie może przywrócić zdolność do pracy.
+kroki: Poproś lekarza o zaświadczenie OL-9.; Poproś pracodawcę o wywiad zawodowy OL-10.; Wypełnij swoją część ZNp-7, a resztę wypełni pracodawca.; Złóż całość w ZUS i przyjdź na badanie, jeśli ZUS wezwie.
+przygotuj: zaświadczenie lekarskie OL-9; wywiad zawodowy OL-10; dokumentacja leczenia
+dokumenty: znp-7
+koszt: Bezpłatnie. Przez pierwsze 3 miesiące to 90% podstawy, potem 75%, a w ciąży 100%.
+termin: Najpóźniej 6 tygodni przed końcem zasiłku chorobowego.
+gdzie: Dowolna placówka ZUS.
+online: https://www.zus.pl/portal/logowanie.npi
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/854/text.pdf
+@ renta-rodzinna | Renta rodzinna | Praca, ZUS i zdrowie | 0 | zus
+kto: Dziecko do 16 lat, uczące się do 25 lat, a także wdowa, wdowiec lub rodzic osoby zmarłej, jeśli spełniają warunki wieku lub zdrowia.
+kroki: Zbierz akt zgonu i świadectwa pracy osoby zmarłej.; Wypełnij ERR, a okresy pracy osoby zmarłej wpisz w ERP-6.; Złóż wniosek w ZUS. Zrób to jeszcze w miesiącu śmierci albo w następnym, żeby nie stracić pieniędzy.
+przygotuj: akt zgonu; akt małżeństwa lub urodzenia; zaświadczenie ze szkoły lub uczelni; świadectwa pracy osoby zmarłej
+dokumenty: err; erp-6
+koszt: Bezpłatnie. Jedna osoba dostaje 85% świadczenia zmarłego, dwie 90%, a trzy i więcej 95%.
+gdzie: Dowolna placówka ZUS.
+online: https://www.zus.pl/portal/logowanie.npi
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1533/text.pdf
+@ renta-wdowia | Renta wdowia | Praca, ZUS i zdrowie | 0 | zus
+kto: Wdowa od 60 lat lub wdowiec od 65 lat, kto ma prawo do własnej emerytury lub renty i do renty po małżonku.
+kroki: Sprawdź w kalkulatorze na zus.pl, który wariant jest wyższy.; Wypełnij ERWD i zaznacz wariant. Możesz też zostawić wybór ZUS.; Jeśli nie masz jeszcze renty rodzinnej, dołącz wniosek ERR.
+przygotuj: numery obu świadczeń; numer konta
+dokumenty: erwd; err
+koszt: Bezpłatnie. Dostajesz jedno świadczenie w całości i 15% drugiego, a od 1 stycznia 2027 roku 25%.
+gdzie: Dowolna placówka ZUS.
+online: https://www.zus.pl/portal/logowanie.npi
+uwaga: Razem nie dostaniesz więcej niż trzy najniższe emerytury. Nowy ślub kończy wypłatę.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1533/text.pdf
+@ kapital | Kapitał początkowy | Praca, ZUS i zdrowie | 0 | zus
+kto: Osoba urodzona po 1948 roku, która pracowała przed 1999 rokiem.
+kroki: Zbierz świadectwa pracy sprzed 1999 roku. Jeśli zakładu już nie ma, ZUS podpowie, gdzie są dokumenty.; Wypełnij EKP, a okresy pracy i nauki wpisz w ERP-6.; Złóż wniosek w ZUS.
+przygotuj: świadectwa pracy; zaświadczenia o zarobkach; książeczka wojskowa; dyplom
+dokumenty: ekp; erp-6
+koszt: Bezpłatnie
+gdzie: Dowolna placówka ZUS.
+online: https://www.zus.pl/portal/logowanie.npi
+zrodlo: https://www.zus.pl/swiadczenia/kapital-poczatkowy
+@ przeliczenie | Przeliczenie emerytury lub renty | Praca, ZUS i zdrowie | 0 | zus
+kto: Emeryt lub rencista, który dalej pracował albo znalazł nowe dokumenty o pracy lub zarobkach.
+kroki: Zbierz nowe dokumenty.; Wypełnij ERPO i zaznacz, co ZUS ma przeliczyć.; Złóż wniosek w ZUS i poczekaj na decyzję.
+przygotuj: numer świadczenia; nowe świadectwa pracy lub zaświadczenia o zarobkach
+dokumenty: erpo
+koszt: Bezpłatnie
+gdzie: Dowolna placówka ZUS.
+online: https://www.zus.pl/portal/logowanie.npi
+zrodlo: https://www.zus.pl/-/wniosek-zus-er-wps-01
+@ uzupelniajace | 500+ dla osoby niesamodzielnej | Praca, ZUS i zdrowie | 0 | zus
+kto: Osoba, która skończyła 18 lat i nie może samodzielnie funkcjonować.
+kroki: Zdobądź orzeczenie o niezdolności do samodzielnej egzystencji albo zaświadczenie OL-9 od lekarza.; Wypełnij ESUN.; Złóż wniosek w ZUS. Osoby z KRUS składają go w KRUS.
+przygotuj: orzeczenie lub zaświadczenie OL-9; decyzje o innych świadczeniach; numer konta
+dokumenty: esun
+koszt: Bezpłatnie. Dostajesz najwyżej 500 zł miesięcznie, zależnie od innych świadczeń.
+gdzie: Dowolna placówka ZUS.
+online: https://www.zus.pl/portal/logowanie.npi
+zrodlo: https://www.zus.pl/-/wniosek-es-1
+@ rehabilitacja | Bezpłatna rehabilitacja z ZUS | Praca, ZUS i zdrowie | 0 | zus
+kto: Osoba ubezpieczona, która może stracić zdolność do pracy, a rehabilitacja może temu zapobiec.
+kroki: Poproś lekarza, który Cię leczy, o wypełnienie wniosku PR-4.; Uzupełnij i podpisz swoją część.; Złóż wniosek w ZUS i przyjdź na badanie.; Czekaj na zawiadomienie z miejscem i terminem.
+przygotuj: wyniki badań; dokumentacja leczenia
+dokumenty: pr-4
+koszt: Bezpłatnie, razem z dojazdem, noclegiem i jedzeniem
+gdzie: Dowolna placówka ZUS.
+online: https://www.zus.pl/portal/logowanie.npi
+zrodlo: https://www.zus.pl/-/wniosek-zus-pr-4
+@ zus-pelnomocnictwo | Pełnomocnik w ZUS | Praca, ZUS i zdrowie | 0 | zus
+kto: Osoba, która chce, żeby ktoś inny załatwiał jej sprawy w ZUS, np. dziecko za rodzica.
+kroki: Wypełnij PEL i zaznacz zakres pełnomocnictwa.; Złóż druk w ZUS albo przez konto eZUS.
+przygotuj: PESEL obu osób; dokument tożsamości
+dokumenty: pel
+koszt: Bezpłatnie
+gdzie: Dowolna placówka ZUS.
+online: https://www.zus.pl/portal/logowanie.npi
+zrodlo: https://www.zus.pl/-/pelnomocnictwo-zus-pel
+@ lekarz-rodzinny | Wybór lekarza rodzinnego | Praca, ZUS i zdrowie | 1 | -
+kto: Każda osoba ubezpieczona. Osobno wybierasz lekarza, pielęgniarkę i położną.
+kroki: Zadzwoń do przychodni i zapytaj, czy przyjmuje nowych pacjentów.; Wypełnij deklarację wyboru lekarza, a osobno pielęgniarki i położnej.; Oddaj je w rejestracji. Ze starej przychodni nie musisz się wypisywać.
+przygotuj: numer PESEL; dokument tożsamości
+dokumenty: poz-lekarz; poz-pielegniarka; poz-polozna
+koszt: Bezpłatnie dwa razy w roku, a każda kolejna zmiana 80 zł
+czas: Od razu.
+gdzie: Wybrana przychodnia.
+online: https://pacjent.gov.pl/aktualnosc/wybor-lekarza-pielegniarki-poloznej-poz
+online-opis: Wybór złożysz na Internetowym Koncie Pacjenta albo w aplikacji mojeIKP.
+uwaga: Trzecia zmiana też jest bezpłatna, jeśli się przeprowadzasz albo przychodnia się zamyka.
+zrodlo: https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/poradnik-pacjenta-lekarz-podstawowej-opieki-zdrowotnej-jak-moze-ci-pomoc,8413.html
 @ budowa | Pozwolenie na budowę domu | Dom i nieruchomości | 0 | starostwo
 kto: Inwestor, który ma prawo do działki. Można działać przez pełnomocnika.
+kroki: Sprawdź w gminie plan miejscowy. Jeśli go nie ma, złóż wniosek o warunki zabudowy.; Zamów projekt u architekta.; Złóż PB-1 z projektem i oświadczeniem PB-5.; Poczekaj na decyzję i na jej uprawomocnienie.; Przed startem robót wyślij PB-12 do nadzoru budowlanego.
 przygotuj: projekt zagospodarowania działki i projekt architektoniczno-budowlany (3 egzemplarze papierowe lub elektronicznie); zaświadczenie o uprawnieniach projektanta; wymagane opinie i uzgodnienia
-dokumenty: pb-5
+dokumenty: pb-1; pb-5; pb-12
 koszt: Bezpłatnie, jeśli dom służy tylko do mieszkania. Przy części usługowej 1 zł za m2, najwyżej 539 zł.
 czas: Do 65 dni.
 gdzie: Starostwo powiatowe lub urząd miasta na prawach powiatu, właściwe dla działki.
@@ -519,6 +834,16 @@ czas: Termin podaje urząd.
 gdzie: Starostwo powiatowe lub urząd miasta, na którego terenie leży nieruchomość.
 online: https://www.gov.pl/web/gov/uzyskaj-wypis-i-wyrys-z-ewidencji-gruntow-i-budynkow
 zrodlo: uzyskaj-wypis-i-wyrys-z-ewidencji-gruntow-i-budynkow
+@ koniec-budowy | Zakończenie budowy domu | Dom i nieruchomości | 0 | -
+kto: Inwestor, który skończył budowę i chce się wprowadzić.
+kroki: Zamów mapę powykonawczą u geodety.; Zbierz protokoły badań instalacji i oświadczenie kierownika budowy.; Złóż PB-16a w powiatowym nadzorze budowlanym.; Poczekaj 14 dni. Jeśli nie ma sprzeciwu, możesz się wprowadzić.; Zgłoś dom do podatku od nieruchomości na IN-1.
+przygotuj: dziennik budowy; mapa powykonawcza; protokoły badań; oświadczenie kierownika budowy
+dokumenty: pb-16a; in-1
+koszt: Bezpłatnie
+czas: 14 dni na sprzeciw nadzoru.
+gdzie: Powiatowy inspektorat nadzoru budowlanego.
+online: https://e-budownictwo.gunb.gov.pl/
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/524/text.pdf
 @ firma-start | Założenie jednoosobowej firmy | Firma i sąd | 1 | -
 kto: Każda osoba pełnoletnia.
 przygotuj: profil zaufany, e-dowód lub podpis kwalifikowany; adres firmy; kody PKD; forma opodatkowania
@@ -572,3 +897,26 @@ online: https://www.gov.pl/web/gov/uzyskaj-informacje-publiczna
 online-opis: Wniosek możesz napisać w dowolnej formie.
 email: opis | | Tak. To jedna z nielicznych spraw, które załatwisz zwykłym mailem na adres instytucji.
 zrodlo: uzyskaj-informacje-publiczna
+@ komornik | Odzyskanie długu przez komornika | Firma i sąd | 0 | sad
+kto: Osoba, która ma wyrok lub nakaz zapłaty, a dłużnik dalej nie płaci.
+kroki: Poproś sąd o klauzulę wykonalności, jeśli nie ma jej na wyroku.; Wybierz komornika działającego przy sądzie rejonowym dłużnika albo w tej samej apelacji.; Wypełnij wniosek i dołącz oryginał wyroku z klauzulą.; Zanieś go do kancelarii albo wyślij listem poleconym.
+przygotuj: oryginał wyroku lub nakazu z klauzulą wykonalności; adres dłużnika; numer konta; informacje o majątku dłużnika
+dokumenty: egzekucja
+koszt: Zwykle płaci dłużnik. Komornik może poprosić o zaliczkę na wydatki.
+gdzie: Kancelaria komornika. Listę mają sądy rejonowe.
+online: nie
+uwaga: Jeśli wybierasz komornika spoza rejonu dłużnika, dołącz oświadczenie o wyborze.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2018/2307/text.pdf
+@ zwrot-zakupow | Zwrot zakupów z internetu | Firma i sąd | 1 | -
+kto: Osoba, która kupiła coś od firmy przez internet, telefon albo u akwizytora i się rozmyśliła. Nie musisz podawać powodu.
+kroki: Wypełnij odstąpienie od umowy i wyślij je sprzedawcy, najlepiej e-mailem.; Odeślij rzecz w ciągu 14 dni od wysłania pisma.; Sprzedawca oddaje pieniądze w ciągu 14 dni, razem z najtańszą dostawą. Może poczekać, aż dostanie paczkę.
+przygotuj: numer zamówienia; adres e-mail sklepu; dowód wysłania pisma
+dokumenty: odstapienie
+koszt: Bezpłatnie. Zwykle płacisz tylko za odesłanie paczki.
+termin: 14 dni od odebrania paczki.
+gdzie: Prosto do sprzedawcy, listem lub e-mailem.
+online: https://prawakonsumenta.uokik.gov.pl/
+online-opis: Strona UOKiK wyjaśnia, kiedy masz prawo do zwrotu. Samo pismo wysyłasz do sklepu.
+email: opis | | Tak. Wyślij pismo na adres e-mail sklepu i zachowaj kopię.
+uwaga: Nie zwrócisz m.in. rzeczy robionych na zamówienie, szybko psujących się i rozpakowanych kosmetyków. Ta zasada nie działa przy zakupie w sklepie stacjonarnym ani od osoby prywatnej.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf

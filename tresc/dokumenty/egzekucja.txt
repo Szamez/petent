@@ -1,0 +1,45 @@
+nazwa: Wniosek do komornika
+skrot: Komornik
+krotko: Gdy ktoś nie płaci mimo wyroku
+kategoria: Zakupy i długi
+wersja: Dz.U. 2018 poz. 2307
+kiedy: Gdy masz wyrok lub nakaz zapłaty z klauzulą wykonalności, a dłużnik nie płaci.
+gdzie: Kancelaria komornika, osobiście lub pocztą
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2018/2307/text.pdf#2-5
+strona: https://eli.gov.pl/eli/DU/2018/2307/ogl
+akt: urzędowego formularza wniosku o wszczęcie egzekucji kierowanego do komornika
+kotwica: WNIOSEK O WSZCZĘCIE EGZEKUCJI
+uwaga: Z tego druku nie musisz korzystać, wystarczy pismo z tymi samymi danymi. Nie musisz wskazywać majątku, komornik sam go poszuka. Tylko dom lub działkę zajmie dopiero, gdy je wpiszesz.
+sposob: zw
+czysto: 1
+przygotuj: oryginał wyroku z klauzulą wykonalności; dane dłużnika; numer Twojego konta; majątek dłużnika, jeśli go znasz
+==
+
+-1:0-1:9,1:12,2:1,2:3,2:4,3:0,4:0-4:2
+1:10 | Sąd rejonowy | Sąd, przy którym działa komornik. Znajdziesz go na stronie kancelarii.
+1:11 | Komornik | Imię, nazwisko i adres kancelarii.
+1:13 | Komu są winni | Twoje imię i nazwisko albo nazwa firmy.
++ 1 10.2 62 79.6 4.3 | Twój adres | Ulica, numer, kod i miejscowość.
++ 1 10.2 72.6 79.6 4.2 | PESEL lub NIP | Twój PESEL, a przy firmie NIP lub numer KRS. | PESEL
++ 1 10.2 81.7 79.6 4.3 | Adres do listów | Wypełnij tylko, jeśli jest inny niż adres zamieszkania.
++ 2 10.2 13.9 79.6 4.1 | Numer konta | Konto, na które komornik ma przelać pieniądze. | numer konta | konto
+2:0 | Pełnomocnik | Osoba, która działa za Ciebie, np. adwokat. Sam? Zostaw puste.
++ 2 51.9 27.2 37.9 5.8 | Adres pełnomocnika | Wypełnij tylko, jeśli ktoś działa za Ciebie.
+2:2 | Kto nie płaci | Imię i nazwisko albo nazwa dłużnika. | wyrok
++ 2 10.2 52.1 79.6 5.6 | Adres dłużnika | Najnowszy adres, jaki znasz. | wyrok
++ 2 10 71 40.5 20 | Wyrok lub nakaz zapłaty | Nazwa sądu, data i sygnatura akt. | wyrok
++ 2 52 71 37.6 20 | Klauzula wykonalności | Data klauzuli i sąd, który ją nadał. | wyrok z klauzulą
+3:1 | Kwota długu | Kwota zasądzona w wyroku, bez odsetek i kosztów. | wyrok | tekst
++ 3 29.2 22.3 22 1.5 | Odsetki od dnia | Przepisz datę z wyroku. | wyrok | data
++ 3 60.6 22.3 18.1 1.5 | Odsetki do dnia | Zwykle „dnia zapłaty”.
++ 3 10.2 24 79.6 2.6 | Rodzaj odsetek | Przepisz z wyroku, np. „ustawowe za opóźnienie od kwoty 5000 zł”. | wyrok
+3:2 | Koszty sądowe | Kwota kosztów procesu zasądzona w wyroku. | wyrok | tekst
+3:3 | Koszty klauzuli | Koszty nadania klauzuli. Jeśli ich nie było, zostaw puste. | wyrok z klauzulą | tekst
+3:4 | Inne należności | Np. koszty zastępstwa w egzekucji. Jeśli ich nie ma, zostaw puste.
++ 3 10.2 50 79.6 5.7 | Coś innego niż pieniądze | Np. wydanie rzeczy albo opróżnienie mieszkania. Przy zwykłym długu zostaw puste.
++ 3 10.2 75.3 79.6 13.1 | Nieruchomość dłużnika | Adres i numer księgi wieczystej, jeśli komornik ma zająć dom lub działkę.
++ 4 10.2 21.8 79.6 12 | Inny majątek | Np. konto w banku, pensja, samochód albo emerytura. Napisz, gdzie dłużnik pracuje.
+~ 4 | tak@1;nie@1 | Tylko wskazany majątek? | Skreśl „tak”, jeśli komornik ma szukać też innego majątku. To zwykle lepszy wybór.
++ 4 27.6 52.3 60.9 1.6 | Inne załączniki | Np. pełnomocnictwo albo wybór komornika spoza rejonu.
+4:3 | Podpis | Czytelny podpis długopisem. | | podpis
+4:4 | Miejscowość i data | Np. „Kraków, 5 stycznia 2027”.

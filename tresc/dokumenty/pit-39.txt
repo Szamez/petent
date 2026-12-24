@@ -1,0 +1,27 @@
+nazwa: PIT-39
+krotko: Podatek od sprzedaży mieszkania, domu lub działki
+kategoria: Podatki
+wersja: PIT-39(12)
+kiedy: Do 30 kwietnia za poprzedni rok, jeśli sprzedałeś nieruchomość przed upływem 5 lat.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania
+wzor: https://www.podatki.gov.pl/media/m0reedog/pit-39_-12-03.pdf
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit-39_
+sposob: num
+uwaga: Pięć lat liczy się od końca roku, w którym kupiłeś. Jeśli wydasz pieniądze na własne mieszkanie w ciągu 3 lat od końca roku sprzedaży, nie zapłacisz podatku od tej części.
+przygotuj: akty notarialne kupna i sprzedaży; faktury za remont; numer KRS organizacji, której chcesz przekazać 1,5%
+==
+20 | Przychód ze sprzedaży | Cena z aktu notarialnego pomniejszona o koszty sprzedaży, np. pośrednika. | akt notarialny sprzedaży
+21 | Koszty | Cena zakupu i udokumentowane wydatki, które podniosły wartość, np. remont na faktury. | akt notarialny kupna i faktury
+22 | Odpisy amortyzacyjne | Tylko jeśli mieszkanie było amortyzowane w firmie lub najmie. Zwykle puste.
+25 | Dochód zwolniony | Część dochodu, którą wydałeś lub wydasz na własne mieszkanie w ciągu 3 lat. | umowy i faktury na nowe mieszkanie
+30-33 | | Dotyczy np. dochodów kapitałowych z zagranicy. Zwykle puste.
+35-46 | Podatek za miesiąc | Dotyczy tylko osób rozliczających zagraniczną jednostkę kontrolowaną lub podobne dochody miesięczne. Zwykle puste.
+47 | Dochody z art. 45 ust. 3c | Rzadka sytuacja opisana na druku. Zwykle puste.
+52 | Informacje dodatkowe | Możesz zostawić puste.
+-6,7,51
++ 1 12.80 39.55 1.4 1.0 ptak | Złożenie zeznania | Zaznacz, jeśli składasz ten formularz pierwszy raz.
++ 1 27.80 39.55 1.4 1.0 ptak | Korekta zeznania | Zaznacz, jeśli poprawiasz wcześniejszy formularz.
++ 1 45.50 38.55 1.4 1.0 ptak | Zwykła korekta | Zaznacz tylko, jeśli sam poprawiasz wcześniejsze zeznanie.
++ 1 45.50 40.35 1.4 1.0 ptak | Korekta na wezwanie | Rzadki przypadek, zwykle puste. Dotyczy zawiadomienia z urzędu o unikaniu opodatkowania.
++ 2 88.35 54.85 1.4 1.0 ptak | Wyrażam zgodę | Zaznacz, jeśli organizacja może się dowiedzieć, że to Ty przekazałeś jej 1,5%.

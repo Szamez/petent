@@ -1,0 +1,41 @@
+nazwa: PB-16a
+krotko: Zawiadomienie o zakończeniu budowy domu
+kategoria: Dom i budowa
+wersja: Dz.U. 2026 poz. 272
+kiedy: Gdy budowa jest skończona, a jeszcze nie mieszkasz w budynku.
+gdzie: Powiatowy inspektor nadzoru budowlanego albo e-budownictwo.gunb.gov.pl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/272/text.pdf#5-7
+strona: https://eli.gov.pl/eli/DU/2026/272/ogl
+akt: zawiadomienia o zakończeniu budowy oraz wniosku o pozwolenie na użytkowanie
+kotwica: (PB-16a)
+uwaga: Możesz się wprowadzić, jeśli inspektor nie sprzeciwi się w ciągu 14 dni.
+sposob: zw
+linie: etykiety
+przygotuj: numer i data pozwolenia lub zgłoszenia; oświadczenie kierownika budowy; mapa powykonawcza od geodety; protokoły badań instalacji
+==
+
+1:0 | Urząd | Nazwa inspektoratu, np. „Powiatowy Inspektor Nadzoru Budowlanego w Piasecznie”.
+1:13-1:22 | | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres niż ten wyżej.
+1:22 | Adres do e-Doręczeń | Skrzynka e-Doręczeń, zaczyna się od AE:PL. Nie masz jej? Zostaw puste.
+1:23 | Pełnomocnik | Zaznacz, jeśli ktoś prowadzi za Ciebie całą sprawę, np. architekt.
+1:24 | Pełnomocnik do doręczeń | Zaznacz, jeśli ktoś ma tylko odbierać za Ciebie listy.
+1:25-1:27,2:0-2:9 | | Wypełnij tylko, jeśli ktoś załatwia budowę za Ciebie. Sam? Zostaw puste.
+2:12 | Numer decyzji | Przepisz z pierwszej strony decyzji. Przy zgłoszeniu zostaw puste. | decyzja o pozwoleniu
+2:13 | Znak sprawy | Ciąg liter i cyfr z góry pisma z urzędu. | pismo z urzędu
+2:21 | Identyfikator działki | Długi numer działki, np. 126101_1.0005.123/4. Znajdziesz go na geoportal.gov.pl. | geoportal.gov.pl
+2:22 | Projekt techniczny | Zaznacz, bo projekt techniczny jest obowiązkowy. | projekt techniczny
+2:23 | Oświadczenie kierownika budowy | Zaznacz, bo kierownik potwierdza nim, że budynek jest zgodny z projektem.
+2:24 | Tereny obok budynku | Zaznacz tylko, jeśli korzystanie z budynku zależy od urządzenia terenu obok.
+2:25 | Badanie instalacji gazowej | Zaznacz, jeśli w budynku jest gaz.
+2:26 | Urządzenia pod dozorem | Zaznacz, jeśli masz np. windę lub zbiornik na gaz.
+2:27 | Dokumentacja od geodety | Zaznacz, bo mapa powykonawcza jest obowiązkowa.
+2:28 | Rysunki ze zmianami | Zaznacz tylko, jeśli w czasie budowy coś nieistotnie zmieniono.
+3:0 | Pomiar powierzchni | Zaznacz, jeśli budowałeś dom bez kierownika budowy i sam mierzyłeś powierzchnię.
+3:1 | Zgodność z projektem | Zaznacz, jeśli budowałeś dom bez kierownika budowy.
+3:2 | Brak sprzeciwu służb | Zaznacz, jeśli budynek musiał sprawdzić sanepid lub straż pożarna. Zwykłego domu to nie dotyczy.
+3:3 | Pełnomocnictwo | Zaznacz, jeśli działa za Ciebie pełnomocnik. Opłata to 17 zł.
+3:4 | Potwierdzenie opłaty | Zaznacz, jeśli musisz zapłacić opłatę skarbową.
+3:5 | Jakie inne załączniki | Wypisz nazwy, np. protokół kominiarski.
+3:6 | Inne załączniki | Zaznacz, jeśli dołączasz coś jeszcze.
+-3:7
++ 3 11.1 37.6 75.7 1.5 podpis | Podpis i data | Czytelny podpis długopisem i dzisiejsza data.

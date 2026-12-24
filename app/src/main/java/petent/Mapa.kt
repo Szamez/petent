@@ -57,7 +57,10 @@ import androidx.compose.ui.viewinterop.AndroidView
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 import org.maplibre.android.MapLibre
@@ -78,37 +81,51 @@ import org.maplibre.android.style.sources.GeoJsonSource
 import org.maplibre.geojson.Feature
 import org.maplibre.geojson.FeatureCollection
 import org.maplibre.geojson.Point
+import kotlin.math.abs
 
 fun adresPocztowy(u: Urzad) = listOf(u.adres, "${u.kod} ${u.miasto}".trim()).filter { it.isNotBlank() }.joinToString(", ")
 fun prowadz(c: android.content.Context, u: Urzad) = otworz(c, Intent(Intent.ACTION_VIEW, Uri.parse("https://www.google.com/maps/dir/?api=1&destination=" + Uri.encode(adresPocztowy(u)))))
 
+/** Dokładne punkty z usługi adresowej, po osiem naraz. Bez sieci zostają środki miejscowości. */
+private suspend fun dokladnie(m: Magazyn, l: List<Urzad>) = withContext(Dispatchers.IO) {
+    try { l.chunked(8).forEach { cz -> cz.map { u -> async { m.polozenia.ustal(u) } }.awaitAll() } } catch (e: CancellationException) { throw e } catch (_: Exception) { }
+    try { m.polozenia.zapisz() } catch (_: java.io.IOException) { }
+}
+/** Użytkownik na środku, a wokół tyle mapy, żeby zmieściły się podane punkty. */
+fun kadrWokol(ja: Punkt, punkty: List<Punkt>): LatLngBounds {
+    val dLat = maxOf(.004, punkty.maxOfOrNull { abs(it.lat - ja.lat) } ?: 0.0); val dLon = maxOf(.006, punkty.maxOfOrNull { abs(it.lon - ja.lon) } ?: 0.0)
+    return LatLngBounds.from(ja.lat + dLat, ja.lon + dLon, ja.lat - dLat, ja.lon - dLon)
+}
+
 /** Mapa urzędów jednego rodzaju. Położenie użytkownika czytamy dopiero po jego kliknięciu i nigdzie go nie zapisujemy. */
-@Composable fun MapaUrzedow(m: Magazyn, urzedy: List<Urzad>, mod: Modifier = Modifier) {
+@Composable fun MapaUrzedow(m: Magazyn, urzedy: List<Urzad>, odRazu: Boolean, mod: Modifier = Modifier) {
     val c = LocalContext.current; val www = strona(); val podglad = LocalInspectionMode.current
     var ja by remember { mutableStateOf<Punkt?>(null) }; var szuka by remember { mutableStateOf(false) }; var brak by remember { mutableStateOf<String?>(null) }; var bladMapy by remember { mutableStateOf(false) }; var proba by remember { mutableIntStateOf(0) }
     var wybrane by remember(urzedy) { mutableStateOf<List<Urzad>>(emptyList()) }; var nr by remember(urzedy) { mutableIntStateOf(0) }
-    var dokladnosc by remember { mutableIntStateOf(0) }; var widok by remember { mutableStateOf<Pair<Punkt, Punkt>?>(null) }; var mapa by remember { mutableStateOf<MapLibreMap?>(null) }; var poprzedni by remember { mutableStateOf<Punkt?>(null) }
+    var dokladnosc by remember { mutableIntStateOf(0) }; var widok by remember { mutableStateOf<Pair<Punkt, Punkt>?>(null) }; var mapa by remember { mutableStateOf<MapLibreMap?>(null) }; var kadr by remember { mutableStateOf<Pair<LatLngBounds, Int>?>(null) }; var razy by remember { mutableIntStateOf(0) }; var przesunieta by remember { mutableStateOf(false) }
 
-    fun lokalizuj() { szuka = true; brak = null; ustalPolozenie(c) { p -> szuka = false; ja = p; poprzedni = null; if (p == null) brak = "Telefon nie podał położenia. Włącz lokalizację i spróbuj jeszcze raz." } }
+    fun lokalizuj() { szuka = true; brak = null; ustalPolozenie(c) { p -> szuka = false; ja = p; razy++; if (p == null) brak = "Telefon nie podał położenia. Włącz lokalizację i spróbuj jeszcze raz." } }
     fun zgoda() = c.checkSelfPermission(Manifest.permission.ACCESS_COARSE_LOCATION) == PackageManager.PERMISSION_GRANTED
     val pros = rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { if (zgoda()) lokalizuj() else brak = "Bez zgody na lokalizację mapa działa dalej: przesuń ją sam albo wpisz miejscowość u góry." }
-    LaunchedEffect(Unit) { if (!podglad && zgoda()) lokalizuj() }
+    fun wPoblizu() = if (zgoda()) lokalizuj() else pros.launch(arrayOf(Manifest.permission.ACCESS_COARSE_LOCATION, Manifest.permission.ACCESS_FINE_LOCATION))
+    LaunchedEffect(Unit) { if (!podglad && (odRazu || zgoda())) wPoblizu() }
 
-    // Najbliższe urzędy: po ustaleniu położenia i po zmianie rodzaju u góry.
-    LaunchedEffect(ja, urzedy) {
-        val p = ja ?: return@LaunchedEffect
+    // Najbliższe urzędy: od razu to, co już wiemy, a po chwili to samo z dokładnymi adresami.
+    LaunchedEffect(ja, razy, urzedy) {
+        val p = ja ?: return@LaunchedEffect; przesunieta = false
         fun najblizsze(ile: Int) = urzedy.mapNotNull { u -> (m.polozenia.punkt(u) ?: u.punkt)?.let { u to odleglosc(p, it) } }.sortedBy { it.second }.take(ile).map { it.first }
-        val blisko = withContext(Dispatchers.Default) { najblizsze(25) }
-        withContext(Dispatchers.IO) { try { blisko.forEach { m.polozenia.ustal(it) } } catch (_: Exception) { }; try { m.polozenia.zapisz() } catch (_: java.io.IOException) { } }
-        dokladnosc++; wybrane = withContext(Dispatchers.Default) { najblizsze(10) }.filter { m.polozenia.punkt(it) != null }; nr = 0
-        val punkty = (wybrane.take(3).mapNotNull { m.polozenia.punkt(it) } + p).map { LatLng(it.lat, it.lon) }; val mp = mapa; delay(400)   // karta pod mapą zmienia jej wysokość
-        if (mp != null) if (punkty.distinct().size > 1) mp.animateCamera(CameraUpdateFactory.newLatLngBounds(LatLngBounds.Builder().includes(punkty).build(), (mp.height / 5).toInt())) else mp.animateCamera(CameraUpdateFactory.newLatLngZoom(punkty.last(), 13.0))
+        suspend fun pokaz() { wybrane = withContext(Dispatchers.Default) { najblizsze(10) }.filter { m.polozenia.punkt(it) != null }; nr = 0; if (!przesunieta) kadr = kadrWokol(p, wybrane.take(4).mapNotNull { m.polozenia.punkt(it) }) to (kadr?.second ?: 0) + 1 }
+        pokaz(); val pierwszy = wybrane.firstOrNull()
+        val nowe = withContext(Dispatchers.Default) { najblizsze(25) }.filterNot { m.polozenia.sprawdzony(it) }; if (nowe.isEmpty()) return@LaunchedEffect
+        dokladnie(m, nowe); dokladnosc++; if (nr == 0 && wybrane.firstOrNull() == pierwszy) pokaz()
     }
+    // Osobno, bo położenie bywa znane, zanim mapa zdąży się utworzyć.
+    LaunchedEffect(mapa, kadr) { val mp = mapa ?: return@LaunchedEffect; val k = kadr ?: return@LaunchedEffect; delay(80); mp.animateCamera(CameraUpdateFactory.newLatLngBounds(k.first, (mp.height / 8).toInt()), 500) }   // karta pod mapą zmienia jej wysokość
     // Przesunięta mapa: dokładne punkty dla tego, co właśnie widać.
     LaunchedEffect(widok, urzedy) {
         val (a, b) = widok ?: return@LaunchedEffect; delay(700)
         val widoczne = urzedy.filter { u -> !m.polozenia.sprawdzony(u) && u.punkt?.let { it.lat in a.lat..b.lat && it.lon in a.lon..b.lon } == true }.take(40); if (widoczne.isEmpty()) return@LaunchedEffect
-        withContext(Dispatchers.IO) { try { widoczne.forEach { m.polozenia.ustal(it) } } catch (_: Exception) { }; try { m.polozenia.zapisz() } catch (_: java.io.IOException) { } }; dokladnosc++
+        dokladnie(m, widoczne); dokladnosc++
     }
     val wybrany = wybrane.getOrNull(nr)
     LaunchedEffect(wybrany) { if (wybrany != null && nr > 0) m.polozenia.punkt(wybrany)?.let { mapa?.animateCamera(CameraUpdateFactory.newLatLng(LatLng(it.lat, it.lon))) } }
@@ -117,7 +134,7 @@ fun prowadz(c: android.content.Context, u: Urzad) = otworz(c, Intent(Intent.ACTI
         Box(Modifier.fillMaxWidth().weight(1f).clip(MaterialTheme.shapes.large).background(MaterialTheme.colorScheme.surfaceVariant)) {
             // Mapa startuje dopiero po wjeździe ekranu, bo jej tworzenie zacinałoby przesunięcie.
             val poWjezdzie by produceState(false) { delay(300); value = true }
-            if (!podglad && poWjezdzie) key(proba) { Plotno(m, urzedy, dokladnosc, ja, wybrany, { mapa = it }, { a, b -> widok = a to b }, { bladMapy = it }) { wybrane = it; nr = 0 } }
+            if (!podglad && poWjezdzie) key(proba) { Plotno(m, urzedy, dokladnosc, ja, wybrany, { mapa = it }, { a, b -> widok = a to b }, { przesunieta = true }, { bladMapy = it }) { wybrane = it; nr = 0 } }
             if (bladMapy) Surface(Modifier.align(Alignment.TopStart).padding(10.dp).padding(end = 60.dp), MaterialTheme.shapes.medium) { Column(Modifier.padding(14.dp, 10.dp)) { Text("Brak internetu, więc widać same punkty urzędów.", style = MaterialTheme.typography.bodySmall); TextButton({ bladMapy = false; proba++ }) { Text("Wczytaj mapę ponownie") } } }
             Column(Modifier.align(Alignment.TopEnd).padding(8.dp)) {
                 FilledTonalIconButton({ mapa?.animateCamera(CameraUpdateFactory.zoomIn()) }) { Icon(Icons.Filled.Add, "Przybliż mapę") }
@@ -126,7 +143,7 @@ fun prowadz(c: android.content.Context, u: Urzad) = otworz(c, Intent(Intent.ACTI
             }
             if (ja == null) Column(Modifier.align(Alignment.BottomCenter).padding(16.dp, 16.dp, 16.dp, 34.dp), Arrangement.spacedBy(8.dp), Alignment.CenterHorizontally) {
                 brak?.let { Surface(shape = MaterialTheme.shapes.medium, color = MaterialTheme.colorScheme.surfaceContainerHigh) { Column(Modifier.padding(14.dp, 12.dp)) { Text(it, style = MaterialTheme.typography.bodyMedium); if (zgoda()) TextButton({ otworz(c, Intent(Settings.ACTION_LOCATION_SOURCE_SETTINGS)) }) { Text("Ustawienia lokalizacji") } } } }
-                Button({ if (zgoda()) lokalizuj() else pros.launch(arrayOf(Manifest.permission.ACCESS_COARSE_LOCATION, Manifest.permission.ACCESS_FINE_LOCATION)) }, Modifier.heightIn(min = 52.dp), enabled = !szuka) { if (szuka) CircularProgressIndicator(Modifier.size(20.dp), strokeWidth = 2.dp) else Icon(Icons.Filled.LocationOn, null, Modifier.size(20.dp)); Text(if (szuka) "Ustalam położenie…" else "Pokaż urzędy w pobliżu", Modifier.padding(start = 10.dp)) }
+                Button({ wPoblizu() }, Modifier.heightIn(min = 52.dp), enabled = !szuka) { if (szuka) CircularProgressIndicator(Modifier.size(20.dp), strokeWidth = 2.dp) else Icon(Icons.Filled.LocationOn, null, Modifier.size(20.dp)); Text(if (szuka) "Ustalam położenie…" else "Pokaż urzędy w pobliżu", Modifier.padding(start = 10.dp)) }
             }
         }
         if (wybrany != null) KartaUrzedu(wybrany, ja?.let { a -> m.polozenia.punkt(wybrany)?.let { odlegloscPl(odleglosc(a, it), dokladnosc >= 0 && m.polozenia.dokladny(wybrany) != null) } }, nr, wybrane.size, { nr = (nr + 1) % wybrane.size }, { wybrane = emptyList() }, www)
@@ -152,7 +169,7 @@ fun prowadz(c: android.content.Context, u: Urzad) = otworz(c, Intent(Intent.ACTI
 private const val STYL = "https://tiles.openfreemap.org/styles/"
 private const val GRANAT = 0xFF1E3A8A.toInt(); private const val ZOLTY = 0xFFFFCE3A.toInt(); private const val BIALY = -1
 
-@Composable private fun Plotno(m: Magazyn, urzedy: List<Urzad>, dokladnosc: Int, ja: Punkt?, wybrany: Urzad?, gotowa: (MapLibreMap?) -> Unit, przesunieto: (Punkt, Punkt) -> Unit, blad: (Boolean) -> Unit, klik: (List<Urzad>) -> Unit) {
+@Composable private fun Plotno(m: Magazyn, urzedy: List<Urzad>, dokladnosc: Int, ja: Punkt?, wybrany: Urzad?, gotowa: (MapLibreMap?) -> Unit, przesunieto: (Punkt, Punkt) -> Unit, palcem: () -> Unit, blad: (Boolean) -> Unit, klik: (List<Urzad>) -> Unit) {
     val ctx = LocalContext.current; val ciemno = isSystemInDarkTheme(); val cykl = LocalLifecycleOwner.current.lifecycle; val gestosc = ctx.resources.displayMetrics.density
     var styl by remember { mutableStateOf<Style?>(null) }; var bezTla by remember { mutableStateOf(false) }; var mapa by remember { mutableStateOf<MapLibreMap?>(null) }
     val lista by rememberUpdatedState(urzedy); val naKlik by rememberUpdatedState(klik)
@@ -170,6 +187,7 @@ private const val GRANAT = 0xFF1E3A8A.toInt(); private const val ZOLTY = 0xFFFFC
         widok.addOnDidFailLoadingMapListener { bezTla = true; blad(true) }
         widok.getMapAsync { mp ->
             mapa = mp; gotowa(mp)
+            mp.addOnCameraMoveStartedListener { if (it == MapLibreMap.OnCameraMoveStartedListener.REASON_API_GESTURE) palcem() }
             mp.addOnCameraIdleListener { if (mp.cameraPosition.zoom >= 8.5) mp.projection.visibleRegion.latLngBounds.let { przesunieto(Punkt(it.latitudeSouth, it.longitudeWest), Punkt(it.latitudeNorth, it.longitudeEast)) } }
             mp.addOnMapClickListener { gdzie ->
                 val p = mp.projection.toScreenLocation(gdzie); val r = 22 * gestosc; val okno = RectF(p.x - r, p.y - r, p.x + r, p.y + r)

@@ -1,0 +1,32 @@
+nazwa: PPS-1
+krotko: Pełnomocnictwo do jednej sprawy w urzędzie skarbowym
+kategoria: Podatki
+wersja: PPS-1(4)
+kiedy: Gdy ktoś ma załatwić za Ciebie konkretną sprawę podatkową.
+gdzie: Urząd, który prowadzi tę sprawę
+wzor: https://www.podatki.gov.pl/media/hhkpambt/pps-1-0412.pdf
+strona: https://www.podatki.gov.pl/pelnomocnictwa/formularze
+link: media/[^ ]*pps-1
+sposob: num
+uwaga: Opłata skarbowa wynosi 17 zł. Nie płacisz, jeśli pełnomocnikiem jest małżonek, rodzic, dziadek, dziecko, wnuk albo rodzeństwo.
+przygotuj: PESEL swój i pełnomocnika; adres pełnomocnika; dowód opłaty 17 zł, jeśli jest wymagana
+==
+2,E/71-E/72,E/73,E/74 | | Wypełnia się tylko przy kilku egzemplarzach albo gdy podpisuje więcej osób. Zwykle puste.
+3 | Organ, do którego składasz pełnomocnictwo | Urząd, który prowadzi sprawę, np. „Naczelnik Urzędu Skarbowego Kraków-Krowodrza”.
+4 | Kto składa pełnomocnictwo | Udzielasz go sam? Zaznacz „mocodawca”.
+5 | Rodzaj podmiotu | Osoba prywatna zaznacza „osoba fizyczna”.
+8-12 | | Tylko dla cudzoziemca, który nie ma numeru PESEL ani NIP. Zwykle puste. | | tekst
+30-34,53-57 | | Tylko dla pełnomocnika, który nie ma numeru PESEL ani NIP. Zwykle puste. | | tekst
+24 | PESEL lub NIP pełnomocnika | Numer osoby, która ma działać za Ciebie. | PESEL pełnomocnika
+25,26 | | Wypełnij tylko, gdy pełnomocnikiem jest adwokat, radca prawny lub doradca podatkowy.
+27 | Nazwisko pełnomocnika | Nazwisko osoby, która ma działać za Ciebie.
+28 | Imię pełnomocnika | Imię osoby, która ma działać za Ciebie.
+35,58 | Pełnomocnik do doręczeń | Zaznacz, jeśli pisma w tej sprawie mają przychodzić do pełnomocnika.
+47-52,59-69 | | Drugi pełnomocnik. Jeśli masz jednego, zostaw puste.
+70 | Jakiej sprawy dotyczy | Opisz sprawę, np. „kontrola PIT-37 za 2025 rok” albo „zwrot nadpłaty”.
+E/1 | Dalsze pełnomocnictwo | Zaznacz „tak”, jeśli pełnomocnik może przekazać sprawę komuś innemu.
+73 | Stanowisko | Tylko przy podpisie w imieniu firmy lub instytucji. W swojej sprawie zostaw puste.
+76-78 | | Wypełnia adwokat, radca prawny lub doradca podatkowy.
+79 | Opłata skarbowa | Zaznacz, czy dołączasz dowód wpłaty, czy doniesiesz go później.
+80 | Zwolnienie z opłaty | Zaznacz, jeśli nie musisz płacić, np. gdy pełnomocnikiem jest małżonek, rodzic lub dziecko.
+81 | Inne załączniki | Wymień, co jeszcze dołączasz. Możesz zostawić puste.

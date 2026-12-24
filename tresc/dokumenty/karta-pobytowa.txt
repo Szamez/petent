@@ -1,0 +1,78 @@
+nazwa: Karta pobytowa członka rodziny
+skrot: Karta pobytowa
+krotko: Dla bliskich obywatela Unii lub Polski, którzy są spoza Unii
+kategoria: Meldunek i dowód
+wersja: Dz.U. 2021 poz. 1392
+kiedy: Gdy mieszkasz w Polsce dłużej niż 3 miesiące jako mąż, żona, dziecko lub rodzic obywatela Unii lub Polski, a nie masz obywatelstwa Unii.
+gdzie: Urząd wojewódzki, wydział spraw cudzoziemców, osobiście
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2021/1392/text.pdf#13-19
+strona: https://mos.cudzoziemcy.gov.pl/kategorie-informacji/dokumenty/dokumenty-ue/karta-pobytowa/
+akt: wniosków i dokumentów dotyczących prawa pobytu na terytorium Rzeczypospolitej Polskiej obywateli Unii Europejskiej oraz członków ich rodzin
+kotwica: WNIOSEK O WYDANIE KARTY POBYTOWEJ
+uwaga: Karta jest bezpłatna. Urząd pobiera odciski palców od osób, które skończyły 6 lat.
+sposob: zw
+linie: tak
+czysto: 1
+daty: rmd
+przygotuj: ważny paszport; akt małżeństwa lub urodzenia; aktualne zdjęcie; dokument osoby, z którą mieszkasz
+==
+
+-1:0-1:4
+1:5 | Do kogo | Wojewoda właściwy dla miejsca, gdzie mieszkasz, np. „Wojewoda Mazowiecki”. | | tekst
+
+1:6 | Nazwisko | Drukowanymi literami, tak jak w paszporcie. | paszport lub dowód | tekst
+1:7 | Nazwisko, ciąg dalszy | Wypełnij, jeśli nazwisko nie zmieściło się wyżej. | | tekst
+1:8 | Poprzednie nazwisko | Np. nazwisko rodowe. Jeśli się nie zmieniło, zostaw puste. | | tekst
+1:9 | Poprzednie nazwisko, ciąg dalszy | Wypełnij, jeśli nie zmieściło się wyżej. | | tekst
+1:10 | Imię lub imiona | Tak jak w paszporcie. | paszport lub dowód | tekst
+1:11 | Imiona, ciąg dalszy | Wypełnij, jeśli imiona nie zmieściły się wyżej. | | tekst
+1:12 | Imię ojca | Tylko imię, bez nazwiska. | | tekst
+1:13 | Imię matki | Tylko imię, bez nazwiska. | | tekst
+1:14 | Data urodzenia | Wpisz dzień, miesiąc i rok. Aplikacja ułoży je na druku od roku. | paszport lub dowód | data
+1:15 | Miejsce urodzenia | Miejscowość z paszportu. | paszport lub dowód | tekst
+1:16 | Kraj urodzenia | Polska nazwa kraju, np. Niemcy. | | tekst
+1:17 | Obywatelstwo | Np. niemieckie. | paszport lub dowód | tekst
+1:18 | Drugie obywatelstwo | Jeśli masz tylko jedno, zostaw puste. | | tekst
+1:19 | Stan cywilny | Jedno słowo: panna, kawaler, mężatka, żonaty, rozwiedziona, rozwiedziony, wdowa, wdowiec, wolna lub wolny. | | tekst
+2:0 | Rysopis | Zwykle puste. Wzrost i oczy wpisujesz niżej. | | tekst
+2:1 | Wzrost | W centymetrach, np. 178. | | liczba
+2:2 | Kolor oczu | Np. niebieskie. | | tekst
+2:3 | Znaki szczególne | Np. blizna na czole. Jeśli ich nie masz, wpisz „brak”. | | tekst
+2:4 | PESEL | Wpisz, jeśli masz już polski numer. Jeśli nie, zostaw puste. | | pesel
++ 1 74.6 77 2.9 1.5 | Płeć | Wpisz M (mężczyzna) lub K (kobieta).
+
+2:5 | Seria dokumentu | Litery przed numerem. Jeśli ich nie ma, zostaw puste. | paszport lub dowód | tekst
+2:6 | Numer dokumentu | Przepisz z paszportu lub dowodu. | paszport lub dowód | tekst
+2:7 | Data wydania | Wpisz dzień, miesiąc i rok. | paszport lub dowód | data
+2:8 | Data ważności | Wpisz dzień, miesiąc i rok. | paszport lub dowód | data
+2:9 | Kto wydał dokument | Nazwa urzędu z paszportu lub dowodu. | paszport lub dowód | tekst
+2:10 | Osoby wpisane do dokumentu | Zwykle zero. Kiedyś wpisywano do paszportu dzieci. | paszport lub dowód | liczba
+
+2:11 | Miejscowość | Miejscowość w Polsce, w której mieszkasz. | | tekst
+2:12 | Ulica | Bez skrótu „ul.”. | | tekst
+2:13 | Numer domu | Np. 12A. | | tekst
+2:14 | Numer mieszkania | W domu jednorodzinnym zostaw puste. | | tekst
+2:15 | Kod pocztowy | Pięć cyfr. | | kod
+
+2:16 | Zameldowanie na stałe | Zaznacz, jeśli masz w Polsce meldunek na pobyt stały.
+2:17 | Zameldowanie czasowe | Zaznacz, jeśli masz meldunek na dłużej niż 2 miesiące. Bez meldunku zostaw oba pola puste.
+
+2:18 | Miejscowość z meldunku | Wypełnij tylko, jeśli jesteś zameldowany. | | tekst
+2:19 | Ulica z meldunku | Bez skrótu „ul.”. | | tekst
+2:20 | Numer domu z meldunku | Np. 12A. | | tekst
+2:21 | Numer mieszkania z meldunku | W domu jednorodzinnym zostaw puste. | | tekst
+2:22 | Kod pocztowy z meldunku | Pięć cyfr. | | kod
+3:0 | Rodzina obywatela Unii | Zaznacz, jeśli mieszkasz z obywatelem innego kraju Unii, Norwegii, Islandii, Liechtensteinu lub Szwajcarii.
+-3:1-3:9,3:11-3:18,3:20-3:29
++ 3 12.6 27.7 78 11.2 | Dane obywatela Unii | Imię, nazwisko, data urodzenia, obywatelstwo i adres w Polsce osoby, z którą mieszkasz. | dokument tej osoby
+3:10 | Rodzina obywatela Polski | Zaznacz, jeśli mieszkasz z osobą, która ma polskie obywatelstwo.
++ 3 12.6 48.2 78 10 | Dane obywatela Polski | Imię, nazwisko, data urodzenia, obywatelstwo i adres osoby, z którą mieszkasz. | dowód osobisty tej osoby
+3:19 | Inny powód | Zaznacz, jeśli nie pasuje żaden z punktów wyżej.
++ 3 12.8 60.6 78 12.4 | Opis powodu | Wypełnij tylko, jeśli zaznaczyłeś inny powód.
+
+4:0-4:9 | Załączniki | W każdym wierszu wpisz jeden dołączony dokument, np. „zaświadczenie od pracodawcy”. | | tekst
+4:10 | Data | Dzisiejsza data. | | data
+4:11 | Podpis | Czytelny podpis długopisem. | | podpis
+-4:12,4:13,5:*
+6:0 | Wzór podpisu | Podpisz się w ramce tak, jak zawsze. Podpis nie może wyjść poza ramkę. | | podpis
+-6:1,6:2

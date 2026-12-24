@@ -15,3 +15,4 @@ przygotuj: dowód osobisty lub paszport; pełnomocnictwo, jeśli działasz za ko
 nazwisko pełnomocnika | Nazwisko pełnomocnika | Wypełnij tylko, jeśli zgłasza ktoś za Ciebie. Sam? Zostaw puste.
 imię pełnomocnika | Imię pełnomocnika | Wypełnij tylko, jeśli zgłasza ktoś za Ciebie. Sam? Zostaw puste.
 + 2 30 61 39.7 8.2 podpis | Podpis osoby zgłaszającej | Twój czytelny podpis długopisem.
+& oświadczenia data,oświadczenie data | Data podpisu | Dzień, w którym podpisujesz dokument: dzień, miesiąc, rok. | | data

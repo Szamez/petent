@@ -1,0 +1,62 @@
+nazwa: WZZA
+krotko: Zwolnienie z akcyzy za auto z zagranicy
+kategoria: Auto
+wersja: wzór z podatki.gov.pl
+kiedy: Gdy przeprowadzasz się do Polski z własnym autem z Unii albo sprowadzasz auto elektryczne. Złóż po deklaracji AKC-US.
+gdzie: Urząd skarbowy albo puesc.gov.pl
+strona: https://podatki.gov.pl/akcyza/wnioski-akcyzowe
+uwaga: Auto z przeprowadzki musiało Ci służyć co najmniej 6 miesięcy. Przez 12 miesięcy nie wolno go sprzedać ani wynająć.
+link: wniosek-wzza\.pdf
+sposob: zw
+czysto: 1
+przygotuj: AKC-US z wpisanym tytułem zwolnienia; dowód rejestracyjny; umowa lub faktura; dowody mieszkania za granicą; potwierdzenie opłaty 17 zł
+==
+
++ 1 57.9 3.2 25.6 6 | Urząd skarbowy | Urząd właściwy dla akcyzy w miejscu, gdzie mieszkasz. | podatki.gov.pl
++ 1 42.5 22.5 1.6 1.1 ptak | We własnym imieniu | Zaznacz, jeśli składasz wniosek za siebie.
++ 1 65.5 22.5 1.6 1.1 ptak | Jako pełnomocnik | Zaznacz, jeśli działasz za kogoś innego.
++ 1 42.4 31.65 1.6 1.1 ptak | Pełnomocnik: PESEL | Zaznacz tylko, jeśli działasz za kogoś i podajesz swój PESEL.
++ 1 65.5 31.65 1.6 1.1 ptak | Pełnomocnik: NIP | Zaznacz tylko, jeśli działasz za kogoś i podajesz swój NIP.
++ 1 43.1 58.7 1.6 1.1 ptak | PESEL | Zaznacz, jeśli podajesz PESEL. Tak robi większość osób.
++ 1 66.7 58.7 1.6 1.1 ptak | NIP | Zaznacz, jeśli auto sprowadza firma.
+1:0 | Numer pełnomocnika | PESEL albo NIP osoby, która działa za Ciebie. Sam? Zostaw puste. | | tekst
+1:1 | Imię pełnomocnika | Wypełnij tylko, jeśli ktoś działa za Ciebie. Sam? Zostaw puste. | | tekst
+1:2 | Nazwisko pełnomocnika | Wypełnij tylko, jeśli ktoś działa za Ciebie. Sam? Zostaw puste. | | tekst
+1:3 | Telefon pełnomocnika | Wypełnij tylko, jeśli ktoś działa za Ciebie. | | tel
+1:4 | E-mail pełnomocnika | Wypełnij tylko, jeśli ktoś działa za Ciebie. | | email
+1:5 | Twój PESEL lub NIP | Numer osoby, która sprowadziła auto. | PESEL albo NIP | peselnip
+1:6 | Imię i nazwisko | Twoje dane albo nazwa firmy. | | tekst
+2:3 | Inny adres do listów | Wypełnij tylko, jeśli zaświadczenie ma przyjść gdzie indziej. | | tekst
+-2:6-2:11
++ 2 7.9 42.25 1.6 1.1 ptak | Przeprowadzka do Polski | Zaznacz, jeśli wracasz lub przeprowadzasz się do Polski z autem używanym co najmniej 6 miesięcy.
++ 2 7.9 46.1 1.6 1.1 ptak | Auto elektryczne lub na wodór | Zaznacz, jeśli auto jeździ tylko na prąd albo na wodór.
++ 2 7.9 49.95 1.6 1.1 ptak | Hybryda ładowana z gniazdka | Zaznacz, jeśli silnik spalinowy ma najwyżej 2000 cm³.
++ 2 7.9 55.1 1.6 1.1 ptak | Auto kupione w Unii w drodze z dalekiego kraju | Zaznacz, jeśli wracasz spoza Unii i kupiłeś auto po drodze w Unii.
++ 2 7.9 61.25 1.6 1.1 ptak | Ambulans | Zaznacz tylko przy karetce.
++ 2 7.9 66.05 1.6 1.1 ptak | Inne zwolnienie, np. spadek | Zaznacz, jeśli auto odziedziczyłeś za granicą. Masz na to 2 lata od nabycia spadku.
+~ 2 | TAK;NIE | Czy dołączasz AKC-US | Skreśl odpowiedź, która nie pasuje. Deklaracja AKC-US jest potrzebna.
+3:0 | Numer VIN | Siedemnaście znaków z dowodu rejestracyjnego, pole E. | dowód rejestracyjny | tekst
+3:1 | Marka | Pole D.1 w dowodzie rejestracyjnym. | dowód rejestracyjny | tekst
+3:2 | Model | Pole D.3 w dowodzie rejestracyjnym. | dowód rejestracyjny | tekst
+3:3 | Rok produkcji | Cztery cyfry. | dowód rejestracyjny | tekst
+3:4 | Pojemność silnika | W cm³, pole P.1. Auto elektryczne nie ma pojemności, zostaw puste. | dowód rejestracyjny | tekst
+3:5 | Moc silnika | W kilowatach, pole P.2. | dowód rejestracyjny | tekst
+-3:6-3:15,3:17,3:19,3:21,3:23,3:25,3:27
+~ 3 | TAK@1;NIE@1 | Kopia dowodu rejestracyjnego | Skreśl odpowiedź, która nie pasuje.
+~ 3 | TAK@2;NIE@2 | Dokumenty zakupu lub własności | Skreśl odpowiedź, która nie pasuje.
+~ 3 | TAK@3;NIE@3 | Deklaracja AKC-US | Skreśl odpowiedź, która nie pasuje.
+~ 3 | TAK@4;NIE@4 | Pełnomocnictwo | Skreśl „TAK”, jeśli składasz wniosek sam.
+~ 3 | TAK@5;NIE@5 | Opłata za zaświadczenie | Skreśl odpowiedź, która nie pasuje. Opłata to 17 zł.
+3:16,3:18,3:20,3:22,3:24,3:26 | Inny załącznik | Np. „umowa najmu za granicą” albo „polisa auta”. Nie masz więcej? Zostaw puste. | | tekst
+3:28 | Imię | Imię osoby, która podpisuje wniosek. | | tekst
+3:29 | Nazwisko | Nazwisko osoby, która podpisuje wniosek. | | tekst
+3:30 | Data | Dzisiejsza data. | | data
+3:31 | Podpis | Czytelny podpis długopisem. | | podpis
+3:32 | Telefon | Numer do kontaktu w sprawie zaświadczenia. | | tel
+3:33 | E-mail | Na ten adres może przyjść zaświadczenie. | | email
+-4:0,4:6-4:8
+4:1 | Mieszkałem za granicą od | Wypełnij tylko przy przeprowadzce. | umowa najmu lub o pracę | data
+4:2 | Mieszkałem za granicą do | Wypełnij tylko przy przeprowadzce. | umowa najmu lub o pracę | data
+4:3 | Kraj | Kraj, z którego się przeprowadzasz, np. Szwecja. | | tekst
+4:4 | Kiedy kupiłeś auto | Data z umowy lub faktury. | umowa lub faktura | data
+4:5 | Podpis pod oświadczeniem | Czytelny podpis długopisem. Wypełnij tylko przy przeprowadzce. | | podpis

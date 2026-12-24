@@ -1,0 +1,19 @@
+nazwa: ZAS-53
+krotko: Zasiłek chorobowy z ZUS
+kategoria: ZUS i zdrowie
+wersja: wzór z zus.pl
+kiedy: Po otrzymaniu zwolnienia lekarskiego. Masz 6 miesięcy od ostatniego dnia zwolnienia.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zaswiadczenie-zas-53
+link: Pobierz plik "Wniosek ZAS-53
+sposob: zw
+uwaga: Zwolnienie (e-ZLA) trafia do ZUS samo. Pracownik zwykle nie składa nic, bo dokumenty przekazuje pracodawca.
+przygotuj: PESEL; NIP pracodawcy lub swojej firmy; numer konta; daty zwolnienia
+==
+2:1 | Okres zwolnienia | Daty od–do ze zwolnienia lekarskiego. Jeśli znasz, dopisz serię i numer. | zwolnienie lekarskie
+2:2 | W czasie ubezpieczenia | Zaznacz, jeśli zachorowałeś, gdy jeszcze pracowałeś lub prowadziłeś firmę.
+2:3 | Po zakończeniu ubezpieczenia | Zaznacz, jeśli zachorowałeś już po zakończeniu pracy lub zamknięciu firmy.
+2:4 | Data końca ubezpieczenia | Ostatni dzień pracy lub działalności. Wypełnij tylko, jeśli zaznaczyłeś kwadrat obok. | | data
+2:10 | Dokument o wypadku | Rodzaj, numer i data dokumentu, np. protokół powypadkowy. Jeśli to zwykła choroba, zostaw puste.
+2:11,2:12 | | Odpowiadają tylko marynarze. Jeśli Cię to nie dotyczy, zostaw puste.
++ 2 43 71 49.5 4.3 podpis | Podpis | Czytelny podpis długopisem.

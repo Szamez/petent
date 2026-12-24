@@ -1,0 +1,39 @@
+nazwa: PB-1
+krotko: Wniosek o pozwolenie na budowę
+kategoria: Dom i budowa
+wersja: Dz.U. 2026 poz. 255
+kiedy: Gdy budowa wymaga pozwolenia. Zacząć możesz dopiero, gdy decyzja jest ostateczna.
+gdzie: Starostwo, a w mieście na prawach powiatu urząd miasta. Także na e-budownictwo.gunb.gov.pl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/255/text.pdf#2-4
+strona: https://eli.gov.pl/eli/DU/2026/255/ogl
+akt: wzoru formularza wniosku o pozwolenie na budowę
+kotwica: o pozwolenie na budowę (PB-1)
+uwaga: Dom jednorodzinny często wystarczy zgłosić, bez pozwolenia. Służy do tego druk PB-2 albo e-budownictwo.
+sposob: zw
+linie: etykiety
+przygotuj: projekt od architekta w 3 egzemplarzach; oświadczenie PB-5 o prawie do działki; decyzja o warunkach zabudowy, jeśli nie ma planu miejscowego; identyfikator działki
+==
+
+1:0 | Urząd | Starosta albo prezydent miasta na prawach powiatu, np. „Starosta Piaseczyński”.
+1:13-1:22 | | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres niż ten wyżej.
+1:22 | Adres do e-Doręczeń | Skrzynka e-Doręczeń, zaczyna się od AE:PL. Nie masz jej? Zostaw puste.
+1:23 | Pełnomocnik | Zaznacz, jeśli ktoś prowadzi za Ciebie całą sprawę, np. architekt.
+1:24 | Pełnomocnik do doręczeń | Zaznacz, jeśli ktoś ma tylko odbierać za Ciebie listy.
+2:0-2:12 | | Wypełnij tylko, jeśli ktoś załatwia budowę za Ciebie. Sam? Zostaw puste.
+2:13 | Nowa budowa | Zaznacz, jeśli budujesz od zera, np. dom.
+2:14 | Rozbudowa | Zaznacz, jeśli powiększasz istniejący budynek na boki.
+2:15 | Nadbudowa | Zaznacz, jeśli dodajesz piętro.
+2:16 | Odbudowa | Zaznacz, jeśli odtwarzasz zniszczony budynek.
+2:17 | Inne roboty | Zaznacz, jeśli żaden z powyższych punktów nie pasuje.
++ 2 13.4 50.6 78 5 | Nazwa zamierzenia | Krótko, co budujesz, np. „Budowa domu jednorodzinnego z garażem”. | projekt budowlany
+2:25 | Identyfikator działki | Długi numer działki, np. 126101_1.0005.123/4. Znajdziesz go na geoportal.gov.pl. | geoportal.gov.pl
+-2:26-2:29
++ 2 13.4 78.1 1.4 1.0 ptak | Oświadczenie o prawie do działki | Zaznacz, bo to druk obowiązkowy. W aplikacji znajdziesz go jako PB-5.
++ 2 13.4 79.6 1.4 1.0 ptak | Pełnomocnictwo | Zaznacz, jeśli działa za Ciebie pełnomocnik. Opłata to 17 zł.
++ 2 13.4 83.6 1.4 1.0 ptak | Potwierdzenie opłaty skarbowej | Zaznacz, jeśli musisz zapłacić. Budownictwo mieszkaniowe jest zwolnione z opłaty.
++ 2 13.4 86.4 1.4 1.0 ptak | Projekt budowlany | Zaznacz, bo projekt jest obowiązkowy. Na papierze składa się 3 egzemplarze.
+2:30 | Decyzja o warunkach zabudowy | Zaznacz, jeśli dla działki nie ma planu miejscowego. Decyzję wydaje gmina.
+2:31 | Inne załączniki | Zaznacz, jeśli dołączasz coś jeszcze, np. opinie lub uzgodnienia.
+2:32 | Jakie inne załączniki | Wypisz nazwy dołączonych dokumentów.
+-3:0
++ 3 13.4 13.6 71 1.5 podpis | Podpis i data | Czytelny podpis długopisem i dzisiejsza data.

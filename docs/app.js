@@ -123,6 +123,8 @@ const naTelefonie = () => navigator.standalone === false && !matchMedia('(displa
 const teksty = (...x) => L.doSzukania(x.join(' ') + ' ' + x.map(y => t(y)).join(' '));
 
 // --- ekrany
+/** Skąd pochodzi wzór albo opis sprawy: kto go wydał i gdzie to sprawdzić u źródła. */
+const zrodlo = (tytul, wydawca, wersja, sprawdzono, plik, adres) => ramka(naglowek(tytul), wydawca && h('div', null, h('small', null, 'Źródło'), h('div', null, surowy(wydawca))), para('Wersja', wersja), para('Ostatnio porównane ze źródłem', sprawdzono && L.dataPl(sprawdzono)), plik && link(plik, 'Otwórz oryginalny druk', 'obrys'), link(adres, 'Otwórz stronę urzędu', 'obrys'));
 const pamiec = {szukaj: '', sprawy: '', kat: 'Popularne', urzad: '', rodzaj: 'gmina'};
 const EKRANY = {
   start: () => {
@@ -151,7 +153,7 @@ const EKRANY = {
       zacz && h('button.tekstowy', {onclick: () => okno('Usunąć wpisane dane?', 'Formularz będzie znowu pusty. Tego nie da się cofnąć.', 'Usuń dane', () => { usunSzkic(id); rysuj(true); })}, 'Usuń wpisane dane'),
       J.kod !== 'pl' && uwaga(DRUK_PO_POLSKU), d.trybOpis && uwaga(d.trybOpis), d.przygotuj?.length > 0 && ramka(naglowek('Przygotuj, zanim zaczniesz'), punkty(d.przygotuj)),
       ramka(para('Kiedy', d.kiedy), para('Gdzie', d.gdzie), para('Warto wiedzieć', d.uwaga)), sp.length > 0 && [naglowek('Do jakiej sprawy'), sp.map(wierszSprawy)],
-      h('small', null, `Wzór: ${d.wersja}`), link(d.strona, 'Zobacz stronę urzędu'))];
+      zrodlo('Skąd jest ten wzór', d.wydawca, d.wersja, i.sprawdzono, d.plik, d.strona))];
   },
   sprawy: () => {
     const l = h('div.lista'), kat = h('div.zetony'), pokaz = () => {
@@ -165,12 +167,12 @@ const EKRANY = {
     const s = D.sprawy.find(x => x.id === id); if (!s) return EKRANY.sprawy(); const d = (s.dokumenty ?? []).map(x => D.ix.dokumenty.find(y => y.id === x)).filter(x => x && L.stan(x) !== 'PRZYSZLY'), e = s.email;
     const droga = (n, tak, opis, akcja) => h('div.droga', null, h('span.znak' + (tak ? '.tak' : ''), {role: 'img', 'aria-label': tak ? 'Tak' : 'Nie'}, ik(tak ? 'ok' : 'zamknij')), h('div', null, h('b', null, n), opis, akcja)), tekst = x => x && h('p', null, x);
     return [pasek(''), strona(h('h1', null, s.nazwa), s.nieaktualna && uwaga('Urząd zmienił stronę z tą sprawą. Zanim pójdziesz, porównaj kwoty i terminy ze źródłem.', true, link(s.zrodlo, 'Otwórz stronę urzędu', 'obrys')), h('p', null, s.kto ?? ''),
-      ramka(para('Koszt', s.koszt), para('Termin', s.termin), para('Ile się czeka', s.czas)), s.przygotuj?.length > 0 && ramka(naglowek('Co przygotować'), punkty(s.przygotuj)), d.length > 0 && [naglowek('Dokumenty do wypełnienia'), d.map(numerek)],
+      ramka(para('Koszt', s.koszt), para('Termin', s.termin), para('Ile się czeka', s.czas)), s.kroki?.length > 0 && ramka(naglowek('Krok po kroku'), h('ol.kroki', null, s.kroki.map(k => h('li', null, k)))), s.przygotuj?.length > 0 && ramka(naglowek('Co przygotować'), punkty(s.przygotuj)), d.length > 0 && [naglowek('Dokumenty do wypełnienia'), d.map(numerek)],
       ramka(naglowek('Jak to załatwić'), droga('Przez internet', !!s.online, tekst(s.online ? s.onlineOpis : 'Tej sprawy nie załatwisz online.'), s.online && link(s.online, 'Otwórz stronę')),
         s.mobywatel && droga('W aplikacji mObywatel', true, [h('p', null, surowy(t('Wybierz kolejno: {0}.', s.mobywatel.gdzie))), tekst(s.mobywatel.opis)], link(MOBYWATEL, 'Otwórz mObywatel')),
         e?.rodzaj === 'tak' ? droga('E-mailem', true, [h('p', null, surowy(e.adres)), tekst(e.opis)], link('mailto:' + e.adres, 'Napisz wiadomość')) : e?.rodzaj === 'opis' ? droga('E-mailem', true, tekst(e.opis)) : e?.rodzaj === 'pytania' ? droga('E-mailem', false, h('p', null, surowy(t('Tylko pytania: {0}. Wniosku tak nie złożysz.', e.adres))), link('mailto:' + e.adres, 'Zadaj pytanie')) : droga('E-mailem', false, tekst('Zwykły e-mail nie wystarczy, urząd zostawi taki wniosek bez rozpoznania.')),
-        droga('Osobiście lub pocztą', !!s.gdzie, s.gdzie || s.osobiscie ? [tekst(s.gdzie), tekst(s.osobiscie)] : tekst('Tej sprawy nie załatwia się w okienku.'), s.urzad in L.RODZAJE && h('button.tekstowy', {onclick: () => { pamiec.rodzaj = s.urzad; pamiec.urzad = ''; idz('urzedy'); }}, 'Znajdź urząd'))),
-      s.uwaga && uwaga(s.uwaga), s.sprawdzono && h('small', null, `Sprawdzone ze źródłem ${L.dataPl(s.sprawdzono)}`), link(s.zrodlo, 'Źródło: strona urzędu'))];
+        droga('Osobiście lub pocztą', !!s.gdzie, s.gdzie || s.osobiscie ? [tekst(s.gdzie), tekst(s.osobiscie)] : tekst('Tej sprawy nie załatwia się w okienku.'), s.urzad in L.RODZAJE && h('button.tekstowy', {onclick: () => { pamiec.rodzaj = s.urzad; pamiec.urzad = ''; pamiec.wPoblizu = true; idz('urzedy'); }}, 'Znajdź urząd'))),
+      s.uwaga && uwaga(s.uwaga), zrodlo('Skąd są te informacje', s.wydawca, '', s.sprawdzono, '', s.zrodlo))];
   },
   urzedy: async () => {
     const wsz = await D.urzedy(), {Mapa} = await import('./mapa.js'), miejsce = h('div.miejsce'), zet = h('div.zetony'), mapa = new Mapa({h, ik, t, surowy, link, P, L, okno, przyciskIk, kod: () => J.kod});
@@ -182,6 +184,7 @@ const EKRANY = {
       const x = tego.filter(u => L.pasuje(w, u.szukane)).sort((a, b) => L.uprosc(b.miasto).startsWith(L.uprosc(w.trim())) - L.uprosc(a.miasto).startsWith(L.uprosc(w.trim())));
       miejsce.className = 'lista'; miejsce.replaceChildren(...[pasz, !x.length && h('p', null, 'Nie ma tu takiego urzędu. Sprawdź pisownię albo wpisz nazwę powiatu, bo niektóre urzędy obsługują kilka gmin.'), ...x.slice(0, 60).map(u => ramka(h('b', null, surowy(u.nazwa)), h('div', null, surowy(L.adresPocztowy(u))), u.ade && h('small', null, surowy('e-Doręczenia: ' + u.ade)), mapa.przyciski(u))), x.length > 60 && h('small', null, `Pokazuję 60 z ${x.length}. Doprecyzuj miejscowość.`), h('small', null, 'Dane: Katalog Podmiotów Publicznych, dane.gov.pl. Przed wizytą zadzwoń i sprawdź godziny przyjęć.')].filter(Boolean));
     };
+    if (pamiec.wPoblizu) { pamiec.wPoblizu = false; mapa.lokalizuj(); }
     pokaz(); return Object.assign(h('main.mapowy', null, h('h1', null, 'Znajdź urząd'), szukajka(pamiec.urzad, w => { pamiec.urzad = w; pokaz(); }, 'Miasto, gmina lub kod pocztowy'), zet, miejsce), {koniec: () => mapa.koniec()});
   },
   powiadomienia: () => {

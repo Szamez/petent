@@ -1,0 +1,24 @@
+nazwa: Odstąpienie od umowy
+skrot: Zwrot
+krotko: Zwrot zakupów z internetu w 14 dni
+kategoria: Zakupy i długi
+wersja: Dz.U. 2026 poz. 1244
+kiedy: Do 14 dni od odebrania paczki kupionej przez internet lub telefon.
+gdzie: Sprzedawca, listem lub e-mailem
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf#24
+strona: https://eli.gov.pl/eli/DU/2026/1244/ogl
+akt: ustawy o prawach konsumenta
+kotwica: WZÓR FORMULARZA ODSTĄPIENIA OD UMOWY
+uwaga: Nie musisz podawać powodu. Rzecz odsyłasz do 14 dni od wysłania tego pisma, a sprzedawca ma 14 dni na oddanie pieniędzy.
+sposob: zw
+czysto: 1
+przygotuj: numer i data zamówienia; adres sprzedawcy; dane z potwierdzenia zakupu
+==
+
++ 1 8.5 7.6 70 3.2 | Sprzedawca | Nazwa sklepu, adres i e-mail. Znajdziesz je w regulaminie lub na fakturze. | potwierdzenie zamówienia
++ 1 29 20.9 62 1.8 | Co zwracasz | Nazwa rzeczy i numer zamówienia. | potwierdzenie zamówienia
++ 1 34 23 57 1.8 | Data zakupu i odbioru | Np. „zakup 2 stycznia 2027, odbiór 5 stycznia 2027”. | potwierdzenie zamówienia
++ 1 33.5 25.1 57.5 1.8 | Imię i nazwisko | Twoje imię i nazwisko, takie jak w zamówieniu.
++ 1 27 27.3 64 1.8 | Adres | Twój adres: ulica, numer, kod i miejscowość.
++ 1 67.5 29.2 23.5 2.2 podpis | Podpis | Podpisz tylko na papierze. W e-mailu podpis nie jest potrzebny.
++ 1 14 31.6 30 1.8 | Data | Dzień wysłania pisma. | | data

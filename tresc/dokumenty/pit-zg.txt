@@ -1,0 +1,23 @@
+nazwa: PIT/ZG
+krotko: Załącznik: dochody z pracy lub inwestycji za granicą
+kategoria: Podatki
+wersja: PIT/ZG(8)
+kiedy: Razem z rocznym PIT, jeśli zarabiałeś za granicą. Na każdy kraj osobny załącznik.
+gdzie: Urząd skarbowy, razem z zeznaniem PIT-36, PIT-38 lub PIT-39
+wzor: https://www.podatki.gov.pl/media/jlvjafcd/pit_zg_-8-07-1.pdf
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit_zg
+sposob: num
+uwaga: Kwoty przelicz na złote po średnim kursie NBP z ostatniego dnia roboczego przed dniem wypłaty lub zapłaty.
+przygotuj: zagraniczne rozliczenie roczne; paski wypłat; tabela kursów NBP
+==
+6 | Państwo | Kraj, w którym zarobiłeś, np. SZWECJA.
+7 | Kod kraju | Dwie litery, np. SE dla Szwecji albo DE dla Niemiec. | | tekst
+8,12,15,18,21,24 | | Dochód z kraju, w którym umowa z Polską zwalnia go z podatku. Podnosi tylko stawkę od polskich zarobków. | zagraniczne rozliczenie
+9,13,16,19,22,25 | | Dochód z kraju, w którym od polskiego podatku odliczasz podatek zapłacony tam. | zagraniczne rozliczenie
+10,14,17,20,23,26 | | Podatek zapłacony w innym kraju, przeliczony na złote. | zagraniczne potwierdzenie podatku
+27 | Dochód z firmy na podatku liniowym | Tylko dla przedsiębiorców na podatku liniowym. Zwykle puste.
+29 | Dochód z akcji i funduszy | Zysk ze sprzedaży akcji lub funduszy za granicą. | wyciąg od brokera
+31 | Dochód z kryptowalut | Zysk z kryptowalut uzyskany za granicą. | historia transakcji z giełdy
+33 | Dochód ze sprzedaży nieruchomości | Zysk ze sprzedaży mieszkania lub domu za granicą. | umowa sprzedaży
+28,30,32,34 | | Podatek zapłacony w innym kraju, przeliczony na złote. | zagraniczne potwierdzenie podatku

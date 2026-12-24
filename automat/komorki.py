@@ -48,6 +48,7 @@ def strona(pg,pl,linie=""):
     znaki=[(c["x0"]*S,c["top"]*S,(c["x1"]-c["x0"])*S,(c["bottom"]-c["top"])*S) for c in pl.chars if c["text"] in PTAK or (c["text"]=="(cid:1)" and "ding" in c["fontname"]) or c["text"]=="\uf0ff"]
     def opcje(x,y,w,hh):
         P_=sorted([z for z in znaki if x<=z[0]+z[2]/2<=x+w and y<=z[1]+z[3]/2<=y+hh],key=lambda z:(round((z[1]+z[3]/2)/9),z[0])); o=[]
+        P_=[z for i,z in enumerate(P_) if not any(abs(z[0]-q[0])<6 and abs(z[1]-q[1])<6 for q in P_[:i])]   # druki z Dziennika Ustaw bywają nałożone na siebie dwa razy
         for i,z in enumerate(P_):
             cy=z[1]+z[3]/2; nx=min([q[0] for q in P_ if q[0]>z[0]+2 and abs(q[1]-z[1])<9] or [x+w])
             t=" ".join(q["text"] for q in words if z[0]+z[2]*.7<q["x0"]*S<nx-2 and abs((q["top"]+q["bottom"])/2*S-cy)<11 and q["text"] not in PTAK and q["text"]!="(cid:1)")

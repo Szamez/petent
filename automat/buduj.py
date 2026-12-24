@@ -54,7 +54,7 @@ def zakres(sel, ids):
     for s in sel.split(","):
         s = s.strip()
         if s.endswith(":*"): out += [i for i in ids if i.startswith(s[:-1])]
-        elif re.fullmatch(r"(\d+:)?\d+-(\d+:)?\d+", s) :
+        elif re.fullmatch(r"(\d+:|[A-Z]?/)?\d+-(\d+:|[A-Z]?/)?\d+", s) :
             a, b = s.split("-")
             if a not in ids or b not in ids: raise ValueError(f"brak rubryki {s}")
             out += ids[ids.index(a):ids.index(b)+1]
@@ -175,6 +175,11 @@ def rubryki(pdf, h, linie, wzorzec=None):
         if not l: continue
         c = [x.strip() for x in l.split("|")]
         if l[0] == "-": u = set(cele(zakres(l[1:], ids0))); out = [p for p in out if p["id"] not in u]; continue
+        if l[0] == "&":                           # jedna data lub numer pocięte na kilka grup kratek
+            i = cele(zakres(c[0][1:], ids0)); qs = sorted((p for p in out if p["id"] in i), key=lambda p: p["x"]); out = [p for p in out if p["id"] not in i]
+            if not qs: continue
+            ile += 1; c += [""]*4; a = qs[0]
+            out.append(dict(id=f"r{ile}", s=a["s"], x=a["x"], y=min(q["y"] for q in qs), w=round(max(q["x"]+q["w"] for q in qs)-a["x"], 4), h=max(q["h"] for q in qs), t=c[1], o=c[2], p=c[3], typ=c[4] or "tekst", sek=a["sek"], k=sorted(k for q in qs for k in q.get("k") or [[q["x"], q["w"]]]))); continue
         if l[0] == "+":
             a = c[0][1:].split(); s, x, y, w, hh = int(a[0])-1, *[float(z)/100 for z in a[1:5]]; ta_sama(s); ile += 1; c += [""]*5
             p = dict(id=f"r{ile}", s=s, x=round(x, 4), y=round(y, 4), w=round(w, 4), h=round(hh, 4), t=c[1], o=c[2], p=c[3], typ=c[4] or next((z for z in a[5:] if "=" not in z), "tekst"), sek="")
@@ -185,8 +190,8 @@ def rubryki(pdf, h, linie, wzorzec=None):
             s = int(c[0][1:])-1; ta_sama(s); ile += 1; op = []
             for o in c[1].split(";"):
                 o, _, n = o.partition("@")
-                r = prostokat(strony[s], "tak/nie", int(n)) if n else prostokat(strony[s], o)
-                if n: r["w"] = round(r["w"]*.43, 4); r["x"] = round(r["x"]+(r["w"]/.43*.57 if o == "nie" else 0), 4)
+                tn = n and o in ("tak", "nie"); r = prostokat(strony[s], "tak/nie" if tn else o, int(n or 1))
+                if tn: r["w"] = round(r["w"]*.43, 4); r["x"] = round(r["x"]+(r["w"]/.43*.57 if o == "nie" else 0), 4)
                 op.append(dict(r, t=o))
             b = [min(o[z] for o in op) for z in "xy"]
             out.append(dict(id=f"r{ile}", s=s, x=b[0], y=b[1], w=round(max(o["x"]+o["w"] for o in op)-b[0], 4), h=round(max(o["y"]+o["h"] for o in op)-b[1], 4), t=c[2], o=c[3], p="", typ="skresl", op=op, sek="")); continue
@@ -201,6 +206,10 @@ def rubryki(pdf, h, linie, wzorzec=None):
             if c[3]: p["p"] = c[3]
             if c[4]: p["typ"] = c[4]
     if wzorzec and brak > max(3, (.6 if sposob == "num" else .3)*proby): raise ValueError(f"nie udało się przenieść {brak} z {proby} objaśnień")
+    for p in out:
+        if p["typ"] == "data" and len(p.get("k", [])) == 10: p["k"] = [p["k"][i] for i in ((8, 9, 5, 6, 0, 1, 2, 3) if h.get("daty") == "rmd" else (0, 1, 3, 4, 6, 7, 8, 9))]   # bez kratek na kreski; „rmd”: druk ma kolejność rok/miesiąc/dzień
+        if len(p.get("k", [])) == 1 and p["k"][0][1] > .1: del p["k"]     # jedna szeroka „kratka” to zwykła ramka
+        if h.get("czysto"): p.pop("wz", None); p["sek"] = ""     # tekst druku jest dwujęzyczny albo nieczytelny dla automatu
     out.sort(key=lambda p: (p["s"], round(p["y"]*70), p["x"]))
     return [{k: v for k, v in p.items() if v not in ("", None)} for p in out], meta
 
@@ -217,6 +226,7 @@ def sprawdz_dok(d):
     for p in d["pola"]:
         assert 0 <= p["s"] < n and 0 <= p["x"] < 1 and 0 <= p["y"] < 1 and p["x"]+p["w"] <= 1.01 and p["y"]+p["h"] <= 1.01 and p["w"] > 0 and p["h"] > 0, f"rubryka poza stroną {p['id']}"
         assert p.get("t") and p.get("o"), f"rubryka bez opisu {p['id']}"
+        assert p.get("op") or p["typ"] not in ("opcje", "skresl"), f"wybór bez kwadratów {p['id']}"
 
 def dokument(id_, pdf, kat=None, wzorzec=None):
     h, linie = naglowek((T/"dokumenty"/f"{id_}.txt").read_text()); poz, meta = rubryki(str(pdf), h, linie, wzorzec)

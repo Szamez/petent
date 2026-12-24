@@ -1,0 +1,48 @@
+nazwa: SD-3
+krotko: Spadek lub darowizna od dalszej rodziny i obcych osób
+kategoria: Podatki
+wersja: SD-3(6)
+kiedy: Miesiąc od otrzymania darowizny albo od uprawomocnienia się spadku.
+gdzie: Urząd skarbowy wskazany w objaśnieniach na druku
+wzor: https://www.podatki.gov.pl/media/q2olae3x/sd-3-06-015.pdf
+strona: https://www.podatki.gov.pl/podatki-osobiste/sd/formularze-sd/
+link: media/[^ ]*sd-3-
+rozbij: 51,56,61,66,72,78
+sposob: num
+uwaga: Podatku nie liczysz sam. Urząd przyśle decyzję z kwotą. Przy majątku od małżonka, rodziców, dzieci lub rodzeństwa użyj SD-Z2.
+przygotuj: PESEL swój i darczyńcy lub zmarłego; umowa darowizny albo postanowienie o spadku; wartość majątku; dowody długów i kosztów pogrzebu
+==
+4 | Data powstania obowiązku podatkowego | Przy darowiźnie zwykle dzień jej otrzymania, przy spadku dzień uprawomocnienia się postanowienia sądu lub rejestracji aktu poświadczenia.
+7 | Rodzaj zeznania | Składasz tylko za siebie? Zaznacz „odrębne”.
+24 | PESEL lub NIP darczyńcy albo zmarłego | Numer osoby, od której pochodzi majątek. | PESEL darczyńcy lub zmarłego
+25 | Rodzaj zbywcy | Zwykle „osoba fizyczna”.
+38 | Jak dostałeś majątek | Zaznacz właściwy kwadrat, np. darowizna albo dziedziczenie.
+39 | Zniesienie współwłasności | Zaznacz tylko, jeśli dotyczy jednego z tych rzadszych przypadków.
+43 | Dokument potwierdzający nabycie | Zaznacz dokument, który masz, np. umowę albo orzeczenie sądu.
+52,57,62,67,73,79,84,89 | Udział zbywcy | Jaką część tej rzeczy miała osoba, od której ją dostałeś, np. 1/1 albo 1/2.
+54,59,64,69,75,81,86,91 | Twój udział | Jaką część tej rzeczy dostałeś, np. 1/1 albo 1/3.
+53,58,63,68,74,80 | Adres | Gdzie znajduje się ta rzecz lub nieruchomość.
+55,60,65,70,76,82,87,92 | Wartość w złotych | Wartość rynkowa Twojego udziału. | ogłoszenia podobnych rzeczy lub wycena | tekst
+71,77 | W tym budynek mieszkalny | Ile z tej kwoty przypada na sam budynek.
+83 | Środki pieniężne | Tu zgłaszasz darowaną lub odziedziczoną gotówkę. Kwotę wpisz w ostatniej kolumnie. | potwierdzenie przelewu
+85 | Nazwa banku | Bank, z którego pochodzą pieniądze.
+88 | Jednostki funduszu | Tu wpisujesz jednostki funduszu inwestycyjnego. | wyciąg z funduszu
+90 | Nazwa towarzystwa funduszy | Firma, która prowadzi fundusz. | wyciąg z funduszu
++ 3 8.7 16.4 25.8 2.6 | Inna rzecz | Wszystko, czego nie ma w wierszach wyżej, np. biżuteria lub udziały w firmie.
++ 3 44.4 15.4 23.8 3.6 | Adres | Gdzie znajduje się ta rzecz lub nieruchomość.
++ 3 79 15.4 16.8 3.6 | Wartość w złotych | Wartość rynkowa Twojego udziału. | ogłoszenia podobnych rzeczy lub wycena
++ 3 8.7 20.7 25.8 2.6 | Inna rzecz | Wszystko, czego nie ma w wierszach wyżej, np. biżuteria lub udziały w firmie.
++ 3 44.4 19.6 23.8 3.6 | Adres | Gdzie znajduje się ta rzecz lub nieruchomość.
++ 3 79 19.6 16.8 3.6 | Wartość w złotych | Wartość rynkowa Twojego udziału. | ogłoszenia podobnych rzeczy lub wycena
+93 | Łączna wartość majątku | Suma ostatniej kolumny z tabeli wyżej. | kalkulator | tekst
++ 3 8.7 48.3 48 4.8 | Dług lub koszt | Np. koszty pogrzebu, kredyt zmarłego albo koszt leczenia.
++ 3 57.4 48.3 14 4.8 | Kwota długu | Kwota w złotych. | rachunki i umowy
++ 3 71.8 48.3 23.8 4.8 | Dowód długu | Co dołączasz, np. „faktura za pogrzeb”.
++ 3 8.7 53.7 48 4.8 | Dług lub koszt | Np. koszty pogrzebu, kredyt zmarłego albo koszt leczenia.
++ 3 57.4 53.7 14 4.8 | Kwota długu | Kwota w złotych. | rachunki i umowy
++ 3 71.8 53.7 23.8 4.8 | Dowód długu | Co dołączasz, np. „faktura za pogrzeb”.
+94 | Suma długów | Suma kwot z tabeli wyżej. | kalkulator | tekst
+95 | Długi przypadające na Ciebie | Część długów odpowiadająca Twojemu udziałowi. | kalkulator | tekst
+96 | Czysta wartość | Wartość majątku minus Twoja część długów. | kalkulator | kwota
+97 | Kim był dla Ciebie zbywca | Np. „wujek”, „kuzynka” albo „osoba obca”. Od tego zależy podatek.
+98,99 | | Majątek od tej samej osoby z ostatnich 5 lat. Jeśli nic nie było, zostaw puste.

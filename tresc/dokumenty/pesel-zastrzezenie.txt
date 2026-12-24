@@ -1,0 +1,39 @@
+nazwa: Zastrzeżenie numeru PESEL
+skrot: PESEL
+krotko: Blokada przed kredytem na Twoje dane i jej cofnięcie
+kategoria: Meldunek i dowód
+wersja: Dz.U. 2023 poz. 2485
+kiedy: Kiedy chcesz, a zwłaszcza po zgubieniu dowodu lub wycieku danych.
+gdzie: Dowolny urząd gminy. Szybciej w mObywatelu, na mobywatel.gov.pl lub w banku
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/2485/text.pdf#2-3
+strona: https://eli.gov.pl/eli/DU/2023/2485/ogl
+akt: wniosków stosowanych przy zastrzeganiu albo cofaniu zastrzeżenia numeru PESEL
+kotwica: Załączniki do rozporządzenia Ministra Cyfryzacji
+uwaga: Zastrzeżenie jest bezpłatne. Cofnij je przed wzięciem kredytu, założeniem konta lub wizytą u notariusza.
+sposob: zw
+czysto: 1
+przygotuj: dowód osobisty lub paszport; numer PESEL
+==
+
+-1:0
+1:1 | PESEL | Jedenaście cyfr numeru, który chcesz zastrzec. | PESEL | pesel
+1:2 | Imię lub imiona | Wszystkie imiona, tak jak w dowodzie. | dowód osobisty | tekst
+1:3 | Nazwisko | Tak jak w dowodzie. | dowód osobisty | tekst
+-1:4-1:8
++ 1 32.45 48.4 33.1 1.9 k=16 | Telefon | Nie musisz go podawać. | | tel
++ 1 32.5 53.7 53 2 | E-mail | Nie musisz go podawać. | | email
++ 1 15.85 63.05 1.5 1.1 ptak | Zgoda na przekazanie kontaktu | Zaznacz, jeśli chcesz, by telefon i e-mail trafiły do rejestru kontaktów. Nie musisz.
++ 1 34.65 65.8 1.5 1.1 ptak | Zgoda na telefon | Zaznacz, jeśli do rejestru ma trafić numer telefonu.
++ 1 62.75 65.8 1.5 1.1 ptak | Zgoda na e-mail | Zaznacz, jeśli do rejestru ma trafić adres e-mail.
++ 1 17.1 82.55 1.5 1.1 ptak | Zastrzegam PESEL | Zaznacz, jeśli chcesz włączyć blokadę.
++ 1 17.1 85.25 1.5 1.1 ptak | Cofam zastrzeżenie | Zaznacz, jeśli chcesz zdjąć blokadę, np. przed kredytem.
+2:0 | Imię opiekuna | Wypełnij tylko, jeśli jesteś opiekunem prawnym lub kuratorem. | | tekst
++ 2 32.7 14 53 2 | Nazwisko opiekuna | Wypełnij tylko, jeśli jesteś opiekunem prawnym lub kuratorem.
+2:1 | Dokument opiekuna | Rodzaj, seria i numer, np. „dowód osobisty ABC 123456”. | | tekst
++ 2 32.8 24.1 53 2 | Imię pełnomocnika | Wypełnij tylko, jeśli zgłasza ktoś za Ciebie. Sam? Zostaw puste.
+2:2 | Nazwisko pełnomocnika | Wypełnij tylko, jeśli zgłasza ktoś za Ciebie. Sam? Zostaw puste. | | tekst
+2:3 | Dokument pełnomocnika | Rodzaj, seria i numer, np. „dowód osobisty ABC 123456”. | | tekst
+2:4 | Dlaczego składa pełnomocnik | Np. choroba lub niepełnosprawność. Sam składasz wniosek? Zostaw puste. | | tekst
+2:5 | Miejscowość | Miejscowość, w której składasz wniosek. | | tekst
+& 2:6-2:8 | Data | Dzisiejsza data. | | data
++ 2 54.3 52.6 28.8 3 podpis | Podpis | Czytelny podpis długopisem.

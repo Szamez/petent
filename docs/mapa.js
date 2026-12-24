@@ -46,6 +46,7 @@ export class Mapa {
       const r = 22, {x, y} = e.point, okno = [[x - r, y - r], [x + r, y + r]]; if (!this.gotowa) return; const f = [...new Set(m.queryRenderedFeatures(okno, {layers: ['urzedy']}).map(q => q.properties.i))].map(i => this.urzedy[i]).filter(Boolean);
       if (f.length) this.wybierz(f); else if (m.queryRenderedFeatures(okno, {layers: ['grupy']}).length) m.easeTo({center: e.lngLat, zoom: m.getZoom() + 2}); else this.wybierz([]);
     });
+    m.on('movestart', e => { if (e.originalEvent) this.przesunieta = true; });
     m.on('moveend', () => { clearTimeout(this.czeka); if (m.getZoom() >= 8.5) this.czeka = setTimeout(() => { const b = m.getBounds(); this.ustal(this.urzedy.filter(u => u.punkt && !(this.klucz(u) in this.znane) && b.contains([u.punkt.lon, u.punkt.lat])).slice(0, 40)); }, 700); });
   }
   dane() {
@@ -60,9 +61,15 @@ export class Mapa {
       e => { koniec(); this.napis(e.code === 1 ? 'Bez zgody na lokalizację mapa działa dalej: przesuń ją sam albo wpisz miejscowość u góry.' : 'Telefon nie podał położenia. Włącz lokalizację i spróbuj jeszcze raz.'); }, {enableHighAccuracy: true, timeout: 20000, maximumAge: 600000});
   }
   async najblizsze() {
-    if (!this.ml) return; const {odleglosc} = this.L, rodzaj = this.urzedy, blisko = n => rodzaj.map(u => [u, this.punkt(u) ?? u.punkt]).filter(x => x[1]).map(([u, p]) => [u, odleglosc(this.ja, p)]).sort((a, b) => a[1] - b[1]).slice(0, n).map(x => x[0]);
+    if (!this.m) return; const {odleglosc} = this.L, rodzaj = this.urzedy, blisko = n => rodzaj.map(u => [u, this.punkt(u) ?? u.punkt]).filter(x => x[1]).map(([u, p]) => [u, odleglosc(this.ja, p)]).sort((a, b) => a[1] - b[1]).slice(0, n).map(x => x[0]);
     // Od razu to, co już wiemy, a po chwili to samo z dokładnymi adresami.
-    const pokaz = () => { this.wybierz(blisko(10).filter(u => this.punkt(u))); const b = new this.ml.LngLatBounds(); [this.ja, ...this.wybrane.slice(0, 3).map(u => this.punkt(u))].forEach(q => b.extend([q.lon, q.lat])); setTimeout(() => { if (!this.m) return; this.m.resize(); this.m.fitBounds(b, {padding: this.plotno.clientHeight / 5, maxZoom: 14}); }, 50); };
+    const pokaz = () => {
+      this.wybierz(blisko(10).filter(u => this.punkt(u))); if (this.przesunieta) return;
+      // Użytkownik na środku, a wokół tyle mapy, żeby zmieściły się cztery najbliższe.
+      const p = this.wybrane.slice(0, 4).map(u => this.punkt(u)), {lat, lon} = this.ja, y = Math.max(.004, ...p.map(q => Math.abs(q.lat - lat))), x = Math.max(.006, ...p.map(q => Math.abs(q.lon - lon)));
+      setTimeout(() => { if (!this.m) return; this.m.resize(); this.m.fitBounds([[lon - x, lat - y], [lon + x, lat + y]], {padding: this.plotno.clientHeight / 8, duration: 500}); }, 50);
+    };
+    this.przesunieta = false;
     pokaz(); const pierwszy = this.wybrane[0]; await this.ustal(blisko(25)); if (this.zyje && rodzaj === this.urzedy && this.wybrane[0] === pierwszy && this.nr === 0) pokaz();
   }
   wybierz(l, nr = 0) {

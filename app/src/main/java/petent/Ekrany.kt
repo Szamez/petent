@@ -109,8 +109,8 @@ val IkonaDokument: ImageVector = ImageVector.Builder("Dokument", 24.dp, 24.dp, 2
 
 /** Kolejność i krótki opis rodzajów dokumentów w menu głównym. */
 val KATEGORIE = linkedMapOf(
-    "Podatki" to "PIT-y, ulgi, kupno auta, darowizny", "Meldunek i dowód" to "Zameldowanie, wymeldowanie, dowód", "Auto" to "Rejestracja pojazdu, prawo jazdy",
-    "ZUS i zdrowie" to "Zasiłki, emerytura, renta, EKUZ", "Sąd i zaświadczenia" to "Księgi wieczyste, niekaralność", "Dom i budowa" to "Zgłoszenie robót, prawo do działki", "Firma" to "Rejestracja i zmiany w CEIDG",
+    "Podatki" to "PIT-y, ulgi, kupno auta, darowizny", "Meldunek i dowód" to "Zameldowanie, dowód, wyjazd, cudzoziemcy", "Auto" to "Rejestracja, auto z zagranicy, prawo jazdy",
+    "ZUS i zdrowie" to "Zasiłki, emerytura, renta, lekarz rodzinny", "Sąd i zaświadczenia" to "Księgi wieczyste, niekaralność", "Dom i budowa" to "Pozwolenie, zgłoszenie robót, koniec budowy", "Zakupy i długi" to "Zwrot zakupów, komornik", "Firma" to "Rejestracja i zmiany w CEIDG",
 )
 fun ile(n: Int, a: String, b: String, c: String) = "$n " + if (n == 1) a else if (n % 10 in 2..4 && n % 100 !in 12..14) b else c
 
@@ -128,6 +128,17 @@ fun ile(n: Int, a: String, b: String, c: String) = "$n " + if (n == 1) a else if
     }
 }
 @Composable fun Punkty(l: List<String>) = Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { l.forEach { Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { Icon(Icons.Filled.Check, null, Modifier.padding(top = 2.dp).size(18.dp), MaterialTheme.colorScheme.primary); Surowy(t(it).replaceFirstChar { c -> c.uppercase() }, style = MaterialTheme.typography.bodyMedium) } } }
+@Composable fun Kroki(l: List<String>) = Column(verticalArrangement = Arrangement.spacedBy(10.dp)) { l.forEachIndexed { i, k -> Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { Surowy("${i + 1}.", Modifier.width(22.dp), MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.titleSmall); Text(k, style = MaterialTheme.typography.bodyMedium) } } }
+/** Skąd pochodzi wzór albo opis sprawy: kto go wydał i gdzie to sprawdzić u źródła. */
+@Composable fun Zrodlo(tytul: String, wydawca: String, wersja: String, sprawdzono: String, plik: String, adres: String) {
+    val www = strona()
+    Ramka {
+        Naglowek(tytul); if (wydawca.isNotEmpty()) Column { Text("Źródło", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant); Surowy(wydawca, style = MaterialTheme.typography.bodyMedium) }
+        Para("Wersja", wersja); if (sprawdzono.isNotEmpty()) Para("Ostatnio porównane ze źródłem", dataPl(sprawdzono))
+        if (plik.isNotEmpty()) OutlinedButton({ www(plik) }, Modifier.fillMaxWidth()) { Text("Otwórz oryginalny druk") }
+        OutlinedButton({ www(adres) }, Modifier.fillMaxWidth()) { Text("Otwórz stronę urzędu") }
+    }
+}
 @Composable fun Para(etykieta: String, t: String) { if (t.isNotBlank()) Column { Text(etykieta, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant); Text(t, style = MaterialTheme.typography.bodyMedium) } }
 @Composable fun strona(): (String) -> Unit { val c = LocalContext.current; return { if ((c.applicationContext as Aplikacja).dane.bezpiecznaStrona(it)) otworz(c, Intent(Intent.ACTION_VIEW, Uri.parse(it))) else nieznany(c) } }
 fun mail(c: android.content.Context, adres: String) = if ((c.applicationContext as Aplikacja).dane.bezpiecznyMail(adres)) otworz(c, Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:$adres"))) else nieznany(c)
@@ -247,7 +258,7 @@ private fun rozmiar(s: String, szer: Int, zwykly: Int) = if (s.none { it in '\u0
             Ramka { Para("Kiedy", d.kiedy); Para("Gdzie", d.gdzie); if (d.uwaga.isNotEmpty()) Para("Warto wiedzieć", d.uwaga) }
             val sp = m.sprawy.filter { id in it.dokumenty }
             if (sp.isNotEmpty()) { Naglowek("Do jakiej sprawy"); sp.forEach { WierszSprawy(it) { idz("sprawa:${it.id}") } } }
-            Column { Text("Wzór: ${d.wersja}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant); TextButton({ www(d.strona) }, contentPadding = PaddingValues(0.dp, 8.dp)) { Text("Zobacz stronę urzędu") } }
+            Zrodlo("Skąd jest ten wzór", d.wydawca, d.wersja, info.sprawdzono, d.plik, d.strona)
         }
     }
 }
@@ -291,6 +302,7 @@ private fun krotkiKoszt(k: String): String { val pl = k.substringBefore('.').sub
             if (s.nieaktualna.isNotEmpty()) Uwaga("Urząd zmienił stronę z tą sprawą. Zanim pójdziesz, porównaj kwoty i terminy ze źródłem.", true, "Otwórz stronę urzędu") { www(s.zrodlo) }
             Text(s.kto, style = MaterialTheme.typography.bodyLarge)
             Ramka { Para("Koszt", s.koszt); Para("Termin", s.termin); Para("Ile się czeka", s.czas) }
+            if (s.kroki.isNotEmpty()) Ramka { Naglowek("Krok po kroku"); Kroki(s.kroki) }
             if (s.przygotuj.isNotEmpty()) Ramka { Naglowek("Co przygotować"); Punkty(s.przygotuj) }
             val d = s.dokumenty.mapNotNull { x -> m.dokumenty.find { it.id == x } }.filter { it.stan() != Stan.PRZYSZLY }
             if (d.isNotEmpty()) { Naglowek("Dokumenty do wypełnienia"); d.forEach { Numerek(it, it.id in m.szkice) { idz("dok:${it.id}") } } }
@@ -313,21 +325,21 @@ private fun krotkiKoszt(k: String): String { val pl = k.substringBefore('.').sub
                 Droga("Osobiście lub pocztą", s.gdzie.isNotEmpty(), listOf(s.gdzie, s.osobiscie).filter { it.isNotEmpty() }.joinToString("\n").ifEmpty { "Tej sprawy nie załatwia się w okienku." }, if (s.urzad in RODZAJE) "Znajdź urząd" else null) { urzad(s.urzad) }
             }
             if (s.uwaga.isNotEmpty()) Uwaga(s.uwaga)
-            Column { if (s.sprawdzono.isNotEmpty()) Text("Sprawdzone ze źródłem ${dataPl(s.sprawdzono)}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant); TextButton({ www(s.zrodlo) }, contentPadding = PaddingValues(0.dp, 8.dp)) { Text("Źródło: strona urzędu") } }
+            Zrodlo("Skąd są te informacje", s.wydawca, "", s.sprawdzono, "", s.zrodlo)
         }
     }
 }
 
 // --- urzędy
-@Composable fun EkranUrzedow(m: Magazyn, rodzaj: String, zmien: (String) -> Unit) {
-    var w by rememberSaveable { mutableStateOf("") }; val c = LocalContext.current; val www = strona(); val wszystkie by produceState<List<Urzad>?>(null, m.wersja) { value = m.urzedy() }
+@Composable fun EkranUrzedow(m: Magazyn, rodzaj: String, wPoblizu: Boolean = false, zuzyte: () -> Unit = {}, zmien: (String) -> Unit) {
+    val odRazu = remember { wPoblizu }; var w by rememberSaveable { mutableStateOf("") }; LaunchedEffect(Unit) { if (odRazu) w = ""; zuzyte() }; val c = LocalContext.current; val www = strona(); val wszystkie by produceState<List<Urzad>?>(null, m.wersja) { value = m.urzedy() }
     val tego = remember(wszystkie, rodzaj) { wszystkie?.filter { it.rodzaj == rodzaj } }
     Column(Modifier.fillMaxSize().padding(20.dp, 12.dp, 20.dp, 0.dp), Arrangement.spacedBy(10.dp)) {
         Text("Znajdź urząd", Modifier.padding(vertical = 7.dp).semantics { heading() }, style = MaterialTheme.typography.headlineMedium)
         Szukajka(w, { w = it }, "Miasto, gmina lub kod pocztowy")
         Row(Modifier.horizontalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp)) { RODZAJE.forEach { (k, n) -> FilterChip(k == rodzaj, { zmien(k) }, { Text(n) }) } }
         if (rodzaj == "paszporty") Text("Paszport wyrobisz też w terenowych punktach paszportowych. Ich adresy są na stronie urzędu wojewódzkiego.", style = MaterialTheme.typography.bodySmall)
-        if (tego == null) CircularProgressIndicator() else if (w.isBlank()) MapaUrzedow(m, tego, Modifier.weight(1f).padding(bottom = 12.dp)) else LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        if (tego == null) CircularProgressIndicator() else if (w.isBlank()) MapaUrzedow(m, tego, odRazu, Modifier.weight(1f).padding(bottom = 12.dp)) else LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             val x = tego.filter { pasuje(w, it.szukane) }.sortedBy { if (uprosc(it.miasto).startsWith(uprosc(w.trim()))) 0 else 1 }
             if (x.isEmpty()) item { Text("Nie ma tu takiego urzędu. Sprawdź pisownię albo wpisz nazwę powiatu, bo niektóre urzędy obsługują kilka gmin.", style = MaterialTheme.typography.bodyMedium) }
             items(x.take(60)) { u ->

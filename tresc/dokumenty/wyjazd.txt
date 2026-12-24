@@ -1,0 +1,40 @@
+nazwa: Zgłoszenie wyjazdu za granicę
+skrot: Wyjazd
+krotko: Wyjazd na stałe lub na dłużej niż 6 miesięcy
+kategoria: Meldunek i dowód
+wersja: Dz.U. 2022 poz. 2070
+kiedy: Najpóźniej w dniu wyjazdu z Polski.
+gdzie: Urząd gminy, w której mieszkasz, lub gov.pl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2022/2070/text.pdf#14-15
+strona: https://www.gov.pl/gov/zglos-wyjazd-za-granice
+akt: formularzy stosowanych przy wykonywaniu obowiązku meldunkowego
+kotwica: of leaving the territory of the
+uwaga: Wyjazd na stałe wymeldowuje Cię z pobytu stałego i czasowego. Do każdego kraju jest ten sam druk, w Unii i poza nią.
+sposob: zw
+czysto: 1
+przygotuj: dowód osobisty lub paszport; pełnomocnictwo, jeśli działasz za kogoś
+==
+
+1:0 | Nazwisko | Nazwisko osoby, która wyjeżdża. | | tekst
+1:1 | Imię lub imiona | Wszystkie imiona, tak jak w dowodzie. | dowód osobisty | tekst
+& 1:2-1:4 | PESEL | Jedenaście cyfr numeru PESEL. | PESEL | pesel
+& 1:5-1:8 | Data urodzenia | Dzień, miesiąc i rok. | dowód osobisty | data
+1:9 | Miejsce urodzenia | Miejscowość wpisana w dowodzie. | dowód osobisty | tekst
+1:10 | Kraj urodzenia | Np. Polska. | | tekst
+& 1:11-1:30 | Telefon | Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje. | | tel
++ 1 32.2 58.6 51.4 1.9 | E-mail | Nie musisz go podawać. | | email
++ 1 15.35 63.55 1.5 1.1 ptak | Zgoda na przekazanie kontaktu | Zaznacz, jeśli chcesz, by telefon i e-mail trafiły do rejestru kontaktów. Nie musisz.
++ 1 18.45 69.05 1.5 1.1 ptak | Zgoda na telefon | Zaznacz, jeśli do rejestru ma trafić numer telefonu.
++ 1 55.35 69.05 1.5 1.1 ptak | Zgoda na e-mail | Zaznacz, jeśli do rejestru ma trafić adres e-mail.
++ 1 31.95 85.85 1.5 1.1 ptak | Wyjazd na stałe | Zaznacz, jeśli nie planujesz wracać. Urząd wymelduje Cię z pobytu stałego i czasowego.
++ 1 31.95 87.45 1.5 1.1 ptak | Wyjazd czasowy | Zaznacz, jeśli wyjeżdżasz na dłużej niż 6 miesięcy, ale chcesz wrócić. Meldunek stały zostaje, czasowy przepada.
+& 2:0-2:2 | Data wyjazdu | Dzień, w którym opuszczasz Polskę. | | data
+2:3 | Kraj wyjazdu | Np. Niemcy, Norwegia albo Wielka Brytania. | | tekst
+& 2:4-2:6 | Pobyt od | Wypełnij tylko przy wyjeździe czasowym. | | data
+& 2:7-2:9 | Pobyt do | Planowana data powrotu. Wypełnij tylko przy wyjeździe czasowym. | | data
+2:10 | Nazwisko pełnomocnika | Wypełnij tylko, jeśli zgłasza ktoś za Ciebie. Sam? Zostaw puste. | | tekst
+2:11 | Imię pełnomocnika | Wypełnij tylko, jeśli zgłasza ktoś za Ciebie. Sam? Zostaw puste. | | tekst
+2:12 | Miejscowość | Miejscowość, w której składasz zgłoszenie. | | tekst
+& 2:13-2:15 | Data | Dzisiejsza data. | | data
+2:16 | Podpis | Czytelny podpis długopisem. | | podpis
+-2:17-2:21

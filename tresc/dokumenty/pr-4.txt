@@ -1,0 +1,17 @@
+nazwa: PR-4
+krotko: Bezpłatna rehabilitacja z ZUS
+kategoria: ZUS i zdrowie
+wersja: wzór z zus.pl
+kiedy: Gdy choroba grozi utratą zdolności do pracy, a leczenie może to odwrócić.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-pr-4
+link: Pobierz plik "Wniosek PR-4
+sposob: zw
+uwaga: Wniosek wystawia lekarz, który Cię leczy. Ty wypełniasz tylko swoje dane na dwóch pierwszych stronach.
+przygotuj: PESEL; wyniki badań; konsultacje lekarskie
+==
+1:9 | Inny profil rehabilitacji | Wpisz tylko, jeśli zaznaczyłeś „innych prowadzonych przez ZUS”.
+2:6 | Zawód wykonywany | Czym zajmujesz się teraz w pracy.
+2:7 | Zawód wyuczony | Zawód ze szkoły lub studiów.
+-5:*
++ 2 43 58.4 49.5 4.3 podpis | Podpis | Czytelny podpis długopisem.

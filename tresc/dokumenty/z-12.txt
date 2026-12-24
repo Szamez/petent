@@ -1,0 +1,21 @@
+nazwa: Z-12
+krotko: Zasiłek pogrzebowy
+kategoria: ZUS i zdrowie
+wersja: wzór z zus.pl
+kiedy: Do 12 miesięcy od dnia śmierci.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-z-12
+link: Pobierz plik "Wniosek Z-12
+sposob: zw
+uwaga: Zasiłek wynosi 7000 zł. Osoba spoza rodziny dostaje zwrot kosztów z rachunków, najwyżej tyle samo.
+przygotuj: PESEL swój i osoby zmarłej; rachunki za pogrzeb; numer konta
+==
+1:4 | Data i miejsce zgonu | Przepisz z aktu zgonu. | akt zgonu | tekst
+1:9 | Z jakiego tytułu była ubezpieczona | Np. „pracownik” oraz nazwa pracodawcy. Jeśli nie wiesz, zostaw puste.
+1:15 | Kim była dla Ciebie | Np. „matka”, „mąż” albo „dziadek”.
+3:17 | Pokryłem całość kosztów | Zaznacz, jeśli tylko Ty płaciłeś za pogrzeb.
+3:18 | Pokryłem część kosztów | Zaznacz, jeśli płaciło kilka osób. Każda składa własny wniosek.
+4:5 | Nazwa zakładu pogrzebowego | Wypełnij tylko, jeśli zasiłek ma trafić prosto do zakładu pogrzebowego. | faktura za pogrzeb
+5:2 | Kwota dla mnie | Ile pieniędzy ma trafić do Ciebie.
+5:3 | Kwota dla zakładu pogrzebowego | Ile pieniędzy ma trafić do zakładu pogrzebowego.
++ 5 43 73 49.5 4.3 podpis | Podpis | Czytelny podpis długopisem.

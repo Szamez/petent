@@ -19,3 +19,5 @@ oświadczenie właściciela data | Data (oświadczenie właściciela) | Dzień p
 zaznacz, jeśli chcesz się wymeldować z miejsca pobytu stałego | Wymeldowanie z pobytu stałego | Zaznacz tylko, jeśli naprawdę rezygnujesz ze stałego meldunku. Zwykle zostawia się puste.
 + 3 30.5 35.7 39.5 8.3 podpis | Podpis właściciela lokalu | Podpisuje osoba z tytułem prawnym do lokalu, np. właściciel. | właściciel z długopisem
 + 3 30.5 58 39.5 9 podpis | Podpis osoby zgłaszającej | Twój czytelny podpis długopisem.
+& data początkowa,data początkowa miesiąć | Data początkowa | Pierwszy dzień pobytu pod nowym adresem. | | data
+& oświadczenie data,oświadczenie data miesiac | Data podpisu | Dzień, w którym podpisujesz dokument: dzień, miesiąc, rok. | | data

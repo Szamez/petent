@@ -1,0 +1,42 @@
+nazwa: AKC-US
+krotko: Akcyza od auta osobowego sprowadzonego z Unii, np. ze Szwecji
+kategoria: Auto
+wersja: AKC-US(1), Dz.U. 2021 poz. 1110
+kiedy: Do 14 dni od przywiezienia auta. Akcyzę wpłacasz do 30 dni. Jedno i drugie najpóźniej w dniu rejestracji.
+gdzie: Urząd skarbowy albo przez internet na puesc.gov.pl. Papier przyjmą tylko od osób bez firmy.
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2021/1110/text.pdf#2-5
+strona: https://puesc.gov.pl/uslugi
+akt: deklaracji uproszczonej w sprawie podatku akcyzowego od samochodów osobowych
+kotwica: DEKLARACJA UPROSZCZONA W SPRAWIE PODATKU AKCYZOWEGO OD SAMOCHODÓW OSOBOWYCH
+sposob: num
+uwaga: Zwykła stawka to 3,1% wartości auta do 2000 cm³ pojemności, a powyżej 18,6%. Hybrydy płacą połowę. Auta elektryczne są zwolnione.
+przygotuj: umowa lub faktura; zagraniczny dowód rejestracyjny; numer VIN; pojemność i moc silnika; przebieg
+==
+4 | Numer formularza | Wypełnij tylko, gdy auto ma więcej niż czterech właścicieli. Zwykle puste.
+5 | Naczelnik urzędu skarbowego | Urząd skarbowy właściwy dla miejsca, do którego trafiło auto, zwykle dla Twojego adresu. | nazwa urzędu skarbowego | tekst
+7 | Skąd się wzięło auto | Auto kupione w innym kraju Unii to pierwszy kwadrat.
+8 | Rodzaj podatnika | Osoba prywatna zaznacza „osoba fizyczna”.
+10 | Status podatnika | Kupiłeś auto sam? Zaznacz „inny”. Macie je na spółkę? Zaznacz „współwłaściciel”.
+20 | Liczba pozostałych współwłaścicieli | Ilu właścicieli ma auto oprócz Ciebie. Jeśli tylko Ty, zostaw puste. | | liczba
+33 | Zwolnienia i obniżenia | Kwota, o którą zmniejsza się podatek. Zwykle puste.
+35,/35 | Stan auta | Dopisz „nowy” albo „używany”. Drugie słowo skreśl na wydruku. | | tekst
+36,/36 | Marka | Pole D.1 w zagranicznym dowodzie rejestracyjnym. | dowód rejestracyjny
+37,/37 | Model | Pole D.3 w zagranicznym dowodzie rejestracyjnym. | dowód rejestracyjny
+38,/38 | Rok produkcji | Cztery cyfry. | dowód rejestracyjny lub umowa | rok
+39,/39 | Numer VIN | Siedemnaście znaków, pole E w dowodzie rejestracyjnym. | dowód rejestracyjny
+40,/40 | Moc silnika w kW | Pole P.2 w dowodzie rejestracyjnym. | dowód rejestracyjny
+41,/41 | Pojemność silnika w cm³ | Pole P.1 w dowodzie rejestracyjnym. Od niej zależy stawka. Auto elektryczne: wpisz 0. | dowód rejestracyjny
+42,/42 | Przebieg w km | Zaokrąglij do pełnego tysiąca, np. 128 400 km to 128 000. | licznik auta
+-43-48,/43-/48
+~ 3 | manualna;automatyczna | Skrzynia biegów | Wybierz właściwą. Drugą aplikacja przekreśli.
++ 3 66.5 26.7 22 1.7 | Sposób napędu | Wpisz, na co jeździ auto, np. „benzyna”. Na wydruku skreśl pozostałe. | dowód rejestracyjny, pole P.3
++ 3 26 30.2 62 1.6 | Stan techniczny | Wpisz „nieuszkodzony” albo opisz uszkodzenie. Na wydruku skreśl pozostałe. | umowa lub opinia rzeczoznawcy
++ 3 26 33.1 62 1.3 | Rodzaj nadwozia | Wpisz np. „kombi” albo „sedan”. Na wydruku skreśl pozostałe.
++ 3 31.8 36.9 45 1.5 | Numer faktury | Jeśli masz fakturę, wpisz jej numer. Przy umowie sprzedaży zostaw puste i skreśl resztę. | faktura lub umowa
+49,/49 | Data przywiezienia auta | Dzień, w którym auto wjechało do Polski. Od niego liczą się terminy. | bilet promowy, paragon lub inny ślad daty | data
+50,/50 | Podstawa opodatkowania | Cena z umowy przeliczona na złote, bez VAT i akcyzy. Musi odpowiadać wartości rynkowej auta. | umowa lub faktura | kwota
++ 3 55 46.9 6.8 1.8 | Stawka podatku | Np. 3,1% dla silnika do 2000 cm³ albo 18,6% dla większego. | pojemność silnika
+51 | Stawka podatku (drugie auto) | Wypełnij tylko przy drugim aucie.
+52,/52 | Podatek akcyzowy | Podstawa pomnożona przez stawkę, w pełnych złotych. | kalkulator | kwota
+54 | Upoważnienie od współwłaścicieli | Zaznacz tylko, gdy auto ma kilku właścicieli, a deklarację składasz za wszystkich.
+60 | Telefon lub e-mail | Nieobowiązkowe, ale urząd szybciej wyjaśni z Tobą drobny błąd. | | tekst

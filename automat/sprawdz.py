@@ -11,13 +11,16 @@ js = lambda p, dom=None: json.loads(p.read_text()) if p.exists() else dom
 def zapisz(p, o): p.parent.mkdir(parents=True, exist_ok=True); p.write_text(json.dumps(o, ensure_ascii=False, separators=(",", ":"), sort_keys=False))
 
 class Blad(Exception): pass
-_strony = {}
+_strony, _milczy = {}, {}
 def pobierz(u, prob=4):
     if u in _strony: return _strony[u]
+    s = urllib.parse.urlsplit(u).netloc
+    if _milczy.get(s, 0) >= 3: raise Blad(f"serwer {s} nie odpowiada")      # bez tego przerwa techniczna gov.pl zajmowała całą godzinę
     for i in range(prob):
-        r = subprocess.run(["curl", "-sL", "--fail", "--proto", "=https", "-m", "90", "--max-filesize", "60000000", "--compressed", "-A", UA, u], capture_output=True)
-        if r.returncode == 0 and r.stdout and b"Incapsula" not in r.stdout[:3000]: _strony[u] = r.stdout; return r.stdout
+        r = subprocess.run(["curl", "-sL", "--fail", "--proto", "=https", "--connect-timeout", "25", "-m", "90", "--max-filesize", "60000000", "--compressed", "-A", UA, u], capture_output=True)
+        if r.returncode == 0 and r.stdout and b"Incapsula" not in r.stdout[:3000]: _strony[u] = r.stdout; _milczy[s] = 0; return r.stdout
         time.sleep(4+8*i)
+    _milczy[s] = _milczy.get(s, 0)+(r.returncode != 22)             # 22: serwer działa, tylko nie ma takiej strony
     raise Blad(f"nie udało się pobrać {u}")
 
 def tekst(b):
@@ -72,7 +75,7 @@ def wzor(id_, h, st, kat):
     if h.get("wzor") == "reczny": shutil.copy(B.T/"wzory"/f"{id_}.pdf", cel); return cel, ""
     if "link" in h:
         u, opis = link_wzoru(h); na_pdf(pobierz(u), cel); st["opis"] = opis; return cel, u
-    baza, _, ogon = h["wzor"].partition("#"); ksiaz = "@ksiazeczka" in ogon; ile = 2 if "-" in ogon.split("@")[0] else 1
+    baza, _, ogon = h["wzor"].partition("#"); ksiaz = "@ksiazeczka" in ogon; ile = (lambda z: int(z[-1])-int(z[0])+1)(ogon.split("@")[0].split("-"))
     if "--start" in sys.argv: st["akty"] = [a for a, *_ in nowszy_akt(h, dict(akty=[]))]; st.pop("czeka", None); st.pop("url", None)
     for akt, wchodzi, tytul in nowszy_akt(h, st):
         st["akty"].append(akt); q = kat/"nowy.pdf"
@@ -158,7 +161,7 @@ def sprawy():
         if l.startswith("@"): a = [x.strip() for x in l[1:].split("|")]; p = dict(id=a[0], nazwa=a[1], kategoria=a[2], popularna=a[3] == "1", urzad="" if a[4] == "-" else a[4]); out.append(p)
         elif ":" in l and l[0] != "#":
             k, v = l.split(":", 1); v = v.strip(); k = re.sub(r"-(\w)", lambda m: m[1].upper(), k.strip())
-            if k in ("przygotuj", "dokumenty"): p[k] = [x.strip() for x in v.split(";") if x.strip()]
+            if k in ("przygotuj", "dokumenty", "kroki"): p[k] = [x.strip() for x in v.split(";") if x.strip()]
             elif k == "email": a = [x.strip() for x in v.split("|")]+["", ""]; p["email"] = dict(rodzaj=a[0], adres=a[1], opis=a[2])
             elif k == "mobywatel": a = v.split("|"); p[k] = dict(gdzie=" › ".join(x.strip() for x in ("Usługi > "+a[0]).split(">")), opis=a[1].strip())   # ścieżka w aplikacji mObywatel
             elif k == "online" and v == "nie": pass
@@ -185,8 +188,18 @@ def sprawdz_sprawe(p, stan, zm, start):
         st.pop("nieaktualna"); wyn = True; komunikat(zm, "naprawiony", "sprawa", p["id"], f"{p['nazwa']}: znowu aktualna", "Kwoty i terminy na karcie znowu zgadzają się ze stroną urzędu.")
     st.update(odcisk=o, sprawdzono=DZIS); return wyn, [x for x in L if x not in jest]
 
+def wydawca(u, strona):
+    """Kto wydał druk i skąd go mamy, w słowach dla człowieka."""
+    if m := re.match(ELI+r"/DU/(\d+)/(\d+)/", u): return f"Dziennik Ustaw {m[1]}, poz. {m[2]}"
+    for k, n in (("powroty.gov.pl", "Powroty, serwis rządowy (powroty.gov.pl)"), ("cudzoziemcy.gov.pl", "Urząd do Spraw Cudzoziemców (mos.cudzoziemcy.gov.pl)"), ("puesc.gov.pl", "Krajowa Administracja Skarbowa (puesc.gov.pl)"), ("nfz.gov.pl", "Narodowy Fundusz Zdrowia (nfz.gov.pl)"), ("gov.pl/krajowy-rejestr-karny", "Krajowy Rejestr Karny (gov.pl)"), ("zus.pl", "Zakład Ubezpieczeń Społecznych (zus.pl)"), ("podatki.gov.pl", "Ministerstwo Finansów (podatki.gov.pl)"), ("biznes.gov.pl", "Serwis dla przedsiębiorców (biznes.gov.pl)"), ("gov.pl/web/finanse", "Ministerstwo Finansów (gov.pl)"), ("gov.pl/web/gunb", "Główny Urząd Nadzoru Budowlanego (gov.pl)"), ("gov.pl/web/sprawiedliwosc", "Ministerstwo Sprawiedliwości (gov.pl)")):
+        if k in strona: return n
+    return "Portal Rzeczypospolitej Polskiej (gov.pl)"
+
 def indeks(stan):
     dok = []
+    for f in (D/"dokumenty").glob("*.json"):                        # skąd jest druk: adres pliku zapisuje automat przy pobieraniu
+        d = js(f); u = stan["dokumenty"].get(d["id"], {}).get("url", ""); n = d | dict(plik=u, wydawca=wydawca(u, d["strona"]))
+        if n != d: zapisz(f, n)
     for f in sorted((D/"dokumenty").glob("*.json")):
         d = js(f); dok.append({k: d.get(k, "") for k in ("id", "nazwa", "krotko", "kategoria", "skrot", "tryb", "waznyOd", "waznyDo", "nastepca", "nieaktualny")} | dict(sprawdzono=stan["dokumenty"].get(d["id"], {}).get("sprawdzono", "")))
     pliki = {str(p.relative_to(D)): [hashlib.sha256(p.read_bytes()).hexdigest(), p.stat().st_size] for p in sorted(D.rglob("*")) if p.is_file() and p.name not in ("indeks.json", "stan.json")}
@@ -214,7 +227,7 @@ def main():
             w, brak = sprawdz_sprawe(p, stan, zm, start); zmiany += w
             if brak and start: print("nie ma dosłownie w źródle:", p["id"], brak)
         except Blad as e: bledy.append(f"{p['id']}: {e}")
-    for p in S: p["nieaktualna"] = stan["sprawy"].get(p["id"], {}).get("nieaktualna", ""); p["sprawdzono"] = stan["sprawy"].get(p["id"], {}).get("sprawdzono", "")
+    for p in S: p["nieaktualna"] = stan["sprawy"].get(p["id"], {}).get("nieaktualna", ""); p["sprawdzono"] = stan["sprawy"].get(p["id"], {}).get("sprawdzono", ""); p["wydawca"] = wydawca(p["zrodlo"], p["zrodlo"])
     if not tylko and not start and zmiany > .2*wszystkie:
         shutil.rmtree(D); shutil.copytree(kopia, D); sys.exit(f"STOP: naraz zmieniło się {zmiany} z {wszystkie} źródeł. Nic nie opublikowano, trzeba sprawdzić ręcznie.")
     zapisz(D/"sprawy.json", S); zapisz(D/"zmiany.json", zm[:200]); zapisz(D/"stan.json", stan); b = jezyki.zbuduj(); indeks(stan)

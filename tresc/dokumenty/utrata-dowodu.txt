@@ -23,3 +23,4 @@ zaznacz, jak chcesz odebrać zaświadczenie - pocztą na piśmie | Zaświadczeni
 + 2 50 65.5 36 4 podpis | Podpis osoby zgłaszającej | Czytelny podpis długopisem.
 dane osoby zgłaszającej imię (imiona) | Imię osoby zgłaszającej | Imię tego, kto składa zgłoszenie.
 dane osoby zgłaszającej nazwisko | Nazwisko osoby zgłaszającej | Nazwisko tego, kto składa zgłoszenie.
+& data zgłoszenia,data | Data zgłoszenia | Dzień, w którym wypełniasz dokument: dzień, miesiąc, rok. | | data

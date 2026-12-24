@@ -1,0 +1,37 @@
+nazwa: IN-1
+krotko: Zgłoszenie domu, mieszkania lub działki do podatku od nieruchomości
+kategoria: Podatki
+wersja: IN-1(1), Dz.U. 2019 poz. 1104
+kiedy: Do 14 dni od kupna, odziedziczenia, sprzedaży lub zmiany powierzchni.
+gdzie: Urząd gminy lub miasta, w którym leży nieruchomość
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2019/1104/text.pdf#2-6
+strona: https://eli.gov.pl/eli/DU/2019/1104/ogl
+akt: w sprawie wzorów informacji o nieruchomościach i obiektach budowlanych
+kotwica: INFORMACJA O NIERUCHOMOŚCIACH I OBIEKTACH BUDOWLANYCH
+sposob: num
+uwaga: Do IN-1 dołącza się wykaz ZIN-1 z adresem i powierzchnią każdej nieruchomości. Weź go z urzędu gminy. Kwotę podatku przyśle gmina.
+przygotuj: akt notarialny lub postanowienie o spadku; powierzchnia użytkowa; numer działki i księgi wieczystej
+==
+3 | Nazwa i adres urzędu | Np. „Wójt Gminy Wieliczka” i adres urzędu gminy.
+5 | Od kiedy | Miesiąc i rok, od których dane są aktualne, zwykle miesiąc po zakupie. | akt notarialny | tekst
+6 | Jesteś właścicielem czy współwłaścicielem | Przy wspólności z małżonkiem zaznacz współwłaściciela.
+9 | REGON | Tylko dla osób prowadzących firmę. | | regon
+31 | Grunty firmowe | Powierzchnia działki używanej w firmie. Zwykle puste.
+32 | Grunty pod jeziorami | Powierzchnia działki pod wodą. Zwykle puste.
+33 | Pozostałe grunty | Tu wpisujesz zwykłą działkę przy domu albo swój udział w gruncie pod blokiem. | akt notarialny
+34 | Grunty do rewitalizacji | Rzadki przypadek. Zwykle puste.
+35-38,/35-/38,54-61,/54-/61,63,64,/63,/64 | | Wypełnij tylko, jeśli uchwała Twojej gminy wymienia taki rodzaj nieruchomości. Zwykle puste.
+39 | Budynki mieszkalne ogółem | Powierzchnia użytkowa domu lub mieszkania w metrach kwadratowych. | akt notarialny lub projekt domu
+40,43,46,49,52 | Część o wysokości od 1,40 do 2,20 m | Powierzchnia pod skosami. Liczy się w połowie. Jeśli nie ma skosów, zostaw puste.
+41,44,47,50,53 | Część wyższa niż 2,20 m | Powierzchnia o normalnej wysokości.
+42 | Budynki firmowe | Powierzchnia zajęta na firmę. Zwykle puste.
+45 | Materiał siewny | Rzadki przypadek. Zwykle puste.
+48 | Świadczenia zdrowotne | Powierzchnia zajęta na gabinet lekarski. Zwykle puste.
+51 | Pozostałe budynki | Np. garaż, budynek gospodarczy albo domek letniskowy.
+62 | Budowle | Wartość budowli używanych w firmie. Zwykle puste.
+65 | Liczba załączników ZIN-1 | Zwykle 1. | | liczba
+66 | Liczba załączników ZIN-2 | Tylko przy nieruchomościach zwolnionych z podatku. | | liczba
+67 | Załącznik ZIN-3 | Zaznacz „tak”, jeśli właścicieli jest kilku i dołączasz ich dane.
+70 | Powód zgłoszenia | Np. „kupno mieszkania” albo „spadek”.
+75-82 | | Miejsce dla kolejnych współwłaścicieli. Jeśli jesteś jedynym właścicielem, zostaw puste.
+55,59,/55,/59 | Powierzchnia, długość lub wartość | Wypełnij tylko razem z polem po lewej. Zwykle puste.

@@ -87,7 +87,7 @@ enum class Zakladka(val nazwa: String, val ikona: ImageVector) { DOKUMENTY("Doku
 @Composable fun Petent(m: Magazyn, otworz: String? = null, start: List<String> = emptyList(), poczatkowa: Zakladka = Zakladka.DOKUMENTY, sprawdzaj: Boolean = true, otwarto: () -> Unit = {}) {
     var zakladka by rememberSaveable { mutableStateOf(poczatkowa) }
     var stos by rememberSaveable(stateSaver = listSaver<List<String>, String>({ it }, { it })) { mutableStateOf(start) }
-    var rodzajUrzedu by rememberSaveable { mutableStateOf("gmina") }
+    var rodzajUrzedu by rememberSaveable { mutableStateOf("gmina") }; var wPoblizu by remember { mutableStateOf(false) }
     val pamiec = rememberSaveableStateHolder(); var ruch by remember { mutableIntStateOf(1) }
     LaunchedEffect(Unit) { if (sprawdzaj) m.aktualizuj(false) }
     LaunchedEffect(otworz) { if (otworz == "powiadomienia") { ruch = 1; zakladka = Zakladka.POWIADOMIENIA; stos = emptyList(); otwarto() } }
@@ -100,7 +100,7 @@ enum class Zakladka(val nazwa: String, val ikona: ImageVector) { DOKUMENTY("Doku
             "kat" -> EkranKategorii(m, id, idz, wroc)
             "dok" -> EkranDokumentu(m, id, idz, wroc)
             "druk" -> EkranFormularza(m, id, wroc)
-            "sprawa" -> EkranSprawy(m, id, idz, { ruch = 1; rodzajUrzedu = it; stos = emptyList(); zakladka = Zakladka.URZEDY }, wroc)
+            "sprawa" -> EkranSprawy(m, id, idz, { ruch = 1; rodzajUrzedu = it; wPoblizu = true; stos = emptyList(); zakladka = Zakladka.URZEDY }, wroc)
             "szukaj" -> EkranSzukania(m, idz, wroc)
             else -> EkranOAplikacji(m, wroc)
         }
@@ -116,7 +116,7 @@ enum class Zakladka(val nazwa: String, val ikona: ImageVector) { DOKUMENTY("Doku
                 when (z) {
                     Zakladka.DOKUMENTY -> EkranGlowny(m, idz)
                     Zakladka.SPRAWY -> EkranSpraw(m, idz)
-                    Zakladka.URZEDY -> EkranUrzedow(m, rodzajUrzedu) { rodzajUrzedu = it }
+                    Zakladka.URZEDY -> EkranUrzedow(m, rodzajUrzedu, wPoblizu, { wPoblizu = false }) { rodzajUrzedu = it }
                     Zakladka.POWIADOMIENIA -> EkranPowiadomien(m, idz)
                 }
             }

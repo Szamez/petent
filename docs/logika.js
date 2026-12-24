@@ -1,7 +1,7 @@
 // Zasady wspólne z aplikacją na Androida (Walidacja.kt, Jezyk.kt, Rysuj.kt, Polozenie.kt). Zmiana tam wymaga zmiany tutaj.
 export const MIES = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
 export const JEZYKI = {pl: 'Polski', en: 'English', de: 'Deutsch', uk: 'Українська', ru: 'Русский'};
-export const KATEGORIE = {'Podatki': 'PIT-y, ulgi, kupno auta, darowizny', 'Meldunek i dowód': 'Zameldowanie, wymeldowanie, dowód', 'Auto': 'Rejestracja pojazdu, prawo jazdy', 'ZUS i zdrowie': 'Zasiłki, emerytura, renta, EKUZ', 'Sąd i zaświadczenia': 'Księgi wieczyste, niekaralność', 'Dom i budowa': 'Zgłoszenie robót, prawo do działki', 'Firma': 'Rejestracja i zmiany w CEIDG'};
+export const KATEGORIE = {'Podatki': 'PIT-y, ulgi, kupno auta, darowizny', 'Meldunek i dowód': 'Zameldowanie, dowód, wyjazd, cudzoziemcy', 'Auto': 'Rejestracja, auto z zagranicy, prawo jazdy', 'ZUS i zdrowie': 'Zasiłki, emerytura, renta, lekarz rodzinny', 'Sąd i zaświadczenia': 'Księgi wieczyste, niekaralność', 'Dom i budowa': 'Pozwolenie, zgłoszenie robót, koniec budowy', 'Zakupy i długi': 'Zwrot zakupów, komornik', 'Firma': 'Rejestracja i zmiany w CEIDG'};
 export const RODZAJE = {gmina: 'Urząd gminy lub miasta', usc: 'Urząd stanu cywilnego', starostwo: 'Starostwo powiatowe', us: 'Urząd skarbowy', zus: 'ZUS', pup: 'Urząd pracy', sad: 'Sąd rejonowy', paszporty: 'Urząd wojewódzki (paszporty)', orzekanie: 'Orzekanie o niepełnosprawności'};
 
 // --- tekst

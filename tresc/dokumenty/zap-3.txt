@@ -1,0 +1,21 @@
+nazwa: ZAP-3
+krotko: Nowy adres lub numer konta do zwrotu podatku
+kategoria: Podatki
+wersja: ZAP-3
+kiedy: Gdy przeprowadzasz się albo chcesz podać urzędowi inne konto do zwrotu podatku.
+gdzie: Twój urząd skarbowy albo e-Urząd Skarbowy na podatki.gov.pl
+wzor: https://www.podatki.gov.pl/media/meiajbtb/zap-3-form.pdf
+strona: https://www.podatki.gov.pl/formularze-rejestracja
+link: media/[^ ]*zap-3
+sposob: num
+uwaga: ZAP-3 jest dla osób z numerem PESEL, które nie prowadzą firmy. Przedsiębiorca zmienia te dane w CEIDG.
+przygotuj: PESEL; nowy adres; numer konta (IBAN)
+==
+4 | Naczelnik urzędu skarbowego | Urząd właściwy dla nowego miejsca zamieszkania. | nazwa urzędu skarbowego
+21 | Faks | Zostaw puste, jeśli nie używasz faksu.
+20,22,24,35,47,52 | Rezygnacja | Zaznacz tylko, jeśli chcesz, żeby urząd usunął te dane.
+25,36 | Czy podajesz ten adres? | Zaznacz „tak” tylko, gdy listy z urzędu mają przychodzić gdzie indziej niż do domu.
+46 | Numer skrytki pocztowej | Tylko jeśli odbierasz listy w skrytce na poczcie.
+56 | Adres do korespondencji | Tylko dla osoby, która działa za Ciebie.
+53 | Imię | Imię osoby, która podpisuje zgłoszenie.
+54 | Nazwisko | Nazwisko osoby, która podpisuje zgłoszenie.

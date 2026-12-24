@@ -1,0 +1,123 @@
+nazwa: Rejestracja pobytu obywatela Unii
+skrot: Pobyt UE
+krotko: Dla obywateli Unii, EOG i Szwajcarii, którzy zostają w Polsce
+kategoria: Meldunek i dowód
+wersja: Dz.U. 2021 poz. 1392
+kiedy: Gdy mieszkasz w Polsce dłużej niż 3 miesiące. Złóż najpóźniej dzień po upływie tych 3 miesięcy.
+gdzie: Urząd wojewódzki, wydział spraw cudzoziemców, osobiście
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2021/1392/text.pdf#6-12
+strona: https://mos.cudzoziemcy.gov.pl/kategorie-informacji/dokumenty/dokumenty-ue/zaswiadczenie-o-zarejestrowaniu-pobytu-obywatela-ue/
+akt: wniosków i dokumentów dotyczących prawa pobytu na terytorium Rzeczypospolitej Polskiej obywateli Unii Europejskiej oraz członków ich rodzin
+kotwica: WNIOSEK O ZAREJESTROWANIE POBYTU
+uwaga: Rejestracja jest bezpłatna. Członek rodziny spoza Unii składa inny druk: wniosek o kartę pobytową.
+sposob: zw
+linie: tak
+czysto: 1
+daty: rmd
+przygotuj: ważny paszport lub dowód; zaświadczenie od pracodawcy, z uczelni albo dowód ubezpieczenia i oszczędności
+==
+
+-1:0-1:5
+1:6 | Obywatel Unii | Zaznacz, jeśli masz paszport kraju Unii, np. Niemiec lub Szwecji.
+1:7 | Obywatel Norwegii, Islandii lub Liechtensteinu | Zaznacz, jeśli masz paszport jednego z tych krajów.
+1:8 | Obywatel Szwajcarii | Zaznacz, jeśli masz szwajcarski paszport.
+1:9 | Członek rodziny | Zaznacz, jeśli przyjeżdżasz do kogoś bliskiego i sam też masz paszport jednego z tych krajów.
+1:10 | Do kogo | Wojewoda właściwy dla miejsca, gdzie mieszkasz, np. „Wojewoda Mazowiecki”. | | tekst
+
+1:11 | Nazwisko | Drukowanymi literami, tak jak w paszporcie. | paszport lub dowód | tekst
+1:12 | Nazwisko, ciąg dalszy | Wypełnij, jeśli nazwisko nie zmieściło się wyżej. | | tekst
+1:13 | Poprzednie nazwisko | Np. nazwisko rodowe. Jeśli się nie zmieniło, zostaw puste. | | tekst
+1:14 | Poprzednie nazwisko, ciąg dalszy | Wypełnij, jeśli nie zmieściło się wyżej. | | tekst
+1:15 | Imię lub imiona | Tak jak w paszporcie. | paszport lub dowód | tekst
+1:16 | Imiona, ciąg dalszy | Wypełnij, jeśli imiona nie zmieściły się wyżej. | | tekst
+1:17 | Imię ojca | Tylko imię, bez nazwiska. | | tekst
+2:0 | Imię matki | Tylko imię, bez nazwiska. | | tekst
+2:1 | Data urodzenia | Wpisz dzień, miesiąc i rok. Aplikacja ułoży je na druku od roku. | paszport lub dowód | data
+2:2 | Miejsce urodzenia | Miejscowość z paszportu. | paszport lub dowód | tekst
+2:3 | Kraj urodzenia | Polska nazwa kraju, np. Niemcy. | | tekst
+2:4 | Obywatelstwo | Np. niemieckie. | paszport lub dowód | tekst
+2:5 | Drugie obywatelstwo | Jeśli masz tylko jedno, zostaw puste. | | tekst
+2:6 | Stan cywilny | Jedno słowo: panna, kawaler, mężatka, żonaty, rozwiedziona, rozwiedziony, wdowa, wdowiec, wolna lub wolny. | | tekst
+2:7 | Rysopis | Zwykle puste. Wzrost i oczy wpisujesz niżej. | | tekst
+2:8 | Wzrost | W centymetrach, np. 178. | | liczba
+2:9 | Kolor oczu | Np. niebieskie. | | tekst
+2:10 | Znaki szczególne | Np. blizna na czole. Jeśli ich nie masz, wpisz „brak”. | | tekst
+2:11 | PESEL | Wpisz, jeśli masz już polski numer. Jeśli nie, zostaw puste. | | pesel
++ 2 74.5 14.2 2.8 1.4 | Płeć | Wpisz M (mężczyzna) lub K (kobieta).
+2:12 | Rodzaj dokumentu | Wpisz „paszport” albo „dowód osobisty”. | paszport lub dowód | tekst
+
+2:13 | Seria dokumentu | Litery przed numerem. Jeśli ich nie ma, zostaw puste. | paszport lub dowód | tekst
+2:14 | Numer dokumentu | Przepisz z paszportu lub dowodu. | paszport lub dowód | tekst
+2:15 | Data wydania | Wpisz dzień, miesiąc i rok. | paszport lub dowód | data
+2:16 | Data ważności | Wpisz dzień, miesiąc i rok. | paszport lub dowód | data
+2:17 | Kto wydał dokument | Nazwa urzędu z paszportu lub dowodu. | paszport lub dowód | tekst
+2:18 | Osoby wpisane do dokumentu | Zwykle zero. Kiedyś wpisywano do paszportu dzieci. | paszport lub dowód | liczba
+
+2:19 | Miejscowość | Miejscowość w Polsce, w której mieszkasz. | | tekst
+2:20 | Ulica | Bez skrótu „ul.”. | | tekst
+2:21 | Numer domu | Np. 12A. | | tekst
+2:22 | Numer mieszkania | W domu jednorodzinnym zostaw puste. | | tekst
+2:23 | Kod pocztowy | Pięć cyfr. | | kod
+
+3:0 | Zameldowanie na stałe | Zaznacz, jeśli masz w Polsce meldunek na pobyt stały.
+3:1 | Zameldowanie czasowe | Zaznacz, jeśli masz meldunek na dłużej niż 2 miesiące. Bez meldunku zostaw oba pola puste.
+
+3:2 | Miejscowość z meldunku | Wypełnij tylko, jeśli jesteś zameldowany. | | tekst
+3:3 | Ulica z meldunku | Bez skrótu „ul.”. | | tekst
+3:4 | Numer domu z meldunku | Np. 12A. | | tekst
+3:5 | Numer mieszkania z meldunku | W domu jednorodzinnym zostaw puste. | | tekst
+3:6 | Kod pocztowy z meldunku | Pięć cyfr. | | kod
+3:7 | Praca lub własna firma | Zaznacz, jeśli pracujesz w Polsce albo prowadzisz tu firmę.
+3:8 | Studia lub szkolenie | Zaznacz, jeśli uczysz się w Polsce.
+3:9 | Małżeństwo z obywatelem Polski | Zaznacz, jeśli Twój mąż lub żona ma polskie obywatelstwo.
+3:10 | Inny powód | Zaznacz, jeśli np. utrzymujesz się z oszczędności. Opisz to niżej.
+-3:11-3:25,3:27,3:34,3:41,3:48,3:55,3:62
++ 3 11.9 55 76 11.4 | Opis powodu | Np. „Utrzymuję się z oszczędności i mam ubezpieczenie zdrowotne”.
+-3:26
++ 3 13.3 75.4 19.4 1.5 | Bliski 1: imię i nazwisko | Osoba z rodziny, która mieszka w Polsce na Twoim utrzymaniu. Nie masz? Zostaw puste.
+3:28 | Bliski 1: płeć | K to kobieta, M to mężczyzna. | | tekst
+3:29 | Bliski 1: data urodzenia | Np. 05.03.2015. | | tekst
+3:30 | Bliski 1: pokrewieństwo | Np. syn, córka, żona. | | tekst
+3:31 | Bliski 1: obywatelstwo | Np. niemieckie. | | tekst
+3:32 | Bliski 1: miejsce zamieszkania | Np. Kraków. | | tekst
+-3:33
++ 3 13.3 76.95 19.4 1.5 | Bliski 2: imię i nazwisko | Osoba z rodziny, która mieszka w Polsce na Twoim utrzymaniu. Nie masz? Zostaw puste.
+3:35 | Bliski 2: płeć | K to kobieta, M to mężczyzna. | | tekst
+3:36 | Bliski 2: data urodzenia | Np. 05.03.2015. | | tekst
+3:37 | Bliski 2: pokrewieństwo | Np. syn, córka, żona. | | tekst
+3:38 | Bliski 2: obywatelstwo | Np. niemieckie. | | tekst
+3:39 | Bliski 2: miejsce zamieszkania | Np. Kraków. | | tekst
+-3:40
++ 3 13.3 78.5 19.4 1.5 | Bliski 3: imię i nazwisko | Osoba z rodziny, która mieszka w Polsce na Twoim utrzymaniu. Nie masz? Zostaw puste.
+3:42 | Bliski 3: płeć | K to kobieta, M to mężczyzna. | | tekst
+3:43 | Bliski 3: data urodzenia | Np. 05.03.2015. | | tekst
+3:44 | Bliski 3: pokrewieństwo | Np. syn, córka, żona. | | tekst
+3:45 | Bliski 3: obywatelstwo | Np. niemieckie. | | tekst
+3:46 | Bliski 3: miejsce zamieszkania | Np. Kraków. | | tekst
+-3:47
++ 3 13.3 80.0 19.4 1.5 | Bliski 4: imię i nazwisko | Osoba z rodziny, która mieszka w Polsce na Twoim utrzymaniu. Nie masz? Zostaw puste.
+3:49 | Bliski 4: płeć | K to kobieta, M to mężczyzna. | | tekst
+3:50 | Bliski 4: data urodzenia | Np. 05.03.2015. | | tekst
+3:51 | Bliski 4: pokrewieństwo | Np. syn, córka, żona. | | tekst
+3:52 | Bliski 4: obywatelstwo | Np. niemieckie. | | tekst
+3:53 | Bliski 4: miejsce zamieszkania | Np. Kraków. | | tekst
+-3:54
++ 3 13.3 81.7 19.4 1.5 | Bliski 5: imię i nazwisko | Osoba z rodziny, która mieszka w Polsce na Twoim utrzymaniu. Nie masz? Zostaw puste.
+3:56 | Bliski 5: płeć | K to kobieta, M to mężczyzna. | | tekst
+3:57 | Bliski 5: data urodzenia | Np. 05.03.2015. | | tekst
+3:58 | Bliski 5: pokrewieństwo | Np. syn, córka, żona. | | tekst
+3:59 | Bliski 5: obywatelstwo | Np. niemieckie. | | tekst
+3:60 | Bliski 5: miejsce zamieszkania | Np. Kraków. | | tekst
+-3:61
++ 3 13.3 83.2 19.4 1.5 | Bliski 6: imię i nazwisko | Osoba z rodziny, która mieszka w Polsce na Twoim utrzymaniu. Nie masz? Zostaw puste.
+3:63 | Bliski 6: płeć | K to kobieta, M to mężczyzna. | | tekst
+3:64 | Bliski 6: data urodzenia | Np. 05.03.2015. | | tekst
+3:65 | Bliski 6: pokrewieństwo | Np. syn, córka, żona. | | tekst
+3:66 | Bliski 6: obywatelstwo | Np. niemieckie. | | tekst
+3:67 | Bliski 6: miejsce zamieszkania | Np. Kraków. | | tekst
+
+4:0-4:9 | Załączniki | W każdym wierszu wpisz jeden dołączony dokument, np. „zaświadczenie od pracodawcy”. | | tekst
+4:10 | Data | Dzisiejsza data. | | data
+4:11 | Podpis | Czytelny podpis długopisem. | | podpis
+-4:12,4:13,5:*
+6:0 | Wzór podpisu | Podpisz się w ramce tak, jak zawsze. Podpis nie może wyjść poza ramkę. | | podpis

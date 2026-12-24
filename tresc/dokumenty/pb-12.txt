@@ -1,0 +1,38 @@
+nazwa: PB-12
+krotko: Zawiadomienie o rozpoczęciu budowy
+kategoria: Dom i budowa
+wersja: Dz.U. 2026 poz. 254
+kiedy: Przed rozpoczęciem robót, gdy masz już pozwolenie lub przyjęte zgłoszenie.
+gdzie: Powiatowy inspektor nadzoru budowlanego i urząd, który wydał pozwolenie. Także na e-budownictwo.gunb.gov.pl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/254/text.pdf#2-4
+strona: https://eli.gov.pl/eli/DU/2026/254/ogl
+akt: zawiadomienia o zamierzonym terminie rozpoczęcia robót budowlanych
+kotwica: (PB-12)
+uwaga: Do rozpoczęcia budowy potrzebujesz też dziennika budowy i kierownika budowy.
+sposob: zw
+linie: etykiety
+przygotuj: numer i data pozwolenia lub zgłoszenia; dane kierownika budowy i jego uprawnienia; oświadczenie projektanta o projekcie technicznym
+==
+
+1:0 | Urząd | Nazwa inspektoratu, np. „Powiatowy Inspektor Nadzoru Budowlanego w Piasecznie”.
+1:13-1:22 | | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres niż ten wyżej.
+1:22 | Adres do e-Doręczeń | Skrzynka e-Doręczeń, zaczyna się od AE:PL. Nie masz jej? Zostaw puste.
+1:23 | Pełnomocnik | Zaznacz, jeśli ktoś prowadzi za Ciebie całą sprawę, np. architekt.
+1:24 | Pełnomocnik do doręczeń | Zaznacz, jeśli ktoś ma tylko odbierać za Ciebie listy.
+2:0-2:12 | | Wypełnij tylko, jeśli ktoś załatwia budowę za Ciebie. Sam? Zostaw puste.
+2:13 | Kto wydał decyzję | Urząd, który dał pozwolenie lub przyjął zgłoszenie. | decyzja o pozwoleniu
+2:14 | Numer decyzji | Przepisz z pierwszej strony decyzji. Przy zgłoszeniu zostaw puste. | decyzja o pozwoleniu
+2:15 | Znak sprawy | Ciąg liter i cyfr z góry pisma z urzędu. | pismo z urzędu
+2:17 | Jakie roboty | Przepisz z decyzji lub zgłoszenia, np. „budowa domu jednorodzinnego”. | decyzja o pozwoleniu
+2:18 | Kiedy zaczynasz | Planowany pierwszy dzień robót. | | data
+2:19 | Kierownik budowy | Imię i nazwisko osoby, która poprowadzi budowę.
+2:20 | Inspektor nadzoru | Wypełnij tylko, jeśli wyznaczono inspektora. Przy zwykłym domu zostaw puste.
+-2:21-2:26,3:0,3:1,3:2
++ 2 10.8 73.9 1.4 1.0 ptak | Wpis kierownika do izby | Zaznacz, jeśli dołączasz kopię zaświadczenia. Nie trzeba, gdy kierownik jest w centralnym rejestrze uprawnień.
++ 2 10.8 76.9 1.4 1.0 ptak | Uprawnienia kierownika | Zaznacz, jeśli dołączasz kopię uprawnień. Nie trzeba, gdy kierownik jest w centralnym rejestrze uprawnień.
++ 2 10.8 79.85 1.4 1.0 ptak | Wpis inspektora do izby | Zaznacz tylko, jeśli budowa ma inspektora nadzoru.
++ 2 10.8 82.8 1.4 1.0 ptak | Uprawnienia inspektora | Zaznacz tylko, jeśli budowa ma inspektora nadzoru.
++ 2 10.8 85.8 1.4 1.0 ptak | Oświadczenie projektanta | Zaznacz, bo projektant potwierdza nim gotowy projekt techniczny.
++ 3 11.1 10.0 1.4 1.0 ptak | Oświadczenie projektanta sprawdzającego | Zaznacz tylko, jeśli projekt musiał sprawdzić drugi projektant. Przy zwykłym domu zostaw puste.
++ 3 11.1 15.6 1.4 1.0 ptak | Pełnomocnictwo | Zaznacz, jeśli działa za Ciebie pełnomocnik. Opłata to 17 zł.
++ 3 11.1 26.9 75.7 1.5 podpis | Podpis i data | Czytelny podpis długopisem i dzisiejsza data.

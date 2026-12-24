@@ -1,0 +1,19 @@
+nazwa: ESUN
+krotko: Świadczenie 500 plus dla osób niesamodzielnych
+kategoria: ZUS i zdrowie
+wersja: wzór z zus.pl
+kiedy: Gdy masz skończone 18 lat i orzeczenie o niezdolności do samodzielnej egzystencji.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-es-1
+link: Pobierz plik "Wniosek ESUN
+sposob: zw
+uwaga: Świadczenie to najwyżej 500 zł miesięcznie. Zależy od wysokości innych świadczeń z publicznych pieniędzy.
+przygotuj: PESEL; orzeczenie o niezdolności do samodzielnej egzystencji albo zaświadczenie OL-9 od lekarza; numer konta
+==
+-2:17
+2:18,2:21,2:24,2:27 | Rodzaj świadczenia | Np. emerytura albo zasiłek stały. Jeśli nic nie pobierasz, zostaw puste.
+2:19,2:22,2:25,2:28 | Kto wypłaca | Nazwa i adres instytucji, np. ZUS albo ośrodek pomocy społecznej.
+2:20,2:23,2:26,2:29 | Kwota miesięczna | Kwota przed odliczeniem podatku i składek. | decyzja o przyznaniu
++ 4 43 77.1 49.5 4.3 podpis | Podpis | Czytelny podpis długopisem.
+4:2 | Pobyt od | Data z dokumentu pobytowego. Obywatele Polski zostawiają puste. | karta pobytu | data
+4:3 | Pobyt do | Data z dokumentu pobytowego. Obywatele Polski zostawiają puste. | karta pobytu | data

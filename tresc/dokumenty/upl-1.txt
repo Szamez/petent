@@ -1,0 +1,36 @@
+nazwa: UPL-1
+krotko: Zgoda, żeby ktoś wysyłał e-deklaracje za Ciebie
+kategoria: Podatki
+wersja: UPL-1(6)
+kiedy: Zanim księgowa lub ktoś z rodziny wyśle za Ciebie PIT przez internet.
+gdzie: Twój urząd skarbowy albo e-Urząd Skarbowy na podatki.gov.pl
+wzor: https://www.podatki.gov.pl/media/nx3lnwfo/upl-1_06-08-2.pdf
+strona: https://www.podatki.gov.pl/pelnomocnictwa/formularze
+link: media/[^ ]*upl-1_
+sposob: num
+uwaga: To pełnomocnictwo jest bezpłatne. Działa, dopóki go nie odwołasz, chyba że wpiszesz datę końcową.
+przygotuj: PESEL swój i pełnomocnika; adres pełnomocnika
+==
+2 | Numer podmiotu zagranicznego | Tylko dla firm zagranicznych. Zostaw puste.
+3 | Numer egzemplarza | Tylko gdy składasz kilka egzemplarzy naraz. Zwykle puste.
+4 | Naczelnik urzędu skarbowego | Zaznacz kwadrat i wpisz nazwę swojego urzędu skarbowego. | nazwa urzędu skarbowego
+5 | Drugi Urząd Skarbowy Warszawa-Śródmieście | Tylko dla firm zagranicznych. Zostaw puste.
+6 | Rodzaj podmiotu | Osoba prywatna zaznacza „osoba fizyczna”.
+19,39 | Faks | Zostaw puste, jeśli nie używasz faksu.
+21 | PESEL lub NIP pełnomocnika | Numer osoby, która ma wysyłać deklaracje. | PESEL pełnomocnika
+22 | Nazwisko pełnomocnika | Nazwisko osoby, która ma wysyłać deklaracje.
+23 | Imię pełnomocnika | Imię osoby, która ma wysyłać deklaracje.
+25,26 | | Tylko dla pełnomocnika, który nie ma numeru PESEL ani NIP. Zwykle puste. | | tekst
+27 | Adres elektroniczny | Obowiązkowy tylko dla adwokata, radcy prawnego i doradcy podatkowego. | | tekst
+33 | Nr domu | Numer budynku, z literą jeśli jest, np. 12A.
+34 | Nr lokalu | Numer mieszkania. W domu jednorodzinnym zostaw puste.
+35 | Miejscowość | Nazwa miejscowości.
+36 | Kod pocztowy | Pięć cyfr kodu pocztowego, np. 30-001. | | kod
+41 | Ważne od | Pierwszy dzień, w którym pełnomocnik może działać. | | data
+42 | Ważne do | Zostaw puste, jeśli zgoda ma działać do odwołania. | | data
+44 | Imię | Imię osoby, która podpisuje.
+45,49,53 | Stanowisko | Tylko przy podpisie w imieniu firmy lub instytucji. W swojej sprawie zostaw puste.
+47,48,50-52,54 | | Miejsce dla kolejnych osób z firmy lub instytucji. W swojej sprawie zostaw puste.
+56-58 | | Wypełnia adwokat, radca prawny lub doradca podatkowy.
+-5
++ 1 10.85 30.35 1.4 1.0 ptak | Drugi Urząd Skarbowy Warszawa-Śródmieście | Tylko dla firm zagranicznych. Zostaw puste.
