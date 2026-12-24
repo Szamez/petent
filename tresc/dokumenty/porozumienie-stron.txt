@@ -1,0 +1,22 @@
+nazwa: Rozwiązanie umowy o pracę za porozumieniem stron
+skrot: Porozumienie stron
+krotko: Koniec pracy w dniu, na który obie strony się zgadzają
+kategoria: Praca
+wersja: Na podstawie art. 30 § 1 pkt 1 Kodeksu pracy
+kiedy: W dowolnej chwili, gdy obie strony się zgadzają.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Od porozumienia trudno się odwołać. Jeśli to firma chce się rozstać, przemyśl odprawę i wpływ na zasiłek dla bezrobotnych.
+przygotuj: umowa o pracę; uzgodniona data; liczba dni urlopu
+razem: wypowiedzenie-pracownik; swiadectwo-wniosek; erp-6
+strona: https://eli.gov.pl/eli/DU/2026/1245/ogl
+sposob: wlasny
+==
+# Porozumienie o rozwiązaniu umowy o pracę
+zawarte dnia {Data porozumienia | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie dokument. | | | *}
+@strony Pracodawca: nazwa adres; Pracownik: osoba adres
+Strony zgodnie rozwiązują umowę o pracę zawartą dnia {Data umowy o pracę | Przepisz z umowy. | umowa o pracę | data | 34} z dniem {Ostatni dzień pracy | Data, na którą się umówiliście. | | data | 34}.
+[] Z czyjej inicjatywy | Ma znaczenie przy zasiłku i odprawie. | Pracownika; Pracodawcy, z przyczyn niedotyczących pracownika; Obu stron
+@pole Pozostały urlop | Np. „wykorzysta do końca umowy” albo „ekwiwalent za 5 dni”.
+@pole Odprawa lub odszkodowanie | Kwota brutto i termin albo „brak”.
+> Inne ustalenia | Np. zwrot sprzętu, zakaz konkurencji. Jeśli ich nie ma, wpisz „brak”. | | 26
+@podpisy Pracodawca; Pracownik

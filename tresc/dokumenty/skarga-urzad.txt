@@ -1,0 +1,22 @@
+nazwa: Skarga na urząd lub urzędnika
+skrot: Skarga
+krotko: Złe zachowanie, zaniedbanie, łamanie prawa
+kategoria: Urząd
+wersja: Na podstawie art. 221-240 Kodeksu postępowania administracyjnego
+kiedy: W dowolnej chwili.
+gdzie: Organ, który nadzoruje ten urząd, np. rada gminy w sprawie wójta
+uwaga: Odpowiedź powinna przyjść w miesiąc. Podaj imię, nazwisko i adres, bo skarga bez podpisu nie będzie rozpatrzona. Decyzję zmienisz odwołaniem, nie skargą.
+przygotuj: data i miejsce zdarzenia; nazwisko urzędnika, jeśli je znasz
+razem: ponaglenie; odwolanie-decyzja
+strona: https://eli.gov.pl/eli/DU/2025/1691/ogl
+sposob: wlasny
+==
+@data
+@strony Skarżący: osoba adres tel; Do: nazwa adres
+# Skarga
+@pole Na kogo | Urząd, wydział, imię i nazwisko urzędnika.
+@pole Kiedy i gdzie | Data i miejsce zdarzenia.
+> Opis | Co się stało, kto to widział. | | 90
+> Czego oczekuję | Np. wyjaśnienia, przeprosin, zmiany sposobu obsługi. | | 30
+Proszę o pisemną informację o sposobie załatwienia skargi.
+@podpisy Skarżący

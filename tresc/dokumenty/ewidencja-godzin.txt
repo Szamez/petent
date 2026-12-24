@@ -1,0 +1,22 @@
+nazwa: Ewidencja godzin zleceniobiorcy
+skrot: Ewidencja godzin
+krotko: Miesięczne zestawienie, samo sumuje godziny
+kategoria: Praca
+wersja: Na podstawie art. 8b ustawy o minimalnym wynagrodzeniu za pracę
+kiedy: Na koniec każdego miesiąca.
+gdzie: Dla zleceniodawcy
+uwaga: Na jej podstawie widać, czy stawka za godzinę nie spadła poniżej minimalnej. Zleceniodawca przechowuje ją 3 lata od końca roku, w którym minął termin zapłaty.
+przygotuj: liczba godzin z każdego dnia
+razem: umowa-zlecenie; rachunek
+strona: https://eli.gov.pl/eli/DU/2024/1773/ogl
+sposob: wlasny
+==
+# Ewidencja godzin
+@strony Zleceniobiorca: osoba; Zleceniodawca: nazwa
+@pole Miesiąc i rok | Np. styczeń 2027.
+@tabela 16 2
+- Dzień | 18 | da# | | | Numer dnia miesiąca.
+- Godziny | 24 | go# | | | Liczba godzin, np. 7,5.
+- Zadania | 43 | za# | | | Krótko, co robiłeś.
+@suma Razem godzin | razem | @go32 | Suma godzin w miesiącu. | liczba
+@podpisy Zleceniobiorca; Zleceniodawca

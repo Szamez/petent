@@ -1,0 +1,29 @@
+nazwa: Umowa pożyczki
+skrot: Pożyczka
+krotko: Między rodziną, znajomymi lub firmami
+kategoria: Umowy
+wersja: Na podstawie art. 720-724 Kodeksu cywilnego
+kiedy: Przed przekazaniem pieniędzy.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Podatek PCC-3 to 0,5% i 14 dni na zapłatę. Pożyczka od najbliższej rodziny bywa zwolniona, ale ponad limit trzeba ją zgłosić i przelać na konto.
+przygotuj: dowody osobiste; termin zwrotu; numer konta
+razem: pcc-3; wezwanie-zaplata
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Umowa pożyczki
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Pożyczkodawca: nazwa adres pesel; Pożyczkobiorca: nazwa adres pesel
+## § 1. Kwota
+Pożyczkodawca pożycza {Kwota pożyczki | Kwota w złotych. | | kwota | 40} zł, słownie: {Kwota słownie | Ta sama kwota słowami. | | slownie | * | | slownie kwota-pozyczki}
+[] Przekazanie pieniędzy | Przelew jest najlepszym dowodem. | Przelewem na konto Pożyczkobiorcy; Gotówką przy podpisaniu, co Pożyczkobiorca potwierdza
+@pole Numer konta Pożyczkobiorcy | 26 cyfr. Przy gotówce zostaw puste. | numer konta | konto
+## § 2. Zwrot
+[] Sposób zwrotu | Zaznacz jedną odpowiedź. | Jednorazowo; W ratach miesięcznych
+Całość zostanie zwrócona do dnia {Termin zwrotu | Ostatni dzień na zwrot całej kwoty. | | data | 34}. Rata miesięczna: {Rata | Przy zwrocie jednorazowym zostaw puste. | | kwota | 34} zł, płatna do {Dzień płatności raty | Np. 10. | | | 16} dnia miesiąca.
+## § 3. Odsetki
+[] Oprocentowanie | Zaznacz jedną odpowiedź. | Pożyczka jest bez odsetek; Odsetki w wysokości podanej niżej
+@pole Odsetki w skali roku | Np. 5%. Nie mogą przekroczyć odsetek maksymalnych.
+Za opóźnienie w zwrocie Pożyczkodawca może żądać odsetek ustawowych. Pożyczkobiorca może oddać pieniądze wcześniej bez dodatkowych kosztów.
+W sprawach nieuregulowanych stosuje się Kodeks cywilny. Zmiany umowy wymagają formy pisemnej. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Pożyczkodawca; Pożyczkobiorca

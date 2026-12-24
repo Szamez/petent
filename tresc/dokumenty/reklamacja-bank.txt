@@ -1,0 +1,25 @@
+nazwa: Reklamacja do banku lub ubezpieczyciela
+skrot: Reklamacja do banku
+krotko: Transakcja, której nie zrobiłeś, błędna opłata, odmowa wypłaty
+kategoria: Zakupy i długi
+wersja: Na podstawie ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego
+kiedy: Kradzież z konta zgłoś od razu przez infolinię, a potem wyślij to pismo.
+gdzie: Bank, ubezpieczyciel lub firma pożyczkowa
+uwaga: Odpowiedź przychodzi w 30 dni, a przy płatnościach w 15 dni roboczych. Za kradzież z konta bank co do zasady oddaje pieniądze do końca następnego dnia roboczego.
+przygotuj: numer umowy lub polisy; wyciąg z konta; numer zgłoszenia na policję
+razem: szkoda-oc
+strona: https://eli.gov.pl/eli/DU/2026/823/ogl
+sposob: wlasny
+==
+@data
+@strony Klient: osoba adres pesel tel; Firma: nazwa adres
+# Reklamacja
+@pole Numer umowy, konta lub polisy | Przepisz z umowy lub aplikacji.
+[] Czego dotyczy | Zaznacz jedną odpowiedź. | transakcji, której nie autoryzowałem; błędnej opłaty lub odsetek; odmowy wypłaty albo zaniżonego odszkodowania; innej sprawy
+@pole Data zdarzenia | Dzień transakcji, opłaty lub decyzji. | | data
+@pole Kwota | Kwota w złotych. | | kwota
+> Opis | Co się stało, kiedy to zgłosiłeś i pod jakim numerem. | | 56
+> Czego żądam | Np. „zwrotu 1200 zł na moje konto” albo „ponownego wyliczenia odszkodowania”. | | 24
+[] Odpowiedź proszę wysłać | Zaznacz jedną odpowiedź. | listem na mój adres; e-mailem na adres podany niżej
+@pole E-mail | Tylko jeśli chcesz odpowiedź e-mailem. | | email
+@podpisy Klient

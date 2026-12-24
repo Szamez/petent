@@ -104,6 +104,17 @@ class LogikaTest {
     }
 
     /** Odpowiedzi skopiowane z usługi GUGiK 23.12.2026. */
+    @Test fun liczenie() {
+        val d = probne(tmp).dokument("faktura-vat"); var w = emptyMap<String, String>()
+        fun wpisz(vararg x: Pair<String, String>) = x.forEach { (k, v) -> w = przelicz(d, w, k, v) }
+        wpisz("il1" to "3 szt.", "ce1" to "19,99", "st1" to "23%", "il2" to "2,5 godz.", "ce2" to "100", "st2" to "8 %", "il3" to "1", "ce3" to "50", "st3" to "zw")
+        assertEquals(listOf("59,97", "13,79", "73,76"), listOf(w["wn1"], w["kv1"], w["wb1"])); assertEquals("270,00", w["wb2"]); assertNull(w["kv3"]); assertEquals("50,00", w["wb3"])
+        assertEquals(listOf("59,97", "250,00", "20,00", "50,00", null), listOf(w["sn23"], w["sn8"], w["sv8"], w["snzw"], w["sn5"])); assertEquals("393,76", w["razem"])
+        wpisz("razem" to "390"); wpisz("ce1" to "20"); assertEquals("własna kwota zostaje", "390", w["razem"]); assertEquals("73,80", w["wb1"])
+        wpisz("razem" to ""); wpisz("ce1" to "19,99"); assertEquals("393,76", w["razem"]); wpisz("il1" to ""); assertNull(w["wn1"])
+        assertEquals("18,70", policz(Licz(listOf(listOf("zal", "st")), listOf(listOf("100"), listOf("st"))), mapOf("zal" to "100", "st" to "23")))
+        for ((a, b) in listOf("1" to "jeden złoty 00/100", "0,05" to "zero złotych 05/100", "22" to "dwadzieścia dwa złote 00/100", "112,5" to "sto dwanaście złotych 50/100", "1 234,50" to "jeden tysiąc dwieście trzydzieści cztery złote 50/100", "5000" to "pięć tysięcy złotych 00/100", "2012001" to "dwa miliony dwanaście tysięcy jeden złotych 00/100")) assertEquals(b, slownie(liczba(a)!!))
+    }
     @Test fun polozenia() {
         fun u(m: String, pow: String, a: String, k: String) = Urzad("us", "X", m, pow, m, a, k, "", "", "", Punkt(50.0, 21.0))
         val mielec = """{"type":"address","results":{"1":{"city":"Mielec","citypart":null,"street":"Żeromskiego","number":"26","code":"39-300","jednostka":"{Polska,podkarpackie,mielecki,Mielec}","x":"21.4393011538832","y":"50.2904751229626","accuracy":"1","id":1},"2":{"city":"Mielec","street":"Żurawskiego","number":"26","code":"39-300","jednostka":"{Polska,podkarpackie,mielecki,Mielec}","x":"21.46","y":"50.27","accuracy":"0.571429","id":2}}}"""

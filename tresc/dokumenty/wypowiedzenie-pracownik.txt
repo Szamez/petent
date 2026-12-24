@@ -1,0 +1,23 @@
+nazwa: Wypowiedzenie umowy o pracę przez pracownika
+skrot: Wypowiedzenie pracy
+krotko: Gdy to Ty odchodzisz z pracy
+kategoria: Praca
+wersja: Na podstawie art. 30, 32 i 36 Kodeksu pracy
+kiedy: W dowolnym dniu. Okres liczony w miesiącach kończy się ostatniego dnia miesiąca, a w tygodniach w sobotę.
+gdzie: Dla pracodawcy, osobiście za podpisem albo listem poleconym
+uwaga: Nie musisz podawać powodu. Okres to 2 tygodnie do 6 miesięcy pracy, miesiąc od 6 miesięcy i 3 miesiące od 3 lat. Na próbnym jest krótszy.
+przygotuj: umowa o pracę; staż u tego pracodawcy
+razem: porozumienie-stron; swiadectwo-wniosek; erp-6
+strona: https://eli.gov.pl/eli/DU/2026/1245/ogl
+sposob: wlasny
+==
+@data
+@strony Pracownik: osoba adres; Pracodawca: nazwa adres
+# Wypowiedzenie umowy o pracę
+Wypowiadam umowę o pracę zawartą dnia {Data umowy o pracę | Przepisz z umowy. | umowa o pracę | data | 34} z zachowaniem okresu wypowiedzenia, który wynosi {Okres wypowiedzenia | Np. „1 miesiąc”. Sprawdź swój staż u tego pracodawcy. | | | 40}.
+Umowa rozwiąże się dnia {Koniec umowy | Ostatni dzień miesiąca albo sobota, gdy liczysz tygodnie. | | data | 34}.
+[] Dodatkowo proszę o | Zaznacz, jeśli chcesz. To nie jest obowiązkowe. | Udzielenie zaległego urlopu w okresie wypowiedzenia; Zwolnienie z obowiązku pracy z zachowaniem wynagrodzenia
+@podpisy Pracownik
+^ 8
+Potwierdzam otrzymanie wypowiedzenia:
+@podpisy Data i podpis pracodawcy

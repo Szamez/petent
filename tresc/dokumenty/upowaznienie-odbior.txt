@@ -1,0 +1,22 @@
+nazwa: Upoważnienie do odbioru
+skrot: Upoważnienie
+krotko: Dziecko z przedszkola, paczka, wyniki badań, dokumenty
+kategoria: Umowy
+wersja: Na podstawie art. 95-98 Kodeksu cywilnego
+kiedy: Gdy ktoś ma coś odebrać za Ciebie.
+gdzie: Pokazuje je osoba upoważniona, razem ze swoim dowodem
+uwaga: Szkoły, przychodnie i poczta często mają własne druki. Zapytaj, czy przyjmą to pismo. Dostęp do recept i wyników badań nadasz też na Internetowym Koncie Pacjenta.
+przygotuj: dane osoby upoważnionej
+razem: pelnomocnictwo
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+@data
+@strony Upoważniający: osoba adres dowod tel; Upoważniony: osoba adres dowod tel
+# Upoważnienie
+Upoważniam wskazaną wyżej osobę do odbioru:
+> Co lub kogo odbiera | Np. „syna Jana Nowaka, grupa Motylki” albo „wyników badań z 10 stycznia 2027”. | | 34
+@pole Skąd | Nazwa i adres miejsca.
+Upoważnienie jest ważne od {Od kiedy | Pierwszy dzień. | | data | 34} do {Do kiedy | Ostatni dzień. | | data | 34}.
+Biorę odpowiedzialność za osobę lub rzecz od chwili jej wydania osobie upoważnionej.
+@podpisy Upoważniający

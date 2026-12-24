@@ -27,7 +27,7 @@ class Pioro(private val c: Canvas, private val W: Float, private val H: Float, p
             p.typ == "skresl" -> p.op.forEachIndexed { i, o -> if (i != w.toIntOrNull()) prost(o).let { c.drawLine(it.left, it.centerY(), it.right, it.centerY(), linia) } }
             p.k.isNotEmpty() -> kratki(p, w, r)
             p.typ == "kwota" -> kwota(p, w, r)
-            else -> { r.top = (p.g ?: p.y) * H; p.gx?.let { r.left = it * W }; if (p.kr) r.offset(0f, -2.6f * pt); dowolny(if (p.typ == "email") w else ladnie(p, w).uppercase(), r) }
+            else -> { r.top = (p.g ?: p.y) * H; p.gx?.let { r.left = it * W }; if (p.kr) r.offset(0f, -2.6f * pt); dowolny(if (p.typ == "email" || p.male) w else ladnie(p, w).uppercase(), r) }
         }
         if (p.typ == "peselnip" && w.isNotBlank()) p.sk[if (w.length == 10) "pesel" else "nip"]?.let { prost(it) }?.let { c.drawLine(it.left, it.centerY(), it.right, it.centerY(), linia) }
     }
@@ -53,7 +53,7 @@ class Pioro(private val c: Canvas, private val W: Float, private val H: Float, p
         while (tekst.measureText(zl) > prawo - r.left - 2 * pt && tekst.textSize > 5 * pt) tekst.textSize *= .95f
         val y = p.yb?.let { it * H - .4f * pt } ?: (r.bottom - 3.2f * pt)
         if (p.prz != null) { c.drawText(zl, prawo - tekst.measureText(zl), y, tekst); c.drawText(gr, p.prz * W + 3f * pt, y, tekst) }
-        else { val s = if (gr == "00") zl else "$zl,$gr"; c.drawText(s, prawo - tekst.measureText(s), y, tekst) }
+        else { val s = if (gr == "00" && !p.male) zl else "$zl,$gr"; c.drawText(s, prawo - tekst.measureText(s), y, tekst) }
     }
 
     private fun dowolny(s: String, r: RectF) {

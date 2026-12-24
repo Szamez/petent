@@ -1,0 +1,33 @@
+nazwa: Pozew o alimenty na dziecko
+skrot: Alimenty
+krotko: Także podwyższenie, z wnioskiem o pieniądze od razu
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 133, 135 i 138 Kodeksu rodzinnego i opiekuńczego
+kiedy: W dowolnej chwili, gdy drugi rodzic nie płaci albo płaci za mało.
+gdzie: Sąd rejonowy, wydział rodzinny, właściwy dla miejsca zamieszkania dziecka
+uwaga: Nie płacisz żadnej opłaty. Powodem jest dziecko, a Ty działasz w jego imieniu. Alimenty tymczasowe sąd może przyznać już na początku sprawy.
+przygotuj: odpis aktu urodzenia dziecka; rachunki na dziecko; zaświadczenie o dochodach; adres drugiego rodzica
+razem: pozew-rozwod; kontakty-dziecko; koszty-sadowe
+strona: https://eli.gov.pl/eli/DU/2026/236/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd | Np. „Sąd Rejonowy w Lublinie, Wydział Rodzinny i Nieletnich”.
+@strony Powód (dziecko): osoba adres pesel; Pozwany (rodzic): osoba adres pesel
+@pole Dziecko reprezentuje | Imię, nazwisko, PESEL i telefon rodzica, który składa pozew.
+# Pozew o alimenty
+@pole Wartość przedmiotu sporu | Miesięczna kwota razy 12. Przy podwyższeniu: różnica razy 12. | | kwota | wps | ali*12
+[] Wnoszę o | Zaznacz jedną odpowiedź. | zasądzenie alimentów; podwyższenie alimentów zasądzonych wcześniej
+@pole Kwota miesięcznie | Tyle ma płacić drugi rodzic. Przy podwyższeniu wpisz niżej, ile było dotąd. | | kwota | ali
+@pole Dotychczasowe alimenty | Kwota, sąd, data i sygnatura wyroku. Przy pierwszych alimentach zostaw puste.
+płatnych z góry do 10. dnia każdego miesiąca do rąk rodzica wskazanego wyżej, z odsetkami ustawowymi za opóźnienie, od dnia {Alimenty od dnia | Zwykle dzień złożenia pozwu. | | data | 34}.
+Wnoszę o zabezpieczenie: zobowiązanie pozwanego do płacenia w trakcie procesu {Alimenty na czas procesu | Kwota miesięczna, może być taka sama. | | kwota | 34} zł miesięcznie, oraz o rozpoznanie sprawy także pod moją nieobecność.
+@tabela 8
+- Miesięczny koszt dziecka | 125 | np# | | | Np. jedzenie, mieszkanie, ubrania, szkoła, leki, zajęcia dodatkowe.
+- Kwota | 45 | kw# | kwota | | Średnio za miesiąc.
+@suma Razem miesięcznie (zł) | razem | kw1+kw2+kw3+kw4+kw5+kw6+kw7+kw8 | Suma kosztów utrzymania dziecka.
+> Uzasadnienie | Sytuacja dziecka, Twoje dochody, praca i możliwości drugiego rodzica, ile dotąd płacił. | | 74
+> Dowody | Np. rachunki, zaświadczenia o dochodach, świadkowie z adresami. | rachunki | 26
+@pole Próba ugody | Np. „pozwany odmówił płacenia” albo „mediacja się nie udała”. Sąd wymaga tej informacji.
+Załączniki: odpis pozwu z załącznikami dla pozwanego, odpis skrócony aktu urodzenia dziecka, dowody wymienione wyżej.
+@podpisy Rodzic działający w imieniu dziecka

@@ -79,6 +79,7 @@ def wzor(id_, h, st, kat):
     cel = kat/"wzor.pdf"
     for x in filter(None, os.environ.get("PODMIANA", "").split(";")):
         if x.split("=")[0] == id_: shutil.copy(x.split("=")[1], cel); return cel, st.get("url", "")
+    if h["sposob"] == "wlasny": import wlasne; wlasne.rysuj(B.naglowek((B.T/"dokumenty"/f"{id_}.txt").read_text())[1], cel); return cel, ""
     if h.get("wzor") == "reczny": shutil.copy(B.T/"wzory"/f"{id_}.pdf", cel); return cel, ""
     if "link" in h:
         u, opis = link_wzoru(h); na_pdf(pobierz(u), cel); st["opis"] = opis; return cel, u
@@ -129,6 +130,7 @@ def komunikat(zm, rodzaj, typ, id_, tytul, tresc, lista=()):
 
 def sprawdz_dokument(id_, stan, zm, start):
     txt = B.T/"dokumenty"/f"{id_}.txt"; h, _ = B.naglowek(txt.read_text()); plik = D/"dokumenty"/f"{id_}.json"; stary = js(plik)
+    if h["sposob"] == "wlasny" and not start: return False      # wzór Petenta nie ma urzędowego pierwowzoru, więc nie ma go z czym porównać; data „sprawdzono” zostaje z dnia ułożenia
     st = stan.setdefault("dokumenty", {}).setdefault(id_, dict(akty=[])); tresc_h = hashlib.sha256(txt.read_bytes()+(B.T/"slownik.txt").read_bytes()).hexdigest()
     with tempfile.TemporaryDirectory() as k:
         k = Path(k); pdf, u = wzor(id_, h, st, k); c = st.get("czeka")
@@ -205,7 +207,7 @@ def wydawca(u, strona):
 def indeks(stan):
     dok = []
     for f in (D/"dokumenty").glob("*.json"):                        # skąd jest druk: adres pliku zapisuje automat przy pobieraniu
-        d = js(f); u = stan["dokumenty"].get(d["id"], {}).get("url", ""); n = d | dict(plik=u, wydawca=wydawca(u, d["strona"]))
+        d = js(f); u = stan["dokumenty"].get(d["id"], {}).get("url", ""); n = d | dict(plik=u, wydawca=B.WLASNY if d.get("wydawca") == B.WLASNY else wydawca(u, d["strona"]))
         if n != d: zapisz(f, n)
     for f in sorted((D/"dokumenty").glob("*.json")):
         d = js(f); dok.append({k: d.get(k, "") for k in ("id", "nazwa", "krotko", "kategoria", "skrot", "tryb", "waznyOd", "waznyDo", "nastepca", "nieaktualny")} | dict(sprawdzono=stan["dokumenty"].get(d["id"], {}).get("sprawdzono", "")))

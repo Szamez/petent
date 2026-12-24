@@ -1,0 +1,22 @@
+nazwa: Wniosek o wydanie lub sprostowanie świadectwa pracy
+skrot: Świadectwo pracy
+krotko: Gdy go nie dostałeś albo ma błędy
+kategoria: Praca
+wersja: Na podstawie art. 97 Kodeksu pracy
+kiedy: Sprostowanie: 14 dni od otrzymania świadectwa.
+gdzie: Dla byłego pracodawcy, listem poleconym
+uwaga: Świadectwo powinieneś dostać w ostatnim dniu pracy. Gdy firma odmówi poprawki, masz 14 dni na pójście do sądu pracy.
+przygotuj: umowa o pracę; świadectwo pracy z błędem
+razem: wypowiedzenie-pracownik; odwolanie-praca
+strona: https://eli.gov.pl/eli/DU/2026/1245/ogl
+sposob: wlasny
+==
+@data
+@strony Pracownik: osoba adres; Pracodawca: nazwa adres
+# Wniosek w sprawie świadectwa pracy
+Pracowałem u Państwa od {Początek pracy | Pierwszy dzień zatrudnienia. | umowa o pracę | data | 34} do {Koniec pracy | Ostatni dzień zatrudnienia. | | data | 34}.
+[] Proszę o | Zaznacz jedną odpowiedź. | wydanie świadectwa pracy, którego nie otrzymałem; sprostowanie świadectwa pracy
+@pole Data otrzymania świadectwa | Tylko przy sprostowaniu. | | data
+> Co jest błędne i jak powinno być | Np. „jest: 20 dni urlopu, powinno być: 15 dni”. Przy braku świadectwa zostaw puste. | świadectwo pracy | 44
+Świadectwo proszę przesłać na mój adres podany wyżej.
+@podpisy Pracownik

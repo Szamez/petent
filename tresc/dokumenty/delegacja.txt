@@ -1,0 +1,28 @@
+nazwa: Polecenie wyjazdu służbowego
+skrot: Delegacja
+krotko: Podróż służbowa i jej rozliczenie
+kategoria: Praca
+wersja: Na podstawie art. 77(5) Kodeksu pracy
+kiedy: Polecenie przed wyjazdem, rozliczenie do 14 dni po powrocie.
+gdzie: Dla pracodawcy
+uwaga: Dieta w kraju przysługuje od 8 godzin podróży i zmniejsza się za zapewnione posiłki. Aktualną stawkę podaje rozporządzenie o podróżach służbowych.
+przygotuj: bilety i rachunki; godziny wyjazdu i powrotu; numer rejestracyjny auta
+strona: https://eli.gov.pl/eli/DU/2026/1245/ogl
+sposob: wlasny
+==
+# Polecenie wyjazdu służbowego nr {Numer | Własny numer firmy. | | | 24}
+@data
+@strony Pracownik: osoba; Pracodawca: nazwa adres
+@pole Dokąd | Miejscowość i firma lub instytucja.
+@pole Cel wyjazdu | Np. spotkanie z klientem, szkolenie.
+Wyjazd {Data wyjazdu | Dzień wyjazdu. | | data | 32} godz. {Godzina wyjazdu | Godzina rozpoczęcia podróży. | | | 18}, powrót {Data powrotu | Dzień powrotu. | | data | 32} godz. {Godzina powrotu | Godzina końca podróży. | | | 18}
+@pole Środek transportu | Np. pociąg, auto służbowe, auto prywatne z numerem i pojemnością silnika.
+@podpisy Zlecający wyjazd
+## Rozliczenie kosztów
+@tabela 7
+- Koszt | 110 | np# | | | Np. diety, bilet, nocleg, przejazd autem prywatnym, opłaty.
+- Liczba dowodów | 24 | li# | | | Ile rachunków lub biletów dołączasz.
+- Kwota | 36 | wb# | kwota | | Kwota w złotych.
+@suma Razem (zł) | razem | wb1+wb2+wb3+wb4+wb5+wb6+wb7 | Suma kosztów.
+@suma Zaliczka (zł) | zaliczka | | Ile dostałeś przed wyjazdem. Jeśli nic, zostaw puste.
+@podpisy Pracownik; Zatwierdzam

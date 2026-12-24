@@ -1,0 +1,26 @@
+nazwa: Sprzeciw od nakazu zapłaty
+skrot: Sprzeciw od nakazu
+krotko: Gdy sąd każe zapłacić dług, z którym się nie zgadzasz
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 480(2), 480(3) i 505 Kodeksu postępowania cywilnego
+kiedy: 2 tygodnie od odebrania nakazu.
+gdzie: Sąd, który wydał nakaz, listem poleconym. E-sąd to Sąd Rejonowy Lublin-Zachód, VI Wydział Cywilny
+uwaga: Jest bezpłatny i nie wymaga dowodów w e-sądzie. Po sprzeciwie nakaz traci moc. Sprawdź datę długu, bo wiele jest przedawnionych.
+przygotuj: nakaz zapłaty; koperta z datą odebrania; dowody zapłaty
+razem: koszty-sadowe; pozew-zaplata
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Przepisz z nakazu zapłaty. | nakaz zapłaty
+@pole Sygnatura akt | Np. „VI Nc-e 123456/27”. | nakaz zapłaty
+@strony Pozwany: nazwa adres pesel; Powód: nazwa adres
+# Sprzeciw od nakazu zapłaty
+Nakaz z dnia {Data nakazu | Przepisz z nakazu. | nakaz zapłaty | data | 34} odebrałem dnia {Data odebrania nakazu | Od tego dnia liczysz 2 tygodnie. | koperta z datą odebrania | data | 34}.
+[] Zaskarżam nakaz | Zwykle w całości. | w całości; w części podanej niżej
+@pole Zaskarżona część | Kwota, z którą się nie zgadzasz. Przy całości zostaw puste.
+Wnoszę o oddalenie powództwa i zasądzenie od powoda zwrotu kosztów procesu.
+[] Zarzuty | Możesz zaznaczyć kilka. | dług jest przedawniony; dług został zapłacony; dług nie istnieje albo dotyczy innej osoby; kwota lub odsetki są zawyżone; powód nie udowodnił, że kupił ten dług
+> Uzasadnienie | Opisz każdy zarzut: daty, kwoty, co zapłaciłeś. | | 66
+> Dowody i załączniki | W e-sądzie dowodów nie dołączasz. W zwykłym sądzie dołącz odpis dla powoda. | | 24
+@podpisy Pozwany

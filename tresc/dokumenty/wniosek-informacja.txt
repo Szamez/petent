@@ -1,0 +1,19 @@
+nazwa: Wniosek o informację publiczną
+skrot: Informacja publiczna
+krotko: Pytanie do urzędu, szkoły, szpitala lub spółki miejskiej
+kategoria: Urząd
+wersja: Na podstawie art. 2, 10 i 13 ustawy o dostępie do informacji publicznej
+kiedy: W dowolnej chwili.
+gdzie: Urząd lub instytucja, która ma informację. Wystarczy zwykły e-mail
+uwaga: Nie musisz podawać powodu ani podpisywać wniosku. Odpowiedź przychodzi w 14 dni i zwykle jest bezpłatna.
+przygotuj: konkretne pytania; adres e-mail do odpowiedzi
+razem: skarga-urzad
+strona: https://eli.gov.pl/eli/DU/2022/902/ogl
+sposob: wlasny
+==
+@data
+@strony Wnioskodawca: osoba email; Adresat: nazwa adres
+# Wniosek o udostępnienie informacji publicznej
+> Proszę o udostępnienie informacji | Pytaj konkretnie: co, za jaki okres, w jakim zestawieniu. | | 90
+[] Forma odpowiedzi | Zaznacz jedną odpowiedź. | e-mailem na adres podany wyżej; na papierze, do odbioru lub pocztą; do obejrzenia na miejscu
+@podpisy Wnioskodawca

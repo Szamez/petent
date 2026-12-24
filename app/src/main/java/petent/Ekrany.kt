@@ -121,8 +121,18 @@ val IkonaDokument: ImageVector = ImageVector.Builder("Dokument", 24.dp, 24.dp, 2
 
 /** Kolejność i krótki opis rodzajów dokumentów w menu głównym. */
 val KATEGORIE = linkedMapOf(
-    "Podatki" to "PIT-y, ulgi, kupno auta, darowizny", "Meldunek i dowód" to "Zameldowanie, dowód, wyjazd, cudzoziemcy", "Auto" to "Rejestracja, auto z zagranicy, prawo jazdy",
-    "Zdrowie i ubezpieczenie" to "Ubezpieczenie zdrowotne, lekarz, EKUZ", "ZUS i świadczenia" to "Zasiłki, emerytura, renta, rehabilitacja", "Sąd i zaświadczenia" to "Księgi wieczyste, niekaralność", "Dom i budowa" to "Pozwolenie, zgłoszenie robót, koniec budowy", "Zakupy i długi" to "Zwrot zakupów, komornik", "Firma" to "Rejestracja i zmiany w CEIDG",
+    "Podatki" to "PIT-y, ulgi, kupno auta, darowizny",
+    "Meldunek i dowód" to "Zameldowanie, dowód, wyjazd, cudzoziemcy",
+    "Auto" to "Rejestracja, kolizja, auto z zagranicy, prawo jazdy",
+    "Zdrowie i ubezpieczenie" to "Ubezpieczenie zdrowotne, lekarz, EKUZ",
+    "ZUS i świadczenia" to "Zasiłki, emerytura, renta, rehabilitacja",
+    "Praca" to "Umowa o pracę, wypowiedzenie, urlop",
+    "Firma" to "Faktury, CEIDG, VAT, ZUS, zlecenie",
+    "Umowy" to "Sprzedaż auta, najem, pożyczka, pełnomocnictwo",
+    "Zakupy i długi" to "Reklamacja, zwrot, wezwanie do zapłaty",
+    "Urząd" to "Podanie, odwołanie, skarga, odpis aktu",
+    "Sąd i zaświadczenia" to "Pozew, alimenty, rozwód, spadek, niekaralność",
+    "Dom i budowa" to "Pozwolenie, zgłoszenie robót, koniec budowy",
 )
 fun ile(n: Int, a: String, b: String, c: String) = "$n " + if (n == 1) a else if (n % 10 in 2..4 && n % 100 !in 12..14) b else c
 

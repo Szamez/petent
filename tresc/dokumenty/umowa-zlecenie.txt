@@ -1,0 +1,32 @@
+nazwa: Umowa zlecenia
+skrot: Zlecenie
+krotko: Praca lub usługa rozliczana za wykonane czynności
+kategoria: Firma
+wersja: Na podstawie art. 734-751 Kodeksu cywilnego
+kiedy: Przed rozpoczęciem pracy.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Sprawdź minimalną stawkę godzinową na dany rok. Zleceniobiorcę zwykle trzeba zgłosić do ZUS w 7 dni od rozpoczęcia pracy.
+przygotuj: dane obu stron; opis zadań; stawka; numer konta
+razem: rachunek; umowa-dzielo; zus-zua
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Umowa zlecenia
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Zleceniodawca: nazwa adres nip; Zleceniobiorca: osoba adres pesel
+## § 1. Przedmiot umowy
+> Zleceniobiorca zobowiązuje się wykonać następujące czynności | Opisz zadania i miejsce ich wykonywania. | | 34
+## § 2. Czas trwania
+Umowa obowiązuje od {Od kiedy | Pierwszy dzień umowy. | | data | 34} do {Do kiedy | Ostatni dzień umowy. | | data | 34}.
+## § 3. Wynagrodzenie
+Zleceniobiorca otrzyma {Stawka | Kwota brutto za godzinę albo za całość. | | kwota | 34} zł brutto {Za co stawka | Np. „za godzinę” albo „za całość”. Przy stawce za całość godzina i tak nie może wypaść poniżej minimalnej. | | | *}
+Zapłata następuje co najmniej raz w miesiącu, przelewem na konto:
+@pole Numer konta zleceniobiorcy | 26 cyfr z aplikacji banku. | numer konta | konto
+Liczbę przepracowanych godzin potwierdza zestawienie, które Zleceniobiorca przekazuje na koniec każdego miesiąca.
+## § 4. Sposób wykonania
+Zleceniobiorca wykonuje zlecenie z należytą starannością, samodzielnie i bez stałego kierownictwa Zleceniodawcy. Może powierzyć je innej osobie tylko za zgodą Zleceniodawcy.
+## § 5. Wypowiedzenie
+Każda ze stron może wypowiedzieć umowę z zachowaniem okresu {Okres wypowiedzenia | Np. „7 dni”. | | | 40}. Z ważnych powodów można ją wypowiedzieć od razu.
+> § 6. Dodatkowe ustalenia | Np. poufność, sprzęt, prawa autorskie. Jeśli ich nie ma, wpisz „brak”. | | 20
+W sprawach nieuregulowanych stosuje się Kodeks cywilny. Zmiany umowy wymagają formy pisemnej. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Zleceniodawca; Zleceniobiorca

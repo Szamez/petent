@@ -1,0 +1,27 @@
+nazwa: Umowa darowizny pieniędzy lub rzeczy
+skrot: Darowizna
+krotko: Prezent od rodziny lub znajomych
+kategoria: Umowy
+wersja: Na podstawie art. 888-902 Kodeksu cywilnego
+kiedy: Przy przekazaniu pieniędzy lub rzeczy.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Od najbliższej rodziny nie zapłacisz podatku, jeśli w 6 miesięcy złożysz SD-Z2, a pieniądze przyjdą przelewem. Dom i mieszkanie daruje się tylko u notariusza.
+przygotuj: dowody osobiste; numer konta; wartość rzeczy
+razem: sd-z2; sd-3
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Umowa darowizny
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Darczyńca: osoba adres pesel; Obdarowany: osoba adres pesel
+@pole Stopień pokrewieństwa | Kim darczyńca jest dla obdarowanego, np. matka, brat.
+[] § 1. Przedmiot darowizny | Zaznacz, co dajesz. | Pieniądze; Rzecz opisana niżej
+@pole Kwota pieniędzy | Przy rzeczy zostaw puste. | | kwota | kw
+@pole Słownie | Ta sama kwota słowami. | | slownie | | slownie kw
+> Opis rzeczy i jej wartość | Np. „samochód Skoda Fabia 2015, VIN…, wartość 20 000 zł”. Przy pieniądzach zostaw puste. | | 26
+§ 2. Darczyńca oświadcza, że przedmiot darowizny jest jego własnością i nie jest obciążony prawami innych osób. Obdarowany oświadcza, że przyjmuje darowiznę.
+[] § 3. Wydanie | Zaznacz jedną odpowiedź. | Przelewem na konto Obdarowanego; Rzecz wydano przy podpisaniu umowy
+@pole Numer konta Obdarowanego | 26 cyfr. Przy rzeczy zostaw puste. | numer konta | konto
+> § 4. Dodatkowe ustalenia | Np. na co mają pójść pieniądze. Jeśli ich nie ma, wpisz „brak”. | | 18
+W sprawach nieuregulowanych stosuje się Kodeks cywilny. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Darczyńca; Obdarowany

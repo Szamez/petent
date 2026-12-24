@@ -1,0 +1,83 @@
+nazwa: ZUS ZUA
+skrot: ZUS ZUA
+krotko: Zgłoszenie pracownika, zleceniobiorcy lub siebie do ZUS
+kategoria: Firma
+wersja: wzór z zus.pl, załącznik do Dz.U. 2026 poz. 518
+kiedy: Do 7 dni od rozpoczęcia pracy albo działalności.
+gdzie: ZUS, najłatwiej przez konto eZUS. Papier tylko do 5 osób
+strona: https://www.zus.pl/-/zgloszenie-zua
+link: Pobierz plik "Formularz ZUS ZUA
+sposob: zw
+uwaga: Przy samej składce zdrowotnej składasz ZUS ZZA. Rodzinę pracownika zgłaszasz na ZUS ZCNA.
+przygotuj: PESEL i adres osoby zgłaszanej; NIP i REGON firmy; umowa; kod zawodu
+razem: zza; zcna; zus-zwua; umowa-o-prace; umowa-zlecenie
+==
++ 1 7.13 8.40 2.38 1.85 ptak | Zgłoszenie do ubezpieczeń | Zaznacz, jeśli zgłaszasz tę osobę pierwszy raz. |  | ptak
++ 1 30.94 8.40 2.38 1.85 tekst | Zmiana lub poprawka danych | Wpisz 1, jeśli dane się zmieniły, albo 2, jeśli poprawiasz błąd. Przy pierwszym zgłoszeniu zostaw puste. |  | tekst
++ 1 7.13 15.60 23.81 1.85 k=10 nip | NIP | Dane osoby lub firmy, która opłaca składki. Tylko jeśli płatnik ma NIP. |  | nip
++ 1 47.61 15.60 33.33 1.85 k=14 regon | REGON | Dane osoby lub firmy, która opłaca składki. Tylko dla firmy. |  | regon
++ 1 7.13 18.40 26.19 1.85 k=11 pesel | PESEL | Dane osoby lub firmy, która opłaca składki. |  | pesel
++ 1 54.75 18.40 2.38 1.85 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. |  | tekst
++ 1 59.51 18.40 21.43 1.85 k=9 tekst | Seria i numer dokumentu | Dane osoby lub firmy, która opłaca składki. Tylko jeśli ta osoba nie ma numeru PESEL. |  | tekst
++ 1 7.13 21.27 73.81 1.85 k=31 tekst | Nazwa skrócona | Dane osoby lub firmy, która opłaca składki. Tylko dla firmy: nazwa skrócona z CEIDG lub KRS. |  | tekst
++ 1 7.13 24.07 73.81 1.85 k=31 tekst | Nazwisko | Dane osoby lub firmy, która opłaca składki. Firma, która jest spółką, zostawia puste. |  | tekst
++ 1 7.13 26.93 52.38 1.85 k=22 tekst | Pierwsze imię | Dane osoby lub firmy, która opłaca składki. |  | tekst
++ 1 61.89 26.93 19.05 1.85 k=8 data | Data urodzenia | Dane osoby lub firmy, która opłaca składki. Dzień, miesiąc i rok. |  | data
++ 1 7.13 32.60 26.19 1.85 k=11 pesel | PESEL | Dane osoby, którą zgłaszasz. |  | pesel
++ 1 66.65 32.60 2.38 1.85 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. |  | tekst
++ 1 71.42 32.60 21.43 1.85 k=9 tekst | Seria i numer dokumentu | Dane osoby, którą zgłaszasz. Tylko jeśli ta osoba nie ma numeru PESEL. |  | tekst
++ 1 7.13 35.47 73.81 1.85 k=31 tekst | Nazwisko | Dane osoby, którą zgłaszasz. |  | tekst
++ 1 7.13 38.33 52.38 1.85 k=22 tekst | Pierwsze imię | Dane osoby, którą zgłaszasz. |  | tekst
++ 1 61.89 38.33 19.05 1.85 k=8 data | Data urodzenia | Dane osoby, którą zgłaszasz. Dzień, miesiąc i rok. |  | data
++ 1 7.13 42.60 52.38 1.85 k=22 tekst | Drugie imię | Jeśli go nie ma, zostaw puste. |  | tekst
++ 1 7.13 45.47 73.81 1.85 k=31 tekst | Nazwisko rodowe | Nazwisko z aktu urodzenia. |  | tekst
++ 1 7.13 48.33 52.38 1.85 k=22 tekst | Obywatelstwo | Np. „polskie”. |  | tekst
++ 1 90.46 48.33 2.38 1.85 tekst | Płeć | Wpisz K (kobieta) lub M (mężczyzna). |  | tekst
++ 1 7.13 52.60 21.43 1.85 k=9 tekst | Kod tytułu ubezpieczenia | Wpisz razem z odstępami, np. „01 10 0 0”. Pracownik 01 10, zlecenie 04 11, niania 04 30, własna firma 05 10, firma ze składkami preferencyjnymi 05 70. Piąta cyfra: 0 bez emerytury i renty, 1 emeryt, 2 rencista. Szósta: 0 bez orzeczenia, 1 lekki, 2 umiarkowany, 3 znaczny stopień niepełnosprawności. |  | tekst
++ 1 21.68 57.73 19.05 1.85 k=8 data | Data obowiązkowych ubezpieczeń społecznych | Zwykle pierwszy dzień pracy albo działalności. |  | data
++ 1 61.73 56.87 2.38 1.85 ptak | Ubezpieczenie emerytalne | Przy umowie o pracę, zleceniu i własnej firmie zwykle zaznaczasz. |  | ptak
++ 1 61.73 59.67 2.38 1.85 ptak | Ubezpieczenie rentowe | Zaznacz razem z emerytalnym. |  | ptak
++ 1 78.42 56.87 2.38 1.85 ptak | Ubezpieczenie chorobowe | Obowiązkowe tylko przy umowie o pracę. Przy zleceniu i firmie zaznaczasz niżej, jako dobrowolne. |  | ptak
++ 1 78.42 59.67 2.38 1.85 ptak | Ubezpieczenie wypadkowe | Zaznacz razem z emerytalnym. |  | ptak
++ 1 21.68 64.13 19.05 1.85 k=8 data | Data ubezpieczenia zdrowotnego | Zwykle taka sama jak przy ubezpieczeniach społecznych. |  | data
++ 1 63.34 64.13 7.14 1.85 k=3 tekst | Oddział NFZ | Według miejsca zamieszkania osoby zgłaszanej. Kod województwa i litera R: 01 dolnośląskie, 02 kujawsko-pomorskie, 03 lubelskie, 04 lubuskie, 05 łódzkie, 06 małopolskie, 07 mazowieckie, 08 opolskie, 09 podkarpackie, 10 podlaskie, 11 pomorskie, 12 śląskie, 13 świętokrzyskie, 14 warmińsko-mazurskie, 15 wielkopolskie, 16 zachodniopomorskie. |  | tekst
++ 1 42.88 68.33 2.38 1.85 ptak | Dobrowolne emerytalne | Rzadkie. Np. student na zleceniu, który chce opłacać składki. |  | ptak
++ 1 26.20 71.27 19.05 1.85 k=8 data | Dobrowolne emerytalne: od dnia | Pierwszy dzień dobrowolnego ubezpieczenia. |  | data
++ 1 66.64 68.33 2.38 1.85 ptak | Dobrowolne rentowe | Rzadkie. Np. student na zleceniu, który chce opłacać składki. |  | ptak
++ 1 49.95 71.27 19.05 1.85 k=8 data | Dobrowolne rentowe: od dnia | Pierwszy dzień dobrowolnego ubezpieczenia. |  | data
++ 1 90.48 68.33 2.38 1.85 ptak | Dobrowolne chorobowe | Wniosek osoby zgłaszanej. Daje prawo do płatnego zwolnienia i zasiłku macierzyńskiego. |  | ptak
++ 1 73.80 71.27 19.05 1.85 k=8 data | Dobrowolne chorobowe: od dnia | Pierwszy dzień dobrowolnego ubezpieczenia. |  | data
++ 1 26.20 75.53 19.05 1.85 k=8 data | Dobrowolne zdrowotne: od dnia | Rzadkie. Zwykle zostaw puste. |  | data
++ 1 63.34 75.53 7.14 1.85 k=3 tekst | Dobrowolne zdrowotne: oddział NFZ | Rzadkie. Zwykle zostaw puste. |  | tekst
++ 1 7.13 80.93 14.29 1.85 k=6 tekst | Kod zawodu | Sześć cyfr. Znajdziesz go w wyszukiwarce zawodów na psz.praca.gov.pl. |  | tekst
++ 2 7.14 9.67 14.29 1.85 k=6 kod | Kod pocztowy | Adres stałego zameldowania osoby zgłaszanej. Pięć cyfr. |  | kod
++ 2 23.81 9.67 61.90 1.85 k=26 tekst | Miejscowość | Adres stałego zameldowania osoby zgłaszanej. |  | tekst
++ 2 7.14 12.53 61.90 1.85 k=26 tekst | Gmina lub dzielnica | Adres stałego zameldowania osoby zgłaszanej. |  | tekst
++ 2 7.14 15.40 71.43 1.85 k=30 tekst | Ulica | Adres stałego zameldowania osoby zgłaszanej. Bez skrótu „ul.”. |  | tekst
++ 2 7.14 18.27 16.67 1.85 k=7 tekst | Numer domu | Adres stałego zameldowania osoby zgłaszanej. |  | tekst
++ 2 26.19 18.27 16.67 1.85 k=7 tekst | Numer mieszkania | Adres stałego zameldowania osoby zgłaszanej. |  | tekst
++ 2 7.14 21.07 28.57 1.85 k=12 tel | Telefon | Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje. |  | tel
++ 2 40.47 21.07 4.76 1.85 k=2 tekst | Symbol państwa | Tylko przy adresie za granicą. W Polsce zostaw puste. |  | tekst
++ 2 47.61 21.07 21.43 1.85 k=9 tekst | Zagraniczny kod pocztowy | Tylko przy adresie za granicą. W Polsce zostaw puste. |  | tekst
++ 2 7.14 25.40 14.29 1.85 k=6 kod | Kod pocztowy | Wypełnij tylko, jeśli ta osoba mieszka gdzie indziej niż w miejscu zameldowania. Pięć cyfr. |  | kod
++ 2 23.81 25.40 61.90 1.85 k=26 tekst | Miejscowość | Wypełnij tylko, jeśli ta osoba mieszka gdzie indziej niż w miejscu zameldowania. |  | tekst
++ 2 7.14 28.33 61.90 1.85 k=26 tekst | Gmina lub dzielnica | Wypełnij tylko, jeśli ta osoba mieszka gdzie indziej niż w miejscu zameldowania. |  | tekst
++ 2 7.14 31.13 71.43 1.85 k=30 tekst | Ulica | Wypełnij tylko, jeśli ta osoba mieszka gdzie indziej niż w miejscu zameldowania. Bez skrótu „ul.”. |  | tekst
++ 2 7.14 34.00 16.67 1.85 k=7 tekst | Numer domu | Wypełnij tylko, jeśli ta osoba mieszka gdzie indziej niż w miejscu zameldowania. |  | tekst
++ 2 26.19 34.00 16.67 1.85 k=7 tekst | Numer mieszkania | Wypełnij tylko, jeśli ta osoba mieszka gdzie indziej niż w miejscu zameldowania. |  | tekst
++ 2 7.14 36.80 28.57 1.85 k=12 tel | Telefon | Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje. |  | tel
++ 2 40.47 36.80 4.76 1.85 k=2 tekst | Symbol państwa | Tylko przy adresie za granicą. W Polsce zostaw puste. |  | tekst
++ 2 47.61 36.80 21.43 1.85 k=9 tekst | Zagraniczny kod pocztowy | Tylko przy adresie za granicą. W Polsce zostaw puste. |  | tekst
++ 2 7.14 41.13 14.29 1.85 k=6 kod | Kod pocztowy | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres. Pięć cyfr. |  | kod
++ 2 23.81 41.13 61.90 1.85 k=26 tekst | Miejscowość | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres. |  | tekst
++ 2 7.14 44.00 71.43 1.85 k=30 tekst | Ulica | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres. Bez skrótu „ul.”. |  | tekst
++ 2 7.14 46.80 16.67 1.85 k=7 tekst | Numer domu | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres. |  | tekst
++ 2 26.19 46.80 16.67 1.85 k=7 tekst | Numer mieszkania | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres. |  | tekst
++ 2 7.14 49.67 11.90 1.85 k=5 tekst | Skrytka pocztowa | Tylko jeśli odbierasz listy w skrytce na poczcie. W innym razie zostaw puste. |  | tekst
++ 2 23.81 49.67 28.57 1.85 k=12 tel | Telefon | Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje. |  | tel
++ 2 57.14 49.67 4.76 1.85 k=2 tekst | Symbol państwa | Tylko przy adresie za granicą. W Polsce zostaw puste. |  | tekst
++ 2 64.28 49.67 21.43 1.85 k=9 tekst | Zagraniczny kod pocztowy | Tylko przy adresie za granicą. W Polsce zostaw puste. |  | tekst
++ 2 7.14 52.53 71.43 1.85 k=30 email | E-mail | Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje. |  | email
++ 2 7.14 56.93 19.05 1.85 k=8 data | Data wypełnienia | Dzisiejsza data. |  | data
++ 2 7.1 66 40.5 6 podpis | Podpis płatnika składek | Pracodawca albo właściciel firmy. | | podpis
++ 2 52.4 66 40.5 6 podpis | Podpis osoby zgłaszanej | Czytelny podpis długopisem. | | podpis

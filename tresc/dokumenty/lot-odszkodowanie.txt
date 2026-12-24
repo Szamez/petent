@@ -1,0 +1,27 @@
+nazwa: Odszkodowanie za opóźniony lub odwołany lot
+skrot: Odszkodowanie za lot
+krotko: 250, 400 lub 600 euro od linii lotniczej
+kategoria: Zakupy i długi
+wersja: Na podstawie art. 5-7 rozporządzenia (WE) nr 261/2004
+kiedy: Jak najszybciej. W Polsce roszczenie przedawnia się po roku.
+gdzie: Linia lotnicza, przez jej formularz, e-mailem lub listem
+uwaga: Należy się przy co najmniej 3 godzinach opóźnienia na mecie, chyba że zawiniły nadzwyczajne okoliczności, np. burza. Od 23 października 2027 zasady się zmienią.
+przygotuj: numer rezerwacji; karta pokładowa; godzina przylotu
+razem: reklamacja-uslugi
+strona: https://pasazerlotniczy.ulc.gov.pl
+sposob: wlasny
+==
+@data
+@strony Pasażer: osoba adres email tel; Linia lotnicza: nazwa adres
+# Wniosek o odszkodowanie za lot
+@pole Numer lotu i data | Np. „LO 281, 5 stycznia 2027”. | karta pokładowa
+@pole Numer rezerwacji | Sześć liter i cyfr. | rezerwacja
+@pole Trasa | Skąd i dokąd, z przesiadkami.
+[] Co się stało | Zaznacz jedną odpowiedź. | lot opóźniony, na miejscu co najmniej 3 godziny; lot odwołany; odmowa wejścia na pokład wbrew mojej woli
+@pole Planowany i prawdziwy przylot | Godziny otwarcia drzwi samolotu, np. „14:10, faktycznie 18:05”.
+[] Kwota na osobę | Zależy od długości trasy. | 250 euro (do 1500 km); 400 euro (w Unii ponad 1500 km, poza Unią 1500-3500 km); 600 euro (poza Unię, ponad 3500 km)
+> Pozostali pasażerowie | Imiona i nazwiska osób z tej samej rezerwacji. Każda dostaje osobną kwotę. | | 22
+> Dodatkowe koszty | Np. posiłki, hotel, taksówka, których linia nie zapewniła. Dołącz rachunki. | rachunki | 22
+@pole Numer konta | Najlepiej w formacie IBAN z PL na początku. | numer konta
+Proszę o wypłatę w ciągu 14 dni. Jeśli odmowa ma wynikać z nadzwyczajnych okoliczności, proszę o ich dokładny opis i dowody.
+@podpisy Pasażer

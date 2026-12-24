@@ -1,0 +1,46 @@
+nazwa: ZUS ZWUA
+skrot: ZUS ZWUA
+krotko: Wyrejestrowanie pracownika lub siebie z ZUS
+kategoria: Firma
+wersja: wzór z zus.pl, załącznik do Dz.U. 2026 poz. 518
+kiedy: Do 7 dni od końca umowy, zawieszenia lub zamknięcia firmy.
+gdzie: ZUS, najłatwiej przez konto eZUS. Papier tylko do 5 osób
+strona: https://www.zus.pl/wzory-formularzy/firmy/dokumenty-zgloszeniowe-i-rozliczeniowe/-/asset_publisher/7uG0nTlZ0aFc/content/zwua-wyrejestrowanie-z-ubezpieczen
+link: 18428/zwua\.pdf
+sposob: zw
+uwaga: Wyrejestrowanie pracownika wyrejestrowuje też jego rodzinę z ubezpieczenia zdrowotnego.
+przygotuj: kopia zgłoszenia ZUA; data końca umowy; tryb rozwiązania umowy
+razem: zus-zua; swiadectwo-pracy
+==
++ 1 7.13 9.27 2.38 1.85 ptak | Wyrejestrowanie | Zaznacz, gdy wyrejestrowujesz osobę. |  | ptak
++ 1 30.94 9.27 2.38 1.85 ptak | Poprawka wyrejestrowania | Zaznacz tylko, gdy poprawiasz wcześniejszy druk. |  | ptak
++ 1 7.13 17.27 23.81 1.85 k=10 nip | NIP | Dane osoby lub firmy, która opłaca składki. Tylko jeśli płatnik ma NIP. |  | nip
++ 1 47.61 17.27 33.33 1.85 k=14 regon | REGON | Dane osoby lub firmy, która opłaca składki. Tylko dla firmy. |  | regon
++ 1 7.13 20.13 26.19 1.85 k=11 pesel | PESEL | Dane osoby lub firmy, która opłaca składki. |  | pesel
++ 1 54.75 20.13 2.38 1.85 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. |  | tekst
++ 1 59.51 20.13 21.43 1.85 k=9 tekst | Seria i numer dokumentu | Dane osoby lub firmy, która opłaca składki. Tylko jeśli ta osoba nie ma numeru PESEL. |  | tekst
++ 1 7.13 22.93 73.81 1.85 k=31 tekst | Nazwa skrócona | Dane osoby lub firmy, która opłaca składki. Tylko dla firmy: nazwa skrócona z CEIDG lub KRS. |  | tekst
++ 1 7.13 25.80 73.81 1.85 k=31 tekst | Nazwisko | Dane osoby lub firmy, która opłaca składki. Firma, która jest spółką, zostawia puste. |  | tekst
++ 1 7.13 28.67 52.38 1.85 k=22 tekst | Pierwsze imię | Dane osoby lub firmy, która opłaca składki. |  | tekst
++ 1 61.89 28.67 19.05 1.85 k=8 data | Data urodzenia | Dane osoby lub firmy, która opłaca składki. Dzień, miesiąc i rok. |  | data
++ 1 7.13 34.40 26.19 1.85 k=11 pesel | PESEL | Dane osoby, którą wyrejestrowujesz. |  | pesel
++ 1 66.65 34.40 2.38 1.85 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. |  | tekst
++ 1 71.42 34.40 21.43 1.85 k=9 tekst | Seria i numer dokumentu | Dane osoby, którą wyrejestrowujesz. Tylko jeśli ta osoba nie ma numeru PESEL. |  | tekst
++ 1 7.13 37.20 73.81 1.85 k=31 tekst | Nazwisko | Dane osoby, którą wyrejestrowujesz. |  | tekst
++ 1 7.13 40.07 52.38 1.85 k=22 tekst | Pierwsze imię | Dane osoby, którą wyrejestrowujesz. |  | tekst
++ 1 61.89 40.07 19.05 1.85 k=8 data | Data urodzenia | Dane osoby, którą wyrejestrowujesz. Dzień, miesiąc i rok. |  | data
++ 1 16.02 44.07 4.76 1.85 k=2 tekst | Kod tytułu, cyfry 1-2 | Ten sam kod co w zgłoszeniu ZUA lub ZZA. Np. 01 przy umowie o pracę. |  | tekst
++ 1 22.24 44.07 4.76 1.85 k=2 tekst | Kod tytułu, cyfry 3-4 | Ten sam kod co w zgłoszeniu ZUA lub ZZA. Np. 10 przy umowie o pracę. |  | tekst
++ 1 28.37 44.07 2.38 1.85 tekst | Kod tytułu, cyfra 5 | Ten sam kod co w zgłoszeniu ZUA lub ZZA. Zwykle 0. |  | tekst
++ 1 32.14 44.07 2.38 1.85 tekst | Kod tytułu, cyfra 6 | Ten sam kod co w zgłoszeniu ZUA lub ZZA. Zwykle 0. |  | tekst
++ 1 55.23 44.07 19.05 1.85 k=8 data | Wyrejestrowanie od dnia | Pierwszy dzień bez ubezpieczenia, czyli dzień po ostatnim dniu umowy. |  | data
++ 1 85.67 44.07 7.14 1.85 k=3 tekst | Kod przyczyny | 100 koniec umowy lub działalności, 500 śmierć, 600 inna przyczyna. |  | tekst
++ 1 20.74 48.27 19.05 1.85 k=8 data | Data rozwiązania umowy o pracę | Tylko przy końcu umowy o pracę. W innym razie zostaw puste. Ostatni dzień pracy. |  | data
++ 1 74.18 48.07 7.14 1.85 k=3 tekst | Kod trybu rozwiązania | Tylko przy końcu umowy o pracę. W innym razie zostaw puste. 22R porozumienie stron, 23R wypowiedzenie przez pracodawcę, 24R przez pracownika, 25R zwolnienie dyscyplinarne, 28R upływ czasu umowy. |  | tekst
++ 1 37.79 51.00 7.14 1.85 k=3 tekst | Kod podstawy prawnej | Tylko przy końcu umowy o pracę. W innym razie zostaw puste. 402 porozumienie stron, 403 wypowiedzenie, 404 zwolnienie dyscyplinarne. Gdy żaden kod nie pasuje, wpisz 550. |  | tekst
++ 1 7.13 54.60 85.71 1.85 k=36 tekst | Podstawa prawna, wiersz 1 | Tylko przy kodzie 550. W innym razie zostaw puste. |  | tekst
++ 1 7.13 56.93 85.71 1.85 k=36 tekst | Podstawa prawna, wiersz 2 | Dalszy ciąg, jeśli się nie zmieściła. |  | tekst
++ 1 44.96 59.60 2.38 1.85 tekst | Z czyjej inicjatywy | Tylko przy końcu umowy o pracę. W innym razie zostaw puste. 1 pracownik, 2 pracodawca. |  | tekst
++ 1 7.13 64.40 19.05 1.85 k=8 data | Data wypełnienia | Dzisiejsza data. |  | data
++ 1 7.1 74 40.5 6 podpis | Podpis płatnika składek | Pracodawca albo właściciel firmy. | | podpis
++ 1 52.4 74 40.5 6 podpis | Podpis osoby wyrejestrowywanej | Nie jest konieczny, gdy osoba już nie pracuje. | | podpis

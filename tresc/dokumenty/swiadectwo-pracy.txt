@@ -1,0 +1,57 @@
+nazwa: Świadectwo pracy
+skrot: Świadectwo
+krotko: Wypełnia pracodawca na koniec zatrudnienia
+kategoria: Praca
+wersja: Dz.U. 2024 poz. 1016
+kiedy: W ostatnim dniu pracy. Najpóźniej w 7 dni wysyłasz je pocztą.
+gdzie: Dla pracownika, kopia do akt
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/1016/text.pdf#5-8
+strona: https://eli.gov.pl/eli/DU/2024/1016/ogl
+akt: w sprawie świadectwa pracy
+kotwica: Stwierdza się, że
+sposob: zw
+uwaga: Nie wolno uzależniać wydania świadectwa od rozliczenia się pracownika. Za brak grozi grzywna.
+przygotuj: umowa o pracę; wykorzystany urlop i zwolnienia; tryb rozwiązania umowy
+razem: swiadectwo-wniosek; zus-zwua; wypowiedzenie-pracodawca
+==
+1:0 | Pracodawca | Nazwa i adres firmy.
+1:1 | Miejscowość i data | Dzień wydania świadectwa.
+1:2 | NIP lub REGON-PKD | Numer pracodawcy.
+1:3 | Pracownik | Imiona i nazwisko.
+1:4 | Data urodzenia | Data urodzenia pracownika.
+1:5 | Był zatrudniony w | Nazwa pracodawcy.
+1:6 | Pracodawca, dalszy ciąg | Druga linia na nazwę. Wpisz też poprzedniego pracodawcę, jeśli firma przejęła pracownika.
+1:7,1:10,1:13 | Zatrudnienie od | Początek okresu zatrudnienia. | umowa o pracę
+1:8,1:11,1:14 | Zatrudnienie do | Koniec okresu zatrudnienia.
+1:9,1:12,1:15 | Wymiar czasu pracy | Np. „pełny etat” albo „1/2 etatu”. | umowa o pracę
+1:16-1:24 | Praca tymczasowa | Tylko dla pracownika agencji pracy tymczasowej: firma, w której pracował, i daty. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+1:25,1:26,1:27 | Rodzaj pracy | Stanowiska i rodzaj pracy. Drugi i trzeci wiersz to dalszy ciąg.
+2:0 | Rozwiązanie umowy | Tryb i przepis, np. „porozumienie stron, art. 30 § 1 pkt 1 KP” albo „wypowiedzenie przez pracownika, art. 30 § 1 pkt 2 KP”.
+2:1 | Wygaśnięcie umowy | Tylko np. śmierć pracownika lub porzucenie pracy po areszcie. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+2:2 | Skrócone wypowiedzenie | Okres, o który pracodawca skrócił wypowiedzenie za odszkodowaniem. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+2:3,2:4 | Zwolnienie z powodu siły wyższej | Liczba dni lub godzin. W roku, w którym kończy się praca.
+2:5 | Urlop wypoczynkowy | Wykorzystane dni i godziny. W roku, w którym kończy się praca.
+2:6 | W tym urlop na żądanie | Liczba dni. W roku, w którym kończy się praca.
+2:7 | Urlop opiekuńczy | Liczba dni. W roku, w którym kończy się praca.
+2:8 | Urlop bezpłatny | Okres i podstawa prawna, np. art. 174 KP. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+2:9 | Urlop ojcowski | Wymiar, np. „2 tygodnie”. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+2:10 | Urlop ojcowski: liczba części | Np. 1. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+2:11 | Urlop rodzicielski | Wymiar. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+2:12 | Urlop rodzicielski: liczba części | Np. 2. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+2:13 | Urlop wychowawczy: podstawa | Przepis, np. art. 186 KP. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+2:14 | Urlop wychowawczy: wymiar | Np. „6 miesięcy”. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+2:15 | Urlop wychowawczy: okres | Daty od i do. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+2:16 | Urlop wychowawczy: liczba części | Np. 1. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+2:17 | Ochrona po obniżeniu etatu | Okres ochrony rodzica, który zamiast urlopu wychowawczego zmniejszył etat. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+3:0,3:1 | Wolne na dziecko do 14 lat | Liczba dni lub godzin. W roku, w którym kończy się praca.
+3:2,3:3 | Okazjonalna praca zdalna | Liczba dni. W roku, w którym kończy się praca.
+3:4 | Choroba opłacona przez firmę | Liczba dni, za które zapłacił pracodawca, a nie ZUS. W roku, w którym kończy się praca.
+3:5 | Dni bez wynagrodzenia z 2003 roku | Dotyczy tylko osób, które pracowały tu w 2003 roku. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+3:6 | Służba wojskowa | Okres służby. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+3:7,3:8 | Praca w szczególnych warunkach | Okresy, rodzaj pracy i stanowiska. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+3:9 | Dodatkowe uprawnienia | Np. dodatkowy urlop z tytułu niepełnosprawności. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+3:10 | Okresy nieskładkowe | Np. okresy zwolnień lekarskich i zasiłków z datami. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+3:11 | Zajęcie pensji: komornik | Oznaczenie komornika i numer sprawy. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+3:12 | Zajęcie pensji: kwoty | Suma potrąconych kwot. Jeśli nie dotyczy, wpisz „nie dotyczy”.
+3:13,3:14,3:15 | Informacje uzupełniające | Na żądanie pracownika: wynagrodzenie, kwalifikacje.
+3:16 | Podpis pracodawcy | Długopisem na wydruku. | | podpis

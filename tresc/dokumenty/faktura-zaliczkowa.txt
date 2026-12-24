@@ -1,0 +1,32 @@
+nazwa: Faktura zaliczkowa dla osoby prywatnej
+skrot: Faktura zaliczkowa
+krotko: Gdy klient wpłacił zaliczkę
+kategoria: Firma
+wersja: Na podstawie art. 106f ustawy o VAT
+kiedy: Do 15. dnia miesiąca po miesiącu, w którym przyszła zaliczka.
+gdzie: Dla klienta, na papierze lub e-mailem
+uwaga: Tylko dla klienta bez firmy. Fakturę dla firmy wystawiasz w KSeF. Na fakturze końcowej odejmij zaliczkę i podaj numer tej faktury.
+przygotuj: zamówienie lub umowa; data i kwota wpłaty; stawka VAT
+razem: faktura-vat; faktura-korygujaca
+strona: https://eli.gov.pl/eli/DU/2026/1263/ogl
+sposob: wlasny
+==
+# Faktura zaliczkowa nr {Numer faktury | Kolejny numer, bez luk i powtórzeń, np. 12/2027. | | | 36}
+@pole Data wystawienia | Dzień, w którym wystawiasz dokument. | | data
+@pole Data otrzymania zaliczki | Dzień, w którym pieniądze wpłynęły. | | data
+@strony Sprzedawca: nazwa adres nip; Nabywca: nazwa adres
+## Otrzymana zaliczka
+@suma Kwota zaliczki (zł) | zal | | Tyle, ile wpłacił klient, razem z VAT.
+@pole Stawka VAT | Wpisz 23%, 8%, 5%, 0% albo zw. | | | zst
+@suma W tym VAT (zł) | zvat | (zal*zst)/(100+zst) | VAT liczony od kwoty z podatkiem.
+## Czego dotyczy zamówienie
+@tabela 5
+- Nazwa towaru lub usługi | 50 | np# | | | Co zamówił klient.
+- Ilość i miara | 17 | il# | | | Liczba i miara, np. „2 szt.” albo „3 godz.”.
+- Cena netto | 21 | ce# | kwota | | Cena jednej sztuki bez VAT, po rabacie.
+- Stawka VAT | 14 | st# | | | Wpisz 23%, 8%, 5%, 0% albo zw.
+- Wartość netto | 22 | wn# | kwota | il#*ce# | Ilość razy cena.
+- Kwota VAT | 21 | kv# | kwota | wn#*st#/100 | Wartość netto razy stawka.
+- Wartość brutto | 25 | wb# | kwota | wn#+kv# | Netto i VAT razem.
+@suma Wartość zamówienia (zł) | razem | wb1+wb2+wb3+wb4+wb5 | Całe zamówienie razem z VAT.
+@pole Uwagi | Np. numer zamówienia lub umowy.

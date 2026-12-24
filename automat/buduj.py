@@ -5,6 +5,7 @@ import pypdfium2 as P
 from PIL import Image
 import komorki, pola as PL
 R = Path(__file__).resolve().parent.parent; T = R/"tresc"; D = R/"dane"
+WLASNY = "Petent, na podstawie przepisów podanych niżej"
 SZER = 2000                                       # szerokość strony w pikselach, ok. 240 dpi dla A4
 
 def naglowek(tekst):
@@ -236,10 +237,12 @@ def sprawdz_dok(d):
         assert p.get("op") or p["typ"] not in ("opcje", "skresl"), f"wybór bez kwadratów {p['id']}"
 
 def dokument(id_, pdf, kat=None, wzorzec=None):
-    h, linie = naglowek((T/"dokumenty"/f"{id_}.txt").read_text()); poz, meta = rubryki(str(pdf), h, linie, wzorzec)
+    h, linie = naglowek((T/"dokumenty"/f"{id_}.txt").read_text())
+    if h["sposob"] == "wlasny": import wlasne; poz, meta = wlasne.rysuj(linie, pdf), dict(kl={}, strony=[])
+    else: poz, meta = rubryki(str(pdf), h, linie, wzorzec)
     lista = lambda k: [x.strip() for x in h.get(k, "").split(";") if x.strip()]
-    d = dict(id=id_, nazwa=h["nazwa"], krotko=h["krotko"], kategoria=h["kategoria"], skrot=h.get("skrot", h["nazwa"]), wersja=h["wersja"], kiedy=h["kiedy"], gdzie=h["gdzie"], tryb=h.get("tryb", "druk"), trybOpis=h.get("tryb_opis", ""), uwaga=h.get("uwaga", ""), przygotuj=lista("przygotuj"),
-             strona=h["strona"], waznyOd=h.get("wazny_od", ""), waznyDo=h.get("wazny_do", ""), nastepca=h.get("nastepca", ""), razem=lista("razem"), kreskuj=h.get("kreskuj") == "1", strony=obrazy(str(pdf), id_, kat or D/"dokumenty"), pola=poz)
+    d = dict(id=id_, nazwa=h["nazwa"], krotko=h["krotko"], kategoria=h["kategoria"], skrot=h.get("skrot", h["nazwa"]), wersja=h["wersja"], kiedy=h["kiedy"], gdzie=h["gdzie"], tryb=h.get("tryb", "druk"), trybOpis=h.get("tryb_opis", "To wzór ułożony w Petencie na podstawie przepisów, a nie druk urzędowy. Sprawdź, czy pasuje do Twojej sytuacji." if h["sposob"] == "wlasny" else ""), uwaga=h.get("uwaga", ""), przygotuj=lista("przygotuj"),
+             strona=h["strona"], waznyOd=h.get("wazny_od", ""), waznyDo=h.get("wazny_do", ""), nastepca=h.get("nastepca", ""), razem=lista("razem"), **(dict(wydawca=WLASNY) if h["sposob"] == "wlasny" else {}), kreskuj=h.get("kreskuj") == "1", strony=obrazy(str(pdf), id_, kat or D/"dokumenty"), pola=poz)
     assert all((T/"dokumenty"/f"{x}.txt").exists() for x in d["razem"]), f"nie ma dokumentu z „razem: {d['razem']}”"
     sprawdz_dok(d); return d, meta
 

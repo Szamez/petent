@@ -1,0 +1,164 @@
+nazwa: NIP-7, wniosek o NIP dla osoby bez firmy
+skrot: NIP-7
+krotko: Gdy potrzebujesz NIP, a nie masz wpisu w CEIDG
+kategoria: Podatki
+wersja: NIP-7(7)
+kiedy: Przed pierwszą czynnością, do której NIP jest potrzebny, np. przed rejestracją do VAT.
+gdzie: Urząd skarbowy właściwy dla adresu zamieszkania albo e-Urząd Skarbowy
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2025/1681/text.pdf#2-5
+strona: https://eli.gov.pl/eli/DU/2025/1681/ogl
+akt: w sprawie wzorów formularzy zgłoszeń identyfikacyjnych i zgłoszeń aktualizacyjnych
+kotwica: osoby fizycznej będącej podatnikiem
+sposob: num
+czysto: 1
+uwaga: Firma z CEIDG dostaje NIP automatycznie. Zwykły pracownik używa PESEL i tego druku nie składa. Nadanie NIP jest bezpłatne.
+przygotuj: PESEL; adres zamieszkania; numer konta, jeśli chcesz zwrot podatku na konto
+razem: vat-r; ceidg-1
+==
+- 4,5,9,11,13,15,17,19,21,22,24,25,26,28,32,43,45,47,48,58,59,70,71,76,91,C.3.2/91,102,118,127,128,129
+- 50,61,92,93,C.3.2/92,C.3.2/93,6,29
+1 | NIP | Zostaw puste, gdy prosisz o nadanie NIP. Wpisz przy zmianie danych. | | nip
++ 1 11.55 39.81 1.9 1.5 ptak | Prowadzę działalność gospodarczą | Np. samodzielny specjalista bez wpisu do CEIDG. | | ptak
++ 1 11.55 41.34 1.9 1.5 ptak | Podatnik VAT | Zaznacz też, jeśli dopiero rejestrujesz się do VAT. | | ptak
++ 1 11.55 42.82 1.9 1.5 ptak | Płatnik podatków | Np. zatrudniasz nianię lub pomoc domową. | | ptak
++ 1 11.55 44.36 1.9 1.5 ptak | Płatnik składek ZUS | Np. zatrudniasz nianię lub pomoc domową. | | ptak
++ 1 11.55 45.82 1.9 1.5 ptak | Nie mam numeru PESEL | Dotyczy cudzoziemców. | | ptak
++ 1 11.55 47.47 1.9 1.5 ptak | Działalność nierejestrowana | Gdy jesteś w VAT albo masz kasę fiskalną. | | ptak
++ 1 32.97 50.75 1.9 1.5 ptak | Zgłoszenie identyfikacyjne | Pierwszy raz, czyli prosisz o nadanie NIP. | | ptak
++ 1 53.21 50.75 1.9 1.5 ptak | Zgłoszenie aktualizacyjne | Masz już NIP i zmieniasz dane. | | ptak
++ 1 10.2 53.3 79 1.6 | Urząd skarbowy | Naczelnik urzędu właściwego dla Twojego adresu zamieszkania.
+7 | PESEL | 11 cyfr. | | pesel
+8 | Nazwisko | Wpisz tak, jak w dowodzie.
+10 | Pierwsze imię | Wpisz tak, jak w dowodzie.
++ 1 10.2 73.1 68 1.5 | Rodzaj dokumentu | Np. paszport. Tylko osoba bez numeru PESEL.
+12,14,16,20,23,27 | | Tylko osoba bez numeru PESEL. W innym razie zostaw puste.
+18 | Data urodzenia | Tylko osoba bez numeru PESEL. | | data
++ 1 82.86 60.87 1.9 1.5 ptak | Zmiana: nazwisko | Tylko przy zmianie danych u osoby bez numeru PESEL. | | ptak
++ 1 46.50 63.31 1.9 1.5 ptak | Zmiana: pierwsze imię | Tylko przy zmianie danych u osoby bez numeru PESEL. | | ptak
++ 1 82.86 63.31 1.9 1.5 ptak | Zmiana: drugie imię | Tylko przy zmianie danych u osoby bez numeru PESEL. | | ptak
++ 1 46.50 65.75 1.9 1.5 ptak | Zmiana: imię ojca | Tylko przy zmianie danych u osoby bez numeru PESEL. | | ptak
++ 1 82.86 65.75 1.9 1.5 ptak | Zmiana: imię matki | Tylko przy zmianie danych u osoby bez numeru PESEL. | | ptak
++ 1 46.50 68.19 1.9 1.5 ptak | Zmiana: data urodzenia | Tylko przy zmianie danych u osoby bez numeru PESEL. | | ptak
++ 1 82.86 68.19 1.9 1.5 ptak | Zmiana: miejsce urodzenia | Tylko przy zmianie danych u osoby bez numeru PESEL. | | ptak
++ 1 82.86 70.73 1.9 1.5 ptak | Zmiana: nazwisko rodowe | Tylko przy zmianie danych u osoby bez numeru PESEL. | | ptak
++ 1 82.86 73.07 1.9 1.5 ptak | Zmiana: rodzaj dokumentu | Tylko przy zmianie danych u osoby bez numeru PESEL. | | ptak
++ 1 82.86 75.51 1.9 1.5 ptak | Zmiana: numer dokumentu | Tylko przy zmianie danych u osoby bez numeru PESEL. | | ptak
++ 1 18.08 70.65 1.9 1.5 ptak | Płeć: kobieta | Tylko osoba bez numeru PESEL. | | ptak
++ 1 27.57 70.65 1.9 1.5 ptak | Płeć: mężczyzna | Tylko osoba bez numeru PESEL. | | ptak
++ 1 10.2 78.1 79 1.5 | Obywatelstwo | Wszystkie, które masz, np. „polskie”. Tylko osoba bez numeru PESEL.
+30,31 | | Tylko jeśli masz numer podatkowy lub ubezpieczeniowy z innego kraju.
++ 1 56.92 84.22 1.9 1.5 ptak | Numer z zagranicy aktualny | Zaznacz, jeśli to dotyczy Ciebie. Jeśli nie, zostaw puste. | | ptak
++ 1 73.18 84.22 1.9 1.5 ptak | Numer z zagranicy nieaktualny | Zaznacz, jeśli to dotyczy Ciebie. Jeśli nie, zostaw puste. | | ptak
+33 | Kraj | Adres zamieszkania. Np. Polska.
+34 | Województwo | Adres zamieszkania. Np. lubelskie.
+35 | Powiat | Adres zamieszkania. Np. lubelski.
+36 | Gmina | Adres zamieszkania. Np. Lublin.
+37 | Ulica | Adres zamieszkania. Bez skrótu „ul.”.
+38 | Numer domu | Adres zamieszkania. Numer budynku.
+39 | Numer lokalu | Adres zamieszkania. Jeśli mieszkasz w domu, zostaw puste.
+40 | Kod pocztowy | Adres zamieszkania. Pięć cyfr.
+41 | Miejscowość | Adres zamieszkania. Nazwa miasta lub wsi.
+42 | Telefon | Nie jest obowiązkowy. | | tel
+44 | Faks | Zostaw puste.
+46 | E-mail | Nie jest obowiązkowy. | | email
++ 2 82.89 23.18 1.9 1.5 ptak | Rezygnuję z telefonu | Tylko jeśli chcesz usunąć te dane z rejestru. | | ptak
++ 2 44.80 25.67 1.9 1.5 ptak | Rezygnuję z faksu | Tylko jeśli chcesz usunąć te dane z rejestru. | | ptak
++ 2 82.94 25.67 1.9 1.5 ptak | Rezygnuję z e-maila | Tylko jeśli chcesz usunąć te dane z rejestru. | | ptak
++ 2 43.46 30.68 1.9 1.5 ptak | Adres do doręczeń: tak | Tylko jeśli listy mają przychodzić pod inny adres niż dom. | | ptak
++ 2 51.45 30.68 1.9 1.5 ptak | Adres do doręczeń: nie | Tylko jeśli listy mają przychodzić pod inny adres niż dom. | | ptak
+49 | Kraj | Tylko jeśli listy mają przychodzić pod inny adres niż dom. Np. Polska.
+51 | Powiat | Tylko jeśli listy mają przychodzić pod inny adres niż dom. Np. lubelski.
+52 | Gmina | Tylko jeśli listy mają przychodzić pod inny adres niż dom. Np. Lublin.
+53 | Ulica | Tylko jeśli listy mają przychodzić pod inny adres niż dom. Bez skrótu „ul.”.
+54 | Numer domu | Tylko jeśli listy mają przychodzić pod inny adres niż dom. Numer budynku.
+55 | Numer lokalu | Tylko jeśli listy mają przychodzić pod inny adres niż dom. Jeśli mieszkasz w domu, zostaw puste.
+56 | Kod pocztowy | Tylko jeśli listy mają przychodzić pod inny adres niż dom. Pięć cyfr.
+57 | Miejscowość | Tylko jeśli listy mają przychodzić pod inny adres niż dom. Nazwa miasta lub wsi.
++ 2 30.2 33.3 32.5 1.5 | Województwo | Tylko jeśli listy mają przychodzić pod inny adres niż dom.
++ 2 48.85 40.61 1.9 1.5 ptak | Dawny adres do doręczeń nieaktualny | Tylko jeśli wcześniej podałeś inny adres i już go nie używasz. | | ptak
++ 2 42.98 45.63 1.9 1.5 ptak | Skrytka pocztowa do doręczeń: tak | Tylko jeśli masz skrytkę na poczcie. | | ptak
++ 2 51.83 45.63 1.9 1.5 ptak | Skrytka pocztowa do doręczeń: nie | Tylko jeśli masz skrytkę na poczcie. | | ptak
+60 | Kraj | Adres poczty ze skrytką. Np. Polska.
+62 | Powiat | Adres poczty ze skrytką. Np. lubelski.
+63 | Gmina | Adres poczty ze skrytką. Np. Lublin.
+64 | Ulica | Adres poczty ze skrytką. Bez skrótu „ul.”.
+65 | Numer domu | Adres poczty ze skrytką. Numer budynku.
+66 | Numer lokalu | Adres poczty ze skrytką. Jeśli mieszkasz w domu, zostaw puste.
+67 | Kod pocztowy | Adres poczty ze skrytką. Pięć cyfr.
+68 | Miejscowość | Adres poczty ze skrytką. Nazwa miasta lub wsi.
++ 2 30.2 48.3 32.5 1.5 | Województwo | Adres poczty ze skrytką.
+69 | Numer skrytki | Tylko jeśli masz skrytkę na poczcie.
++ 2 79.82 53.08 1.9 1.5 ptak | Rezygnuję ze skrytki | Zaznacz, jeśli to dotyczy Ciebie. Jeśli nie, zostaw puste. | | ptak
++ 2 18.21 61.50 1.9 1.5 ptak | Rozpoczęcie działalności | Tylko przy działalności bez wpisu do CEIDG. | | ptak
++ 2 35.13 61.50 1.9 1.5 ptak | Zakończenie działalności | Tylko przy działalności bez wpisu do CEIDG. | | ptak
+72 | Data rozpoczęcia lub zakończenia | Dzień, którego dotyczy zgłoszenie. | | data
+73 | REGON | Jeśli go masz. | | regon
+74 | Rodzaj działalności | Główne zajęcie, np. „udzielanie korepetycji”.
+75 | Kod PKD | Znajdziesz go w wyszukiwarce na biznes.gov.pl, np. 85.59.B.
++ 2 30.27 70.24 1.9 1.5 ptak | Zakład pracy chronionej: tak | Zaznacz, jeśli to dotyczy Ciebie. Jeśli nie, zostaw puste. | | ptak
++ 2 50.31 70.24 1.9 1.5 ptak | Zakład pracy chronionej: nie | To zaznacza prawie każdy. | | ptak
+77-79,81 | | Tylko jeśli Twoja działalność jest wpisana do innego rejestru, np. adwokatów. W innym razie zostaw puste.
+80 | Data wpisu do rejestru | Tylko przy wpisie do innego rejestru. | | data
+82 | Kraj | Stałe miejsce działalności, a jeśli go nie masz, adres domu. Np. Polska.
+83 | Województwo | Stałe miejsce działalności, a jeśli go nie masz, adres domu. Np. lubelskie.
+84 | Powiat | Stałe miejsce działalności, a jeśli go nie masz, adres domu. Np. lubelski.
+85 | Gmina | Stałe miejsce działalności, a jeśli go nie masz, adres domu. Np. Lublin.
+86 | Ulica | Stałe miejsce działalności, a jeśli go nie masz, adres domu. Bez skrótu „ul.”.
+87 | Numer domu | Stałe miejsce działalności, a jeśli go nie masz, adres domu. Numer budynku.
+88 | Numer lokalu | Stałe miejsce działalności, a jeśli go nie masz, adres domu. Jeśli mieszkasz w domu, zostaw puste.
+89 | Kod pocztowy | Stałe miejsce działalności, a jeśli go nie masz, adres domu. Pięć cyfr.
+90 | Miejscowość | Stałe miejsce działalności, a jeśli go nie masz, adres domu. Nazwa miasta lub wsi.
++ 3 26.39 28.02 1.9 1.5 ptak | Działam pod tym adresem | Kolejne miejsce działalności, jeśli je masz. | | ptak
++ 3 56.54 28.02 1.9 1.5 ptak | Już nie działam pod tym adresem | Kolejne miejsce działalności, jeśli je masz. | | ptak
++ 3 12.7 30.75 18 1.5 | Kraj | Kolejne miejsce działalności, jeśli je masz.
++ 3 31.5 30.75 33 1.5 | Województwo | Kolejne miejsce działalności, jeśli je masz.
+94 | Powiat | Kolejne miejsce działalności, jeśli je masz.
+95 | Gmina | Kolejne miejsce działalności, jeśli je masz.
+96 | Ulica | Kolejne miejsce działalności, jeśli je masz.
+97 | Numer domu | Kolejne miejsce działalności, jeśli je masz.
+98 | Numer lokalu | Kolejne miejsce działalności, jeśli je masz.
+99 | Kod pocztowy | Kolejne miejsce działalności, jeśli je masz.
+100 | Miejscowość | Kolejne miejsce działalności, jeśli je masz.
+101 | Opis nietypowego miejsca | Np. „stoisko w przejściu podziemnym przy dworcu”.
++ 3 26.39 40.45 1.9 1.5 ptak | Działam pod tym adresem | Kolejne miejsce działalności, jeśli je masz. | | ptak
++ 3 56.54 40.45 1.9 1.5 ptak | Już nie działam pod tym adresem | Kolejne miejsce działalności, jeśli je masz. | | ptak
++ 3 12.7 43.2 18 1.5 | Kraj | Kolejne miejsce działalności, jeśli je masz.
++ 3 31.5 43.2 33 1.5 | Województwo | Kolejne miejsce działalności, jeśli je masz.
+C.3.2/94 | Powiat | Kolejne miejsce działalności, jeśli je masz.
+C.3.2/95 | Gmina | Kolejne miejsce działalności, jeśli je masz.
+C.3.2/96 | Ulica | Kolejne miejsce działalności, jeśli je masz.
+C.3.2/97 | Numer domu | Kolejne miejsce działalności, jeśli je masz.
+C.3.2/98 | Numer lokalu | Kolejne miejsce działalności, jeśli je masz.
+C.3.2/99 | Kod pocztowy | Kolejne miejsce działalności, jeśli je masz.
+C.3.2/100 | Miejscowość | Kolejne miejsce działalności, jeśli je masz.
+C.3.2/101 | Opis nietypowego miejsca | Np. „stoisko w przejściu podziemnym przy dworcu”.
++ 3 27.18 67.79 1.9 1.5 ptak | Dokumenty prowadzi biuro rachunkowe | Zaznacz, jeśli to dotyczy Ciebie. Jeśli nie, zostaw puste. | | ptak
++ 3 59.57 67.79 1.9 1.5 ptak | Dokumenty prowadzę sam | Zaznacz, jeśli to dotyczy Ciebie. Jeśli nie, zostaw puste. | | ptak
+103 | NIP biura | Tylko jeśli dokumenty prowadzi biuro rachunkowe. | | nip
+104 | Nazwa biura | Tylko jeśli dokumenty prowadzi biuro rachunkowe.
+105 | Kraj | Gdzie leżą dokumenty księgowe. Np. Polska.
+106 | Województwo | Gdzie leżą dokumenty księgowe. Np. lubelskie.
+107 | Powiat | Gdzie leżą dokumenty księgowe. Np. lubelski.
+108 | Gmina | Gdzie leżą dokumenty księgowe. Np. Lublin.
+109 | Ulica | Gdzie leżą dokumenty księgowe. Bez skrótu „ul.”.
+110 | Numer domu | Gdzie leżą dokumenty księgowe. Numer budynku.
+111 | Numer lokalu | Gdzie leżą dokumenty księgowe. Jeśli mieszkasz w domu, zostaw puste.
+112 | Kod pocztowy | Gdzie leżą dokumenty księgowe. Pięć cyfr.
+113 | Miejscowość | Gdzie leżą dokumenty księgowe. Nazwa miasta lub wsi.
+114-116,119-121,123-125 | | Tylko przy koncie w zagranicznym banku.
+117 | Konto do zwrotu podatku | Twoje prywatne konto, 26 cyfr. | numer konta | konto
++ 4 84.52 22.36 1.9 1.5 ptak | Rezygnuję ze zwrotu na konto | Zaznacz, jeśli to dotyczy Ciebie. Jeśli nie, zostaw puste. | | ptak
+122 | Konto firmowe do zwrotu podatku | Tylko jeśli masz osobne konto do działalności. | | konto
+126 | Inne konto firmowe | Tylko jeśli je masz. | | konto
++ 4 83.33 41.31 1.9 1.5 ptak | Konto zlikwidowane | Zaznacz, jeśli to dotyczy Ciebie. Jeśli nie, zostaw puste. | | ptak
++ 4 18.83 47.38 1.9 1.5 ptak | Dołączam listę numerów z zagranicy | Zaznacz, jeśli dołączasz taki dokument. | | ptak
++ 4 24.39 47.38 1.9 1.5 ptak | Dołączam listę innych miejsc działalności | Zaznacz, jeśli dołączasz taki dokument. | | ptak
++ 4 30.37 47.38 1.9 1.5 ptak | Dołączam listę innych kont | Zaznacz, jeśli dołączasz taki dokument. | | ptak
++ 4 53.48 47.38 1.9 1.5 ptak | Dołączam pełnomocnictwo | Zaznacz, jeśli dołączasz taki dokument. | | ptak
++ 4 64.20 47.38 1.9 1.5 ptak | Dołączam postanowienie o kuratorze | Zaznacz, jeśli dołączasz taki dokument. | | ptak
+130 | Imię pełnomocnika | Tylko jeśli podpisuje pełnomocnik lub kurator.
+131 | Nazwisko pełnomocnika | Tylko jeśli podpisuje pełnomocnik lub kurator.
+132 | NIP lub PESEL pełnomocnika | Tylko jeśli podpisuje pełnomocnik lub kurator. | | peselnip
+133 | Adres pełnomocnika | Tylko jeśli podpisuje pełnomocnik lub kurator.
+134 | Data wypełnienia | Dzisiejsza data. | | data
+135 | Podpis | Długopisem na wydruku. | | podpis

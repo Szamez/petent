@@ -1,0 +1,23 @@
+nazwa: Usprawiedliwienie nieobecności lub zwolnienie dla szkoły
+skrot: Usprawiedliwienie
+krotko: Dla rodzica i pełnoletniego ucznia
+kategoria: Urząd
+wersja: Według statutu szkoły, na podstawie art. 99 Prawa oświatowego
+kiedy: Zwykle w 7 dni od powrotu do szkoły. Termin jest w statucie szkoły.
+gdzie: Wychowawca, na papierze albo przez dziennik elektroniczny
+uwaga: Sprawdź w statucie, w jakiej formie szkoła przyjmuje usprawiedliwienia. Pełnoletni uczeń zwykle może usprawiedliwić się sam.
+przygotuj: daty lub godziny nieobecności
+strona: https://eli.gov.pl/eli/DU/2026/820/ogl
+sposob: wlasny
+==
+@data
+@strony Rodzic lub opiekun: osoba tel; Szkoła i wychowawca: nazwa
+# Usprawiedliwienie
+@pole Imię i nazwisko ucznia | Pełne imię i nazwisko.
+@pole Klasa | Np. 5b.
+[] Proszę o | Zaznacz jedną odpowiedź. | usprawiedliwienie nieobecności; zwolnienie z lekcji
+w dniach od {Od kiedy | Pierwszy dzień nieobecności. | | data | 34} do {Do kiedy | Ostatni dzień nieobecności. | | data | 34} lub w godzinach {Godziny lekcyjne | Np. „od 5. lekcji”. Przy całych dniach zostaw puste. | | | *}
+> Powód | Np. choroba, wizyta u lekarza, sprawy rodzinne. | | 30
+[] Przy zwolnieniu z lekcji | Zaznacz jedną odpowiedź. | dziecko wróci samo, biorę za to odpowiedzialność; odbierze je osoba podana niżej
+@pole Kto odbierze dziecko | Imię, nazwisko i numer dowodu.
+@podpisy Rodzic lub opiekun

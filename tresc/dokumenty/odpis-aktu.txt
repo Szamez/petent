@@ -1,0 +1,27 @@
+nazwa: Wniosek o odpis aktu z USC
+skrot: Odpis aktu
+krotko: Akt urodzenia, małżeństwa lub zgonu
+kategoria: Urząd
+wersja: Na podstawie art. 44 i 45 Prawa o aktach stanu cywilnego
+kiedy: Gdy ktoś prosi o odpis, np. sąd, bank lub urząd za granicą.
+gdzie: Dowolny urząd stanu cywilnego w Polsce
+uwaga: Odpis skrócony kosztuje 22 zł, a zupełny 33 zł. Przez mObywatel lub gov.pl dostaniesz go bez wychodzenia z domu. Ten wzór przyda się przy wizycie lub liście.
+przygotuj: dowód osobisty; dane z aktu; potwierdzenie opłaty
+razem: pelnomocnictwo
+strona: https://eli.gov.pl/eli/DU/2026/393/ogl
+sposob: wlasny
+==
+@data
+@strony Wnioskodawca: osoba adres pesel tel; Urząd stanu cywilnego: nazwa adres
+# Wniosek o wydanie odpisu aktu stanu cywilnego
+[] Akt | Zaznacz jedną odpowiedź. | urodzenia; małżeństwa; zgonu
+[] Rodzaj odpisu | Skrócony wystarcza prawie zawsze. Zupełnego żąda zwykle sąd lub urząd przy ślubie z cudzoziemcem. | skrócony; zupełny; wielojęzyczny (na zagranicę)
+@pole Liczba egzemplarzy | Każdy jest płatny osobno.
+@pole Kogo dotyczy akt | Imię, nazwisko i nazwisko rodowe. Przy małżeństwie obie osoby.
+@pole Data zdarzenia | Dzień urodzenia, ślubu lub zgonu. | | data
+@pole Miejsce zdarzenia | Miejscowość urodzenia, ślubu lub zgonu.
+@pole Imiona rodziców | Ułatwiają znalezienie aktu.
+@pole Kim jestem dla tej osoby | Np. „to ja”, żona, syn. Obca osoba musi wykazać interes prawny.
+@pole Do czego potrzebny | Niektóre cele są zwolnione z opłaty, np. alimenty i ubezpieczenie społeczne.
+[] Odbiór | Zaznacz jedną odpowiedź. | osobiście w urzędzie; pocztą na mój adres
+@podpisy Wnioskodawca

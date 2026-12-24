@@ -1,0 +1,25 @@
+nazwa: Czynny żal
+skrot: Czynny żal
+krotko: Spóźniony PIT, VAT lub niezgłoszona darowizna bez kary
+kategoria: Podatki
+wersja: Na podstawie art. 16 Kodeksu karnego skarbowego
+kiedy: Zanim urząd skarbowy sam odkryje błąd albo zacznie kontrolę.
+gdzie: Naczelnik urzędu skarbowego, osobiście, pocztą lub przez e-Urząd Skarbowy
+uwaga: Od razu złóż brakującą deklarację i wpłać podatek z odsetkami, inaczej pismo nie zadziała. Przy korekcie już złożonej deklaracji czynny żal nie jest potrzebny.
+przygotuj: zaległa deklaracja; potwierdzenie wpłaty podatku i odsetek
+razem: pit-37; pit-36; sd-z2; pcc-3; raty-podatku
+strona: https://eli.gov.pl/eli/DU/2025/633/ogl
+sposob: wlasny
+==
+@data
+@strony Składający: osoba adres pesel tel; Naczelnik urzędu skarbowego: nazwa adres
+# Zawiadomienie o popełnieniu czynu zabronionego (czynny żal)
+Na podstawie art. 16 Kodeksu karnego skarbowego zawiadamiam, że nie dopełniłem obowiązku podatkowego:
+> Czego nie zrobiłem | Np. „nie złożyłem PIT-37 za 2026 rok do 30 kwietnia 2027”. | | 26
+> Dlaczego i w jakich okolicznościach | Opisz prawdziwą przyczynę, np. choroba, pobyt za granicą, niewiedza. | | 44
+@pole Osoby, które brały w tym udział | Np. „nikt poza mną”. Trzeba je ujawnić.
+[] Naprawiłem to, bo | Zaznacz to, co już zrobiłeś. | złożyłem zaległą deklarację; wpłaciłem zaległy podatek z odsetkami; podatek nie był należny
+@pole Data złożenia i wpłaty | Np. „10 maja 2027”. | potwierdzenie wpłaty
+> Załączniki | Np. deklaracja, potwierdzenie przelewu. | | 16
+Wnoszę o odstąpienie od ukarania.
+@podpisy Składający

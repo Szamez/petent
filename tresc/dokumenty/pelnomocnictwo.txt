@@ -1,0 +1,22 @@
+nazwa: Pełnomocnictwo
+skrot: Pełnomocnictwo
+krotko: Ktoś załatwi sprawę za Ciebie
+kategoria: Umowy
+wersja: Na podstawie art. 98-109 Kodeksu cywilnego i art. 32-33 Kodeksu postępowania administracyjnego
+kiedy: Gdy nie możesz przyjść osobiście do urzędu, banku lub na pocztę.
+gdzie: Daje je osoba, która załatwia sprawę
+uwaga: W urzędzie zwykle płaci się 17 zł, a najbliższa rodzina nie płaci. Do spraw podatkowych jest osobny druk UPL-1 lub PPS-1, a dom sprzedasz tylko z pełnomocnictwem od notariusza.
+przygotuj: dane pełnomocnika; dokładny opis sprawy
+razem: upl-1; pps-1; upowaznienie-odbior
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+@data
+@strony Mocodawca: osoba adres pesel dowod; Pełnomocnik: osoba adres pesel dowod
+# Pełnomocnictwo
+Upoważniam wskazanego wyżej Pełnomocnika do działania w moim imieniu:
+[] Zakres | Zaznacz jedną odpowiedź. | Tylko w sprawie opisanej niżej; We wszystkich sprawach zwykłego zarządu (pełnomocnictwo ogólne)
+> Opis sprawy | Urząd lub firma i czynności, np. „rejestracja auta VIN… w starostwie: złożenie wniosku, odbiór tablic i dowodu”. | | 50
+[] Pełnomocnik może | Zaznacz, co pasuje. | składać wnioski i podpisywać dokumenty; odbierać dokumenty i pisma; wnosić opłaty
+Pełnomocnictwo jest ważne do dnia {Ważne do | Zostaw puste, jeśli ma działać do odwołania. | | data | 34} albo do odwołania.
+@podpisy Mocodawca

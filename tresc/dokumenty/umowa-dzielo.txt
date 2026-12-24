@@ -1,0 +1,29 @@
+nazwa: Umowa o dzieło
+skrot: Dzieło
+krotko: Konkretny, gotowy efekt za umówioną cenę
+kategoria: Firma
+wersja: Na podstawie art. 627-646 Kodeksu cywilnego
+kiedy: Przed rozpoczęciem pracy.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Dzieło to skończony efekt, np. projekt albo mebel. Stałe czynności, np. sprzątanie, to zlecenie. Umowę z osobą prywatną zgłaszasz do ZUS w 7 dni na druku RUD.
+przygotuj: dane obu stron; opis dzieła; termin; cena
+razem: rachunek; umowa-zlecenie
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Umowa o dzieło
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Zamawiający: nazwa adres nip; Wykonawca: osoba adres pesel
+## § 1. Dzieło
+> Wykonawca zobowiązuje się wykonać | Opisz efekt: wymiary, materiał, format, liczbę sztuk. | | 36
+## § 2. Termin
+Wykonawca rozpocznie pracę dnia {Początek pracy | Pierwszy dzień pracy. | | data | 34} i odda gotowe dzieło do dnia {Termin oddania | Ostatni dzień na oddanie dzieła. | | data | 34}.
+## § 3. Wynagrodzenie
+Zamawiający zapłaci {Cena | Kwota brutto za całe dzieło. | | kwota | 38} zł brutto w ciągu {Ile dni na zapłatę | Zwykle 7 albo 14. | | | 16} dni od odbioru dzieła, na konto:
+@pole Numer konta wykonawcy | 26 cyfr z aplikacji banku. | numer konta | konto
+## § 4. Odbiór
+Strony potwierdzą odbiór na piśmie. Jeśli dzieło ma wady, Zamawiający wyznaczy Wykonawcy termin na ich usunięcie.
+[] § 5. Prawa autorskie | Zaznacz jedno, jeśli powstaje utwór, np. tekst, zdjęcie, projekt. | Dzieło nie jest utworem; Prawa majątkowe przechodzą na Zamawiającego z chwilą zapłaty; Wykonawca zachowuje prawa i udziela licencji
+> Sposoby korzystania z utworu i dodatkowe ustalenia | Przy przeniesieniu praw wymień sposoby korzystania, np. „druk, internet, reklama”. | | 20
+W sprawach nieuregulowanych stosuje się Kodeks cywilny. Zmiany umowy wymagają formy pisemnej. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Zamawiający; Wykonawca

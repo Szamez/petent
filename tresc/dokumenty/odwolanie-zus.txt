@@ -1,0 +1,24 @@
+nazwa: Odwołanie od decyzji ZUS
+skrot: Odwołanie od ZUS
+krotko: Emerytura, renta, zasiłek, składki
+kategoria: ZUS i świadczenia
+wersja: Na podstawie art. 477(9) i 477(10) Kodeksu postępowania cywilnego
+kiedy: Miesiąc od odebrania decyzji.
+gdzie: Do sądu, ale składasz w ZUS, który wydał decyzję
+uwaga: Odwołanie jest bezpłatne. ZUS ma 30 dni, żeby sam zmienić decyzję albo wysłać sprawę do sądu. Od orzeczenia lekarza najpierw wnosi się sprzeciw w 14 dni.
+przygotuj: decyzja ZUS; dokumentacja medyczna lub świadectwa pracy
+razem: odwolanie-decyzja; ern; emp
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@strony Odwołujący się: osoba adres pesel tel; Sąd: nazwa adres
+@pole Za pośrednictwem ZUS | Oddział ZUS, który wydał decyzję. | decyzja ZUS
+# Odwołanie od decyzji ZUS
+Odwołuję się od decyzji z dnia {Data decyzji | Przepisz z decyzji. | decyzja ZUS | data | 34} znak {Znak decyzji | Numer na górze decyzji. | decyzja ZUS | | *}
+@pole Data odebrania decyzji | Od tego dnia liczysz miesiąc. | | data
+@pole Czego dotyczy | Np. „odmowa renty z tytułu niezdolności do pracy”.
+> Wnoszę o zmianę decyzji przez | Np. „przyznanie renty od 1 stycznia 2027”. | | 24
+> Uzasadnienie | Napisz, dlaczego decyzja jest błędna. | | 66
+> Wnioski dowodowe | Np. biegły lekarz ortopeda, dokumentacja z przychodni, świadkowie pracy. | | 28
+@podpisy Odwołujący się

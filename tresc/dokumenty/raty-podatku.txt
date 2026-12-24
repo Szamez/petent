@@ -1,0 +1,27 @@
+nazwa: Wniosek o raty, odroczenie lub umorzenie podatku
+skrot: Raty podatku
+krotko: Gdy nie masz z czego zapłacić
+kategoria: Podatki
+wersja: Na podstawie art. 67a Ordynacji podatkowej
+kiedy: Najlepiej przed terminem zapłaty. Potem rosną odsetki.
+gdzie: Urząd skarbowy, a przy podatku od nieruchomości urząd gminy
+uwaga: Za raty i odroczenie zapłacisz opłatę prolongacyjną. Firma musi dodatkowo dołączyć oświadczenie o pomocy de minimis.
+przygotuj: kwota i rodzaj podatku; dochody i wydatki; dokumenty, np. od lekarza
+razem: czynny-zal; pit-37
+strona: https://eli.gov.pl/eli/DU/2026/622/ogl
+sposob: wlasny
+==
+@data
+@strony Wnioskodawca: nazwa adres pesel tel; Organ podatkowy: nazwa adres
+# Wniosek o ulgę w spłacie podatku
+@pole Podatek i okres | Np. „PIT za 2026 rok”.
+@pole Kwota | Podatek z odsetkami. | | kwota
+[] Wnoszę o | Zaznacz jedną odpowiedź. | rozłożenie na raty; odroczenie terminu płatności; umorzenie w całości lub części
+@pole Liczba i kwota rat | Np. „6 rat po 300 zł, pierwsza 20 maja 2027”.
+@pole Nowy termin płatności | Tylko przy odroczeniu. | | data
+> Moja sytuacja | Dlaczego nie możesz zapłacić: choroba, utrata pracy, wypadek. | | 46
+@tabela 5
+- Dochody i wydatki rodziny | 120 | np# | | | Np. pensja, zasiłek, czynsz, leki, raty.
+- Kwota miesięcznie | 50 | kw# | kwota | | Kwota w złotych.
+> Załączniki | Np. zaświadczenie o zarobkach, rachunki, dokumenty od lekarza. | | 18
+@podpisy Wnioskodawca

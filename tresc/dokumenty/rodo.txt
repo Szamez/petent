@@ -1,0 +1,20 @@
+nazwa: Żądanie w sprawie danych osobowych (RODO)
+skrot: Dane osobowe
+krotko: Usunięcie, kopia lub poprawka danych, koniec reklam
+kategoria: Zakupy i długi
+wersja: Na podstawie art. 15-21 RODO
+kiedy: W dowolnej chwili.
+gdzie: Firma lub instytucja, która ma Twoje dane, najlepiej e-mailem
+uwaga: Odpowiedź musi przyjść w miesiąc i jest bezpłatna. Gdy firma milczy, możesz złożyć skargę do Prezesa UODO.
+przygotuj: numer klienta lub e-mail, którego używasz w tej firmie
+strona: https://uodo.gov.pl
+sposob: wlasny
+==
+@data
+@strony Wnioskodawca: osoba adres email; Firma: nazwa adres
+# Żądanie dotyczące danych osobowych
+@pole Po czym mnie znajdziecie | E-mail, telefon lub numer klienta z tej firmy.
+[] Żądam | Możesz zaznaczyć kilka odpowiedzi. | informacji, jakie moje dane macie, skąd i komu je przekazaliście, oraz ich kopii; poprawienia danych; usunięcia moich danych; zaprzestania wysyłania reklam i telefonów marketingowych; przeniesienia moich danych do pliku
+> Szczegóły | Np. błędne i poprawne dane albo numer, z którego dzwonią. | | 40
+Cofam zgody na przetwarzanie danych w zakresie zaznaczonych żądań. Proszę o odpowiedź w ciągu miesiąca na adres podany wyżej.
+@podpisy Wnioskodawca

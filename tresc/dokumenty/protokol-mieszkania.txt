@@ -1,0 +1,29 @@
+nazwa: Protokół zdawczo-odbiorczy mieszkania
+skrot: Protokół mieszkania
+krotko: Stan lokalu, liczniki i klucze przy najmie lub sprzedaży
+kategoria: Umowy
+wersja: Na podstawie art. 6c ustawy o ochronie praw lokatorów
+kiedy: W dniu przekazania kluczy, na początku i na końcu najmu.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Zrób zdjęcia pomieszczeń i liczników. Ten protokół rozstrzyga spory o kaucję.
+przygotuj: umowa; stany liczników; zdjęcia mieszkania
+razem: umowa-najmu; zwrot-kaucji
+strona: https://eli.gov.pl/eli/DU/2023/725/ogl
+sposob: wlasny
+==
+# Protokół zdawczo-odbiorczy
+@pole Data przekazania | Dzień przekazania kluczy. | | data
+@pole Adres mieszkania | Ulica, numer, kod i miejscowość.
+@strony Przekazujący: osoba tel; Przyjmujący: osoba tel
+## Liczniki
+@tabela 6
+- Licznik | 55 | li# | | | Np. prąd, gaz, zimna woda, ciepła woda, ogrzewanie.
+- Numer licznika | 60 | nl# | | | Przepisz z obudowy.
+- Stan | 55 | sl# | | | Cyfry przed przecinkiem.
+## Stan pomieszczeń i wyposażenia
+@tabela 8
+- Pomieszczenie lub rzecz | 55 | po# | | | Np. kuchnia, łazienka, pralka, kanapa.
+- Stan i uszkodzenia | 115 | su# | | | Np. „dobry” albo „rysa na blacie, 10 cm”.
+@pole Liczba kompletów kluczy | Klucze do mieszkania, piwnicy, bramy i piloty.
+> Uwagi | Wszystko, co może być sporne przy zwrocie. | | 20
+@podpisy Przekazujący; Przyjmujący

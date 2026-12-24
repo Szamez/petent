@@ -13,7 +13,7 @@ with sync_playwright() as p:
         c = b.new_context(viewport=dict(width=390, height=844), device_scale_factor=2, is_mobile=True, has_touch=True, locale=jezyk, color_scheme="dark" if ciemny else "light", accept_downloads=True, geolocation=dict(latitude=50.06, longitude=19.94), permissions=["geolocation"]); g = c.new_page()
         g.bledy = []; g.on("pageerror", lambda e: g.bledy.append(str(e))); g.on("console", lambda m: g.bledy.append(m.text) if m.type == "error" and "ERR_" not in m.text and "Failed to" not in m.text else None); return g
     def idz(g, h, co="main", obraz=None): g.goto(A+"#"+h); g.locator(co).first.wait_for(); g.wait_for_timeout(650); obraz and g.screenshot(path=K/f"{obraz}.png")
-    g = ekran(); idz(g, "", obraz="glowny"); assert g.locator("a.ramka").count() > 10; idz(g, "start", obraz="dokumenty"); assert g.locator("a.ramka").count() == 9
+    g = ekran(); idz(g, "", obraz="glowny"); assert g.locator("a.ramka").count() > 10; idz(g, "start", obraz="dokumenty"); assert g.locator("a.ramka").count() == 12
     # Zasady: te same przypadki co w LogikaTest.kt
     assert g.evaluate("""async () => { const L = await import('./logika.js'), zle = [], r = (n, a, b) => JSON.stringify(a) === JSON.stringify(b) || zle.push([n, a, b]), pole = (typ, k = 0) => ({id: 'a', typ, k: Array.from({length: k}, (_, i) => [i*.05, .05])});
       r('pesel', [L.peselOk('44051401359'), L.peselOk('44051401358')], [true, false]); r('nip', [L.nipOk('5260001246'), L.nipOk('5260001247')], [true, false]); r('regon', [L.regonOk('012100784'), L.regonOk('012100785')], [true, false]); r('konto', [L.kontoOk('61109010140000071219812874'), L.kontoOk('61109010140000071219812875')], [true, false]); r('data', ['29022024', '29022023', '31042024'].map(L.dataOk), [true, false, false]);
@@ -57,6 +57,14 @@ with sync_playwright() as p:
     for s, n in (("ekuz", "NFZ"), ("koniec-budowy", "Nadzór budowlany"), ("ubezpieczenie-rodzina", "ZUS")):
         idz(g, "sprawa:"+s); g.get_by_text("Znajdź urząd").tap(); g.locator(".mapa").wait_for(); g.wait_for_timeout(900); z = g.locator(".rozwijana select"); assert z.evaluate("s => s.selectedOptions[0].text") == n, s; g.screenshot(path=K/f"urzad-{s}.png")
     idz(g, "sprawy", ".rozwijana"); r = g.locator(".rozwijana select"); [(r.select_option(k), g.wait_for_timeout(50), g.evaluate("k => document.querySelector('.rozwijana select').value === k && document.querySelectorAll('.lista a').length > 0", k) or print("BŁĄD pusta kategoria", k)) for k in r.evaluate("s => [...s.options].map(o => o.value)")]; r.select_option("Dom i nieruchomości"); g.wait_for_timeout(300); g.screenshot(path=K/"rozwijana.png");  g.locator("input").fill("dowód"); assert not g.locator(".rozwijana").is_visible(); g.locator("input").fill("")
+    # faktura liczy się sama, a własna kwota zostaje
+    idz(g, "druk:faktura-vat"); g.wait_for_selector(".pole")
+    def wpisz(i, v): g.evaluate("i => document.querySelector(`.pole[data-id='${i}']`).click()", i); g.locator(".panel input").fill(v); g.wait_for_timeout(40)
+    def war(i): g.evaluate("i => document.querySelector(`.pole[data-id='${i}']`).click()", i); return g.locator(".panel input").input_value()
+    for i, v in dict(np1="Remont łazienki", il1="3 szt.", ce1="19,99", st1="23%", np2="Transport", il2="2,5 godz.", ce2="100", st2="8 %", il3="1", ce3="50", st3="zw").items(): wpisz(i, v)
+    assert [war(i) for i in ("wb1", "sn23", "sv8", "snzw", "razem")] == ["73,76", "59,97", "20,00", "50,00", "393,76"], [war(i) for i in ("wb1", "sn23", "sv8", "snzw", "razem")]
+    wpisz("razem", "390"); wpisz("ce1", "20"); assert war("razem") == "390" and war("wb1") == "73,80"
+    g.wait_for_timeout(400); g.screenshot(path=K/"faktura.png")
     idz(g, "dok:pit-36", obraz="razem"); g.locator("a.numerek", has_text="PIT/O").tap(); g.wait_for_timeout(700); assert g.url.endswith("#dok:pit-o")
     idz(g, "druk:wzza", ".pole"); g.evaluate("location.hash = 'druk:wzza'"); q = g.evaluate("Promise.all([import('./logika.js'), fetch('../dane/dokumenty/wzza.json').then(r => r.json())]).then(([L, d]) => d.pola.find(p => L.wymienia(p.t + ' ' + p.o, {skrot: 'AKC-US'})))"); [(g.get_by_label("Następna strona").tap(), g.wait_for_timeout(400)) for _ in range(q["s"])]
     g.locator(f'.pole[data-id="{q["id"]}"]').tap(); g.wait_for_timeout(500); g.screenshot(path=K/"inny-druk.png"); g.locator(".panel a.obrys").first.tap(); g.wait_for_timeout(700); assert g.url.endswith("#dok:akc-us")

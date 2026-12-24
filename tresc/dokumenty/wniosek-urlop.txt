@@ -1,0 +1,21 @@
+nazwa: Wniosek o urlop lub dzień wolny
+skrot: Wniosek o urlop
+krotko: Wypoczynkowy, na żądanie, bezpłatny, na dziecko, siła wyższa
+kategoria: Praca
+wersja: Na podstawie Kodeksu pracy, m.in. art. 148(1), 163, 167(2), 173(1), 174 i 188
+kiedy: Przed urlopem. Urlop na żądanie i zwolnienie z powodu siły wyższej najpóźniej w dniu, w którym się zaczyna.
+gdzie: Dla pracodawcy, na papierze albo elektronicznie
+uwaga: Wiele firm ma własny system. Urlop zaczyna się dopiero po zgodzie szefa, poza wolnym, którego nie może on odmówić, np. na żądanie.
+przygotuj: liczba dni, które Ci zostały; termin
+razem: urlop-rodzica; praca-zdalna
+strona: https://eli.gov.pl/eli/DU/2026/1245/ogl
+sposob: wlasny
+==
+@data
+@strony Pracownik: osoba; Pracodawca: nazwa
+@pole Stanowisko | Przepisz z umowy o pracę.
+# Wniosek o urlop
+[] Proszę o | Zaznacz jedną odpowiedź. | urlop wypoczynkowy; urlop na żądanie (do 4 dni w roku); urlop bezpłatny; urlop opiekuńczy na chorego bliskiego (do 5 dni w roku, bezpłatny); wolne na dziecko do 14 lat (2 dni lub 16 godzin w roku); zwolnienie z powodu siły wyższej (2 dni lub 16 godzin, płatne w połowie); wolne okolicznościowe, np. ślub, narodziny, pogrzeb (1-2 dni)
+od {Od kiedy | Pierwszy dzień wolnego. | | data | 34} do {Do kiedy | Ostatni dzień wolnego. | | data | 34}, razem {Liczba dni lub godzin | Tylko dni robocze, np. „5 dni”. | | | 34}.
+> Uwagi | Opiekuńczy: imię i nazwisko osoby, powód opieki i pokrewieństwo lub adres. Okolicznościowy: powód. Bezpłatny: powód nie jest wymagany. | | 30
+@podpisy Pracownik; Zgoda pracodawcy

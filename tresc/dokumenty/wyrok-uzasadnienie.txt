@@ -1,0 +1,23 @@
+nazwa: Wniosek o wyrok z uzasadnieniem
+skrot: Uzasadnienie wyroku
+krotko: Pierwszy krok do apelacji
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 328 Kodeksu postępowania cywilnego
+kiedy: Tydzień od ogłoszenia wyroku.
+gdzie: Sąd, który wydał wyrok
+uwaga: Opłata to 100 zł i zalicza się na poczet apelacji. Bez tego wniosku nie złożysz apelacji. Na apelację masz potem 2 tygodnie od odebrania uzasadnienia.
+przygotuj: sygnatura akt; data ogłoszenia wyroku; dowód wpłaty 100 zł
+razem: koszty-sadowe
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Przepisz z pism z sądu.
+@pole Sygnatura akt | Np. „I C 123/27”. | pismo z sądu
+@strony Wnioskodawca: nazwa adres tel; Druga strona: nazwa adres
+# Wniosek o doręczenie wyroku z uzasadnieniem
+Wnoszę o sporządzenie na piśmie uzasadnienia wyroku ogłoszonego dnia {Data ogłoszenia wyroku | Od tego dnia liczysz tydzień. | | data | 34} i doręczenie mi wyroku z uzasadnieniem.
+[] Uzasadnienie ma dotyczyć | Zaznacz jedną odpowiedź. | całości wyroku; tylko części podanej niżej
+@pole Część wyroku | Np. „punkt 2, koszty procesu”. Przy całości zostaw puste.
+[] Opłata | Zaznacz jedną odpowiedź. | 100 zł wpłacone, dowód w załączeniu; jestem zwolniony z kosztów
+@podpisy Wnioskodawca

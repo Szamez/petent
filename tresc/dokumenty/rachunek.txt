@@ -1,0 +1,26 @@
+nazwa: Rachunek
+skrot: Rachunek
+krotko: Gdy nie masz obowiązku wystawiać faktury
+kategoria: Firma
+wersja: Na podstawie art. 87 Ordynacji podatkowej i § 14 rozporządzenia o rachunkach
+kiedy: Na prośbę klienta, w 7 dni od sprzedaży albo od jego prośby. Po 3 miesiącach możesz odmówić.
+gdzie: Dla klienta, na papierze lub e-mailem
+uwaga: Rachunków nie wysyłasz do KSeF. Rachunek nie zastąpi jednak faktury, gdy klient jest firmą i jej potrzebuje.
+przygotuj: dane klienta; kolejny numer rachunku
+razem: faktura-zw; umowa-zlecenie; umowa-dzielo
+strona: https://eli.gov.pl/eli/DU/2021/703/ogl
+sposob: wlasny
+==
+# Rachunek nr {Numer rachunku | Kolejny numer, bez luk i powtórzeń, np. 3/2027. | | | 42}
+@pole Data wystawienia | Dzień, w którym wystawiasz dokument. | | data
+@strony Sprzedawca: nazwa adres; Kupujący: nazwa adres
+@tabela 8
+- Towar lub usługa | 80 | np# | | | Co sprzedajesz, konkretnie.
+- Ilość i miara | 26 | il# | | | Liczba i miara, np. „2 szt.” albo „3 godz.”.
+- Cena za jedną | 30 | ce# | kwota | | Cena jednej sztuki lub godziny.
+- Wartość | 34 | wb# | kwota | il#*ce# | Ilość razy cena.
+@suma Razem do zapłaty (zł) | razem | wb1+wb2+wb3+wb4+wb5+wb6+wb7+wb8 | Suma wszystkich pozycji.
+@pole Słownie | Ta sama kwota słowami. Przepisy wymagają jej na rachunku. | | | slownie | slownie razem
+@pole Sposób zapłaty | Np. przelew, gotówka, karta.
+@pole Numer konta | 26 cyfr z aplikacji banku. | numer konta | konto
+@podpisy Sprzedawca

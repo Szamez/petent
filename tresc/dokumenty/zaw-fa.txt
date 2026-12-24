@@ -1,0 +1,46 @@
+nazwa: ZAW-FA, dostęp do KSeF dla spółki
+skrot: ZAW-FA
+krotko: Kto w firmie może obsługiwać e-faktury
+kategoria: Firma
+wersja: ZAW-FA(3)
+kiedy: Zanim spółka, fundacja lub stowarzyszenie zacznie korzystać z KSeF.
+gdzie: Urząd skarbowy firmy albo e-Urząd Skarbowy
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2025/1815/text.pdf#12-13
+strona: https://eli.gov.pl/eli/DU/2025/1815/ogl
+akt: w sprawie korzystania z Krajowego Systemu e-Faktur
+kotwica: ZAWIADOMIENIE O NADANIU LUB ODEBRANIU UPRAWNIEŃ DO KORZYSTANIA
+sposob: num
+czysto: 1
+uwaga: Jednoosobowa firma nie składa tego druku, bo ma dostęp do KSeF automatycznie. Spółka z pieczęcią kwalifikowaną też go nie potrzebuje.
+przygotuj: NIP firmy; PESEL i e-mail osoby, która dostanie dostęp; dane osób z KRS
+razem: vat-r
+==
+- 6,7,8,11,12
+1 | NIP firmy | NIP podmiotu, który nadaje uprawnienia. | | nip
+4 | Numer egzemplarza | Tylko jeśli składasz kilka takich druków naraz.
+5 | Urząd skarbowy | Naczelnik urzędu właściwego dla firmy.
++ 1 14.47 34.62 1.9 1.5 ptak | Nadanie uprawnień | Wskazana osoba będzie mogła wystawiać i odbierać faktury oraz dawać dostęp innym. | | ptak
++ 1 29.49 34.62 1.9 1.5 ptak | Odebranie uprawnień | Zabierasz dostęp jednej osobie. | | ptak
++ 1 47.92 34.62 1.9 1.5 ptak | Odebranie wszystkich uprawnień | Zabierasz dostęp wszystkim. Części C nie wypełniasz. | | ptak
++ 1 14.46 36.20 1.9 1.5 ptak | Zgłoszenie certyfikatu podpisu | Tylko gdy podpis lub pieczęć nie zawiera NIP ani PESEL. | | ptak
++ 1 24.46 43.71 1.9 1.5 ptak | Spółka lub inna organizacja | Najczęstszy wybór. | | ptak
++ 1 46.00 43.71 1.9 1.5 ptak | Organ egzekucyjny | Tylko komornik lub inny organ egzekucyjny. | | ptak
++ 1 66.80 43.71 1.9 1.5 ptak | Osoba fizyczna | Tylko przy zgłaszaniu certyfikatu podpisu. | | ptak
++ 1 13 46.1 76.5 1.5 | Nazwa firmy | Pełna nazwa z KRS, a przy osobie nazwisko i imię.
+9 | Telefon | Nie jest obowiązkowy. | | tel
+10 | E-mail firmy | Obowiązkowy. Tu przyjdzie potwierdzenie. | | email
++ 1 24.13 60.64 1.9 1.5 ptak | Osoba ma NIP | Zaznacz, jeśli to dotyczy tego zgłoszenia. | | ptak
++ 1 43.02 60.64 1.9 1.5 ptak | Osoba ma PESEL | Zwykle to zaznaczasz. | | ptak
++ 1 63.82 60.64 1.9 1.5 ptak | Osoba bez NIP i PESEL | Tylko cudzoziemiec. | | ptak
++ 1 37.9 63.3 24 1.5 | NIP lub PESEL osoby | Osoba, która dostaje lub traci dostęp. | | tekst
+13 | Nazwisko | Osoba, która dostaje lub traci dostęp.
+14 | Pierwsze imię | Osoba, która dostaje lub traci dostęp.
+15 | Data urodzenia | Tylko osoba bez NIP i PESEL. | | data
+16,17,18 | | Tylko osoba bez NIP i PESEL. W innym razie zostaw puste.
+19 | Telefon osoby | Nie jest obowiązkowy. | | tel
+20 | E-mail osoby | Obowiązkowy. Tu przyjdzie informacja o dostępie. | | email
+21 | Odcisk certyfikatu (SHA-256) | Tylko gdy podpis lub pieczęć nie zawiera NIP ani PESEL. 64 znaki. W innym razie zostaw puste. | | tekst
+22,26,30,34 | Nazwisko podpisującego | Osoba uprawniona do reprezentacji firmy, np. z KRS.
+23,27,31,35 | Imię podpisującego | Osoba uprawniona do reprezentacji firmy, np. z KRS.
+24,28,32,36 | Stanowisko | Np. prezes zarządu.
+25,29,33,37 | Podpis | Długopisem na wydruku. | | podpis

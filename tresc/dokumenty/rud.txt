@@ -1,0 +1,64 @@
+nazwa: RUD, zgłoszenie umowy o dzieło
+skrot: RUD
+krotko: Druk do ZUS dla zamawiającego dzieło
+kategoria: Firma
+wersja: Dz.U. 2026 poz. 518, załącznik 23
+kiedy: Do 7 dni od zawarcia umowy.
+gdzie: ZUS, najłatwiej przez konto eZUS
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/518/text.pdf#46-47
+strona: https://eli.gov.pl/eli/DU/2026/518/ogl
+akt: informacji o zawartych umowach o dzieło oraz innych dokumentów
+kotwica: ZGŁOSZENIE UMOWY O DZIEŁO
+sposob: zw
+uwaga: Nie zgłaszasz umowy z własnym pracownikiem ani z firmą, która robi dzieło w ramach działalności. Osoba prywatna, która nie jest płatnikiem składek, też tego nie robi.
+przygotuj: umowa o dzieło; PESEL i adres wykonawcy; NIP firmy
+razem: umowa-dzielo
+==
+- 1:*,2:*
++ 1 27.65 24.38 2.45 1.74 ptak | Zgłoszenie | Zaznacz przy pierwszym zgłoszeniu. |  | ptak
++ 1 49.87 24.38 2.45 1.74 ptak | Korekta | Tylko, gdy poprawiasz wcześniejsze zgłoszenie. |  | ptak
++ 1 41.99 39.36 22.35 1.64 k=10 nip | NIP zamawiającego | Osoba lub firma, która zamawia dzieło. Tylko jeśli ma NIP. |  | nip
++ 1 41.99 42.47 31.27 1.64 k=14 regon | REGON zamawiającego | Osoba lub firma, która zamawia dzieło. Tylko firma. |  | regon
++ 1 41.99 45.57 24.68 1.64 k=11 pesel | PESEL zamawiającego | Tylko jeśli zamawiający nie ma NIP i REGON. |  | pesel
++ 1 41.99 48.68 43.67 1.92 tekst | Dokument zamawiającego | Rodzaj, seria i numer. Tylko jeśli nie ma PESEL, NIP i REGON. |  | tekst
++ 1 41.99 52.05 17.83 1.64 k=8 data | Data urodzenia zamawiającego | Tylko jeśli nie ma PESEL, NIP i REGON. |  | data
++ 1 41.99 55.07 43.67 1.64 tekst | Imię zamawiającego | Spółka zostawia puste. |  | tekst
++ 1 41.99 57.53 43.67 1.64 tekst | Nazwisko zamawiającego | Spółka zostawia puste. |  | tekst
++ 1 41.99 60.00 43.67 1.64 tekst | Nazwa skrócona | Tylko firma. |  | tekst
++ 1 41.99 62.47 43.67 1.64 tekst | Ulica | Adres zamawiającego do listów. |  | tekst
++ 1 41.99 69.95 43.67 1.64 tel | Telefon | Nie musisz go podawać. |  | tel
++ 1 41.99 72.42 43.67 1.64 email | E-mail | Nie musisz go podawać. |  | email
++ 1 41.99 64.93 8.91 1.64 tekst | Numer domu | Adres zamawiającego do listów. |  | tekst
++ 1 62.14 64.93 8.91 1.64 tekst | Numer lokalu | Jeśli go nie ma, zostaw puste. |  | tekst
++ 1 41.99 67.40 11.24 1.74 kod | Kod pocztowy | Pięć cyfr. |  | kod
++ 1 62.14 67.40 23.51 1.74 tekst | Miejscowość | Adres zamawiającego do listów. |  | tekst
++ 1 41.99 77.08 24.68 1.64 k=11 pesel | PESEL wykonawcy | Osoba, która wykonuje dzieło. |  | pesel
++ 1 41.99 79.54 43.67 1.83 tekst | Dokument wykonawcy | Rodzaj, seria i numer. Tylko jeśli nie ma PESEL. |  | tekst
++ 1 41.99 82.83 17.83 1.64 k=8 data | Data urodzenia wykonawcy | Tylko jeśli nie ma PESEL. |  | data
++ 1 41.99 85.84 43.67 1.64 tekst | Imię wykonawcy | Osoba, która wykonuje dzieło. |  | tekst
++ 1 41.99 88.31 43.67 1.64 tekst | Nazwisko wykonawcy | Osoba, która wykonuje dzieło. |  | tekst
++ 2 41.73 17.72 45.87 1.83 tekst | Ulica | Adres zamieszkania wykonawcy. |  | tekst
++ 2 41.73 20.27 10.47 1.83 tekst | Numer domu | Adres zamieszkania wykonawcy. |  | tekst
++ 2 65.25 20.27 10.47 1.83 tekst | Numer lokalu | Adres zamieszkania wykonawcy. |  | tekst
++ 2 41.73 22.83 13.05 1.83 kod | Kod pocztowy | Adres zamieszkania wykonawcy. |  | kod
++ 2 65.25 22.83 22.35 1.83 tekst | Miejscowość | Adres zamieszkania wykonawcy. |  | tekst
++ 2 41.73 25.39 45.87 1.83 tekst | Państwo | Tylko przy adresie za granicą. |  | tekst
++ 2 41.73 31.60 45.87 1.83 tekst | Ulica | Tylko jeśli listy do wykonawcy mają iść pod inny adres. |  | tekst
++ 2 41.73 34.16 10.47 1.83 tekst | Numer domu | Tylko jeśli listy do wykonawcy mają iść pod inny adres. |  | tekst
++ 2 65.25 34.16 10.47 1.83 tekst | Numer lokalu | Tylko jeśli listy do wykonawcy mają iść pod inny adres. |  | tekst
++ 2 41.73 36.71 13.05 1.83 kod | Kod pocztowy | Tylko jeśli listy do wykonawcy mają iść pod inny adres. |  | kod
++ 2 65.25 36.71 22.35 1.83 tekst | Miejscowość | Tylko jeśli listy do wykonawcy mają iść pod inny adres. |  | tekst
++ 2 41.73 39.27 45.87 1.83 tekst | Państwo | Tylko przy adresie za granicą. |  | tekst
++ 2 41.73 42.74 45.87 1.83 tel | Telefon wykonawcy | Nie musisz go podawać. |  | tel
++ 2 41.73 45.30 45.87 1.83 email | E-mail wykonawcy | Nie musisz go podawać. |  | email
++ 2 15.76 52.69 20.93 1.83 k=8 data | Data zawarcia umowy 1 | Dzień podpisania. | umowa o dzieło | data
++ 2 39.15 52.69 20.93 1.83 k=8 data | Początek pracy 1 | Dzień rozpoczęcia dzieła. | umowa o dzieło | data
++ 2 65.25 52.69 20.93 1.83 k=8 data | Koniec pracy 1 | Dzień oddania dzieła. | umowa o dzieło | data
++ 2 15.76 56.53 71.83 4.20 tekst | Przedmiot umowy 1 | Np. „projekt logo”. | umowa o dzieło | tekst
++ 2 15.76 62.56 20.93 1.83 k=8 data | Data zawarcia umowy 2 | Druga umowa z tą samą osobą. Jeśli jej nie ma, zostaw puste. Dzień podpisania. | umowa o dzieło | data
++ 2 39.15 62.56 20.93 1.83 k=8 data | Początek pracy 2 | Druga umowa z tą samą osobą. Jeśli jej nie ma, zostaw puste. Dzień rozpoczęcia dzieła. | umowa o dzieło | data
++ 2 65.25 62.56 20.93 1.83 k=8 data | Koniec pracy 2 | Druga umowa z tą samą osobą. Jeśli jej nie ma, zostaw puste. Dzień oddania dzieła. | umowa o dzieło | data
++ 2 15.76 66.39 71.83 4.20 tekst | Przedmiot umowy 2 | Druga umowa z tą samą osobą. Jeśli jej nie ma, zostaw puste. Np. „projekt logo”. | umowa o dzieło | tekst
++ 2 33.98 71.42 7.88 1.74 liczba | Liczba umów | Ile umów zgłaszasz na tym druku. |  | liczba
++ 2 18.35 78.36 20.93 1.83 k=8 data | Data | Dzisiejsza data. |  | data
++ 2 44.32 77.63 43.41 2.56 podpis | Podpis | Podpisuje zamawiający. |  | podpis

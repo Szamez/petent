@@ -1,0 +1,28 @@
+nazwa: Faktura korygująca dla osoby prywatnej
+skrot: Korekta faktury
+krotko: Poprawka błędu, zwrotu lub rabatu
+kategoria: Firma
+wersja: Na podstawie art. 106j ustawy o VAT
+kiedy: Gdy po wystawieniu faktury zmieniła się cena, klient oddał towar albo zauważyłeś pomyłkę.
+gdzie: Dla klienta, na papierze lub e-mailem
+uwaga: Fakturę z KSeF poprawiasz tylko w KSeF. Not korygujących nie ma od 1 lutego 2026, każdy błąd poprawia sprzedawca.
+przygotuj: faktura, którą poprawiasz; powód zmiany; kolejny numer
+razem: faktura-vat; faktura-zw
+strona: https://eli.gov.pl/eli/DU/2026/1263/ogl
+sposob: wlasny
+==
+# Faktura korygująca nr {Numer korekty | Kolejny numer, bez luk i powtórzeń, np. K1/2027. | | | 36}
+@pole Data wystawienia | Dzień, w którym wystawiasz dokument. | | data
+@pole Numer poprawianej faktury | Przepisz z faktury, którą poprawiasz. | poprawiana faktura
+@pole Data poprawianej faktury | Przepisz z faktury, którą poprawiasz. | poprawiana faktura | data
+@strony Sprzedawca: nazwa adres nip; Nabywca: nazwa adres
+@pole Powód korekty | Np. zwrot towaru, rabat, błąd w cenie lub w adresie.
+## Zmiana kwot (wpisz z minusem, jeśli kwota maleje)
+@tabela 5
+- Nazwa towaru lub usługi | 62 | np# | | | Pozycja z faktury, którą poprawiasz.
+- Stawka VAT | 18 | st# | | | Wpisz 23%, 8%, 5%, 0% albo zw.
+- Zmiana netto | 30 | wn# | kwota | | O ile zmienia się wartość bez VAT. Zmniejszenie wpisz z minusem, np. -100.
+- Zmiana VAT | 28 | kv# | kwota | wn#*st#/100 | Zmiana netto razy stawka.
+- Zmiana brutto | 32 | wb# | kwota | wn#+kv# | Netto i VAT razem.
+@suma Razem zmiana (zł) | razem | wb1+wb2+wb3+wb4+wb5 | Z minusem oddajesz klientowi, bez minusa klient dopłaca.
+> Prawidłowa treść, jeśli poprawiasz inne dane | Np. poprawne nazwisko lub adres. Przy samej zmianie kwot zostaw puste. | | 22

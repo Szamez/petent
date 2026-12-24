@@ -18,7 +18,11 @@ val JSON = Json { ignoreUnknownKeys = true; coerceInputValues = true }
     val t: String, val o: String, val p: String = "", val typ: String = "tekst", val sek: String = "", val wz: String = "",
     val k: List<List<Float>> = emptyList(), val op: List<Prost> = emptyList(), val sk: Map<String, Prost> = emptyMap(),
     val g: Float? = null, val prz: Float? = null, val dol: Boolean = false, val gx: Float? = null, val yb: Float? = null, val kr: Boolean = false,
+    /** male: bez zamiany na wielkie litery. licz: kwota, którą aplikacja wylicza z innych rubryk. */
+    val male: Boolean = false, val licz: Licz? = null,
 )
+/** Suma iloczynów s podzielona przez sumę iloczynów p. Czynnik to liczba, id rubryki albo warunek „id=wartość” (1 lub 0). sl: kwota z tej rubryki słownie. */
+@Serializable data class Licz(val s: List<List<String>> = emptyList(), val p: List<List<String>> = emptyList(), val sl: String = "")
 @Serializable data class Strona(val plik: String, val w: Float, val h: Float)
 @Serializable data class Dokument(
     val id: String, val nazwa: String, val krotko: String, val kategoria: String, val wersja: String, val kiedy: String, val gdzie: String,
@@ -26,7 +30,10 @@ val JSON = Json { ignoreUnknownKeys = true; coerceInputValues = true }
     val waznyOd: String = "", val waznyDo: String = "", val nastepca: String = "", val nieaktualny: String = "", val kreskuj: Boolean = false,
     val plik: String = "", val wydawca: String = "", val razem: List<String> = emptyList(),
     val strony: List<Strona>, val pola: List<Pole>,
-)
+) {
+    /** Wzór Petenta dla drugiej strony (klienta, szefa, najemcy), a nie dla urzędu. */
+    fun prywatny() = wydawca.startsWith("Petent") && kategoria in listOf("Firma", "Praca", "Umowy", "Zakupy i długi")
+}
 @Serializable data class DokInfo(
     val id: String, val nazwa: String, val krotko: String, val kategoria: String, val skrot: String = "", val tryb: String = "druk", val waznyOd: String = "",
     val waznyDo: String = "", val nastepca: String = "", val nieaktualny: String = "", val sprawdzono: String = "",

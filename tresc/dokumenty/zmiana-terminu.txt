@@ -1,0 +1,24 @@
+nazwa: Wniosek o zmianę terminu rozprawy lub usprawiedliwienie
+skrot: Zmiana terminu
+krotko: Choroba, wyjazd, kolizja z inną sprawą
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 214 i 214(1) Kodeksu postępowania cywilnego
+kiedy: Jak najszybciej po otrzymaniu wezwania, przed rozprawą.
+gdzie: Sąd, który wysłał wezwanie
+uwaga: Choroba wymaga zaświadczenia od lekarza sądowego, zwykłe L4 nie wystarczy. Dopóki sąd nie odpisze, termin nadal obowiązuje.
+przygotuj: wezwanie z sygnaturą; dowód przeszkody, np. bilet lub zaświadczenie lekarza sądowego
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Przepisz z wezwania. | wezwanie z sądu
+@pole Sygnatura akt | Przepisz z wezwania. | wezwanie z sądu
+@strony Wnioskodawca: osoba adres tel
+[] Występuję jako | Zaznacz jedną odpowiedź. | strona; świadek; uczestnik
+# Wniosek w sprawie terminu rozprawy
+Dotyczy rozprawy wyznaczonej na dzień {Data rozprawy | Przepisz z wezwania. | wezwanie z sądu | data | 34} godz. {Godzina rozprawy | Przepisz z wezwania. | wezwanie z sądu | | 20}
+[] Wnoszę o | Zaznacz jedną odpowiedź. | odroczenie i wyznaczenie innego terminu; usprawiedliwienie mojej nieobecności; udział przez internet (rozprawa zdalna)
+> Powód | Opisz przeszkodę, której nie da się przesunąć. | | 56
+@pole Terminy, w których nie mogę | Pomogą sądowi wybrać nową datę.
+> Załączniki | Dowód przeszkody. | | 18
+@podpisy Wnioskodawca

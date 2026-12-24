@@ -1,0 +1,27 @@
+nazwa: Odwołanie od zwolnienia do sądu pracy
+skrot: Odwołanie od zwolnienia
+krotko: Gdy firma zwolniła Cię niesłusznie
+kategoria: Praca
+wersja: Na podstawie art. 44, 45, 56 i 264 Kodeksu pracy
+kiedy: 21 dni od dnia, w którym dostałeś pismo o zwolnieniu.
+gdzie: Sąd rejonowy, wydział pracy, właściwy dla miejsca pracy lub siedziby firmy
+uwaga: Pracownik nie płaci za pozew. Złóż dwa egzemplarze z załącznikami. Darmową poradę da też Państwowa Inspekcja Pracy.
+przygotuj: pismo o zwolnieniu; umowa o pracę; wynagrodzenie brutto; dowody i świadkowie
+razem: swiadectwo-wniosek; koszty-sadowe
+strona: https://eli.gov.pl/eli/DU/2026/1245/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd | Np. „Sąd Rejonowy w Lublinie, Wydział Pracy i Ubezpieczeń Społecznych”.
+@strony Powód (pracownik): osoba adres pesel; Pozwany (pracodawca): nazwa adres nip
+# Odwołanie od rozwiązania umowy o pracę
+Pismo o zwolnieniu otrzymałem dnia {Data otrzymania zwolnienia | Od tego dnia liczysz 21 dni. | pismo o zwolnieniu | data | 34}.
+[] Pracodawca | Zaznacz jedną odpowiedź. | wypowiedział umowę; zwolnił mnie bez wypowiedzenia
+[] Wnoszę o | Wybierz jedno. | przywrócenie do pracy; odszkodowanie w kwocie podanej niżej
+@pole Kwota odszkodowania | Zwykle od 2 tygodni do 3 miesięcy pensji brutto. Przy przywróceniu do pracy zostaw puste. | | kwota
+@pole Moje wynagrodzenie brutto | Średnia miesięczna. | umowa o pracę | kwota
+> Uzasadnienie | Od kiedy pracujesz, jaki powód podała firma i dlaczego jest nieprawdziwy albo niezgodny z prawem. | | 62
+> Dowody | Dokumenty i świadkowie z adresami, oraz co mają potwierdzić. | | 26
+@pole Próba ugody | Np. „pracodawca odmówił rozmowy dnia…”. Sąd wymaga tej informacji.
+Załączniki: odpis pozwu z załącznikami dla pozwanego, pismo o zwolnieniu, umowa o pracę.
+@podpisy Powód

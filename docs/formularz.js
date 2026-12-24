@@ -1,5 +1,5 @@
 // Ekran wypełniania i gotowy dokument.
-import {Pioro, blad, oczysc, ladnie, przenies, zOpisem, pdf, nazwaPliku, ile, duza} from './logika.js';
+import {Pioro, blad, oczysc, ladnie, przenies, zOpisem, pdf, nazwaPliku, ile, duza, przelicz, prywatny} from './logika.js';
 
 const BEZ_WPISU = ['podpis', 'urzad'], BEZ_KRESKI = ['podpis', 'urzad', 'foto', 'ptak', 'opcje', 'skresl'], CYFROWE = ['pesel', 'nip', 'peselnip', 'regon', 'krs', 'konto', 'data', 'rok', 'kod'];
 let zywe = null;   // wpisy otwartego formularza, gdyby przeglądarka nie pozwoliła ich zapisać
@@ -69,7 +69,7 @@ export async function formularz(k) {
   const dolnyPasek = () => [h('div.strony', null, przyciskIk('wstecz', 'Poprzednia strona', () => { pokazStrone(nr - 1); wybierz(null); }, {disabled: nr === 0}), h('div', {role: 'status'}, h('b', null, `Strona ${nr + 1} z ${d.strony.length}`), h('small', null, pola.some(p => p.s === nr) ? 'Dotknij żółtej rubryki' : 'Na tej stronie nic nie wpisujesz')), przyciskIk('dalej', 'Następna strona', () => { pokazStrone(nr + 1); wybierz(null); }, {disabled: nr === d.strony.length - 1}))];
   function rubryka(p) {
     const skok = o => { const q = pola[pola.indexOf(p) + o], pisze = panel.contains(document.activeElement) && /INPUT|TEXTAREA/.test(document.activeElement.tagName) && document.activeElement.type !== 'checkbox' && document.activeElement.type !== 'radio'; if (q) wybierz(q, pisze); };
-    const err = h('p.blad', {role: 'alert'}), zmien = v => { if (v.trim()) w[p.id] = v; else delete w[p.id]; zapisz(); rysuj(); const b = kartka.querySelector('.wybrane'); if (b) stanPola(b, p); bl(); }, bl = () => { const b = blad(p, w[p.id]); err.textContent = b ? t(b) : ''; err.hidden = !b; }; bl();
+    const err = h('p.blad', {role: 'alert'}), zmien = v => { przelicz(d, w, p.id, v); zapisz(); rysuj(); kartka.querySelectorAll('.pole').forEach(b => stanPola(b, pola.find(x => x.id === b.dataset.id))); bl(); }, bl = () => { const b = blad(p, w[p.id]); err.textContent = b ? t(b) : ''; err.hidden = !b; }; bl();
     // Przyciski nie zabierają fokusu, więc klawiatura zostaje otwarta przy przejściu do następnej rubryki.
     const bezFokusu = z => z.preventDefault();
     return [h('div.tresc', null, h('div.wiersz.gora', null, h('div.reszta', null, p.sek && h('small', null, surowy(p.sek)), naglowek(p.t)), przyciskIk('zamknij', 'Zamknij rubrykę', () => wybierz(null))), h('p', null, p.o), p.p && h('small.stan', null, `Przygotuj: ${p.p}`), wpis(p, zmien, () => skok(1)), err, k.zNim(d).filter(x => k.L.wymienia(`${p.t} ${p.o}`, x)).map(x => h('a.obrys', {href: '#dok:' + x.id}, surowy(t('Otwórz {0}', t(x.skrot || x.nazwa))))), p.wz && h('details', null, h('summary', null, 'Pokaż tekst ze wzoru'), h('small', {lang: 'pl'}, surowy(p.wz)))),
@@ -136,7 +136,7 @@ export async function gotowe(k) {
   })().catch(e => { console.error(e); guzik.hidden = true; bl.hidden = false; });
   const e = h('main', null, h('h1', null, d.nazwa), h('p', null, n === 0 ? 'Formularz jest pusty. Możesz go wydrukować i wypełnić długopisem.' : `Wypełnione: ${ile(n, 'rubryka', 'rubryki', 'rubryk')}.`), d.trybOpis && uwaga(d.trybOpis),
     zle.length > 0 && h('div.ramka.zla', null, naglowek('Popraw przed wydrukiem'), zle.slice(0, 20).map(([p, b]) => h('button.wpis', {onclick: () => { S.doPola = p.id; k.wroc(); }}, h('b', null, p.t), h('span', null, b)))), guzik, bl,
-    (!d.tryb || d.tryb === 'druk') && ramka(naglowek('Zanim pójdziesz'), punkty(['Wydrukuj w skali 100%, na białym papierze A4', podpisy.length > 0 && `Podpisz długopisem w ${podpisy.length === 1 ? 'jednym miejscu' : podpisy.length + ' miejscach'}: ${podpisy.map(p => { const x = t(p.t); return k.kod() === 'de' ? x : x.toLowerCase(); }).join(', ')}`, d.kreskuj && 'Puste rubryki są już przekreślone, bo tak każe ten druk', ...(d.przygotuj ?? []).map(x => `Zabierz: ${x}`)].filter(Boolean)), h('p', null, 'Nie wysyłaj tego pliku do urzędu zwykłym e-mailem. Bez podpisu elektronicznego urząd go nie rozpatrzy.')), k.razem(d));
+    (!d.tryb || d.tryb === 'druk') && ramka(naglowek(prywatny(d) ? 'Wydruk' : 'Zanim pójdziesz'), punkty(['Wydrukuj w skali 100%, na białym papierze A4', podpisy.length > 0 && `Podpisz długopisem w ${podpisy.length === 1 ? 'jednym miejscu' : podpisy.length + ' miejscach'}: ${podpisy.map(p => { const x = t(p.t); return k.kod() === 'de' ? x : x.toLowerCase(); }).join(', ')}`, d.kreskuj && 'Puste rubryki są już przekreślone, bo tak każe ten druk', ...(prywatny(d) ? [] : d.przygotuj ?? []).map(x => `Zabierz: ${x}`)].filter(Boolean)), !prywatny(d) && h('p', null, 'Nie wysyłaj tego pliku do urzędu zwykłym e-mailem. Bez podpisu elektronicznego urząd go nie rozpatrzy.')), k.razem(d));
   e.koniec = () => { zyje = false; }; return [h('header.pasek', null, k.przyciskIk('wstecz', 'Wróć', k.wroc), h('h1', null, 'Gotowy dokument')), e];
 }
 export const zapomnij = () => { zywe = null; };

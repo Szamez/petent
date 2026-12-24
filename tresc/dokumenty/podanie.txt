@@ -1,0 +1,22 @@
+nazwa: Podanie do urzędu
+skrot: Podanie
+krotko: Uniwersalne pismo do każdego urzędu
+kategoria: Urząd
+wersja: Na podstawie art. 63 Kodeksu postępowania administracyjnego
+kiedy: Gdy urząd nie ma własnego druku w Twojej sprawie.
+gdzie: Urząd: osobiście, pocztą albo przez e-Doręczenia. Zwykły e-mail może zostać bez odpowiedzi
+uwaga: Najpierw sprawdź, czy ta sprawa nie ma w Petencie osobnego druku. Poproś o pieczątkę na swojej kopii.
+przygotuj: nazwa i adres urzędu; numer sprawy, jeśli jest
+razem: odwolanie-decyzja; ponaglenie; pelnomocnictwo
+strona: https://eli.gov.pl/eli/DU/2025/1691/ogl
+sposob: wlasny
+==
+@data
+@strony Wnioskodawca: osoba adres tel; Urząd: nazwa adres
+@pole Znak sprawy | Przepisz z pisma z urzędu. Jeśli go nie masz, zostaw puste.
+# Podanie
+@pole W sprawie | Jedno zdanie, np. „przyznanie miejsca parkingowego”.
+> Proszę o | Napisz konkretnie, czego chcesz. | | 40
+> Uzasadnienie | Dlaczego o to prosisz i jakie masz argumenty. | | 72
+> Załączniki | Wypisz dokumenty, które dołączasz. | | 20
+@podpisy Wnioskodawca

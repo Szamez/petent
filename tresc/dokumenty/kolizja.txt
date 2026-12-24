@@ -1,0 +1,27 @@
+nazwa: Oświadczenie sprawcy kolizji
+skrot: Kolizja
+krotko: Spisz na miejscu, gdy nikt nie jest ranny
+kategoria: Auto
+wersja: Na podstawie art. 44 Prawa o ruchu drogowym i art. 16 ustawy o ubezpieczeniach obowiązkowych
+kiedy: Od razu na miejscu stłuczki.
+gdzie: Zostaje u poszkodowanego, do pokazania ubezpieczycielowi
+uwaga: Wezwij policję, gdy ktoś jest ranny, sprawca pił, ucieka, nie ma OC albo nie przyznaje się do winy. Zrób zdjęcia aut, tablic i polisy.
+przygotuj: prawo jazdy sprawcy; dowód rejestracyjny; numer polisy OC sprawcy; zdjęcia
+razem: szkoda-oc
+strona: https://eli.gov.pl/eli/DU/2024/1251/ogl
+sposob: wlasny
+==
+# Oświadczenie sprawcy kolizji drogowej
+@pole Data i godzina | Np. „5 stycznia 2027, 15:40”.
+@pole Miejsce | Miejscowość, ulica, skrzyżowanie lub parking.
+@strony Sprawca: osoba adres pesel tel; Poszkodowany: osoba adres pesel tel
+@tabela 5
+- Dane | 50 | dn# | | | Np. marka i model, numer rejestracyjny, właściciel, numer polisy OC, ubezpieczyciel.
+- Pojazd sprawcy | 60 | ps# | | | Przepisz z dowodu rejestracyjnego i polisy sprawcy.
+- Pojazd poszkodowanego | 60 | pp# | | | Przepisz z dowodu rejestracyjnego i polisy.
+@pole Prawo jazdy sprawcy | Numer, kategoria i kto je wydał.
+> Przebieg i okoliczności | Kto skąd jechał, jaki manewr robił i dlaczego doszło do stłuczki. | | 32
+> Uszkodzenia pojazdu poszkodowanego | Wypisz wszystkie widoczne uszkodzenia. | | 22
+[] Sprawca w chwili zdarzenia | Zaznacz to, co prawdziwe. | był trzeźwy; miał ważne prawo jazdy; miał ważną polisę OC
+Oświadczam, że to ja spowodowałem opisaną kolizję, i przyjmuję odpowiedzialność za jej skutki.
+@podpisy Sprawca; Poszkodowany

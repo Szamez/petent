@@ -1,0 +1,26 @@
+nazwa: Wypowiedzenie umowy najmu
+skrot: Wypowiedzenie najmu
+krotko: Dla lokatora i dla właściciela
+kategoria: Umowy
+wersja: Na podstawie art. 673 i 688 Kodeksu cywilnego oraz art. 11 ustawy o ochronie praw lokatorów
+kiedy: Przy umowie bez końca zwykle 3 miesiące naprzód, na koniec miesiąca, chyba że umowa mówi inaczej.
+gdzie: Druga strona umowy, osobiście za podpisem albo listem poleconym
+uwaga: Właściciel mieszkania musi podać powód z ustawy, inaczej wypowiedzenie jest nieważne. Umowę na czas określony wypowiesz tylko w sytuacjach z umowy.
+przygotuj: umowa najmu; okres wypowiedzenia z umowy
+razem: umowa-najmu; protokol-mieszkania; zwrot-kaucji
+strona: https://eli.gov.pl/eli/DU/2023/725/ogl
+sposob: wlasny
+==
+@data
+@strony Składający: osoba adres tel; Druga strona umowy: nazwa adres
+# Wypowiedzenie umowy najmu
+Wypowiadam umowę najmu z dnia {Data umowy | Przepisz z umowy najmu. | umowa najmu | data | 34} dotyczącą lokalu:
+@pole Adres lokalu | Ulica, numer, kod i miejscowość.
+[] Występuję jako | Zaznacz jedną odpowiedź. | Najemca; Wynajmujący
+Zachowuję okres wypowiedzenia {Okres wypowiedzenia | Z umowy, np. „3 miesiące”. | umowa najmu | | 45}, więc umowa kończy się dnia {Koniec umowy | Zwykle ostatni dzień miesiąca. | | data | 34}.
+> Powód | Właściciel musi go podać. Lokator przy umowie na czas nieokreślony nie musi. | | 32
+Proponuję oddać lokal i spisać protokół dnia {Proponowany dzień oddania lokalu | Najpóźniej w ostatnim dniu umowy. | | data | 34}. Po oddaniu lokalu proszę rozliczyć kaucję w ciągu miesiąca.
+@podpisy Składający
+^ 6
+Potwierdzam otrzymanie wypowiedzenia:
+@podpisy Data i podpis drugiej strony

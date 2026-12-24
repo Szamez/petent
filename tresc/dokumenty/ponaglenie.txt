@@ -1,0 +1,24 @@
+nazwa: Ponaglenie na opieszały urząd
+skrot: Ponaglenie
+krotko: Gdy urząd nie załatwia sprawy w terminie
+kategoria: Urząd
+wersja: Na podstawie art. 35-37 Kodeksu postępowania administracyjnego
+kiedy: Gdy minął termin: zwykle miesiąc, w trudnej sprawie dwa miesiące, albo nowy termin z pisma urzędu.
+gdzie: Do organu wyższego stopnia, ale składasz w urzędzie, który zwleka
+uwaga: Ponaglenie złożone przed terminem zostanie bez rozpatrzenia. Trzeba je mieć, zanim pójdzie się ze skargą na bezczynność do sądu administracyjnego.
+przygotuj: numer sprawy; data złożenia wniosku; pisma z urzędu
+razem: odwolanie-decyzja; skarga-urzad
+strona: https://eli.gov.pl/eli/DU/2025/1691/ogl
+sposob: wlasny
+==
+@data
+@strony Wnoszący: osoba adres tel; Organ wyższego stopnia: nazwa adres
+@pole Za pośrednictwem | Urząd, który zwleka. Tam zanosisz pismo.
+# Ponaglenie
+@pole Znak sprawy | Przepisz z pisma z urzędu.
+@pole Czego dotyczy sprawa | Np. „pozwolenie na budowę garażu”.
+@pole Data złożenia wniosku | Dzień z potwierdzenia lub pieczątki. | | data
+[] Powód ponaglenia | Zaznacz jedną odpowiedź. | urząd nie załatwił sprawy w terminie (bezczynność); urząd prowadzi sprawę dłużej, niż trzeba (przewlekłość)
+> Uzasadnienie | Opisz, co się działo po kolei. Uzasadnienie jest obowiązkowe. | | 66
+Wnoszę o wyznaczenie terminu załatwienia sprawy, wyjaśnienie przyczyn i ustalenie osób winnych zwłoki oraz stwierdzenie, czy miała miejsce z rażącym naruszeniem prawa.
+@podpisy Wnoszący

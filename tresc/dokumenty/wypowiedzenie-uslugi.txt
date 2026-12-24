@@ -1,0 +1,23 @@
+nazwa: Wypowiedzenie umowy: internet, telefon, siłownia, OC
+skrot: Wypowiedzenie usługi
+krotko: Rezygnacja z abonamentu lub ubezpieczenia
+kategoria: Zakupy i długi
+wersja: Na podstawie regulaminu usługi, art. 746 i 750 Kodeksu cywilnego oraz art. 28 ustawy o ubezpieczeniach obowiązkowych
+kiedy: Z okresem wypowiedzenia z umowy, zwykle miesiąc. Stare OC najpóźniej dzień przed końcem polisy.
+gdzie: Firma, z którą masz umowę: e-mailem, listem lub w aplikacji
+uwaga: Przed końcem umowy na czas określony operator może żądać zwrotu ulgi. Zachowaj potwierdzenie wysłania.
+przygotuj: numer umowy lub klienta; okres wypowiedzenia
+razem: odstapienie
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+@data
+@strony Klient: osoba adres pesel tel; Firma: nazwa adres
+# Wypowiedzenie umowy
+[] Rodzaj umowy | Zaznacz jedną odpowiedź. | telefon, internet lub telewizja; siłownia lub klub; polisa OC auta; inna usługa
+@pole Numer umowy, klienta lub polisy | Przepisz z umowy, faktury lub polisy. | umowa lub faktura
+@pole Czego dotyczy | Np. numer telefonu, adres internetu, numer rejestracyjny auta.
+[] Kiedy umowa ma się skończyć | Zaznacz jedną odpowiedź. | z najbliższym możliwym terminem; z końcem okresu, na który ją zawarto; w dniu podanym niżej
+@pole Data zakończenia | Tylko, jeśli wybierasz konkretny dzień. | | data
+Proszę o potwierdzenie przyjęcia wypowiedzenia i daty zakończenia umowy oraz o informację, jak zwrócić sprzęt. Cofam zgodę na przedłużenie umowy i na kontakt marketingowy.
+@podpisy Klient

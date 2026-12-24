@@ -1,0 +1,25 @@
+nazwa: Pozew o zapłatę
+skrot: Pozew o zapłatę
+krotko: Niezapłacona faktura, pożyczka, kaucja
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 126 i 187 Kodeksu postępowania cywilnego
+kiedy: Gdy wezwanie do zapłaty nie pomogło, a dług nie jest przedawniony.
+gdzie: Sąd rejonowy właściwy dla adresu dłużnika. Powyżej 100 000 zł sąd okręgowy
+uwaga: Opłata: 30 zł do 500 zł długu, 100 zł do 1500 zł, 200 zł do 4000 zł, 400 zł do 7500 zł, 500 zł do 10 000 zł. Prosty dług bez dowodów na papierze możesz też zgłosić w e-sądzie.
+przygotuj: umowa lub faktura; wezwanie do zapłaty z dowodem nadania; dowód wpłaty opłaty; odpis pozwu dla pozwanego
+razem: wezwanie-zaplata; koszty-sadowe; egzekucja
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Np. „Sąd Rejonowy w Lublinie, I Wydział Cywilny”.
+@strony Powód: nazwa adres pesel tel; Pozwany: nazwa adres
+# Pozew o zapłatę
+Wartość przedmiotu sporu: {Wartość przedmiotu sporu | Sam dług, bez odsetek, zaokrąglony w górę do pełnych złotych. | | kwota | 42} zł
+Wnoszę o zasądzenie od pozwanego na moją rzecz kwoty {Kwota długu | Sam dług, bez odsetek. | umowa lub faktura | kwota | 40} zł z odsetkami ustawowymi za opóźnienie od dnia {Odsetki od dnia | Pierwszy dzień po terminie zapłaty, czyli data wymagalności. | | data | 34} do dnia zapłaty oraz zwrotu kosztów procesu.
+Wnoszę o wydanie nakazu zapłaty, a jeśli sąd go nie wyda, o rozprawę, także pod moją nieobecność.
+> Uzasadnienie | Kto, komu, za co i do kiedy miał zapłacić. Pisz po kolei. | umowa lub faktura | 58
+> Dowody | Przy każdym napisz, co potwierdza, np. „faktura 5/2027: wysokość długu i termin”. | | 26
+@pole Próba ugody | Np. „wezwanie do zapłaty z 1 lutego 2027, bez odpowiedzi”. Sąd wymaga tej informacji. | wezwanie do zapłaty
+> Załączniki | Odpis pozwu z załącznikami, dowód opłaty, umowa, wezwanie. | | 16
+@podpisy Powód

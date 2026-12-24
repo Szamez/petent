@@ -1,0 +1,26 @@
+nazwa: Reklamacja usługi
+skrot: Reklamacja usługi
+krotko: Remont, naprawa, kurs, wycieczka, fryzjer
+kategoria: Zakupy i długi
+wersja: Na podstawie art. 636-638 i 750 Kodeksu cywilnego oraz art. 7a ustawy o prawach konsumenta
+kiedy: Zaraz po zauważeniu wady. Wycieczkę reklamuj jeszcze na miejscu, u rezydenta.
+gdzie: Wykonawca usługi, listem poleconym lub e-mailem
+uwaga: Firma ma 14 dni na odpowiedź. Nie wzywaj innego fachowca, zanim nie dasz wykonawcy szansy na poprawkę.
+przygotuj: umowa lub zamówienie; zdjęcia; dowód zapłaty
+razem: umowa-uslugi; protokol-odbioru; wezwanie-zaplata
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+@data
+@strony Klient: osoba adres tel email; Wykonawca: nazwa adres
+# Reklamacja usługi
+@pole Usługa | Np. „ułożenie płytek w łazience”.
+@pole Data umowy lub zamówienia | Przepisz z umowy. | umowa lub zamówienie | data
+@pole Zapłacona kwota | Kwota w złotych. | dowód zapłaty | kwota
+> Co jest źle | Opisz wady i kiedy się pojawiły. | zdjęcia | 46
+[] Żądam | Zaznacz jedną odpowiedź. | poprawienia usługi w terminie podanym niżej; obniżenia ceny; zwrotu pieniędzy
+@pole Termin poprawki | Rozsądny termin, np. 14 dni. | | data
+@pole Kwota do zwrotu | Tylko przy obniżce lub zwrocie. | | kwota
+@pole Numer konta | Tylko przy obniżce lub zwrocie. | numer konta | konto
+Proszę o odpowiedź w ciągu 14 dni. Brak odpowiedzi konsumentowi w tym terminie oznacza uznanie reklamacji (art. 7a ustawy o prawach konsumenta).
+@podpisy Klient

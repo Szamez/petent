@@ -1,0 +1,24 @@
+nazwa: Zawiadomienie o sprzedaży auta
+skrot: Zbycie auta
+krotko: Do urzędu i do ubezpieczyciela OC
+kategoria: Auto
+wersja: Na podstawie art. 78 Prawa o ruchu drogowym i art. 32 ustawy o ubezpieczeniach obowiązkowych
+kiedy: Do urzędu w 30 dni, do ubezpieczyciela w 14 dni od sprzedaży.
+gdzie: Urząd, który rejestrował auto, oraz firma, w której masz OC
+uwaga: Bez zgłoszenia do ubezpieczyciela odpowiadasz za składkę OC razem z kupującym. Za brak zgłoszenia w urzędzie grozi 250 zł kary.
+przygotuj: umowa sprzedaży; dane kupującego
+razem: umowa-auto
+strona: https://eli.gov.pl/eli/DU/2024/1251/ogl
+sposob: wlasny
+==
+@data
+@strony Zgłaszający: nazwa adres pesel tel; Kupujący: nazwa adres pesel
+@pole Do kogo | Nazwa urzędu miasta lub starostwa albo ubezpieczyciela. Zrób po jednym piśmie dla każdego.
+# Zawiadomienie o zbyciu pojazdu
+Zawiadamiam, że dnia {Data sprzedaży | Dzień z umowy. | umowa sprzedaży | data | 34} zbyłem pojazd:
+@pole Marka i model | Przepisz z umowy. | umowa sprzedaży
+@pole Numer rejestracyjny | Przepisz z umowy. | umowa sprzedaży
+@pole Numer VIN | Przepisz z umowy. | umowa sprzedaży
+@pole Numer polisy OC | Potrzebny tylko w piśmie do ubezpieczyciela. | polisa OC
+Nowym właścicielem jest osoba wskazana wyżej jako Kupujący. W załączeniu przekazuję kopię umowy.
+@podpisy Zgłaszający

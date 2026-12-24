@@ -1,0 +1,22 @@
+nazwa: Wypowiedzenie umowy o pracę przez pracodawcę
+skrot: Wypowiedzenie przez firmę
+krotko: Z powodem i pouczeniem o sądzie pracy
+kategoria: Praca
+wersja: Na podstawie art. 30, 36 i 264 Kodeksu pracy
+kiedy: Przed rozpoczęciem okresu wypowiedzenia, wręczone pracownikowi na piśmie.
+gdzie: Dla pracownika, za podpisem
+uwaga: Podaj prawdziwy i konkretny powód. Nie wypowiesz umowy m.in. w czasie urlopu, zwolnienia lekarskiego, ciąży i 4 lata przed emeryturą.
+przygotuj: umowa o pracę; staż pracownika; konkretny powód
+razem: umowa-o-prace; porozumienie-stron; zus-zwua
+strona: https://eli.gov.pl/eli/DU/2026/1245/ogl
+sposob: wlasny
+==
+@data
+@strony Pracodawca: nazwa adres; Pracownik: osoba adres
+# Wypowiedzenie umowy o pracę
+Rozwiązuję umowę o pracę zawartą dnia {Data umowy o pracę | Przepisz z umowy. | umowa o pracę | data | 34} za wypowiedzeniem, którego okres wynosi {Okres wypowiedzenia | 2 tygodnie, 1 miesiąc albo 3 miesiące, zależnie od stażu. | | | 40}. Umowa rozwiąże się dnia {Koniec umowy | Ostatni dzień miesiąca albo sobota, gdy liczysz tygodnie. | | data | 34}.
+> Przyczyna wypowiedzenia | Konkretnie i prawdziwie. Przy umowie na okres próbny nie jest wymagana. | | 46
+[] W okresie wypowiedzenia pracownik | Zaznacz, co pasuje. | wykorzysta zaległy urlop; jest zwolniony z obowiązku pracy z zachowaniem wynagrodzenia
+Pouczenie: od tego wypowiedzenia przysługuje odwołanie do sądu pracy w ciągu 21 dni od doręczenia pisma.
+@pole Sąd pracy | Sąd rejonowy właściwy dla miejsca pracy lub siedziby firmy.
+@podpisy Pracodawca; Data i podpis pracownika

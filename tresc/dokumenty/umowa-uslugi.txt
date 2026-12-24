@@ -1,0 +1,29 @@
+nazwa: Umowa o wykonanie usługi lub remontu
+skrot: Umowa z wykonawcą
+krotko: Remont, naprawa, strona internetowa, transport
+kategoria: Firma
+wersja: Na podstawie art. 627-646 i 750 Kodeksu cywilnego
+kiedy: Zanim zapłacisz zaliczkę i zanim ruszą prace.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Spisz dokładny zakres i terminy. Zaliczkę oddaje się, gdy umowa nie dojdzie do skutku, a zadatek przepada osobie, która zawiniła.
+przygotuj: dane i NIP wykonawcy; zakres prac; kosztorys; terminy
+razem: faktura-vat; reklamacja-uslugi; wezwanie-zaplata
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Umowa o wykonanie usługi
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Klient: nazwa adres tel; Wykonawca: nazwa adres nip
+## § 1. Zakres
+> Wykonawca zobowiązuje się wykonać | Opisz prace krok po kroku. Kosztorys możesz dołączyć jako załącznik. | kosztorys | 40
+[] Materiały kupuje | Kto płaci za materiały i je kupuje. | Klient; Wykonawca w ramach ceny; Wykonawca za zwrotem kosztów
+## § 2. Terminy
+Początek prac: {Początek prac | Pierwszy dzień prac. | | data | 34}, koniec prac: {Koniec prac | Dzień, do którego wszystko ma być gotowe. | | data | 34}.
+## § 3. Cena
+Cena za całość wynosi {Cena brutto | Kwota z VAT za całość. | | kwota | 38} zł brutto. Klient zapłaci zaliczkę {Zaliczka | Wpisz 0, jeśli zaliczki nie ma. | | kwota | 34} zł, a resztę po odbiorze prac bez istotnych wad.
+Za każdy dzień opóźnienia Wykonawca zapłaci karę umowną {Kara za dzień opóźnienia | Kwota za każdy dzień. Często 0,2-0,5% ceny. | | kwota | 34} zł.
+## § 4. Odbiór i gwarancja
+Strony spiszą protokół odbioru z listą usterek i terminem ich usunięcia. Wykonawca udziela gwarancji na {Gwarancja | Np. „24 miesiące”. | | | 40} od odbioru.
+> § 5. Dodatkowe ustalenia | Np. wywóz gruzu, godziny pracy, zabezpieczenie mieszkania. Jeśli ich nie ma, wpisz „brak”. | | 20
+W sprawach nieuregulowanych stosuje się Kodeks cywilny. Zmiany umowy wymagają formy pisemnej. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Klient; Wykonawca

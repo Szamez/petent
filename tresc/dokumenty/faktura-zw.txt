@@ -1,0 +1,27 @@
+nazwa: Faktura bez VAT dla osoby prywatnej
+skrot: Faktura bez VAT
+krotko: Dla firm zwolnionych z VAT i działalności nierejestrowanej
+kategoria: Firma
+wersja: Na podstawie § 3 rozporządzenia w sprawie wystawiania faktur
+kiedy: Gdy klient poprosi, w ciągu 3 miesięcy, licząc od końca miesiąca sprzedaży.
+gdzie: Dla klienta, na papierze lub e-mailem
+uwaga: Tylko dla klienta bez firmy. Fakturę dla firmy wystawiasz w KSeF, także gdy nie płacisz VAT.
+przygotuj: dane klienta; kolejny numer faktury; przepis, który zwalnia Cię z VAT
+razem: rachunek; faktura-korygujaca; faktura-vat
+strona: https://eli.gov.pl/eli/DU/2021/1979/ogl
+sposob: wlasny
+==
+# Faktura nr {Numer faktury | Kolejny numer, bez luk i powtórzeń, np. 12/2027. | | | 42}
+@pole Data wystawienia | Dzień, w którym wystawiasz dokument. | | data
+@pole Data sprzedaży | Dzień wydania towaru lub wykonania usługi. | | data
+@strony Sprzedawca: nazwa adres nip; Nabywca: nazwa adres
+@tabela 8
+- Nazwa towaru lub usługi | 80 | np# | | | Co sprzedajesz, konkretnie.
+- Ilość i miara | 26 | il# | | | Liczba i miara, np. „2 szt.” albo „3 godz.”.
+- Cena za jedną | 30 | ce# | kwota | | Cena jednej sztuki lub godziny.
+- Wartość | 34 | wb# | kwota | il#*ce# | Ilość razy cena.
+@suma Razem do zapłaty (zł) | razem | wb1+wb2+wb3+wb4+wb5+wb6+wb7+wb8 | Kwota, którą płaci klient.
+@pole Podstawa zwolnienia z VAT | Mała firma do limitu 240 000 zł rocznie: „art. 113 ust. 1 ustawy o VAT”. Zwolnione usługi: przepis z art. 43.
+@pole Sposób zapłaty | Np. przelew, gotówka, karta.
+@pole Termin zapłaty | Dzień, do którego klient ma zapłacić. | | data
+@pole Numer konta | 26 cyfr z aplikacji banku. | numer konta | konto

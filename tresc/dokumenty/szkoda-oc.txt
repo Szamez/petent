@@ -1,0 +1,26 @@
+nazwa: Zgłoszenie szkody z OC sprawcy
+skrot: Szkoda z OC
+krotko: Naprawa auta na koszt sprawcy
+kategoria: Auto
+wersja: Na podstawie art. 14 i 16 ustawy o ubezpieczeniach obowiązkowych
+kiedy: Jak najszybciej, najlepiej w ciągu kilku dni.
+gdzie: Ubezpieczyciel sprawcy albo Twój, jeśli bierze udział w bezpośredniej likwidacji szkód
+uwaga: Pieniądze powinny przyjść w 30 dni. Nie naprawiaj auta przed oględzinami. Ubezpieczyciela sprawcy sprawdzisz za darmo na ufg.pl.
+przygotuj: oświadczenie sprawcy lub notatka policji; zdjęcia; numer konta
+razem: kolizja; reklamacja-bank
+strona: https://eli.gov.pl/eli/DU/2026/783/ogl
+sposob: wlasny
+==
+@data
+@strony Poszkodowany: osoba adres pesel tel; Ubezpieczyciel: nazwa adres
+# Zgłoszenie szkody
+@pole Data i miejsce zdarzenia | Np. „5 stycznia 2027, Lublin, ul. Lipowa”.
+@pole Sprawca | Imię, nazwisko i adres. | oświadczenie sprawcy
+@pole Auto i polisa sprawcy | Numer rejestracyjny i numer polisy OC. | oświadczenie sprawcy
+@pole Moje auto | Marka, model, rok i numer rejestracyjny.
+> Co się stało | Krótko opisz zdarzenie. | | 30
+> Szkody | Uszkodzenia auta, rzeczy w środku, obrażenia. | zdjęcia | 28
+[] Wnoszę o | Możesz zaznaczyć kilka odpowiedzi. | wypłatę według kosztorysu; naprawę bezgotówkową w warsztacie; auto zastępcze na czas naprawy; zwrot kosztów holowania i parkingu
+@pole Gdzie można obejrzeć auto | Adres i telefon.
+@pole Numer konta | 26 cyfr z aplikacji banku. | numer konta | konto
+@podpisy Poszkodowany

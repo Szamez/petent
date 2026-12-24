@@ -1,0 +1,23 @@
+nazwa: Odwołanie od decyzji urzędu
+skrot: Odwołanie
+krotko: Gdy nie zgadzasz się z decyzją
+kategoria: Urząd
+wersja: Na podstawie art. 127-129 Kodeksu postępowania administracyjnego
+kiedy: 14 dni od odebrania decyzji.
+gdzie: Do organu wyższego stopnia, ale składasz w urzędzie, który wydał decyzję
+uwaga: Organ i termin są w pouczeniu na końcu decyzji. Odwołanie jest bezpłatne i nie musi mieć długiego uzasadnienia. Do ZUS jest osobny wzór.
+przygotuj: decyzja z pouczeniem; data jej odebrania; dowody
+razem: odwolanie-zus; ponaglenie; podanie
+strona: https://eli.gov.pl/eli/DU/2025/1691/ogl
+sposob: wlasny
+==
+@data
+@strony Odwołujący się: osoba adres tel; Organ odwoławczy: nazwa adres
+@pole Za pośrednictwem | Urząd, który wydał decyzję. Tam zanosisz pismo. | decyzja
+# Odwołanie od decyzji
+Odwołuję się od decyzji z dnia {Data decyzji | Przepisz z decyzji. | decyzja | data | 34} numer {Numer decyzji | Znak na górze decyzji. | decyzja | | *}
+doręczonej mi dnia {Data odebrania decyzji | Od tego dnia liczysz 14 dni. | | data | 34}.
+[] Wnoszę o | Zaznacz jedną odpowiedź. | uchylenie decyzji i załatwienie sprawy zgodnie z moim wnioskiem; uchylenie decyzji i ponowne rozpatrzenie sprawy; uchylenie decyzji i umorzenie postępowania
+> Dlaczego się nie zgadzam | Napisz, co urząd pominął lub źle ocenił. | | 80
+> Dowody i załączniki | Wypisz dokumenty, które dołączasz. | | 24
+@podpisy Odwołujący się

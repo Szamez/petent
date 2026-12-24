@@ -1,0 +1,34 @@
+nazwa: Pozew o rozwód
+skrot: Rozwód
+krotko: Bez orzekania o winie lub z winą
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 56-61 Kodeksu rodzinnego i opiekuńczego
+kiedy: Gdy rozpad małżeństwa jest trwały i zupełny, czyli nie ma już więzi, bliskości ani wspólnego domu.
+gdzie: Sąd okręgowy właściwy dla ostatniego wspólnego miejsca zamieszkania, jeśli któreś z Was nadal tam mieszka
+uwaga: Opłata to 600 zł. Bez orzekania o winie sąd zwraca 300 zł. Przy dzieciach pomaga wspólny plan opieki. W trudnej sprawie idź po darmową poradę prawną.
+przygotuj: odpis aktu małżeństwa; odpisy aktów urodzenia dzieci; dowód wpłaty 600 zł; zaświadczenie o dochodach
+razem: pozew-alimenty; kontakty-dziecko; koszty-sadowe
+strona: https://eli.gov.pl/eli/DU/2026/236/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd | Np. „Sąd Okręgowy w Lublinie, Wydział Cywilny Rodzinny”.
+@strony Powód: osoba adres pesel tel; Pozwany: osoba adres pesel
+# Pozew o rozwód
+Wnoszę o rozwiązanie przez rozwód małżeństwa zawartego dnia {Data ślubu | Przepisz z aktu małżeństwa. | odpis aktu małżeństwa | data | 34} w {Miejsce ślubu | Urząd stanu cywilnego z aktu małżeństwa. | odpis aktu małżeństwa | | *}
+@pole Numer aktu małżeństwa | Przepisz z odpisu. | odpis aktu małżeństwa
+[] Wina | Bez orzekania o winie jest szybciej, ale musicie się na to zgodzić oboje. | bez orzekania o winie; z winy pozwanego; z winy obu stron
+## Wspólne małoletnie dzieci
+@tabela 3
+- Imię i nazwisko | 100 | dz# | | | Tylko dzieci poniżej 18 lat. Jeśli ich nie ma, zostaw puste.
+- Data urodzenia | 70 | du# | data | | Przepisz z aktu urodzenia.
+[] Władza rodzicielska | Zaznacz jedną odpowiedź. | pozostawienie obojgu rodzicom; powierzenie powodowi z ograniczeniem pozwanemu; nie dotyczy
+@pole Dzieci mają mieszkać z | Np. z powodem, na zmianę.
+@pole Alimenty na każde dziecko | Kwota miesięcznie, np. „po 1200 zł”.
+> Kontakty z dziećmi | Np. „co drugi weekend od piątku 17:00 do niedzieli 18:00, połowa wakacji”. | | 24
+@pole Wspólne mieszkanie | Np. „strony mieszkają osobno” albo propozycja, kto z czego korzysta.
+> Uzasadnienie | Od kiedy jesteście małżeństwem, od kiedy i dlaczego nie żyjecie razem, że ustały więzi, bliskość i wspólny budżet, oraz jak wygląda sytuacja dzieci. | | 80
+> Dowody | Np. przesłuchanie stron, świadkowie z adresami, zaświadczenia o dochodach. | | 26
+@pole Próba mediacji | Np. „mediacji nie było, bo rozpad jest trwały”. Sąd wymaga tej informacji.
+Załączniki: odpis pozwu z załącznikami dla pozwanego, dowód opłaty, odpis skrócony aktu małżeństwa, odpisy skrócone aktów urodzenia dzieci, dowody wymienione wyżej.
+@podpisy Powód

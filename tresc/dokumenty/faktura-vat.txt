@@ -1,0 +1,31 @@
+nazwa: Faktura z VAT dla osoby prywatnej
+skrot: Faktura z VAT
+krotko: Dla klienta bez firmy, sama liczy VAT
+kategoria: Firma
+wersja: Na podstawie art. 106e ustawy o VAT
+kiedy: Do 15. dnia miesiąca po miesiącu sprzedaży. Klient może o nią prosić przez 3 miesiące, licząc od końca miesiąca sprzedaży.
+gdzie: Dla klienta, na papierze lub e-mailem
+uwaga: Tylko dla klienta bez firmy. Fakturę dla firmy wystawiasz w KSeF, a nie na tym druku.
+przygotuj: dane klienta; stawki VAT; kolejny numer faktury
+razem: faktura-zw; faktura-korygujaca; faktura-zaliczkowa; wezwanie-zaplata
+strona: https://eli.gov.pl/eli/DU/2026/1263/ogl
+sposob: wlasny
+==
+# Faktura nr {Numer faktury | Kolejny numer, bez luk i powtórzeń, np. 12/2027. | | | 42}
+@pole Data wystawienia | Dzień, w którym wystawiasz dokument. | | data
+@pole Data sprzedaży | Dzień wydania towaru lub wykonania usługi. | | data
+@strony Sprzedawca: nazwa adres nip; Nabywca: nazwa adres
+@tabela 6
+- Nazwa towaru lub usługi | 50 | np# | | | Co sprzedajesz, konkretnie.
+- Ilość i miara | 17 | il# | | | Liczba i miara, np. „2 szt.” albo „3 godz.”.
+- Cena netto | 21 | ce# | kwota | | Cena jednej sztuki bez VAT, po rabacie.
+- Stawka VAT | 14 | st# | | | Wpisz 23%, 8%, 5%, 0% albo zw.
+- Wartość netto | 22 | wn# | kwota | il#*ce# | Ilość razy cena.
+- Kwota VAT | 21 | kv# | kwota | wn#*st#/100 | Wartość netto razy stawka.
+- Wartość brutto | 25 | wb# | kwota | wn#+kv# | Netto i VAT razem.
+@vat 6
+@suma Razem do zapłaty (zł) | razem | wb1+wb2+wb3+wb4+wb5+wb6 | Kwota, którą płaci klient.
+@pole Podstawa zwolnienia z VAT | Tylko gdy użyłeś stawki „zw”. Wpisz przepis, np. „art. 43 ust. 1 pkt 26 ustawy o VAT”.
+@pole Sposób zapłaty | Np. przelew, gotówka, karta.
+@pole Termin zapłaty | Dzień, do którego klient ma zapłacić. | | data
+@pole Numer konta | 26 cyfr z aplikacji banku. | numer konta | konto

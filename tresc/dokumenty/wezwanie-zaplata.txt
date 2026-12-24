@@ -1,0 +1,23 @@
+nazwa: Wezwanie do zapłaty
+skrot: Wezwanie do zapłaty
+krotko: Ostatni krok przed sądem
+kategoria: Zakupy i długi
+wersja: Na podstawie art. 455 i 481 Kodeksu cywilnego oraz art. 187 Kodeksu postępowania cywilnego
+kiedy: Gdy minął termin zapłaty faktury, pożyczki, czynszu lub zwrotu kaucji.
+gdzie: Do dłużnika, listem poleconym za potwierdzeniem odbioru
+uwaga: Zachowaj kopię i dowód nadania. W pozwie musisz napisać, czy próbowałeś się dogadać, i to pismo jest na to dowodem.
+przygotuj: umowa, faktura lub potwierdzenie przelewu; adres dłużnika; numer konta
+razem: pozew-zaplata; nota-obciazeniowa
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+@data
+@strony Wierzyciel: nazwa adres tel; Dłużnik: nazwa adres
+# Wezwanie do zapłaty
+Wzywam do zapłaty kwoty {Kwota długu | Sam dług, bez odsetek. | umowa lub faktura | kwota | 38} zł wraz z odsetkami ustawowymi za opóźnienie od dnia {Odsetki od dnia | Pierwszy dzień po terminie zapłaty. | | data | 34} do dnia zapłaty.
+> Z czego wynika dług | Np. „faktura 5/2027 z 10 stycznia 2027, termin zapłaty 24 stycznia 2027”. | umowa lub faktura | 32
+Proszę o wpłatę w ciągu {Ile dni na zapłatę | Zwykle 7 albo 14. | | | 16} dni od otrzymania tego pisma na konto:
+@pole Numer konta | 26 cyfr z aplikacji banku. | numer konta | konto
+Jeśli pieniądze nie wpłyną w tym terminie, skieruję sprawę do sądu. To narazi Państwa na dodatkowe koszty: opłatę sądową, koszty pełnomocnika i komornika. Jeśli chcą Państwo ustalić raty lub inny termin, proszę o kontakt przed upływem terminu. Jestem gotowy do rozmowy i do mediacji.
+> Załączniki | Np. kopia faktury lub umowy. | | 14
+@podpisy Wierzyciel

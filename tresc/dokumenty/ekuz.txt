@@ -4,7 +4,7 @@ krotko: Bezpłatna karta na leczenie w Unii i EFTA
 kategoria: Zdrowie i ubezpieczenie
 wersja: wzór z NFZ
 kiedy: Przed wyjazdem. Karta jest gotowa do 5 dni, w wakacje i ferie do 10 dni.
-gdzie: Dowolny oddział NFZ, poczta, ePUAP albo Internetowe Konto Pacjenta
+gdzie: Dowolny oddział NFZ, poczta, Internetowe Konto Pacjenta albo aplikacja mojeIKP
 wzor: https://www.gov.pl/attachment/4150d11b-58bf-49a3-8cd7-189e8ada9c3a
 strona: https://www.gov.pl/web/gov/uzyskaj-europejska-karte-ubezpieczenia-zdrowotnego-ekuz
 link: wniosek o wydanie EKUZ.*attachment

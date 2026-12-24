@@ -1,0 +1,27 @@
+nazwa: Reklamacja towaru
+skrot: Reklamacja towaru
+krotko: Zepsuta lub niezgodna z opisem rzecz ze sklepu
+kategoria: Zakupy i długi
+wersja: Na podstawie art. 43a-43g ustawy o prawach konsumenta
+kiedy: Do 2 lat od odebrania rzeczy.
+gdzie: Sprzedawca, nie producent. Osobiście, listem lub e-mailem
+uwaga: Sklep ma 14 dni na odpowiedź. Jeśli milczy, uznaje się, że zgodził się z reklamacją. Paragon nie jest konieczny, wystarczy potwierdzenie z karty.
+przygotuj: dowód zakupu; zdjęcia wady; data zakupu i cena
+razem: odstapienie; reklamacja-uslugi; wezwanie-zaplata
+strona: https://eli.gov.pl/eli/DU/2026/1244/ogl
+sposob: wlasny
+==
+@data
+@strony Kupujący: osoba adres tel email; Sprzedawca: nazwa adres
+# Reklamacja towaru
+@pole Towar | Nazwa i model. | dowód zakupu
+@pole Data zakupu | Przepisz z paragonu lub zamówienia. | dowód zakupu | data
+@pole Cena | Kwota w złotych. | dowód zakupu | kwota
+@pole Numer paragonu lub zamówienia | Jeśli go masz. | dowód zakupu
+@pole Kiedy zauważyłem wadę | Dzień, w którym wada się pokazała. | | data
+> Na czym polega niezgodność | Opisz, co nie działa albo czym rzecz różni się od opisu. | zdjęcia | 42
+[] Żądam | Najpierw naprawa lub wymiana. Obniżka i zwrot pieniędzy, gdy sklep odmówił, nie poprawił wady albo jest ona istotna. | naprawy; wymiany na nowy; obniżenia ceny o kwotę podaną niżej; zwrotu pieniędzy, bo odstępuję od umowy
+@pole Kwota obniżki | Tylko przy obniżeniu ceny. | | kwota
+@pole Konto do zwrotu | Tylko przy obniżce lub zwrocie pieniędzy. | numer konta | konto
+Proszę o odpowiedź w ciągu 14 dni. Brak odpowiedzi w tym terminie oznacza uznanie reklamacji (art. 7a ustawy o prawach konsumenta).
+@podpisy Kupujący

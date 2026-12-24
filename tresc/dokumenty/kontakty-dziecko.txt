@@ -1,0 +1,28 @@
+nazwa: Wniosek o ustalenie kontaktów z dzieckiem
+skrot: Kontakty z dzieckiem
+krotko: Weekendy, wakacje, święta
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 113-113(6) Kodeksu rodzinnego i opiekuńczego
+kiedy: Gdy rodzice nie potrafią się dogadać albo drugi rodzic utrudnia spotkania.
+gdzie: Sąd rejonowy, wydział rodzinny, właściwy dla miejsca zamieszkania dziecka
+uwaga: Opłata to 100 zł. Wniosek może złożyć też babcia, dziadek i rodzeństwo. W trakcie rozwodu o kontaktach decyduje sąd od rozwodu.
+przygotuj: odpis aktu urodzenia dziecka; dowód wpłaty 100 zł; propozycja terminów
+razem: pozew-alimenty; pozew-rozwod; koszty-sadowe
+strona: https://eli.gov.pl/eli/DU/2026/236/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd | Np. „Sąd Rejonowy w Lublinie, Wydział Rodzinny i Nieletnich”.
+@strony Wnioskodawca: osoba adres pesel tel; Uczestnik (drugi rodzic): osoba adres
+# Wniosek o ustalenie kontaktów z dzieckiem
+@pole Dziecko | Imię, nazwisko, data urodzenia i z kim mieszka.
+@pole Kim jestem dla dziecka | Np. ojciec, matka, babcia.
+Wnoszę o ustalenie, że będę spotykać się z dzieckiem poza jego miejscem zamieszkania i bez obecności drugiego rodzica, w terminach:
+> W zwykłe tygodnie | Np. „co drugi weekend od piątku 17:00 do niedzieli 18:00 i w każdą środę 16:00-19:00”. | | 24
+> Święta, ferie i wakacje | Np. „pierwszy dzień świąt w latach parzystych, 2 tygodnie w lipcu”. | | 24
+> Telefon i wideorozmowy | Np. „codziennie 18:00-18:30”. | | 14
+Wnoszę o zabezpieczenie, czyli ustalenie takich kontaktów także na czas trwania sprawy.
+> Uzasadnienie | Jaką masz więź z dzieckiem, jak było dotąd i na czym polega problem. | | 52
+@pole Próba ugody | Np. „drugi rodzic odmówił rozmów”. Sąd wymaga tej informacji.
+Załączniki: odpis wniosku z załącznikami dla uczestnika, odpis skrócony aktu urodzenia dziecka, dowód opłaty.
+@podpisy Wnioskodawca

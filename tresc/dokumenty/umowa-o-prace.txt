@@ -1,0 +1,28 @@
+nazwa: Umowa o pracę
+skrot: Umowa o pracę
+krotko: Okres próbny, czas określony lub nieokreślony
+kategoria: Praca
+wersja: Na podstawie art. 25 i 29 Kodeksu pracy
+kiedy: Najpóźniej przed dopuszczeniem do pracy.
+gdzie: Dwa egzemplarze, po jednym dla pracodawcy i pracownika
+uwaga: Pracodawca w 7 dni zgłasza pracownika do ZUS i daje mu informację o warunkach zatrudnienia. Przed pracą potrzebne są badania i szkolenie BHP.
+przygotuj: dane pracownika; stanowisko i wymiar etatu; wynagrodzenie brutto
+razem: zus-zua; wypowiedzenie-pracownik; pit-2
+strona: https://eli.gov.pl/eli/DU/2026/1245/ogl
+sposob: wlasny
+==
+# Umowa o pracę
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Pracodawca: nazwa adres nip; Pracownik: osoba adres pesel
+[] § 1. Rodzaj umowy | Okres próbny trwa najwyżej 3 miesiące. Czas określony najwyżej 33 miesiące i 3 umowy. | na okres próbny; na czas określony; na czas nieokreślony
+Umowa obowiązuje od {Dzień rozpoczęcia pracy | Pierwszy dzień pracy. | | data | 34} do {Koniec umowy | Przy umowie na czas nieokreślony zostaw puste. | | data | 34}.
+@pole Kolejna umowa po okresie próbnym | Tylko okres próbny krótszy niż 3 miesiące: na jak długo planujecie następną umowę.
+## § 2. Warunki pracy i płacy
+@pole Rodzaj pracy (stanowisko) | Np. sprzedawca, programista.
+@pole Miejsce pracy | Adres albo kilka adresów.
+@pole Wymiar czasu pracy | Np. pełny etat, 1/2 etatu.
+@pole Wynagrodzenie zasadnicze brutto | Kwota za miesiąc albo za godzinę, co najmniej minimalna krajowa.
+@pole Inne składniki wynagrodzenia | Np. premia, dodatek. Jeśli ich nie ma, wpisz „brak”.
+> § 3. Inne warunki | Np. praca zdalna, dopuszczalna liczba godzin ponad niepełny etat, powód umowy na czas określony ponad limit. | | 26
+W sprawach nieuregulowanych stosuje się Kodeks pracy. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Pracodawca; Pracownik

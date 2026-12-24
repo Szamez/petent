@@ -1,0 +1,30 @@
+nazwa: Wniosek o przyjęcie oświadczenia o odrzuceniu spadku
+skrot: Odrzucenie spadku
+krotko: Gdy zmarły zostawił długi
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 1015 i 1018 Kodeksu cywilnego oraz art. 640 i 641 Kodeksu postępowania cywilnego
+kiedy: 6 miesięcy od dnia, w którym dowiedziałeś się, że dziedziczysz.
+gdzie: Sąd rejonowy właściwy dla Twojego miejsca zamieszkania albo dowolny notariusz
+uwaga: Opłata w sądzie to 100 zł. Po Twoim odrzuceniu dziedziczą Twoje dzieci, więc odrzuć też w ich imieniu. Bez oświadczenia odpowiadasz za długi tylko do wartości spadku.
+przygotuj: odpis aktu zgonu; dowód pokrewieństwa; dowód wpłaty 100 zł
+razem: spadek-stwierdzenie; koszty-sadowe
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd | Np. „Sąd Rejonowy w Lublinie, I Wydział Cywilny”.
+@strony Wnioskodawca: osoba adres pesel tel; Uczestnik (kolejny spadkobierca): osoba adres
+# Wniosek o odebranie oświadczenia o odrzuceniu spadku
+Wnoszę o wyznaczenie terminu i odebranie ode mnie oświadczenia o odrzuceniu spadku po:
+@pole Imię i nazwisko zmarłego | Przepisz z aktu zgonu. | odpis aktu zgonu
+@pole Data i miejsce śmierci | Przepisz z aktu zgonu. | odpis aktu zgonu
+@pole Ostatni adres zmarłego | Ostatnie stałe miejsce pobytu.
+[] Dziedziczę na podstawie | Zaznacz jedną odpowiedź. | ustawy; testamentu
+@pole Kim był dla mnie zmarły | Np. ojciec, brat, wujek.
+@pole Kiedy dowiedziałem się o spadku | Od tego dnia liczy się 6 miesięcy. | | data
+[] Odrzucam spadek | Zaznacz, co pasuje. | w swoim imieniu; w imieniu małoletniego dziecka podanego niżej
+@pole Dziecko | Imię, nazwisko i data urodzenia. Jeśli nie dotyczy, zostaw puste.
+> Inni spadkobiercy i testamenty | Wymień wszystkich, o których wiesz, i czy był testament. | | 36
+> Uzasadnienie | Np. „o śmierci wuja dowiedziałem się z pisma banku dnia…”. | | 36
+Załączniki: odpis wniosku dla uczestnika, odpis skrócony aktu zgonu, dowód pokrewieństwa, dowód opłaty.
+@podpisy Wnioskodawca

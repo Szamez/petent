@@ -1,0 +1,33 @@
+nazwa: Informacja o warunkach zatrudnienia
+skrot: Informacja dla pracownika
+krotko: Dodatek do umowy o pracę, robi go pracodawca
+kategoria: Praca
+wersja: Na podstawie art. 29 § 3 Kodeksu pracy
+kiedy: Do 7 dni od dopuszczenia pracownika do pracy.
+gdzie: Dla pracownika, na papierze lub elektronicznie
+uwaga: Część danych można zastąpić numerem artykułu Kodeksu pracy. Nazwę instytucji ubezpieczeń społecznych podaje się do 30 dni.
+przygotuj: umowa o pracę; regulamin pracy lub wynagradzania
+razem: umowa-o-prace
+strona: https://eli.gov.pl/eli/DU/2026/1245/ogl
+sposob: wlasny
+==
+@data
+@strony Pracodawca: nazwa adres; Pracownik: osoba
+# Informacja o warunkach zatrudnienia
+@pole Umowa o pracę z dnia | Data umowy, której dotyczy informacja. | umowa o pracę | data
+@pole Norma i wymiar czasu pracy | Np. 8 godzin na dobę, 40 godzin w tygodniu.
+@pole Przerwy w pracy | Np. 15 minut przy co najmniej 6 godzinach pracy.
+@pole Odpoczynek dobowy i tygodniowy | Zwykle 11 godzin na dobę i 35 godzin w tygodniu.
+@pole Nadgodziny i ich rozliczenie | Np. dodatek 50% i 100% albo czas wolny, art. 151(1) i 151(2).
+@pole Praca zmianowa | Zasady zmiany zmian albo „nie dotyczy”.
+@pole Kilka miejsc pracy | Zasady przemieszczania się albo „nie dotyczy”.
+@pole Inne składniki i świadczenia | Np. karta sportowa, premia uznaniowa, dodatek.
+@pole Wymiar urlopu | 20 albo 26 dni w roku, przy części etatu mniej.
+@pole Okres wypowiedzenia | Zależy od umowy i stażu, np. 1 miesiąc. Odwołanie do sądu: 21 dni.
+@pole Szkolenia | Zasady szkoleń albo „pracodawca nie zapewnia”.
+@pole Układ zbiorowy | Nazwa układu albo „brak”.
+@pole Termin i sposób wypłaty | Np. do 10. dnia następnego miesiąca, przelewem.
+@pole Pora nocna | Np. 22:00-6:00.
+@pole Potwierdzanie obecności | Np. lista obecności, a spóźnienie zgłaszane telefonicznie.
+@pole Ubezpieczenia społeczne | Zakład Ubezpieczeń Społecznych i nazwa instytucji PPK, jeśli jest.
+@podpisy Pracodawca; Potwierdzam odbiór - pracownik

@@ -1,0 +1,24 @@
+nazwa: Wezwanie do zwrotu kaucji za mieszkanie
+skrot: Zwrot kaucji
+krotko: Gdy właściciel nie oddaje kaucji
+kategoria: Zakupy i długi
+wersja: Na podstawie art. 6 ustawy o ochronie praw lokatorów
+kiedy: Gdy minął miesiąc od oddania mieszkania.
+gdzie: Właściciel mieszkania, listem poleconym
+uwaga: Właściciel może potrącić zaległy czynsz i szkody, ale nie zwykłe zużycie, np. wytarte ściany. Poproś o rachunki na każde potrącenie.
+przygotuj: umowa najmu; protokół zdania mieszkania; dowód wpłaty kaucji
+razem: protokol-mieszkania; wezwanie-zaplata; pozew-zaplata
+strona: https://eli.gov.pl/eli/DU/2023/725/ogl
+sposob: wlasny
+==
+@data
+@strony Najemca: osoba adres tel; Wynajmujący: nazwa adres
+# Wezwanie do zwrotu kaucji
+Na podstawie umowy najmu z dnia {Data umowy | Przepisz z umowy najmu. | umowa najmu | data | 34} wpłaciłem kaucję w kwocie {Kwota kaucji | Przepisz z umowy lub potwierdzenia przelewu. | umowa najmu | kwota | 36} zł.
+@pole Adres mieszkania | Ulica, numer i miejscowość.
+Lokal oddałem dnia {Data oddania lokalu | Dzień z protokołu. | protokół zdania mieszkania | data | 34}. Termin zwrotu, czyli miesiąc od opróżnienia lokalu, już minął.
+Wzywam do zwrotu kwoty {Kwota do zwrotu | Cała kaucja albo część, której brakuje. | | kwota | 36} zł w ciągu {Ile dni na zapłatę | Zwykle 7. | | | 16} dni na konto:
+@pole Numer konta | 26 cyfr z aplikacji banku. | numer konta | konto
+> Odpowiedź na potrącenia | Jeśli właściciel już coś potrącił, napisz, dlaczego się nie zgadzasz. Jeśli nie, zostaw puste. | | 30
+Jeśli potrącają Państwo jakąkolwiek kwotę, proszę o pisemne rozliczenie z rachunkami. Po upływie terminu skieruję sprawę do sądu.
+@podpisy Najemca

@@ -1,0 +1,23 @@
+nazwa: Wniosek o zaświadczenie z urzędu skarbowego
+skrot: Zaświadczenie z US
+krotko: O dochodach lub o niezaleganiu z podatkami
+kategoria: Podatki
+wersja: Na podstawie art. 306a-306e Ordynacji podatkowej
+kiedy: Gdy prosi o nie bank, urząd lub uczelnia.
+gdzie: Twój urząd skarbowy, osobiście, pocztą lub przez e-Urząd Skarbowy
+uwaga: Zaświadczenie przychodzi do 7 dni. Kosztuje zwykle 17 zł, a za niezaleganie 21 zł. Część celów jest bezpłatna, np. stypendia i pomoc społeczna.
+przygotuj: rok, którego dotyczy zaświadczenie; potwierdzenie opłaty
+razem: podanie
+strona: https://eli.gov.pl/eli/DU/2026/622/ogl
+sposob: wlasny
+==
+@data
+@strony Wnioskodawca: nazwa adres pesel tel; Urząd skarbowy: nazwa adres
+# Wniosek o wydanie zaświadczenia
+[] Proszę o zaświadczenie | Zaznacz jedną odpowiedź. | o wysokości dochodu lub obrotu; o niezaleganiu w podatkach; o innej treści, podanej niżej
+@pole Za rok lub okres | Np. „2026”.
+@pole Do czego potrzebne | Np. kredyt, stypendium, przetarg. Od celu zależy opłata.
+@pole Liczba egzemplarzy | Każdy jest płatny osobno.
+> Szczegóły | Np. NIP firmy albo inna treść zaświadczenia. | | 24
+[] Odbiór | Zaznacz jedną odpowiedź. | osobiście; pocztą; w e-Urzędzie Skarbowym
+@podpisy Wnioskodawca

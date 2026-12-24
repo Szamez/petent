@@ -1,0 +1,26 @@
+nazwa: Nota obciążeniowa
+skrot: Nota
+krotko: Kara umowna, odszkodowanie, odsetki, koszty
+kategoria: Firma
+wersja: Na podstawie art. 471, 481 i 483 Kodeksu cywilnego
+kiedy: Gdy druga firma ma zapłacić coś, co nie jest sprzedażą, np. karę umowną lub odsetki.
+gdzie: Dla dłużnika, listem lub e-mailem
+uwaga: Noty nie wysyłasz do KSeF i nie ma na niej VAT. Za towar i usługę wystaw fakturę.
+przygotuj: umowa lub faktura; wyliczenie kwoty; numer konta
+razem: wezwanie-zaplata
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Nota obciążeniowa nr {Numer noty | Własny numer, np. 2/2027. | | | 36}
+@pole Data wystawienia | Dzień, w którym wystawiasz dokument. | | data
+@strony Wystawca: nazwa adres nip; Obciążany: nazwa adres nip
+Obciążamy Państwa następującymi kwotami:
+@tabela 5
+- Za co | 130 | np# | | | Np. „kara umowna z § 7 umowy” albo „odsetki od faktury 5/2027”.
+- Kwota | 40 | wb# | kwota | | Kwota w złotych.
+@suma Razem do zapłaty (zł) | razem | wb1+wb2+wb3+wb4+wb5 | Suma wszystkich pozycji.
+@pole Słownie | Ta sama kwota słowami. | | | slownie | slownie razem
+> Podstawa i sposób wyliczenia | Umowa, paragraf, okres i sposób liczenia kwoty. | umowa | 28
+@pole Termin zapłaty | Dzień, do którego druga strona ma zapłacić. | | data
+@pole Numer konta | 26 cyfr z aplikacji banku. | numer konta | konto
+@podpisy Wystawca

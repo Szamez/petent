@@ -1,0 +1,93 @@
+nazwa: VAT-R, rejestracja do VAT
+skrot: VAT-R
+krotko: Zgłoszenie do VAT, także do handlu z Unią
+kategoria: Firma
+wersja: VAT-R(18)
+kiedy: Przed pierwszą sprzedażą z VAT. Zmiany zgłaszasz w 7 dni.
+gdzie: Urząd skarbowy, e-Urząd Skarbowy albo razem z wnioskiem do CEIDG
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1152/text.pdf#3-7
+strona: https://eli.gov.pl/eli/DU/2026/1152/ogl
+akt: związanych z rejestracją w zakresie podatku od towarów i usług
+kotwica: ZGŁOSZENIE REJESTRACYJNE W ZAKRESIE PODATKU OD TOWARÓW I USŁUG
+sposob: num
+czysto: 1
+uwaga: Rejestracja jest bezpłatna. Zakładasz jednoosobową firmę? Najprościej dołączyć VAT-R do wniosku na biznes.gov.pl.
+przygotuj: NIP i PESEL; data pierwszej sprzedaży; adres firmy
+razem: ceidg-1; faktura-vat; nip-7
+==
+- 8,10,11,44,49,54,57
+1 | NIP | 10 cyfr. Zostaw puste, jeśli składasz VAT-R razem z wnioskiem o wpis do CEIDG. | | nip
+4 | Cel złożenia | Pierwszy raz rejestrujesz się do VAT? Zaznacz rejestrację. Coś się zmieniło? Zaznacz aktualizację.
+5 | Urząd skarbowy | Naczelnik urzędu właściwego dla Twojego adresu zamieszkania, np. „Naczelnik Pierwszego Urzędu Skarbowego w Lublinie”. Spółka podaje urząd według siedziby.
+6,7 | | Tylko dla firm z siedzibą za granicą. W innym razie zostaw puste.
++ 1 17.16 65.44 1.9 1.5 ptak | Zmiana bez zmiany urzędu | Tylko przy aktualizacji: dane się zmieniły, ale urząd skarbowy zostaje ten sam. | | ptak
++ 1 17.16 66.84 1.9 1.5 ptak | Zmiana ze zmianą urzędu | Tylko przy aktualizacji: po przeprowadzce masz inny urząd skarbowy. | | ptak
+9 | Poprzedni urząd skarbowy | Tylko jeśli zmienił się urząd.
++ 1 17.91 79.28 1.9 1.5 ptak | Spółka lub inna organizacja | Zaznacz, jeśli rejestrujesz spółkę, fundację lub stowarzyszenie. | | ptak
++ 1 59.31 79.28 1.9 1.5 ptak | Osoba fizyczna | Zaznacz przy jednoosobowej firmie i działalności nierejestrowanej. | | ptak
++ 1 17.91 80.68 1.9 1.5 ptak | Osoba zagraniczna | Tylko firma bez siedziby w Polsce. | | ptak
++ 1 41.06 83.11 1.9 1.5 ptak | Grupa VAT: tak | Tylko dla grup spółek, które rozliczają VAT razem. | | ptak
++ 1 59.29 83.11 1.9 1.5 ptak | Grupa VAT: nie | To zaznacza prawie każda firma. | | ptak
+12 | Nazwisko i imiona albo nazwa firmy | Jednoosobowa firma: nazwisko, pierwsze i drugie imię. Spółka: pełna nazwa.
+13 | Imiona rodziców albo nazwa skrócona | Osoba: imię ojca i imię matki. Spółka: nazwa skrócona.
+14 | PESEL | Tylko osoba fizyczna. | | pesel
+15 | Data urodzenia albo rozpoczęcia działalności | Osoba: data urodzenia. Spółka: dzień rozpoczęcia działalności. | | data
+16 | Kraj | Adres zamieszkania, a przy spółce adres siedziby. Np. Polska.
+17 | Województwo | Adres zamieszkania, a przy spółce adres siedziby. Np. lubelskie.
+18 | Powiat | Adres zamieszkania, a przy spółce adres siedziby. Np. lubelski.
+19 | Gmina | Np. Lublin.
+20 | Ulica | Bez skrótu „ul.”.
+21 | Numer domu | Numer budynku.
+22 | Numer lokalu | Jeśli go nie ma, zostaw puste.
+23 | Miejscowość | Nazwa miasta lub wsi.
+24 | Kod pocztowy | Pięć cyfr. | | kod
+25,26 | | Tylko dla firm z zagranicy. W innym razie zostaw puste.
++ 2 16.65 45.02 1.9 1.5 ptak | Nie jestem podatnikiem VAT | Rzadkie. Dotyczy osób spoza art. 15 ustawy. | | ptak
++ 2 16.65 47.21 1.9 1.5 ptak | Siedziba za granicą | Tylko firma z siedzibą poza Polską. | | ptak
++ 2 16.65 50.16 1.9 1.5 ptak | Startuję i nie mam prawa do zwolnienia | Np. doradca prawny, jubiler, sprzedawca części samochodowych. Lista jest w art. 113 ust. 13. | | ptak
++ 2 16.65 52.34 1.9 1.5 ptak | Korzystam ze zwolnienia do limitu | Mała firma do 240 000 zł sprzedaży rocznie, która nie chce płacić VAT. | | ptak
++ 2 16.65 54.52 1.9 1.5 ptak | Zwolnienie dla małej firmy z innego kraju Unii | Tylko firma z siedzibą w innym kraju Unii. | | ptak
++ 2 16.65 56.71 1.9 1.5 ptak | Sprzedaję tylko rzeczy zwolnione z VAT | Np. usługi medyczne, nauka języków. | | ptak
++ 2 16.65 58.90 1.9 1.5 ptak | Rolnik ryczałtowy | Zwolnienie z art. 43 ust. 1 pkt 3. | | ptak
++ 2 16.65 61.08 1.9 1.5 ptak | Rezygnuję ze zwolnienia do limitu | Najczęstszy wybór: chcesz płacić VAT i odliczać go od zakupów, choć nie musisz. | | ptak
++ 2 16.65 63.27 1.9 1.5 ptak | Rezygnuję ze zwolnienia rolnika ryczałtowego | Rolnik, który chce rozliczać VAT. | | ptak
++ 2 16.65 65.46 1.9 1.5 ptak | Rezygnuję ze zwolnienia z innego kraju Unii | Tylko firma z siedzibą w innym kraju Unii. | | ptak
++ 2 16.65 67.64 1.9 1.5 ptak | Przekroczyłem limit | Tracisz zwolnienie, bo sprzedaż przekroczyła 240 000 zł w roku. | | ptak
++ 2 16.65 69.83 1.9 1.5 ptak | Tracę zwolnienie z innego kraju Unii | Tylko firma z siedzibą w innym kraju Unii. | | ptak
++ 2 16.65 72.02 1.9 1.5 ptak | Zaczynam sprzedaż, która wyklucza zwolnienie | Np. alkohol, auta nowe, doradztwo. Lista jest w art. 113 ust. 13. | | ptak
++ 2 16.65 74.20 1.9 1.5 ptak | Dostawca spoza Polski, sprzedaż na odległość | Rzadkie. Firma bez siedziby w Polsce. | | ptak
++ 2 16.65 77.90 1.9 1.5 ptak | Platforma ułatwiająca dostawy | Rzadkie. Dotyczy platform sprzedażowych. | | ptak
++ 2 16.65 80.09 1.9 1.5 ptak | Platforma ułatwiająca dostawy i usługi | Rzadkie. Dotyczy platform sprzedażowych. | | ptak
+43 | Od kiedy | Dzień, od którego korzystasz ze zwolnienia, rezygnujesz z niego albo je tracisz. | | data
++ 3 16.78 17.84 1.9 1.5 ptak | Usługi finansowe: rezygnuję ze zwolnienia | Rzadkie. Dotyczy usług finansowych i ubezpieczeń. | | ptak
++ 3 16.78 20.69 1.9 1.5 ptak | Usługi finansowe: wracam do zwolnienia | Rzadkie. Dotyczy usług finansowych i ubezpieczeń. | | ptak
++ 3 16.74 26.92 1.9 1.5 ptak | Wybieram metodę kasową | VAT płacisz dopiero, gdy klient zapłaci. Dla małych firm. | | ptak
++ 3 16.74 29.19 1.9 1.5 ptak | Tracę prawo do metody kasowej | Zaznacz, jeśli to dotyczy Twojej firmy. Jeśli nie, zostaw puste. | | ptak
++ 3 16.74 31.48 1.9 1.5 ptak | Rezygnuję z metody kasowej | Zaznacz, jeśli to dotyczy Twojej firmy. Jeśli nie, zostaw puste. | | ptak
++ 3 16.73 37.64 1.9 1.5 ptak | Wybieram rozliczenie co kwartał | Dla małych firm. Przez pierwsze 12 miesięcy od rejestracji zwykle rozliczasz się co miesiąc. | | ptak
++ 3 16.74 40.40 1.9 1.5 ptak | Rezygnuję z rozliczeń co kwartał | Zaznacz, jeśli to dotyczy Twojej firmy. Jeśli nie, zostaw puste. | | ptak
++ 3 16.96 46.38 1.9 1.5 ptak | Taksówka: wybieram ryczałt | Zaznacz, jeśli to dotyczy Twojej firmy. Jeśli nie, zostaw puste. | | ptak
++ 3 16.96 49.89 1.9 1.5 ptak | Taksówka: rezygnuję z ryczałtu | Zaznacz, jeśli to dotyczy Twojej firmy. Jeśli nie, zostaw puste. | | ptak
++ 3 16.96 53.40 1.9 1.5 ptak | Złoto inwestycyjne: korzystam ze zwolnienia | Rzadkie. Dotyczy handlu złotem. | | ptak
++ 3 16.96 56.93 1.9 1.5 ptak | Złoto inwestycyjne: rezygnuję ze zwolnienia | Rzadkie. Dotyczy handlu złotem. | | ptak
++ 3 16.78 65.11 1.9 1.5 ptak | Deklaracje co miesiąc | Domyślny wybór dla nowej firmy. | | ptak
++ 3 16.78 67.21 1.9 1.5 ptak | Deklaracje co kwartał | Tylko jeśli masz prawo do rozliczeń co kwartał. | | ptak
++ 3 16.78 69.29 1.9 1.5 ptak | Deklaracja VAT-8 | Tylko przy zakupach z Unii bez rejestracji jako czynny podatnik. | | ptak
++ 3 16.78 71.39 1.9 1.5 ptak | Deklaracja VAT-12 | Tylko taksówka na ryczałcie. | | ptak
++ 3 62.2 71.8 3.8 1.6 tekst | Pierwszy miesiąc deklaracji | Dwie cyfry miesiąca, za który złożysz pierwszą deklarację, np. 02. Przy rozliczeniu co kwartał zostaw puste. | | liczba
++ 3 74.8 71.8 8.6 1.6 tekst | Rok pierwszej deklaracji miesięcznej | Np. 2027. | | rok
++ 3 62.2 70.1 2.2 1.6 tekst | Pierwszy kwartał deklaracji | Cyfra od 1 do 4. Tylko przy rozliczeniu co kwartał. | | liczba
++ 3 73.5 70.1 8.6 1.6 tekst | Rok pierwszej deklaracji kwartalnej | Np. 2027. | | rok
++ 4 16.78 17.29 1.9 1.5 ptak | Handel z Unią: czynny podatnik VAT | Zaznacz, jeśli kupujesz lub sprzedajesz firmom z Unii, także reklamy Google i Meta. | | ptak
++ 4 16.78 23.32 1.9 1.5 ptak | Zwolniony z VAT: kupuję towary z Unii | Obowiązek od 50 000 zł zakupów rocznie. | | ptak
++ 4 16.78 27.16 1.9 1.5 ptak | Zwolniony z VAT: usługi z Unią | Np. kupujesz reklamy na Facebooku albo zarabiasz na YouTube. | | ptak
+71 | Od kiedy handel z Unią | Przewidywany dzień pierwszej takiej transakcji. | | data
++ 4 16.60 36.44 1.9 1.5 ptak | Kończę handel z Unią | Tylko jeśli byłeś zarejestrowany jako VAT-UE. | | ptak
+73 | Data zakończenia handlu z Unią | Tylko jeśli zaznaczyłeś, że go kończysz. | | data
+74 | Potwierdzenie rejestracji | „Tak” kosztuje 170 zł opłaty skarbowej. Bez potwierdzenia rejestracja też jest ważna i widać ją na podatki.gov.pl.
+75 | Imię | Osoba, która podpisuje.
+76 | Nazwisko | Osoba, która podpisuje.
+77 | Telefon | Nie jest obowiązkowy. | | tel
+78 | E-mail | Nie jest obowiązkowy. | | email
+79 | Data wypełnienia | Dzisiejsza data. | | data
+80 | Podpis | Długopisem na wydruku. | | podpis

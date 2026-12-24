@@ -1,0 +1,24 @@
+nazwa: Umowa użyczenia
+skrot: Użyczenie
+krotko: Bezpłatne używanie auta, mieszkania lub rzeczy
+kategoria: Umowy
+wersja: Na podstawie art. 710-719 Kodeksu cywilnego
+kiedy: Przed oddaniem rzeczy do używania.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Użyczenie jest za darmo. Jeśli ktoś płaci, to najem. Umowa przydaje się np. do rejestracji firmy w mieszkaniu rodziców.
+przygotuj: dowody osobiste; opis rzeczy
+razem: umowa-najmu; ceidg-1
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Umowa użyczenia
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Użyczający: nazwa adres pesel; Biorący do używania: nazwa adres pesel
+> § 1. Przedmiot użyczenia | Np. auto z numerem VIN albo lokal z adresem i powierzchnią. | | 30
+@pole § 2. Cel używania | Np. dojazdy do pracy, mieszkanie, siedziba firmy.
+§ 3. Umowa obowiązuje od {Od kiedy | Pierwszy dzień używania. | | data | 34} do {Do kiedy | Zostaw puste, jeśli nie ma daty końca. | | data | 34} albo na czas nieokreślony.
+§ 4. Używanie jest bezpłatne. Biorący do używania ponosi zwykłe koszty utrzymania rzeczy i nie może oddać jej innej osobie bez zgody Użyczającego.
+§ 5. Po zakończeniu umowy Biorący do używania zwraca rzecz w stanie niepogorszonym. Nie odpowiada za zwykłe zużycie. Umowę na czas nieokreślony można wypowiedzieć z zachowaniem okresu {Okres wypowiedzenia | Np. „30 dni”. | | | 40}.
+> § 6. Dodatkowe ustalenia | Jeśli ich nie ma, wpisz „brak”. | | 20
+W sprawach nieuregulowanych stosuje się Kodeks cywilny. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Użyczający; Biorący do używania

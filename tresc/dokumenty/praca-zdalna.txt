@@ -1,0 +1,24 @@
+nazwa: Wniosek o pracę zdalną
+skrot: Praca zdalna
+krotko: Okazjonalna, do 24 dni w roku, albo stała
+kategoria: Praca
+wersja: Na podstawie art. 67(19) i 67(33) Kodeksu pracy
+kiedy: Przed dniem, w którym chcesz pracować z domu.
+gdzie: Dla pracodawcy, na papierze albo elektronicznie
+uwaga: Pracodawca zwykle nie odmówi m.in. kobiecie w ciąży, rodzicowi dziecka do 4 lat i opiekunowi osoby niepełnosprawnej, jeśli praca na to pozwala.
+przygotuj: adres, pod którym będziesz pracować
+razem: wniosek-urlop
+strona: https://eli.gov.pl/eli/DU/2026/1245/ogl
+sposob: wlasny
+==
+@data
+@strony Pracownik: osoba; Pracodawca: nazwa
+# Wniosek o pracę zdalną
+[] Proszę o pracę zdalną | Zaznacz jedną odpowiedź. | okazjonalną (do 24 dni w roku); stałą w całości; stałą w części, w dni podane niżej
+od {Od kiedy | Pierwszy dzień. | | data | 34} do {Do kiedy | Zostaw puste, jeśli bez daty końca. | | data | 34}.
+@pole Dni tygodnia lub liczba dni | Np. „poniedziałki i piątki”.
+@pole Adres pracy zdalnej | Miejsce, z którego będziesz pracować.
+[] Mam prawo do pracy zdalnej, bo | Zaznacz tylko, jeśli dotyczy. | jestem w ciąży; wychowuję dziecko do 4 lat; opiekuję się bliskim z niepełnosprawnością
+> Uzasadnienie | Nie jest obowiązkowe. | | 24
+Oświadczam, że w tym miejscu mam warunki do bezpiecznej pracy.
+@podpisy Pracownik; Zgoda pracodawcy

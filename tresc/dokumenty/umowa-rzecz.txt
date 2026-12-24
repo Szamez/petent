@@ -1,0 +1,25 @@
+nazwa: Umowa sprzedaży rzeczy
+skrot: Sprzedaż rzeczy
+krotko: Telefon, meble, sprzęt, rower i inne rzeczy
+kategoria: Umowy
+wersja: Na podstawie art. 535-581 Kodeksu cywilnego
+kiedy: Przy przekazaniu rzeczy i pieniędzy.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Kupujący płaci 2% podatku PCC-3 w 14 dni, jeśli rzecz jest warta ponad 1000 zł i kupił ją od osoby prywatnej.
+przygotuj: dowody osobiste; numer seryjny rzeczy
+razem: pcc-3; umowa-auto
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Umowa sprzedaży
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Sprzedający: nazwa adres pesel; Kupujący: nazwa adres pesel
+> § 1. Sprzedający sprzedaje, a Kupujący kupuje | Nazwa, model, numer seryjny, stan. | | 32
+## § 2. Cena
+Cena wynosi {Cena | Kwota, na którą się umówiliście. | | kwota | 40} zł, słownie: {Cena słownie | Ta sama kwota słowami. | | slownie | * | | slownie cena}
+[] Zapłata | Jak i kiedy kupujący płaci. | Gotówką przy podpisaniu; Przelewem przy podpisaniu; Przelewem w ciągu 7 dni
+## § 3. Oświadczenia
+Sprzedający oświadcza, że rzecz jest jego własnością i nie ma wad prawnych. Wydanie rzeczy następuje przy podpisaniu umowy. Kupujący oświadcza, że obejrzał rzecz i zna jej stan.
+> Znane wady | Wpisz wszystko, o czym wiesz. Jeśli wad nie ma, wpisz „brak”. | | 24
+W sprawach nieuregulowanych stosuje się Kodeks cywilny. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Sprzedający; Kupujący

@@ -1,0 +1,30 @@
+nazwa: Umowa sprzedaży samochodu
+skrot: Sprzedaż auta
+krotko: Kupno lub sprzedaż auta, motocykla, przyczepy
+kategoria: Umowy
+wersja: Na podstawie art. 535-581 Kodeksu cywilnego
+kiedy: W dniu sprzedaży, przy przekazaniu kluczyków i pieniędzy.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Kupujący płaci 2% podatku PCC-3 w 14 dni, jeśli auto jest warte ponad 1000 zł. Sprzedający zgłasza zbycie w urzędzie i ubezpieczycielowi.
+przygotuj: dowód rejestracyjny; dowody osobiste; polisa OC; przebieg z licznika
+razem: pcc-3; pojazd; zbycie-pojazdu; umowa-rzecz
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Umowa sprzedaży pojazdu
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Sprzedający: nazwa adres pesel dowod; Kupujący: nazwa adres pesel dowod
+## § 1. Pojazd
+@pole Marka, model i rok produkcji | Przepisz z dowodu rejestracyjnego. | dowód rejestracyjny
+@pole Numer VIN | 17 znaków. Porównaj z numerem wybitym na aucie. | dowód rejestracyjny
+@pole Numer rejestracyjny | Przepisz z tablic. | dowód rejestracyjny
+@pole Przebieg w kilometrach | Stan licznika w dniu sprzedaży.
+## § 2. Cena
+Strony ustaliły cenę {Cena | Prawdziwa cena. Urząd skarbowy może sprawdzić, czy jest rynkowa. | | kwota | 40} zł, słownie: {Cena słownie | Ta sama kwota słowami. | | slownie | * | | slownie cena}
+Sprzedający potwierdza, że otrzymał całą cenę, a Kupujący, że odebrał pojazd, kluczyki, dowód rejestracyjny i polisę OC.
+@pole Godzina przekazania pojazdu | Ważna przy mandatach i stłuczkach z tego dnia.
+## § 3. Oświadczenia
+Sprzedający oświadcza, że pojazd jest jego wyłączną własnością, nie ma wad prawnych, nie jest zastawiony ani zajęty i nie toczy się w jego sprawie żadne postępowanie. Kupujący oświadcza, że sprawdził stan techniczny pojazdu.
+> Znane wady i uszkodzenia | Wpisz wszystko, o czym wiesz. Zatajona wada to najczęstszy powód sporów. | | 20
+Koszty podatku od czynności cywilnoprawnych ponosi Kupujący. W sprawach nieuregulowanych stosuje się Kodeks cywilny. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Sprzedający; Kupujący

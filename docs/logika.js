@@ -1,8 +1,10 @@
 // Zasady wspólne z aplikacją na Androida (Walidacja.kt, Jezyk.kt, Rysuj.kt, Polozenie.kt). Zmiana tam wymaga zmiany tutaj.
 export const MIES = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
 export const JEZYKI = {pl: 'Polski', en: 'English', de: 'Deutsch', uk: 'Українська', ru: 'Русский'};
-export const KATEGORIE = {'Podatki': 'PIT-y, ulgi, kupno auta, darowizny', 'Meldunek i dowód': 'Zameldowanie, dowód, wyjazd, cudzoziemcy', 'Auto': 'Rejestracja, auto z zagranicy, prawo jazdy', 'Zdrowie i ubezpieczenie': 'Ubezpieczenie zdrowotne, lekarz, EKUZ', 'ZUS i świadczenia': 'Zasiłki, emerytura, renta, rehabilitacja', 'Sąd i zaświadczenia': 'Księgi wieczyste, niekaralność', 'Dom i budowa': 'Pozwolenie, zgłoszenie robót, koniec budowy', 'Zakupy i długi': 'Zwrot zakupów, komornik', 'Firma': 'Rejestracja i zmiany w CEIDG'};
+export const KATEGORIE = {'Podatki': 'PIT-y, ulgi, kupno auta, darowizny', 'Meldunek i dowód': 'Zameldowanie, dowód, wyjazd, cudzoziemcy', 'Auto': 'Rejestracja, kolizja, auto z zagranicy, prawo jazdy', 'Zdrowie i ubezpieczenie': 'Ubezpieczenie zdrowotne, lekarz, EKUZ', 'ZUS i świadczenia': 'Zasiłki, emerytura, renta, rehabilitacja', 'Praca': 'Umowa o pracę, wypowiedzenie, urlop', 'Firma': 'Faktury, CEIDG, VAT, ZUS, zlecenie', 'Umowy': 'Sprzedaż auta, najem, pożyczka, pełnomocnictwo', 'Zakupy i długi': 'Reklamacja, zwrot, wezwanie do zapłaty', 'Urząd': 'Podanie, odwołanie, skarga, odpis aktu', 'Sąd i zaświadczenia': 'Pozew, alimenty, rozwód, spadek, niekaralność', 'Dom i budowa': 'Pozwolenie, zgłoszenie robót, koniec budowy'};
 export const RODZAJE = {gmina: 'Urząd gminy lub miasta', usc: 'Urząd stanu cywilnego', starostwo: 'Starostwo powiatowe', us: 'Urząd skarbowy', zus: 'ZUS', pup: 'Urząd pracy', sad: 'Sąd rejonowy', nfz: 'NFZ', paszporty: 'Urząd wojewódzki', orzekanie: 'Orzekanie o niepełnosprawności', nadzor: 'Nadzór budowlany', celny: 'Urząd celno-skarbowy'};
+/** Wzór Petenta dla drugiej strony (klienta, szefa, najemcy), a nie dla urzędu. */
+export const prywatny = d => (d.wydawca ?? '').startsWith('Petent') && ['Firma', 'Praca', 'Umowy', 'Zakupy i długi'].includes(d.kategoria);
 /** Czy tekst wymienia ten druk z nazwy, np. „PIT/O”. */
 export const wymienia = (tekst, d) => new RegExp(`(?<![\\p{L}\\d/-])${(d.skrot || d.nazwa).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\d/-])`, 'u').test(tekst);
 
@@ -95,6 +97,30 @@ export function blad(p, w = '') {
 export const znakiDoKratek = (p, w) => p.typ === 'kod' ? (p.k.length >= 6 ? w : cyfry(w)) : p.typ === 'tel' ? w.replace(/[^\d+]/g, '') : p.typ === 'tekst' ? w.toUpperCase() : w;
 export const ladnie = (p, w) => p.typ === 'data' && w.length === 8 ? `${w.slice(0, 2)}.${w.slice(2, 4)}.${w.slice(4)}` : p.typ === 'konto' ? w.slice(0, 2) + ' ' + (w.slice(2).match(/.{1,4}/g) ?? []).join(' ') : w;
 
+// --- wyliczenia: to samo co Liczenie.kt
+export const liczba = w => { const m = (w ?? '').replace(/(\d)[ \u00a0](?=\d{3}(\D|$))/g, '$1').replace(/\./g, ',').match(/-?\d+(,\d+)?/); return m ? +m[0].replace(',', '.') : null; };
+const dwa = x => { const g = Math.round(Math.abs(x) * 100 + 1e-6) / 100; return g ? (x < 0 ? '-' : '') + g.toFixed(2).replace('.', ',') : ''; };
+export function policz(l, w) {
+  if (l.sl) { const k = liczba(w[l.sl]); return k === null ? '' : slownie(k); }
+  const czynnik = z => { if (/^\d+$/.test(z)) return +z; const [k, x] = z.split('='); return x === undefined ? liczba(w[k]) ?? 0 : +((w[k] ?? '').toLowerCase().replace(/[^\p{L}\d]/gu, '') === x); };
+  const suma = t => t.reduce((a, i) => a + i.reduce((b, z) => b * czynnik(z), 1), 0), d = l.p?.length ? suma(l.p) : 1;
+  return d ? dwa(suma(l.s) / d) : '';
+}
+/** Zmienia wpis i odświeża wyliczenia tam, gdzie człowiek nie wpisał własnej kwoty. */
+export function przelicz(d, w, id, wpis) {
+  const przed = {...w}; if (wpis.trim()) w[id] = wpis; else delete w[id];
+  for (const p of d.pola) if (p.licz && p.id !== id && (!przed[p.id] || przed[p.id] === policz(p.licz, przed))) { const x = policz(p.licz, w); if (x) w[p.id] = x; else delete w[p.id]; }
+}
+const JEDN = ' jeden dwa trzy cztery pięć sześć siedem osiem dziewięć dziesięć jedenaście dwanaście trzynaście czternaście piętnaście szesnaście siedemnaście osiemnaście dziewiętnaście'.split(' ');
+const DZIES = '  dwadzieścia trzydzieści czterdzieści pięćdziesiąt sześćdziesiąt siedemdziesiąt osiemdziesiąt dziewięćdziesiąt'.split(' '), SETKI = ' sto dwieście trzysta czterysta pięćset sześćset siedemset osiemset dziewięćset'.split(' ');
+const odmiana = (n, a, b, c) => n === 1 ? a : n % 10 >= 2 && n % 10 <= 4 && !(n % 100 >= 12 && n % 100 <= 14) ? b : c;
+const trojka = n => [SETKI[Math.floor(n / 100)], n % 100 < 20 ? JEDN[n % 100] : DZIES[Math.floor(n % 100 / 10)], n % 100 < 20 ? '' : JEDN[n % 10]].filter(Boolean).join(' ');
+export function slownie(k) {
+  const g = Math.round(Math.abs(k) * 100 + 1e-6), zl = Math.floor(g / 100); if (zl > 999999999) return '';
+  const m = Math.floor(zl / 1e6), t = Math.floor(zl / 1000) % 1000, s = [m && trojka(m) + ' ' + odmiana(m, 'milion', 'miliony', 'milionów'), t && trojka(t) + ' ' + odmiana(t, 'tysiąc', 'tysiące', 'tysięcy'), trojka(zl % 1000)].filter(Boolean).join(' ') || 'zero';
+  return `${k < 0 ? 'minus ' : ''}${s} ${odmiana(zl, 'złoty', 'złote', 'złotych')} ${String(g % 100).padStart(2, '0')}/100`;
+}
+
 // --- szkice: do wpisów dopisujemy wzór i nazwy rubryk, żeby po zmianie druku nie trafiły w inne miejsce
 const podpis = p => `${p.sek ?? ''}|${p.t}|${p.typ}`;
 export function zOpisem(d, w) {
@@ -145,7 +171,7 @@ export class Pioro {
     else if (p.typ === 'kwota') this.kwota(p, w, r);
     else {
       const d = r.t + r.h; r.t = (p.g ?? p.y) * H; r.h = d - r.t; if (p.gx != null) { const e = r.l + r.w; r.l = p.gx * W; r.w = e - r.l; } if (p.kr) r.t -= 2.6 * pt;
-      this.dowolny(p.typ === 'email' ? w : ladnie(p, w).toUpperCase(), r);
+      this.dowolny(p.typ === 'email' || p.male ? w : ladnie(p, w).toUpperCase(), r);
     }
     if (p.typ === 'peselnip') { const o = p.sk?.[w.length === 10 ? 'pesel' : 'nip']; if (o) this.skresl(o); }
   }
@@ -158,7 +184,7 @@ export class Pioro {
     const {c, W, H, pt} = this, [a, b = ''] = w.split(','), zl = a.replace(/\B(?=(\d{3})+(?!\d))/g, ' '), gr = b.padEnd(2, '0').slice(0, 2), dol = r.t + r.h;
     this.rozmiar(Math.min((dol - (p.g ?? p.y) * H) * .8, 9.5 * pt)); const prawo = p.prz != null ? p.prz * W - pt : r.l + r.w - 11 * pt;
     while (this.szer(zl) > prawo - r.l - 2 * pt && this.r > 5 * pt) this.rozmiar(this.r * .95);
-    const y = p.yb != null ? p.yb * H - .4 * pt : dol - 3.2 * pt, s = p.prz != null || gr === '00' ? zl : `${zl},${gr}`;
+    const y = p.yb != null ? p.yb * H - .4 * pt : dol - 3.2 * pt, s = p.prz != null || (gr === '00' && !p.male) ? zl : `${zl},${gr}`;
     c.fillText(s, prawo - this.szer(s), y); if (p.prz != null) c.fillText(gr, p.prz * W + 3 * pt, y);
   }
   wiersze(s, szer) {

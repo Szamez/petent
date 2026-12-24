@@ -128,7 +128,7 @@ private val BEZ_WPISU = setOf("podpis", "urzad")
         Pasek(d.nazwa, wyjdz) { IconButton({ lista = !lista; wybrane = null }) { Icon(if (lista) IkonaDokument else Icons.AutoMirrored.Filled.List, if (lista) "Pokaż formularz" else "Pokaż listę rubryk") }; TextButton({ gotowe = true }) { Text("Gotowe") } }
     }, bottomBar = {
         Surface(color = MaterialTheme.colorScheme.surfaceContainerHigh, shadowElevation = 6.dp) {
-            if (pole != null) Rubryka(d, pole, w[pole.id].orEmpty(), foto, { v -> if (v.isEmpty()) w.remove(pole.id) else w[pole.id] = v }, { b -> foto = b; m.schowek.zapiszFoto(id, b); if (b != null) w[pole.id] = "zdjęcie" else w.remove(pole.id) }, { wybrane = null }, { skocz(-1) }, { skocz(1) }, m.zNim(d).filter { wymienia("${pole.t} ${pole.o}", it) }, inny)
+            if (pole != null) Rubryka(d, pole, w[pole.id].orEmpty(), foto, { v -> val po = przelicz(d, w.toMap(), pole.id, v); w.keys.retainAll(po.keys); w.putAll(po) }, { b -> foto = b; m.schowek.zapiszFoto(id, b); if (b != null) w[pole.id] = "zdjęcie" else w.remove(pole.id) }, { wybrane = null }, { skocz(-1) }, { skocz(1) }, m.zNim(d).filter { wymienia("${pole.t} ${pole.o}", it) }, inny)
             else if (!lista) Row(Modifier.fillMaxWidth().navigationBarsPadding().padding(8.dp, 6.dp), Arrangement.SpaceBetween, Alignment.CenterVertically) {
                 IconButton({ nr-- }, enabled = nr > 0) { Icon(Icons.AutoMirrored.Filled.KeyboardArrowLeft, "Poprzednia strona") }
                 Column(horizontalAlignment = Alignment.CenterHorizontally) { Text("Strona ${nr + 1} z ${d.strony.size}", style = MaterialTheme.typography.labelLarge); Text(if (d.pola.any { it.s == nr && it.typ != "urzad" }) "Dotknij żółtej rubryki" else "Na tej stronie nic nie wpisujesz", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
@@ -314,8 +314,8 @@ fun wytnij(b: Bitmap, z: Float, dx: Float, dy: Float): Bitmap {
             OutlinedButton({ zPdf { wyslij(ctx, it, "application/pdf") } }, Modifier.fillMaxWidth().heightIn(min = 50.dp), enabled = !robi) { Text("Wyślij plik") }
             blad?.let { Text(it, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.primary) }
             if (d.tryb == "druk") Ramka {
-                Naglowek("Zanim pójdziesz"); Punkty(listOfNotNull("Wydrukuj w skali 100%, na białym papierze A4", if (podpisy.isNotEmpty()) "Podpisz długopisem w ${if (podpisy.size == 1) "jednym miejscu" else "${podpisy.size} miejscach"}: ${podpisy.joinToString { t(it.t).let { x -> if (Jezyk.teraz.kod == "de") x else x.lowercase() } }}" else null, if (d.kreskuj) "Puste rubryki są już przekreślone, bo tak każe ten druk" else null) + d.przygotuj.map { "Zabierz: $it" })
-                Text("Nie wysyłaj tego pliku do urzędu zwykłym e-mailem. Bez podpisu elektronicznego urząd go nie rozpatrzy.", style = MaterialTheme.typography.bodyMedium)
+                val prywatny = d.prywatny(); Naglowek(if (prywatny) "Wydruk" else "Zanim pójdziesz"); Punkty(listOfNotNull("Wydrukuj w skali 100%, na białym papierze A4", if (podpisy.isNotEmpty()) "Podpisz długopisem w ${if (podpisy.size == 1) "jednym miejscu" else "${podpisy.size} miejscach"}: ${podpisy.joinToString { t(it.t).let { x -> if (Jezyk.teraz.kod == "de") x else x.lowercase() } }}" else null, if (d.kreskuj) "Puste rubryki są już przekreślone, bo tak każe ten druk" else null) + (if (prywatny) emptyList() else d.przygotuj.map { "Zabierz: $it" }))
+                if (!prywatny) Text("Nie wysyłaj tego pliku do urzędu zwykłym e-mailem. Bez podpisu elektronicznego urząd go nie rozpatrzy.", style = MaterialTheme.typography.bodyMedium)
             }
             Razem(m, d, idz)
         }

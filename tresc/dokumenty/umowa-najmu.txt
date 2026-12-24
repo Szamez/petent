@@ -1,0 +1,33 @@
+nazwa: Umowa najmu mieszkania
+skrot: Najem
+krotko: Dla właściciela i lokatora
+kategoria: Umowy
+wersja: Na podstawie art. 659-692 Kodeksu cywilnego i ustawy o ochronie praw lokatorów
+kiedy: Przed przekazaniem kluczy.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Umowy na czas określony nie da się wypowiedzieć, jeśli nie wpiszesz w niej, w jakich sytuacjach można. Najem na ponad rok musi być na piśmie.
+przygotuj: dowody osobiste; numer księgi wieczystej; stany liczników; kwota kaucji
+razem: protokol-mieszkania; wypowiedzenie-najmu; zwrot-kaucji; pobyt-czasowy
+strona: https://eli.gov.pl/eli/DU/2023/725/ogl
+sposob: wlasny
+==
+# Umowa najmu lokalu mieszkalnego
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Wynajmujący: nazwa adres pesel tel; Najemca: osoba adres pesel tel
+## § 1. Lokal
+@pole Adres mieszkania | Ulica, numer, kod i miejscowość.
+Powierzchnia {Powierzchnia w m² | Z aktu własności albo z ogłoszenia. | | | 24} m², liczba pokoi {Liczba pokoi | Bez kuchni i łazienki. | | | 20}, numer księgi wieczystej {Numer księgi wieczystej | Sprawdzisz w niej za darmo, kto jest właścicielem. | | | *}
+Wynajmujący oświadcza, że ma prawo wynająć lokal. Najemca będzie używał go wyłącznie do mieszkania. Razem z Najemcą zamieszkają: {Kto jeszcze zamieszka | Imiona i nazwiska albo „nikt”. | | | *}
+## § 2. Czas trwania
+Umowa obowiązuje od {Od kiedy | Pierwszy dzień najmu. | | data | 34} do {Do kiedy | Ostatni dzień najmu. Przy umowie bez końca zostaw puste. | | data | 34} albo na czas nieokreślony.
+## § 3. Opłaty
+Czynsz dla Wynajmującego: {Czynsz | Kwota za miesiąc, bez mediów. | | kwota | 36} zł miesięcznie, płatny do {Dzień płatności | Np. 10. | | | 16} dnia każdego miesiąca na konto:
+@pole Numer konta | 26 cyfr z aplikacji banku. | numer konta | konto
+> Opłaty dodatkowe | Np. czynsz do spółdzielni 600 zł, prąd i woda według liczników, internet. | | 18
+Przy podpisaniu Najemca wpłaca kaucję {Kaucja | Zwykle 1-2 czynsze. Prawo pozwala na najwyżej 12. | | kwota | 36} zł. Wynajmujący zwróci ją w ciągu miesiąca od opróżnienia lokalu, po potrąceniu należności z tytułu najmu.
+## § 4. Zasady
+Najemca dba o lokal i na własny koszt robi drobne naprawy. Wynajmujący naprawia instalacje i usterki, które nie powstały z winy Najemcy. Podnajem i przeróbki wymagają pisemnej zgody Wynajmującego. Wynajmujący może obejrzeć lokal po uzgodnieniu terminu. Stan lokalu i liczników strony spisują w protokole.
+> § 5. Kiedy można wypowiedzieć umowę | Np. „Każda strona może wypowiedzieć umowę z miesięcznym okresem wypowiedzenia z powodu zmiany pracy lub miejsca zamieszkania”. Właściciel i tak może to zrobić tylko z powodów podanych w ustawie. | | 22
+> § 6. Dodatkowe ustalenia | Np. zwierzęta, palenie, miejsce parkingowe. Jeśli ich nie ma, wpisz „brak”. | | 18
+W sprawach nieuregulowanych stosuje się Kodeks cywilny i ustawę o ochronie praw lokatorów. Zmiany umowy wymagają formy pisemnej. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Wynajmujący; Najemca

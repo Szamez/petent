@@ -1,0 +1,23 @@
+nazwa: Protokół odbioru prac
+skrot: Protokół odbioru
+krotko: Potwierdzenie końca remontu, usługi lub dzieła
+kategoria: Firma
+wersja: Na podstawie art. 642 i 643 Kodeksu cywilnego
+kiedy: Przy odbiorze gotowej pracy, przed zapłatą reszty ceny.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Wpisz wszystkie widoczne usterki i zrób zdjęcia. To najprostszy dowód przy późniejszej reklamacji.
+przygotuj: umowa; lista usterek; zdjęcia
+razem: umowa-uslugi; umowa-dzielo; reklamacja-uslugi
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Protokół odbioru prac
+@pole Data odbioru | Dzień, w którym oglądacie gotową pracę. | | data
+@pole Umowa z dnia | Data umowy, której dotyczy odbiór. | umowa | data
+@strony Zamawiający: nazwa adres; Wykonawca: nazwa adres
+> Co zostało wykonane | Krótko opisz odbierane prace. | umowa | 34
+[] Wynik odbioru | Zaznacz jedną odpowiedź. | Odebrano bez zastrzeżeń; Odebrano z usterkami opisanymi niżej; Odmowa odbioru z powodu istotnych wad
+> Usterki | Wypisz każdą usterkę i miejsce. Jeśli ich nie ma, wpisz „brak”. | | 44
+Wykonawca usunie usterki do dnia {Termin usunięcia usterek | Dzień, do którego usterki mają zniknąć. | | data | 36}.
+> Uwagi | Np. przekazane klucze, instrukcje, gwarancje. | | 20
+@podpisy Zamawiający; Wykonawca

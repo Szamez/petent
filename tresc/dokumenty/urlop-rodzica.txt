@@ -1,0 +1,27 @@
+nazwa: Wniosek o urlop ojcowski, rodzicielski lub wychowawczy
+skrot: Urlop dla rodzica
+krotko: Dla mamy i taty na etacie
+kategoria: Praca
+wersja: Na podstawie § 15, 17 i 19 rozporządzenia o wnioskach związanych z rodzicielstwem
+kiedy: Ojcowski co najmniej 7 dni wcześniej, rodzicielski i wychowawczy co najmniej 21 dni wcześniej.
+gdzie: Dla pracodawcy, na papierze albo elektronicznie
+uwaga: Ojcowski to do 2 tygodni, najpóźniej do pierwszych urodzin dziecka. Z rodzicielskiego 9 tygodni przypada wyłącznie drugiemu rodzicowi.
+przygotuj: odpis skrócony aktu urodzenia dziecka; liczba wykorzystanych tygodni i części
+razem: wniosek-urlop
+strona: https://eli.gov.pl/eli/DU/2025/322/ogl
+sposob: wlasny
+==
+@data
+@strony Pracownik: osoba adres; Pracodawca: nazwa adres
+# Wniosek o urlop związany z rodzicielstwem
+[] Proszę o urlop | Zaznacz jedną odpowiedź. | ojcowski albo jego część; rodzicielski albo jego część; wychowawczy albo jego część
+od {Od kiedy | Pierwszy dzień urlopu. | | data | 34} do {Do kiedy | Ostatni dzień urlopu. | | data | 34}.
+@pole Imię i nazwisko dziecka | Przepisz z aktu urodzenia. | akt urodzenia dziecka
+@pole Data urodzenia dziecka | Przepisz z aktu urodzenia. | akt urodzenia dziecka | data
+## Oświadczenia pracownika
+@pole Dotąd wykorzystany urlop | Ten sam rodzaj urlopu na to dziecko, np. „10 tygodni” albo „nie korzystałem”.
+@pole Liczba wykorzystanych części | Rodzicielski i wychowawczy: ile razy z niego korzystałeś.
+[] Drugi rodzic w tym czasie (nie dotyczy urlopu ojcowskiego) | Zaznacz jedną odpowiedź. | nie zamierza korzystać z tego urlopu ani zasiłku; zamierza korzystać w okresie podanym niżej
+@pole Okres drugiego rodzica | Daty od i do. Jeśli nie korzysta, zostaw puste.
+> Załączniki | Odpis skrócony aktu urodzenia dziecka albo jego kopia. Przy wychowawczym nie jest potrzebny. | | 18
+@podpisy Pracownik

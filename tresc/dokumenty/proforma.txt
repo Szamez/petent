@@ -1,0 +1,30 @@
+nazwa: Faktura pro forma
+skrot: Pro forma
+krotko: Oferta z kwotą do zapłaty z góry
+kategoria: Firma
+wersja: Dokument zwyczajowy, przepisy o VAT go nie opisują
+kiedy: Gdy chcesz pokazać klientowi, ile zapłaci, zanim wystawisz fakturę.
+gdzie: Dla klienta, także firmy, najlepiej e-mailem
+uwaga: Pro forma nie jest fakturą. Nie wysyłasz jej do KSeF, a klient nie odliczy z niej VAT. Po zapłacie wystaw zwykłą fakturę.
+przygotuj: dane klienta; ceny i stawki VAT; numer konta
+razem: faktura-vat; faktura-zaliczkowa
+strona: https://eli.gov.pl/eli/DU/2026/1263/ogl
+sposob: wlasny
+==
+# Pro forma nr {Numer | Własny numer, osobny od numerów faktur, np. PF 4/2027. | | | 36}
+% Ten dokument nie jest fakturą w rozumieniu ustawy o podatku od towarów i usług.
+@pole Data wystawienia | Dzień, w którym wystawiasz dokument. | | data
+@pole Ważna do | Do kiedy cena jest aktualna. | | data
+@strony Sprzedawca: nazwa adres nip; Zamawiający: nazwa adres nip
+@tabela 6
+- Nazwa towaru lub usługi | 50 | np# | | | Co proponujesz, konkretnie.
+- Ilość i miara | 17 | il# | | | Liczba i miara, np. „2 szt.” albo „3 godz.”.
+- Cena netto | 21 | ce# | kwota | | Cena jednej sztuki bez VAT, po rabacie.
+- Stawka VAT | 14 | st# | | | Wpisz 23%, 8%, 5%, 0% albo zw.
+- Wartość netto | 22 | wn# | kwota | il#*ce# | Ilość razy cena.
+- Kwota VAT | 21 | kv# | kwota | wn#*st#/100 | Wartość netto razy stawka.
+- Wartość brutto | 25 | wb# | kwota | wn#+kv# | Netto i VAT razem.
+@suma Razem do zapłaty (zł) | razem | wb1+wb2+wb3+wb4+wb5+wb6 | Kwota, którą płaci klient.
+@pole Numer konta | 26 cyfr z aplikacji banku. | numer konta | konto
+@pole Tytuł przelewu | Co klient ma wpisać w tytule, np. numer pro formy.
+@pole Uwagi | Np. czas realizacji lub warunki dostawy.
