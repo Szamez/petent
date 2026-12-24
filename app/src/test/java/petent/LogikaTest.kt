@@ -55,6 +55,12 @@ class LogikaTest {
         val u = dane.urzedy(); assertTrue(u.size > 6000); assertTrue(u.all { it.punkt != null && it.punkt!!.lat in 48.9..55.0 && it.punkt!!.lon in 14.0..24.3 })
     }
 
+    /** Awaria usługi adresowej nie może zamknąć aplikacji. */
+    @Test fun awariaUslugiAdresowej() = kotlinx.coroutines.runBlocking {
+        val pytane = java.util.concurrent.atomic.AtomicInteger(); poOsiem((1..40).toList()) { pytane.incrementAndGet(); throw javax.net.ssl.SSLHandshakeException("x") }; assertEquals(8, pytane.get())
+        val dobre = java.util.concurrent.atomic.AtomicInteger(); poOsiem((1..20).toList()) { if (it % 2 == 0) throw java.io.IOException("x"); dobre.incrementAndGet() }; assertEquals(10, dobre.get())
+    }
+
     /** Pełna aktualizacja z podstawionego serwera, a potem uszkodzony plik: stare dane mają zostać. */
     @Test fun aktualizacja() {
         val kat = File(tmp, "proba"); val dane = probne(kat); val z = Zmiana("nowa1", "2027-01-01", "zmiana", cel = "pit-37", tytul = "PIT-37", tresc = "x")

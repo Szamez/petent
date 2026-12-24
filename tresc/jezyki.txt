@@ -2753,3 +2753,101 @@ Tylko dla pierwszej działalności.|Only for your first business.|Nur für dein 
 Wniosek podpiszesz profilem zaufanym.|You sign the application with a trusted profile (profil zaufany).|Den Antrag unterschreibst du mit dem vertrauenswürdigen Profil (profil zaufany).|Заяву підпишеш довіреним профілем (profil zaufany).|Заявление подпишешь доверенным профилем (profil zaufany).
 Zawiesisz tu i wznowisz działalność.|You can suspend and resume your business here.|Hier kannst du dein Gewerbe ruhen lassen und wieder aufnehmen.|Тут призупиниш і відновиш діяльність.|Здесь приостановишь и возобновишь деятельность.
 Inne zmiany zrób na biznes.gov.pl.|Make other changes at biznes.gov.pl.|Andere Änderungen machst du auf biznes.gov.pl.|Інші зміни зроби на biznes.gov.pl.|Другие изменения сделай на biznes.gov.pl.
+Akcyza od auta osobowego sprowadzonego z Unii, np. ze Szwecji|Excise duty on a passenger car brought from the EU, e.g. from Sweden|Verbrauchsteuer auf einen Pkw aus der EU, z. B. aus Schweden|Акциз за легкове авто, привезене з ЄС, напр. зі Швеції|Акциз за легковой автомобиль, привезённый из ЕС, напр. из Швеции
+Wniosek do komornika|Application to a bailiff|Antrag an den Gerichtsvollzieher|Заява до судового виконавця|Заявление судебному исполнителю
+Gdy ktoś nie płaci mimo wyroku|When someone does not pay despite a judgment|Wenn jemand trotz Urteil nicht zahlt|Коли хтось не платить попри рішення суду|Когда кто-то не платит, несмотря на решение суда
+Komornik|Bailiff|Gerichts-vollzieher|Виконавець|Исполнитель
+Zakupy i długi|Shopping and debts|Einkäufe und Schulden|Покупки та борги|Покупки и долги
+Kapitał początkowy za pracę przed # rokiem|Initial capital for work before #|Anfangskapital für Arbeit vor #|Початковий капітал за роботу до # року|Начальный капитал за работу до # года
+Ponowne przeliczenie emerytury lub renty|Recalculation of a retirement or disability pension|Neuberechnung der Rente|Перерахунок пенсії|Перерасчёт пенсии
+Renta rodzinna po zmarłym rodzicu lub małżonku|Survivor’s pension after a parent or spouse|Hinterbliebenenrente nach Eltern oder Ehepartner|Пенсія у зв’язку з втратою годувальника|Пенсия по потере кормильца
+Renta wdowia: własna emerytura razem z rentą po małżonku|Widow’s pension: your own pension together with the survivor’s pension|Witwenrente: eigene Rente zusammen mit der Hinterbliebenenrente|Вдовина пенсія: власна пенсія разом із пенсією після чоловіка чи дружини|Вдовья пенсия: своя пенсия вместе с пенсией после супруга
+Świadczenie # plus dla osób niesamodzielnych|#-plus benefit for people unable to live independently|#-plus-Leistung für pflegebedürftige Personen|Допомога # плюс для несамостійних осіб|Пособие # плюс для несамостоятельных людей
+Zgłoszenie domu, mieszkania lub działki do podatku od nieruchomości|Reporting a house, flat or plot for property tax|Meldung von Haus, Wohnung oder Grundstück zur Grundsteuer|Повідомлення про будинок, квартиру чи ділянку для податку на нерухомість|Сообщение о доме, квартире или участке для налога на недвижимость
+Karta pobytowa członka rodziny|Residence card of a family member|Aufenthaltskarte für Familienangehörige|Картка перебування члена сім’ї|Карта пребывания члена семьи
+Dla bliskich obywatela Unii lub Polski, którzy są spoza Unii|For non-EU relatives of an EU or Polish citizen|Für Angehörige von EU-Bürgern oder Polen, die nicht aus der EU sind|Для близьких громадянина ЄС або Польщі, які не з ЄС|Для близких гражданина ЕС или Польши, которые не из ЕС
+Karta pobytowa|Residence card|Aufenthalts-karte|Картка перебування|Карта пребывания
+Odstąpienie od umowy|Withdrawal from a contract|Widerruf des Vertrags|Відмова від договору|Отказ от договора
+Zwrot zakupów z internetu w # dni|Returning online purchases within # days|Rückgabe von Online-Käufen binnen # Tagen|Повернення покупок з інтернету за # днів|Возврат покупок из интернета за # дней
+Zwrot|Return|Rückgabe|Повернення|Возврат
+Wniosek o pozwolenie na budowę|Application for a building permit|Antrag auf Baugenehmigung|Заява на дозвіл на будівництво|Заявление на разрешение на строительство
+Zawiadomienie o rozpoczęciu budowy|Notice of the start of construction|Anzeige des Baubeginns|Повідомлення про початок будівництва|Уведомление о начале строительства
+Zawiadomienie o zakończeniu budowy domu|Notice of completion of a house|Anzeige der Fertigstellung eines Hauses|Повідомлення про завершення будівництва будинку|Уведомление о завершении строительства дома
+Pełnomocnictwo do spraw w ZUS|Power of attorney for ZUS matters|Vollmacht für Angelegenheiten bei der ZUS|Довіреність на справи в ZUS|Доверенность на дела в ZUS
+Blokada przed kredytem na Twoje dane i jej cofnięcie|Blocking loans in your name and lifting the block|Sperre gegen Kredite auf Ihre Daten und ihre Aufhebung|Блокування кредитів на ваші дані та його скасування|Блокировка кредитов на ваши данные и её снятие
+Podatek od sprzedaży mieszkania, domu lub działki|Tax on the sale of a flat, house or plot|Steuer auf den Verkauf von Wohnung, Haus oder Grundstück|Податок з продажу квартири, будинку чи ділянки|Налог с продажи квартиры, дома или участка
+Załącznik: dochody z pracy lub inwestycji za granicą|Attachment: income from work or investments abroad|Anlage: Einkünfte aus Arbeit oder Anlagen im Ausland|Додаток: доходи від роботи чи інвестицій за кордоном|Приложение: доходы от работы или инвестиций за границей
+Rejestracja pobytu obywatela Unii|Registration of residence of an EU citizen|Anmeldung des Aufenthalts von EU-Bürgern|Реєстрація перебування громадянина ЄС|Регистрация пребывания гражданина ЕС
+Dla obywateli Unii, EOG i Szwajcarii, którzy zostają w Polsce|For EU, EEA and Swiss citizens staying in Poland|Für Bürger der EU, des EWR und der Schweiz, die in Polen bleiben|Для громадян ЄС, ЄЕЗ і Швейцарії, які залишаються в Польщі|Для граждан ЕС, ЕЭЗ и Швейцарии, которые остаются в Польше
+Pobyt UE|EU stay|EU-Aufenthalt|Перебування ЄС|Пребывание ЕС
+Wybór lekarza rodzinnego|Choosing a family doctor|Wahl des Hausarztes|Вибір сімейного лікаря|Выбор семейного врача
+Zapis do lekarza podstawowej opieki zdrowotnej|Registering with a primary care doctor|Anmeldung bei einem Arzt der Grundversorgung|Запис до лікаря первинної допомоги|Запись к врачу первичной помощи
+Wybór pielęgniarki rodzinnej|Choosing a family nurse|Wahl der Gemeindeschwester|Вибір сімейної медсестри|Выбор семейной медсестры
+Zapis do pielęgniarki podstawowej opieki zdrowotnej|Registering with a primary care nurse|Anmeldung bei einer Pflegekraft der Grundversorgung|Запис до медсестри первинної допомоги|Запись к медсестре первичной помощи
+Wybór położnej rodzinnej|Choosing a family midwife|Wahl der Hebamme|Вибір сімейної акушерки|Выбор семейной акушерки
+Zapis do położnej podstawowej opieki zdrowotnej|Registering with a primary care midwife|Anmeldung bei einer Hebamme der Grundversorgung|Запис до акушерки первинної допомоги|Запись к акушерке первичной помощи
+Pełnomocnictwo do jednej sprawy w urzędzie skarbowym|Power of attorney for one tax office matter|Vollmacht für eine Sache beim Finanzamt|Довіреність на одну справу в податковій|Доверенность на одно дело в налоговой
+Bezpłatna rehabilitacja z ZUS|Free rehabilitation from ZUS|Kostenlose Reha der ZUS|Безкоштовна реабілітація від ZUS|Бесплатная реабилитация от ZUS
+Spadek lub darowizna od dalszej rodziny i obcych osób|Inheritance or gift from distant relatives and strangers|Erbe oder Schenkung von entfernten Verwandten und Fremden|Спадщина або дарунок від далеких родичів і чужих людей|Наследство или дар от дальних родственников и чужих людей
+Zgoda, żeby ktoś wysyłał e-deklaracje za Ciebie|Consent for someone to send e-returns for you|Zustimmung, dass jemand E-Erklärungen für Sie sendet|Згода, щоб хтось надсилав е-декларації за вас|Согласие, чтобы кто-то отправлял е-декларации за вас
+VAT od nowego auta z Unii|VAT on a new car from the EU|Mehrwertsteuer auf einen Neuwagen aus der EU|ПДВ за нове авто з ЄС|НДС за новый автомобиль из ЕС
+Zgłoszenie wyjazdu za granicę|Reporting departure abroad|Meldung der Ausreise ins Ausland|Повідомлення про виїзд за кордон|Уведомление о выезде за границу
+Wyjazd na stałe lub na dłużej niż # miesięcy|Leaving permanently or for more than # months|Ausreise auf Dauer oder für mehr als # Monate|Виїзд назавжди або більш ніж на # місяців|Выезд навсегда или более чем на # месяцев
+Wyjazd|Departure|Ausreise|Виїзд|Выезд
+Zwolnienie z akcyzy za auto z zagranicy|Excise exemption for a car from abroad|Befreiung von der Verbrauchsteuer für ein Auto aus dem Ausland|Звільнення від акцизу за авто з-за кордону|Освобождение от акциза за автомобиль из-за границы
+Zasiłek macierzyński, rodzicielski i ojcowski|Maternity, parental and paternity benefit|Mutterschafts-, Eltern- und Vaterschaftsgeld|Допомога матері, батькам і батькові при народженні|Пособие матери, родителям и отцу при рождении
+Nowy adres lub numer konta do zwrotu podatku|New address or account number for a tax refund|Neue Adresse oder Kontonummer für die Steuererstattung|Нова адреса або номер рахунку для повернення податку|Новый адрес или номер счёта для возврата налога
+Zasiłek chorobowy z ZUS|Sickness benefit from ZUS|Krankengeld von der ZUS|Лікарняна допомога від ZUS|Больничное пособие от ZUS
+Świadczenie rehabilitacyjne po końcu zasiłku chorobowego|Rehabilitation benefit after sickness benefit ends|Rehabilitationsgeld nach dem Krankengeld|Реабілітаційна допомога після завершення лікарняної|Реабилитационное пособие после окончания больничного
+Wyjazd za granicę na stałe lub na dłużej|Going abroad permanently or for longer|Ausreise auf Dauer oder für länger|Виїзд за кордон назавжди або надовго|Выезд за границу навсегда или надолго
+Pobyt w Polsce obywatela Unii|EU citizen’s stay in Poland|Aufenthalt von EU-Bürgern in Polen|Перебування громадянина ЄС у Польщі|Пребывание гражданина ЕС в Польше
+Pobyt członka rodziny spoza Unii|Stay of a non-EU family member|Aufenthalt eines Angehörigen von außerhalb der EU|Перебування члена сім’ї не з ЄС|Пребывание члена семьи не из ЕС
+Pobyt w Polsce cudzoziemca spoza Unii|Stay of a non-EU foreigner in Poland|Aufenthalt von Ausländern von außerhalb der EU in Polen|Перебування в Польщі іноземця не з ЄС|Пребывание в Польше иностранца не из ЕС
+Opłata zależy od rodzaju zezwolenia|The fee depends on the type of permit|Die Gebühr hängt von der Art der Erlaubnis ab|Плата залежить від виду дозволу|Плата зависит от вида разрешения
+Dziecko urodzone za granicą|Child born abroad|Im Ausland geborenes Kind|Дитина, народжена за кордоном|Ребёнок, родившийся за границей
+Ślub zawarty za granicą|Marriage concluded abroad|Im Ausland geschlossene Ehe|Шлюб, укладений за кордоном|Брак, заключённый за границей
+Rejestracja auta sprowadzonego z Unii|Registering a car brought from the EU|Zulassung eines Autos aus der EU|Реєстрація авто, привезеного з ЄС|Регистрация автомобиля, привезённого из ЕС
+# zł za rejestrację|PLN # for registration|# zł für die Zulassung|# zł за реєстрацію|# zł за регистрацию
+Rejestracja auta sprowadzonego spoza Unii|Registering a car brought from outside the EU|Zulassung eines Autos von außerhalb der EU|Реєстрація авто, привезеного не з ЄС|Регистрация автомобиля, привезённого не из ЕС
+Przeprowadzka do Polski z autem z Unii|Moving to Poland with a car from the EU|Umzug nach Polen mit einem Auto aus der EU|Переїзд до Польщі з авто з ЄС|Переезд в Польшу с автомобилем из ЕС
+# zł za zaświadczenie, bez akcyzy|PLN # for the certificate, no excise duty|# zł für die Bescheinigung, keine Verbrauchsteuer|# zł за довідку, без акцизу|# zł за справку, без акциза
+Przeprowadzka do Polski z autem spoza Unii|Moving to Poland with a car from outside the EU|Umzug nach Polen mit einem Auto von außerhalb der EU|Переїзд до Польщі з авто не з ЄС|Переезд в Польшу с автомобилем не из ЕС
+Bez cła, jeśli spełnisz warunki|No customs duty if you meet the conditions|Ohne Zoll, wenn Sie die Bedingungen erfüllen|Без мита, якщо виконаєте умови|Без пошлины, если выполните условия
+Nowe auto kupione w innym kraju Unii|New car bought in another EU country|Neuwagen aus einem anderen EU-Land|Нове авто, куплене в іншій країні ЄС|Новый автомобиль, купленный в другой стране ЕС
+#% VAT od ceny auta|#% VAT on the car price|#% Mehrwertsteuer auf den Autopreis|#% ПДВ від ціни авто|#% НДС от цены автомобиля
+Auto w darowiźnie|Car received as a gift|Auto als Schenkung|Авто в дарунок|Автомобиль в дар
+Zgłoszenie bezpłatne|Reporting is free|Meldung kostenlos|Повідомлення безкоштовне|Уведомление бесплатно
+Auto w spadku|Inherited car|Geerbtes Auto|Авто у спадок|Автомобиль по наследству
+Tyle co zwykła rejestracja auta|Same as an ordinary car registration|Wie bei einer normalen Zulassung|Стільки ж, як звичайна реєстрація авто|Столько же, сколько обычная регистрация
+Sprzedaż lub oddanie auta|Selling or giving away a car|Auto verkaufen oder verschenken|Продаж або дарування авто|Продажа или дарение автомобиля
+Zagraniczne prawo jazdy: zasady dla różnych krajów|Foreign driving licence: rules for different countries|Ausländischer Führerschein: Regeln nach Land|Іноземні водійські права: правила для різних країн|Иностранные права: правила для разных стран
+Praca za granicą a polski PIT|Work abroad and the Polish tax return|Arbeit im Ausland und die polnische Steuererklärung|Робота за кордоном і польський PIT|Работа за границей и польский PIT
+Podatek od sprzedaży mieszkania|Tax on the sale of a flat|Steuer auf den Wohnungsverkauf|Податок з продажу квартири|Налог с продажи квартиры
+#% zysku ze sprzedaży|#% of the profit from the sale|#% des Verkaufsgewinns|#% прибутку від продажу|#% прибыли от продажи
+Pełnomocnik w urzędzie skarbowym|Representative at the tax office|Bevollmächtigter beim Finanzamt|Представник у податковій|Представитель в налоговой
+# zł za PPS-#|PLN # for PPS-#|# zł für PPS-#|# zł за PPS-#|# zł за PPS-#
+Zmiana adresu lub konta w urzędzie skarbowym|Changing your address or account at the tax office|Adresse oder Konto beim Finanzamt ändern|Зміна адреси чи рахунку в податковій|Изменение адреса или счёта в налоговой
+Zasiłek macierzyński i rodzicielski|Maternity and parental benefit|Mutterschafts- und Elterngeld|Допомога матері та батькам|Пособие матери и родителям
+Renta wdowia|Widow’s pension|Witwenrente|Вдовина пенсія|Вдовья пенсия
+Kapitał początkowy|Initial capital|Anfangskapital|Початковий капітал|Начальный капитал
+Przeliczenie emerytury lub renty|Recalculating a pension|Rente neu berechnen|Перерахунок пенсії|Перерасчёт пенсии
+#+ dla osoby niesamodzielnej|#+ for a person unable to live independently|#+ für pflegebedürftige Personen|#+ для несамостійної особи|#+ для несамостоятельного человека
+Bezpłatnie, razem z dojazdem, noclegiem i jedzeniem|Free, including travel, accommodation and meals|Kostenlos, mit Anreise, Unterkunft und Essen|Безкоштовно, разом із дорогою, житлом і харчуванням|Бесплатно, вместе с дорогой, жильём и питанием
+Pełnomocnik w ZUS|Representative at ZUS|Bevollmächtigter bei der ZUS|Представник у ZUS|Представитель в ZUS
+Bezpłatnie dwa razy w roku|Free twice a year|Zweimal im Jahr kostenlos|Безкоштовно двічі на рік|Бесплатно два раза в год
+Zakończenie budowy domu|Completing a house|Fertigstellung eines Hauses|Завершення будівництва будинку|Завершение строительства дома
+Odzyskanie długu przez komornika|Recovering a debt through a bailiff|Schulden über den Gerichtsvollzieher eintreiben|Повернення боргу через виконавця|Взыскание долга через исполнителя
+Zwykle płaci dłużnik|The debtor usually pays|Meist zahlt der Schuldner|Зазвичай платить боржник|Обычно платит должник
+Zwrot zakupów z internetu|Returning online purchases|Rückgabe von Online-Käufen|Повернення покупок з інтернету|Возврат покупок из интернета
+Krok po kroku|Step by step|Schritt für Schritt|Крок за кроком|Шаг за шагом
+Skąd jest ten wzór|Where this form comes from|Woher dieses Formular stammt|Звідки цей бланк|Откуда этот бланк
+Skąd są te informacje|Where this information comes from|Woher diese Angaben stammen|Звідки ця інформація|Откуда эта информация
+Źródło|Source|Quelle|Джерело|Источник
+Wersja|Version|Fassung|Версія|Версия
+Ostatnio porównane ze źródłem|Last compared with the source|Zuletzt mit der Quelle verglichen|Востаннє звірено з джерелом|Последняя сверка с источником
+Otwórz oryginalny druk|Open the original form|Originalformular öffnen|Відкрити оригінальний бланк|Открыть оригинальный бланк
+Zameldowanie, dowód, wyjazd, cudzoziemcy|Registration, ID card, leaving Poland, foreigners|Anmeldung, Ausweis, Ausreise, Ausländer|Реєстрація, посвідчення, виїзд, іноземці|Регистрация, удостоверение, выезд, иностранцы
+Rejestracja, auto z zagranicy, prawo jazdy|Registration, car from abroad, driving licence|Zulassung, Auto aus dem Ausland, Führerschein|Реєстрація, авто з-за кордону, права|Регистрация, автомобиль из-за границы, права
+Zasiłki, emerytura, renta, lekarz rodzinny|Benefits, pensions, family doctor|Leistungen, Rente, Hausarzt|Допомоги, пенсія, сімейний лікар|Пособия, пенсия, семейный врач
+Pozwolenie, zgłoszenie robót, koniec budowy|Permit, notifying works, completion|Genehmigung, Bauanzeige, Fertigstellung|Дозвіл, повідомлення про роботи, завершення|Разрешение, уведомление о работах, завершение
+Zwrot zakupów, komornik|Returning purchases, bailiff|Käufe zurückgeben, Gerichtsvollzieher|Повернення покупок, виконавець|Возврат покупок, исполнитель

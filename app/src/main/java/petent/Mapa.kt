@@ -57,7 +57,6 @@ import androidx.compose.ui.viewinterop.AndroidView
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
-import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
@@ -86,10 +85,14 @@ import kotlin.math.abs
 fun adresPocztowy(u: Urzad) = listOf(u.adres, "${u.kod} ${u.miasto}".trim()).filter { it.isNotBlank() }.joinToString(", ")
 fun prowadz(c: android.content.Context, u: Urzad) = otworz(c, Intent(Intent.ACTION_VIEW, Uri.parse("https://www.google.com/maps/dir/?api=1&destination=" + Uri.encode(adresPocztowy(u)))))
 
-/** Dokładne punkty z usługi adresowej, po osiem naraz. Bez sieci zostają środki miejscowości. */
-private suspend fun dokladnie(m: Magazyn, l: List<Urzad>) = withContext(Dispatchers.IO) {
-    try { l.chunked(8).forEach { cz -> cz.map { u -> async { m.polozenia.ustal(u) } }.awaitAll() } } catch (e: CancellationException) { throw e } catch (_: Exception) { }
-    try { m.polozenia.zapisz() } catch (_: java.io.IOException) { }
+/** Po osiem naraz. Błąd łapiemy przy każdym zapytaniu, bo jeden nieobsłużony przerywa wszystkie i zamyka aplikację. Gdy cała ósemka zawiedzie, serwer nie działa i nie pytamy dalej. */
+suspend fun <T> poOsiem(l: List<T>, zapytaj: (T) -> Unit) = withContext(Dispatchers.IO) {
+    for (cz in l.chunked(8)) if (cz.map { async { try { zapytaj(it); true } catch (_: Exception) { false } } }.awaitAll().none { it }) break
+}
+/** Dokładne punkty z usługi adresowej. Bez sieci zostają środki miejscowości. */
+private suspend fun dokladnie(m: Magazyn, l: List<Urzad>) {
+    poOsiem(l) { m.polozenia.ustal(it) }
+    withContext(Dispatchers.IO) { try { m.polozenia.zapisz() } catch (_: java.io.IOException) { } }
 }
 /** Użytkownik na środku, a wokół tyle mapy, żeby zmieściły się podane punkty. */
 fun kadrWokol(ja: Punkt, punkty: List<Punkt>): LatLngBounds {
