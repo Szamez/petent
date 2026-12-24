@@ -19,11 +19,14 @@ import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.ime
+import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -55,6 +58,7 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.MenuDefaults
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
@@ -83,7 +87,12 @@ import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.vector.path
+import androidx.compose.ui.layout.boundsInWindow
+import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
@@ -97,6 +106,8 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.DpOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
@@ -152,13 +163,26 @@ private fun nieznany(c: android.content.Context) = android.widget.Toast.makeText
 
 /** Lista rozwijana na całą szerokość: na telefonie widać wszystkie możliwości naraz, bez przesuwania w bok. */
 @Composable fun Rozwijana(nazwa: String, wybrana: String, opcje: List<Pair<String, String>>, zmien: (String) -> Unit) = BoxWithConstraints(Modifier.fillMaxWidth()) {
-    var otwarta by remember { mutableStateOf(false) }; val szer = maxWidth
-    Surface({ otwarta = true }, Modifier.fillMaxWidth().semantics { role = Role.DropdownList; contentDescription = t(nazwa) + ": " + t(opcje.first { it.first == wybrana }.second) }, shape = MaterialTheme.shapes.medium, color = Color.Transparent, border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)) {
+    var otwarta by remember { mutableStateOf(false) }; val szer = maxWidth; var dol by remember { mutableStateOf(0f) }; val skupienie = LocalFocusManager.current; val klawiatura = WindowInsets.ime.getBottom(LocalDensity.current) > 0
+    val pod = with(LocalDensity.current) { (LocalWindowInfo.current.containerSize.height - dol - WindowInsets.navigationBars.getBottom(this)).toDp() } - 56.dp     // miejsce pod polem; 48 dp to margines, którego pilnuje DropdownMenu
+    Surface({ skupienie.clearFocus(); otwarta = true }, Modifier.fillMaxWidth().onGloballyPositioned { dol = it.boundsInWindow().bottom }.semantics { role = Role.DropdownList; contentDescription = t(nazwa) + ": " + t(opcje.first { it.first == wybrana }.second) }, shape = MaterialTheme.shapes.medium, color = Color.Transparent, border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)) {
         Row(Modifier.heightIn(56.dp).padding(16.dp, 8.dp, 12.dp, 8.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
             Text(opcje.first { it.first == wybrana }.second, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall); Icon(Icons.Filled.KeyboardArrowDown, null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }
-    DropdownMenu(otwarta, { otwarta = false }, Modifier.width(szer)) { opcje.forEach { (k, n) -> DropdownMenuItem({ Text(n, style = MaterialTheme.typography.bodyLarge) }, { otwarta = false; zmien(k) }, Modifier.semantics { selected = k == wybrana }, trailingIcon = if (k == wybrana) ({ Icon(Icons.Filled.Check, null) }) else null) } }
+    // z otwartą klawiaturą lista ustawiłaby się na górze ekranu i zakryła pole
+    ListaWyboru(otwarta && !klawiatura, { otwarta = false }, wybrana, opcje, Modifier.width(szer).heightIn(max = if (pod >= 400.dp) pod else Dp.Unspecified), { Text(it, style = MaterialTheme.typography.bodyLarge) }, zmien)
+}
+
+/** Okno wyboru z ramką i jaśniejszym tłem, żeby nie zlewało się z ekranem pod spodem, i z linią między pozycjami. */
+@Composable private fun ListaWyboru(otwarta: Boolean, zamknij: () -> Unit, wybrana: String, opcje: List<Pair<String, String>>, m: Modifier = Modifier, napis: @Composable (String) -> Unit, zmien: (String) -> Unit) = MaterialTheme.colorScheme.let { kol ->
+    DropdownMenu(otwarta, zamknij, m, DpOffset(0.dp, 6.dp), shape = MaterialTheme.shapes.medium, containerColor = kol.surfaceContainerHighest, shadowElevation = 12.dp, border = BorderStroke(1.5.dp, kol.outline)) {
+        opcje.forEachIndexed { i, (k, n) ->
+            if (i > 0) HorizontalDivider(color = kol.outline.copy(alpha = .45f))
+            DropdownMenuItem({ napis(n) }, { zamknij(); zmien(k) }, Modifier.background(if (k == wybrana) kol.primaryContainer else Color.Transparent).semantics { selected = k == wybrana }, contentPadding = PaddingValues(16.dp, 0.dp),
+                colors = if (k == wybrana) MenuDefaults.itemColors(textColor = kol.onPrimaryContainer, trailingIconColor = kol.onPrimaryContainer) else MenuDefaults.itemColors(), trailingIcon = if (k == wybrana) ({ Icon(Icons.Filled.Check, null) }) else null)
+        }
+    }
 }
 
 private const val DRUK_PO_POLSKU = "Druk zostaje po polsku, bo taki przyjmuje urząd. Przetłumaczone są objaśnienia."
@@ -167,7 +191,7 @@ private const val DRUK_PO_POLSKU = "Druk zostaje po polsku, bo taki przyjmuje ur
     var otwarty by remember { mutableStateOf(false) }; val app = LocalContext.current.applicationContext; val kod = Jezyk.teraz.kod
     Box {
         OutlinedButton({ otwarty = true }, Modifier.semantics { contentDescription = t("Język") + ": " + JEZYKI[kod] }, contentPadding = PaddingValues(if (krotko) 12.dp else 20.dp, 8.dp)) { Surowy(if (krotko) kod.uppercase() else JEZYKI.getValue(kod), style = MaterialTheme.typography.titleSmall) }
-        DropdownMenu(otwarty, { otwarty = false }) { JEZYKI.forEach { (k, n) -> DropdownMenuItem({ Surowy(n, style = MaterialTheme.typography.bodyLarge) }, { otwarty = false; app.getSharedPreferences("petent", 0).edit().putString("jezyk", k).apply(); (app as Aplikacja).jezyk(k) }, trailingIcon = if (k == kod) ({ Icon(Icons.Filled.Check, null) }) else null) } }
+        ListaWyboru(otwarty, { otwarty = false }, kod, JEZYKI.toList(), napis = { Surowy(it, style = MaterialTheme.typography.bodyLarge) }) { k -> app.getSharedPreferences("petent", 0).edit().putString("jezyk", k).apply(); (app as Aplikacja).jezyk(k) }
     }
 }
 

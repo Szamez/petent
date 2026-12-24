@@ -14,9 +14,9 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material.icons.filled.LocationOn
 import androidx.compose.material.icons.filled.Notifications
-import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material3.Badge
 import androidx.compose.material3.BadgedBox
 import androidx.compose.material3.MaterialTheme
@@ -37,6 +37,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.focus.focusTarget
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.input.pointer.PointerEventPass
@@ -96,7 +97,8 @@ enum class Zakladka(val nazwa: String, val ikona: ImageVector) { SPRAWY("Sprawy"
     val idz: (String) -> Unit = { if (stos.lastOrNull() != it) { ruch = 1; stos = stos + it } }
     val wroc = { if (stos.isNotEmpty()) { ruch = -1; pamiec.removeState(stos.last()); stos = stos.dropLast(1) } }
     BackHandler(stos.isNotEmpty() || zakladka != Zakladka.SPRAWY) { if (stos.isNotEmpty()) wroc() else zakladka = Zakladka.SPRAWY }
-    Przejscie(stos.lastOrNull(), { _, _ -> ruch }, Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) { e -> if (e != null) { pamiec.SaveableStateProvider(e) {
+    // focusTarget: na Androidzie 8 pierwszy skupiałby się sam na wyszukiwarce i otwierał klawiaturę
+    Przejscie(stos.lastOrNull(), { _, _ -> ruch }, Modifier.focusTarget().fillMaxSize().background(MaterialTheme.colorScheme.background)) { e -> if (e != null) { pamiec.SaveableStateProvider(e) {
         val id = e.substringAfter(':')
         when (e.substringBefore(':')) {
             "kat" -> EkranKategorii(m, id, idz, wroc)
