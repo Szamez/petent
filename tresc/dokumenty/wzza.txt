@@ -60,3 +60,14 @@ przygotuj: AKC-US z wpisanym tytułem zwolnienia; dowód rejestracyjny; umowa lu
 4:3 | Kraj | Kraj, z którego się przeprowadzasz, np. Szwecja. | | tekst
 4:4 | Kiedy kupiłeś auto | Data z umowy lub faktury. | umowa lub faktura | data
 4:5 | Podpis pod oświadczeniem | Czytelny podpis długopisem. Wypełnij tylko przy przeprowadzce. | | podpis
+1:7 | Kraj | Np. POLSKA. | | tekst
+1:8 | Województwo | Np. MAŁOPOLSKIE. | | tekst
+1:9 | Powiat | W mieście na prawach powiatu wpisz nazwę miasta. | | tekst
+1:10 | Gmina | Gmina, w której mieszkasz. | | tekst
+1:11 | Ulica | Bez skrótu „ul.”. | | tekst
+1:12 | Numer domu | Np. 12A. | | tekst
+2:0 | Numer mieszkania | W domu jednorodzinnym zostaw puste. | | tekst
+2:1 | Miejscowość | Miejscowość, w której mieszkasz. | | tekst
+2:2 | Kod pocztowy | Pięć cyfr. | | kod
+2:4 | Telefon | Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje. | | tel
+2:5 | E-mail | Nie musisz go podawać. | | email

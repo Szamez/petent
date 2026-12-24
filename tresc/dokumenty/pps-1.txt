@@ -30,3 +30,7 @@ E/1 | Dalsze pełnomocnictwo | Zaznacz „tak”, jeśli pełnomocnik może prze
 79 | Opłata skarbowa | Zaznacz, czy dołączasz dowód wpłaty, czy doniesiesz go później.
 80 | Zwolnienie z opłaty | Zaznacz, jeśli nie musisz płacić, np. gdy pełnomocnikiem jest małżonek, rodzic lub dziecko.
 81 | Inne załączniki | Wymień, co jeszcze dołączasz. Możesz zostawić puste.
+36,59 | Kraj
+E/73 | Stanowisko
+76 | Uwierzytelnienie odpisu
+77 | Podpis pełnomocnika

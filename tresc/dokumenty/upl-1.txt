@@ -34,3 +34,8 @@ przygotuj: PESEL swój i pełnomocnika; adres pełnomocnika
 56-58 | | Wypełnia adwokat, radca prawny lub doradca podatkowy.
 -5
 + 1 10.85 30.35 1.4 1.0 ptak | Drugi Urząd Skarbowy Warszawa-Śródmieście | Tylko dla firm zagranicznych. Zostaw puste.
+1 | PESEL lub NIP
+25 | Paszport lub inny dokument pełnomocnika
+46,50,54 | Podpis
+56 | Uwierzytelnienie odpisu
+57 | Podpis pełnomocnika

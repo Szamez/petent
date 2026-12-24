@@ -46,3 +46,17 @@ przygotuj: PESEL swój i darczyńcy lub zmarłego; umowa darowizny albo postanow
 96 | Czysta wartość | Wartość majątku minus Twoja część długów. | kalkulator | kwota
 97 | Kim był dla Ciebie zbywca | Np. „wujek”, „kuzynka” albo „osoba obca”. Od tego zależy podatek.
 98,99 | | Majątek od tej samej osoby z ostatnich 5 lat. Jeśli nic nie było, zostaw puste.
+51/1 | Spółdzielcze mieszkanie: metraż | Powierzchnia w metrach kwadratowych. Wypełnij tylko, jeśli ten wiersz Cię dotyczy.
+51/2,56/2,61/2,66/3,72/3 | Numer księgi wieczystej | Znajdziesz go w akcie notarialnym. Wypełnij tylko, jeśli ten wiersz Cię dotyczy. | akt notarialny
+56/1 | Mieszkanie własnościowe: metraż | Powierzchnia w metrach kwadratowych. Wypełnij tylko, jeśli ten wiersz Cię dotyczy.
+56/3 | Numer księgi wieczystej gruntu | Znajdziesz go w akcie notarialnym. Wypełnij tylko, jeśli ten wiersz Cię dotyczy. | akt notarialny
+61/1 | Pusta działka: powierzchnia | Powierzchnia gruntu. Wypełnij tylko, jeśli ten wiersz Cię dotyczy.
+66/1 | Dom: metraż | Powierzchnia użytkowa domu. Wypełnij tylko, jeśli ten wiersz Cię dotyczy.
+66/2 | Dom: powierzchnia działki | Powierzchnia gruntu pod domem i wokół niego. Wypełnij tylko, jeśli ten wiersz Cię dotyczy.
+72/1 | Gospodarstwo rolne: powierzchnia | Łączna powierzchnia gospodarstwa. Wypełnij tylko, jeśli ten wiersz Cię dotyczy.
+72/2 | Dom w gospodarstwie: metraż | Powierzchnia użytkowa domu. Wypełnij tylko, jeśli ten wiersz Cię dotyczy.
+78/1 | Marka auta | Wypełnij tylko, jeśli ten wiersz Cię dotyczy. | dowód rejestracyjny
+78/2 | Typ auta | Wypełnij tylko, jeśli ten wiersz Cię dotyczy. | dowód rejestracyjny
+78/3 | Model auta | Wypełnij tylko, jeśli ten wiersz Cię dotyczy. | dowód rejestracyjny
+78/4 | Numer rejestracyjny | Wypełnij tylko, jeśli ten wiersz Cię dotyczy. | dowód rejestracyjny
+78/5 | Rok produkcji auta | Wypełnij tylko, jeśli ten wiersz Cię dotyczy. | dowód rejestracyjny

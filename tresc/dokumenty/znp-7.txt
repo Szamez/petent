@@ -16,3 +16,5 @@ przygotuj: PESEL; numer konta; zaświadczenie o stanie zdrowia OL-9 od lekarza; 
 2:30,2:31 | | Odpowiadają tylko marynarze. Jeśli Cię to nie dotyczy, zostaw puste.
 3:0-3:21,4:0-4:3 | | Tę część wypełnia pracodawca lub inny płatnik składek.
 + 2 43 87 49.5 4.3 podpis | Podpis | Czytelny podpis długopisem.
+4:1 | Koniec po 182 dniach
+4:2 | Koniec po 270 dniach

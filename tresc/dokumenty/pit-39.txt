@@ -25,3 +25,4 @@ przygotuj: akty notarialne kupna i sprzedaży; faktury za remont; numer KRS orga
 + 1 45.50 38.55 1.4 1.0 ptak | Zwykła korekta | Zaznacz tylko, jeśli sam poprawiasz wcześniejsze zeznanie.
 + 1 45.50 40.35 1.4 1.0 ptak | Korekta na wezwanie | Rzadki przypadek, zwykle puste. Dotyczy zawiadomienia z urzędu o unikaniu opodatkowania.
 + 2 88.35 54.85 1.4 1.0 ptak | Wyrażam zgodę | Zaznacz, jeśli organizacja może się dowiedzieć, że to Ty przekazałeś jej 1,5%.
+24 | Strata

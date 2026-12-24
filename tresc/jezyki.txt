@@ -3391,3 +3391,1236 @@ Samo pismo wysyłasz do sklepu|You send the letter itself to the shop|Das Schrei
 Nie zwrócisz m.in. rzeczy robionych na zamówienie, szybko psujących się i rozpakowanych kosmetyków|You cannot return, among others, custom-made items, perishable goods and opened cosmetics|Nicht zurückgeben können Sie u. a. Maßanfertigungen, Verderbliches und geöffnete Kosmetik|Не повернете, зокрема, речі на замовлення, швидкопсувні та розпаковану косметику|Нельзя вернуть, в частности, вещи на заказ, скоропортящиеся и вскрытую косметику
 Ta zasada nie działa przy zakupie w sklepie stacjonarnym ani od osoby prywatnej|This rule does not apply to purchases in a physical shop or from a private person|Das gilt nicht für Käufe im Laden oder von Privatpersonen|Це правило не діє при купівлі в звичайному магазині чи в приватної особи|Это правило не действует при покупке в обычном магазине или у частного лица
 Wyślij pismo na adres e-mail sklepu i zachowaj kopię|Send the letter to the shop’s e-mail address and keep a copy|Senden Sie das Schreiben an die E-Mail-Adresse des Shops und behalten Sie eine Kopie|Надішліть лист на електронну адресу магазину й збережіть копію|Отправьте письмо на электронный адрес магазина и сохраните копию
+Identyfikator podatkowy NIP/numer PESEL|Tax ID NIP / PESEL number
+Nr dokumentu|Document number
+Wypełnia urząd|Filled in by the office
+Nic tu nie wpisuj|Do not write anything here
+Status|Status
+Numer formularza|Form number
+Wypełnij tylko, gdy auto ma więcej niż czterech właścicieli|Fill in only if the car has more than four owners
+Naczelnik urzędu skarbowego|Head of the tax office
+Urząd skarbowy właściwy dla miejsca, do którego trafiło auto, zwykle dla Twojego adresu|The tax office for the place the car was brought to, usually for your address
+korekta deklaracji|correction of the return
+Skąd się wzięło auto|Where the car came from
+Auto kupione w innym kraju Unii to pierwszy kwadrat|A car bought in another EU country is the first square
+auto kupione w innym kraju Unii|car bought in another EU country
+przeróbka pojazdu na auto osobowe|vehicle converted into a passenger car
+auto w Polsce bez zapłaconej akcyzy|car in Poland without excise duty paid
+Osoba prywatna zaznacza „osoba fizyczna”|A private person ticks “osoba fizyczna”
+firma lub organizacja|company or organisation
+Nazwisko i pierwsze imię, a przy firmie pełna nazwa|Surname and first name, or the full name of a company
+Status podatnika|Taxpayer status
+Kupiłeś auto sam?|Did you buy the car alone?
+Zaznacz „inny”|Tick “inny”
+Macie je na spółkę?|Do you own it with someone?
+Zaznacz „współwłaściciel”|Tick “współwłaściciel”
+współwłaściciel|co-owner
+podmiot z art. # ust. #a ustawy|entity under art. # par. #a of the Act
+inny, np. jedyny właściciel|other, e.g. sole owner
+Liczba pozostałych współwłaścicieli|Number of other co-owners
+Ilu właścicieli ma auto oprócz Ciebie|How many owners the car has besides you
+Jeśli tylko Ty, zostaw puste|If only you, leave empty
+Nazwa pełna / Nazwisko, pierwsze imię|Full name / Surname, first name
+Identyfikator podatkowy NIP /numer PESEL|Tax ID NIP / PESEL number
+Podatek ze wszystkich aut|Tax on all cars
+Przepisz kwotę z pola #|Copy the amount from field #
+Zwolnienia i obniżenia|Exemptions and reductions
+Kwota, o którą zmniejsza się podatek|Amount by which the tax is reduced
+Podatek akcyzowy do zapłaty|Excise duty to pay
+Stan auta|Condition of the car
+Dopisz „nowy” albo „używany”|Add “nowy” (new) or “używany” (used)
+Drugie słowo skreśl na wydruku|Cross out the other word on the printout
+Marka|Make
+Pole D.# w zagranicznym dowodzie rejestracyjnym|Field D.# in the foreign registration certificate
+Model|Model
+dowód rejestracyjny lub umowa|registration certificate or contract
+Moc silnika w kW|Engine power in kW
+Pole P.# w dowodzie rejestracyjnym|Field P.# in the registration certificate
+Pojemność silnika w cm³|Engine capacity in cm³
+Od niej zależy stawka|The rate depends on it
+Auto elektryczne: wpisz #|Electric car: enter #
+Przebieg w km|Mileage in km
+Zaokrąglij do pełnego tysiąca, np. # # km to # #|Round to a full thousand, e.g. # # km to # #
+licznik auta|the car’s odometer
+Skrzynia biegów|Gearbox
+Wybierz właściwą|Choose the right one
+Drugą aplikacja przekreśli|The app will cross out the other
+manualna|manual
+automatyczna|automatic
+Sposób napędu|Fuel type
+Wpisz, na co jeździ auto, np.|Enter what the car runs on, e.g.
+„benzyna”|“benzyna” (petrol)
+Na wydruku skreśl pozostałe|Cross out the rest on the printout
+dowód rejestracyjny, pole P.#|registration certificate, field P.#
+Stan techniczny|Technical condition
+Wpisz „nieuszkodzony” albo opisz uszkodzenie|Enter “nieuszkodzony” (undamaged) or describe the damage
+umowa lub opinia rzeczoznawcy|contract or expert’s opinion
+Rodzaj nadwozia|Body type
+Wpisz np.|Enter e.g.
+„kombi” albo „sedan”|“kombi” (estate) or “sedan”
+Numer faktury|Invoice number
+Jeśli masz fakturę, wpisz jej numer|If you have an invoice, enter its number
+Przy umowie sprzedaży zostaw puste i skreśl resztę|With a sale contract leave it empty and cross out the rest
+faktura lub umowa|invoice or contract
+Data przywiezienia auta|Date the car was brought in
+Dzień, w którym auto wjechało do Polski|The day the car entered Poland
+Od niego liczą się terminy|Deadlines are counted from it
+bilet promowy, paragon lub inny ślad daty|ferry ticket, receipt or other proof of the date
+Podstawa opodatkowania|Tax base
+Cena z umowy przeliczona na złote, bez VAT i akcyzy|Price from the contract converted into złoty, without VAT and excise duty
+Musi odpowiadać wartości rynkowej auta|It must match the car’s market value
+Podatek akcyzowy|Excise duty
+Podstawa pomnożona przez stawkę, w pełnych złotych|The base multiplied by the rate, in full złoty
+Stawka podatku|Tax rate
+#% dla silnika do # cm³ albo #% dla większego|#% for an engine up to # cm³ or #% for a larger one
+pojemność silnika|engine capacity
+Stawka podatku (drugie auto)|Tax rate (second car)
+Wypełnij tylko przy drugim aucie|Fill in only for a second car
+Razem podatek akcyzowy|Total excise duty
+Upoważnienie od współwłaścicieli|Authorisation from the co-owners
+Zaznacz tylko, gdy auto ma kilku właścicieli, a deklarację składasz za wszystkich|Tick only if the car has several owners and you file the return for all of them
+Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia oświadczam, że zostałem upoważniony przez pozostałych|Aware of criminal liability for a false statement, I declare that the others have authorised me
+Podpis podatnika lub osoby reprezentującej podatnika|Signature of the taxpayer or their representative
+Telefon lub e-mail|Phone or e-mail
+Nieobowiązkowe, ale urząd szybciej wyjaśni z Tobą drobny błąd|Optional, but the office can clear up a small mistake with you faster
+Adnotacje urzędowe|Official notes
+Sąd, przy którym działa komornik|Court where the bailiff works
+Znajdziesz go na stronie kancelarii|You will find it on the bailiff’s website
+Imię, nazwisko i adres kancelarii|First name, surname and office address
+Komu są winni|Who is owed
+Twoje imię i nazwisko albo nazwa firmy|Your first name and surname or company name
+Twój adres|Your address
+Ulica, numer, kod i miejscowość|Street, number, postcode and town
+PESEL lub NIP|PESEL or NIP
+Twój PESEL, a przy firmie NIP lub numer KRS|Your PESEL, or NIP or KRS number for a company
+Adres do listów|Address for letters
+Wypełnij tylko, jeśli jest inny niż adres zamieszkania|Fill in only if it differs from your home address
+Numer konta|Account number
+Konto, na które komornik ma przelać pieniądze|The account the bailiff should transfer the money to
+Osoba, która działa za Ciebie, np. adwokat|A person acting for you, e.g. a lawyer
+Adres pełnomocnika|Representative’s address
+Wypełnij tylko, jeśli ktoś działa za Ciebie|Fill in only if someone acts for you
+Kto nie płaci|Who does not pay
+Imię i nazwisko albo nazwa dłużnika|Debtor’s first name and surname or name
+wyrok|judgment
+Adres dłużnika|Debtor’s address
+Najnowszy adres, jaki znasz|The latest address you know
+Wyrok lub nakaz zapłaty|Judgment or payment order
+Nazwa sądu, data i sygnatura akt|Court name, date and case number
+Klauzula wykonalności|Enforcement clause
+Data klauzuli i sąd, który ją nadał|Date of the clause and the court that issued it
+wyrok z klauzulą|judgment with the clause
+Kwota długu|Amount owed
+Kwota zasądzona w wyroku, bez odsetek i kosztów|Amount awarded in the judgment, without interest and costs
+Odsetki od dnia|Interest from
+Przepisz datę z wyroku|Copy the date from the judgment
+Odsetki do dnia|Interest until
+Zwykle „dnia zapłaty”|Usually “dnia zapłaty” (the day of payment)
+Rodzaj odsetek|Type of interest
+Przepisz z wyroku, np.|Copy from the judgment, e.g.
+„ustawowe za opóźnienie od kwoty # zł”|“ustawowe za opóźnienie od kwoty # zł”
+Kwota kosztów procesu zasądzona w wyroku|Court costs awarded in the judgment
+Koszty klauzuli|Clause costs
+Koszty nadania klauzuli|Costs of issuing the enforcement clause
+Jeśli ich nie było, zostaw puste|If there were none, leave empty
+Inne należności|Other amounts due
+koszty zastępstwa w egzekucji|costs of representation in enforcement
+Jeśli ich nie ma, zostaw puste|If there are none, leave empty
+Coś innego niż pieniądze|Something other than money
+wydanie rzeczy albo opróżnienie mieszkania|handing over an item or vacating a flat
+Przy zwykłym długu zostaw puste|For an ordinary debt leave empty
+Nieruchomość dłużnika|Debtor’s property
+Adres i numer księgi wieczystej, jeśli komornik ma zająć dom lub działkę|Address and land register number, if the bailiff should seize a house or plot
+Inny majątek|Other assets
+konto w banku, pensja, samochód albo emerytura|bank account, salary, car or pension
+Napisz, gdzie dłużnik pracuje|Write where the debtor works
+Tylko wskazany majątek?|Only the listed assets?
+Skreśl „tak”, jeśli komornik ma szukać też innego majątku|Cross out “tak” if the bailiff should also look for other assets
+To zwykle lepszy wybór|This is usually the better choice
+Inne załączniki|Other attachments
+pełnomocnictwo albo wybór komornika spoza rejonu|power of attorney or choice of a bailiff from outside the area
+„Kraków, # stycznia #”|“Kraków, # stycznia #”
+Płeć (K-kobieta/ M-mężczyzna)|Sex (K – female / M – male)
+Ustalenie kapitału początkowego|Calculation of the initial capital
+Dokumenty są już w ZUS|The documents are already at ZUS
+Wpisz rok, jeśli dokumenty złożyłeś wcześniej razem z innym wnioskiem|Enter the year if you filed the documents earlier with another application
+Emeryturę|Retirement pension
+Rentę z tytułu niezdolności do pracy|Disability pension
+Podaj placówkę ZUS, w której złożyłeś wniosek, oraz numer sprawy|Give the ZUS branch where you applied and the case number
+Ponowne ustalenie kapitału początkowego|Recalculation of the initial capital
+Rodzaj i numer świadczenia|Type and number of the benefit
+Przepisz z decyzji ZUS, np.|Copy from the ZUS decision, e.g.
+„emerytura” i numer|“emerytura” (pension) and the number
+decyzja ZUS|ZUS decision
+Z uwzględnieniem składek zapisanych na moim koncie po przyznaniu lub ostatnim…|Including contributions recorded on my account after the benefit was granted or last…
+Z uwzględnieniem przeliczonego kapitału początkowego|Including the recalculated initial capital
+Poprzez doliczenie okresów składkowych lub przebytych przed przyznaniem…|By adding contribution periods or those completed before the benefit was granted…
+Poprzez przyjęcie zarobków|By taking into account earnings
+Pozwalających na ustalenie najkorzystniejszej kwoty świadczenia|Giving the highest benefit amount
+Ze wskazanych lat|From the years indicated
+Lata do przeliczenia|Years for the recalculation
+„# kolejnych lat #–#”|“# kolejnych lat #–#”
+Z uwzględnieniem wynagrodzenia minimalnego za okresy, w których pozostawałem w…|Including the minimum wage for periods in which I was in…
+Poprzez doliczenie dodatkowego składnika wynagrodzenia należnego za okres, z…|By adding an extra pay component due for the period from…
+Z uwzględnieniem w podstawie wymiaru świadczenia zagranicznych okresów…|Including foreign periods in the benefit base…
+Przyznanego przez zagraniczną instytucję|Granted by a foreign institution
+Wpisz rodzaj i numer świadczenia oraz nazwę państwa i instytucji, która wydała…|Enter the benefit type and number, and the country and institution that issued…
+Wpisz rodzaj i numer świadczenia oraz nazwę państwa i instytucji, która wydała decyzję, a także sposób ponownego obliczenia świadczenia|Enter the benefit type and number, the country and institution that issued the decision, and how the benefit should be recalculated
+Nazwa państwa UE / EFTA / Wielka Brytania|Name of the EU / EFTA country / United Kingdom
+Nazwa państwa, z którym Polska zawarła dwustronną umowę o zabezpieczeniu…|Name of a country with which Poland has a bilateral social security agreement…
+Z zastosowaniem najkorzystniejszego średniego dalszego trwania życia|Using the most favourable average life expectancy
+W inny sposób|In another way
+Podaj sposób ponownego obliczenia świadczenia|Say how the benefit should be recalculated
+Obliczenie wysokości emerytury według nowych zasad|Calculation of the pension under the new rules
+Przyjęcie do obliczenia świadczenia przeciętnego wynagrodzenia za okresy…|Using the average wage to calculate the benefit for periods…
+Dostarczę dodatkowe dokumenty do wniosku|I will deliver additional documents for the application
+Wpisz, jakie dokumenty dostarczysz do ZUS|Enter which documents you will deliver to ZUS
+Na moim koncie na Platformie Usług Elektronicznych (PUE ZUS/eZUS)|On my account on the Electronic Services Platform (PUE ZUS/eZUS)
+Data śmierci|Date of death
+Osoba zmarła miała przyznane świadczenie lub złożyła wniosek|The deceased had a benefit or had applied for one
+Osoba zmarła miała przyznane świadczenie lub złożyła wniosek #. o świadczenie, do którego nie zostało ustalone prawo|The deceased had a benefit or had applied for one #. for a benefit to which the right had not been established
+Inne świadczenie|Other benefit
+Podaj nazwę i adres instytucji|Give the name and address of the institution
+jeśli go znasz|if you know it
+Jeśli zaznaczasz „inne świadczenie”, wpisz dodatkowo, jakie to świadczenie|If you tick “inne świadczenie” (other benefit), also enter what it is
+Wypadku przy pracy|An accident at work
+Wypadku w drodze do pracy lub z pracy|An accident on the way to or from work
+Choroby zawodowej|An occupational disease
+Czy w sprawie wypadku było prowadzone dochodzenie|Was there an investigation into the accident
+Podaj organ prowadzący dochodzenie (np. prokuratura, policja) i sygnaturę akt –…|Give the body running the investigation (e.g. prosecutor, police) and the case number –…
+Jeśli TAK, podaj organ prowadzący dochodzenie (np. prokuratura, policja) i sygnaturę akt|If YES, give the body running the investigation (e.g. prosecutor, police) and the case number
+jeżeli osoba zmarła nie miała ustalonego|if the deceased had not established
+Osoba zmarła miała okresy ubezpieczenia/zamieszkania w państwach UE/EFTA, w Wielkiej…|The deceased had insurance/residence periods in EU/EFTA countries, in the United…
+Osoba zmarła miała okresy ubezpieczenia/zamieszkania w państwach UE/EFTA, w Wielkiej Brytanii|The deceased had insurance/residence periods in EU/EFTA countries or in the United Kingdom
+Jeśli TAK, podaj, w którym z tych państw była ostatnio ubezpieczona|If YES, say in which of these countries they were last insured
+Osoba zmarła miała okresy ubezpieczenia/zamieszkania w państwach, z którymi Polska…|The deceased had insurance/residence periods in countries with which Poland…
+Osoba zmarła miała okresy ubezpieczenia/zamieszkania w państwach, z którymi Polska zawarła dwustronną umowę o zabezpieczeniu społecznym|The deceased had insurance/residence periods in countries with which Poland has a bilateral social security agreement
+Jako osoba pełnoletnia (wdowa, wdowiec, inna osoba uprawniona) wnioskuję o…|As an adult (widow, widower, other entitled person) I apply for…
+Jako rodzic lub opiekun małoletniego dziecka / małoletnich dzieci wnioskuję o…|As a parent or guardian of a minor child / minor children I apply for…
+Matka|Mother
+Ojciec|Father
+Osoba sprawująca opiekę, która nie jest rodzicem|A carer who is not a parent
+Stopień pokrewieństwa/ powinowactwa z osobą zmarłą|Relationship to the deceased
+Stopień pokrewieństwa/powinowactwa z osobą zmarłą|Relationship to the deceased
+Na adres w Polsce wskazanej niżej osoby|To the Polish address of the person below
+Osoby, która sprawowała nade mną opiekę przed osiągnięciem pełnoletności|The person who cared for me before I came of age
+Innej osoby pełnoletniej uprawnionej do części tej renty rodzinnej|Another adult entitled to part of this survivor’s pension
+Dziecko ma przyznaną rentę/uposażenie|The child has a pension/allowance
+Podaj imię i nazwisko dziecka, rodzaj świadczenia i numer sprawy oraz adres…|Give the child’s first name and surname, benefit type, case number and address…
+Jeżeli TAK, podaj imię i nazwisko dziecka, rodzaj świadczenia i numer sprawy oraz adres instytucji, która przyznała świadczenie (ZUS, KRUS|If YES, give the child’s first name and surname, benefit type, case number and the address of the institution that granted it (ZUS, KRUS
+Między małżonkami orzeczono do dnia śmierci rozwód lub separację|The spouses were divorced or legally separated before the day of death
+Wspólnie zamieszkiwaliśmy|We lived together
+Prowadziliśmy wspólne gospodarstwo domowe|We ran a joint household
+Łączył nas inny rodzaj więzi niż wymienione wyżej|We had a different kind of bond than those above
+Jeśli w pkt # zaznaczasz „TAK” lub do dnia śmierci współmałżonka nie pozostawałeś z nim…|If you tick “TAK” in point # or were not living with your spouse until their death…
+Jeśli w pkt # zaznaczasz „TAK” lub do dnia śmierci współmałżonka nie pozostawałeś z nim we wspólności małżeńskiej, podaj czy w dniu śmierci współmałżonka należały Ci się alimenty z jego strony|If you tick “TAK” in point # or were not in a marital community with your spouse until their death, say whether you were entitled to maintenance from them on the day of death
+Podaj czy prawo do alimentów ustalone było wyrokiem lub ugodą sądową albo –…|Say whether the right to maintenance was set by a judgment or court settlement or –…
+Jeżeli TAK, podaj czy prawo do alimentów ustalone było wyrokiem lub ugodą sądową albo|If YES, say whether the right to maintenance was set by a judgment or court settlement or
+jeśli jesteś kobietą|if you are a woman
+czy otrzymywałaś alimenty|whether you received maintenance
+Pobieram lub ubiegam się o wymienione niżej świadczenie i oczekuję na decyzję w tej…|I receive or have applied for the benefit below and am waiting for a decision…
+Pobieram lub ubiegam się o wymienione niżej świadczenie i oczekuję na decyzję w tej sprawie|I receive or have applied for the benefit below and am waiting for a decision
+Świadczenia rehabilitacyjne|Rehabilitation benefits
+Jeśli TAK, podaj nazwę instytucji (zakładu) oraz jej adres|If YES, give the name of the institution (workplace) and its address
+Podaj nazwę instytucji i jej adres oraz numer sprawy|Give the institution’s name and address and the case number
+Jeśli TAK, podaj nazwę instytucji i jej adres oraz numer sprawy|If YES, give the institution’s name and address and the case number
+Jeśli zaznaczasz „inne świadczenia”, wpisz dodatkowo jakie|If you tick “inne świadczenia” (other benefits), also enter which
+Podaj nazwę instytucji oraz adres organu, który wypłaca świadczenie…|Give the name and address of the body that pays the benefit…
+Jeśli TAK, podaj nazwę instytucji oraz adres organu, który wypłaca świadczenie pielęgnacyjne|If YES, give the name and address of the body that pays the nursing benefit
+Posiadam niezbędne źródła utrzymania (wypełnij, jeżeli wnioskujesz o okresową rentę…|I have the necessary means of support (fill in if you apply for a temporary pension…
+Posiadam niezbędne źródła utrzymania (wypełnij, jeżeli wnioskujesz o okresową rentę rodzinną)|I have the necessary means of support (fill in if you apply for a temporary survivor’s pension)
+Osoba zmarła przyczyniała się do mojego utrzymania|The deceased contributed to my support
+Podaj w jaki sposób|Say how
+Jeśli TAK, podaj w jaki sposób|If YES, say how
+Pobieram lub ubiegam się o wymienione niżej świadczenie i oczekuję na decyzje w tej…|I receive or have applied for the benefit below and am waiting for decisions…
+Pobieram lub ubiegam się o wymienione niżej świadczenie i oczekuję na decyzje w tej sprawie|I receive or have applied for the benefit below and am waiting for decisions
+Oświadczam, że dostarczę dodatkowe dokumenty do składanego wniosku|I declare that I will deliver additional documents for this application
+Jakie dokumenty doniesiesz|Which documents you will bring later
+Wypisz to, czego jeszcze nie masz|List what you do not have yet
+Na doniesienie jest # dni|You have # days to bring them
+Na moim koncie na Platformie Usług Elektronicznych (PUE)/eZUS|On my account on the Electronic Services Platform (PUE)/eZUS
+Mam przyznaną rentę rodzinną lub mam złożony wniosek o rentę rodzinną i oczekuję na…|I have a survivor’s pension or have applied for one and am waiting for…
+Mam przyznaną rentę rodzinną lub mam złożony wniosek o rentę rodzinną i oczekuję na decyzję w tej sprawie|I have a survivor’s pension or have applied for one and am waiting for a decision
+Biuro Emerytalne Służby Więziennej (BESW)|Prison Service Pension Office (BESW)
+Wojskowe Biuro Emerytalne Białystok|Military Pension Office Białystok
+Wojskowe Biuro Emerytalne Kraków|Military Pension Office Kraków
+Wojskowe Biuro Emerytalne Rzeszów|Military Pension Office Rzeszów
+Wojskowe Biuro Emerytalne Bydgoszcz|Military Pension Office Bydgoszcz
+Wojskowe Biuro Emerytalne Lublin|Military Pension Office Lublin
+Wojskowe Biuro Emerytalne Szczecin|Military Pension Office Szczecin
+Wojskowe Biuro Emerytalne Gdańsk|Military Pension Office Gdańsk
+Wojskowe Biuro Emerytalne Łódź|Military Pension Office Łódź
+Wojskowe Biuro Emerytalne Warszawa|Military Pension Office Warsaw
+Wojskowe Biuro Emerytalne Katowice|Military Pension Office Katowice
+Wojskowe Biuro Emerytalne Olsztyn|Military Pension Office Olsztyn
+Wojskowe Biuro Emerytalne Wrocław|Military Pension Office Wrocław
+Wojskowe Biuro Emerytalne Kielce|Military Pension Office Kielce
+Wojskowe Biuro Emerytalne Poznań|Military Pension Office Poznań
+Wojskowe Biuro Emerytalne Zielona Góra|Military Pension Office Zielona Góra
+Podaj numer świadczenia|Give the benefit number
+Jeśli TAK, podaj numer świadczenia|If YES, give the benefit number
+Mam przyznane inne świadczenie emerytalno-rentowe lub mam złożony wniosek o inne…|I have another pension benefit or have applied for another…
+Mam przyznane inne świadczenie emerytalno-rentowe lub mam złożony wniosek o inne świadczenie emerytalno-rentowe i oczekuję na decyzję w tej sprawie|I have another pension benefit or have applied for one and am waiting for a decision
+Podaj numer świadczenia emerytalno-rentowego– jeśli go znasz|Give the pension benefit number, if you know it
+Jeśli TAK, podaj numer świadczenia emerytalno-rentowego– jeśli go znasz|If YES, give the pension benefit number, if you know it
+Nie mam ustalonego prawa do żadnego świadczenia z zagranicznej instytucji…|I have no right to any benefit from a foreign institution…
+Mam ustalone prawo do świadczenia z zagranicznej instytucji właściwej do spraw…|I have a right to a benefit from a foreign institution responsible for…
+Jeśli masz ustalone prawo do zagranicznego świadczenia, podaj: rodzaj tego…|If you have a right to a foreign benefit, give: the type of…
+Jeśli masz ustalone prawo do zagranicznego świadczenia, podaj: rodzaj tego świadczenia (np. emerytura lub renta z tytułu|If you have a right to a foreign benefit, give the type of benefit (e.g. a pension or a disability pension
+Mam złożony wniosek o świadczenie z zagranicznej instytucji właściwej do spraw…|I have applied for a benefit from a foreign institution responsible for…
+Jeśli zaznaczasz, że masz złożony wniosek o zagraniczne świadczenia, podaj:…|If you tick that you have applied for a foreign benefit, give:…
+Jeśli zaznaczasz, że masz złożony wniosek o zagraniczne świadczenia, podaj: rodzaj tego świadczenia (np. emerytura lub renta|If you tick that you have applied for a foreign benefit, give its type (e.g. a pension or disability pension
+Do dnia śmierci współmałżonka pozostawaliśmy we wspólności małżeńskiej (wspólnie…|Until my spouse’s death we were in a marital community (together…
+Do dnia śmierci współmałżonka pozostawaliśmy we wspólności małżeńskiej (wspólnie zamieszkiwaliśmy lub prowadziliśmy wspólne gospodarstwo domowe lub łączył nas inny rodzaj więzi)|Until my spouse’s death we were in a marital community (we lived together, ran a joint household or had another kind of bond)
+Jestem obecnie w związku małżeńskim (dotyczy nowego związku po śmierci małżonka)|I am currently married (a new marriage after my spouse’s death)
+Wybieram rentę rodzinną w całości|I choose the survivor’s pension in full
+Dostaniesz pełną rentę rodzinną i część własnego świadczenia|You will get the full survivor’s pension and part of your own benefit
+Wybieram swoje świadczenie w całości|I choose my own benefit in full
+Dostaniesz pełne własne świadczenie i część renty rodzinnej|You will get your full own benefit and part of the survivor’s pension
+Wybieram korzystniejszy wariant|I choose the better option
+ZUS sam policzy, co jest wyższe|ZUS will work out which is higher
+Wnoszę o wypłacanie świadczeń emerytalno-rentowych, które obecnie pobieram,…|I ask for the pension benefits I now receive to be paid,…
+Numer rachunku|Account number
+Za granicę|Abroad
+na rachunek bankowy (oprócz USA)|to a bank account (except the USA)
+Międzynarodowy numer rachunku bankowego, którego jesteś właścicielem lub…|International number of a bank account that you own or…
+Nazwa i adres banku|Bank name and address
+Tylko dla wypłaty na konto za granicą|Only for payment to an account abroad
+dane z banku|details from the bank
+Międzynarodowy identyfikator banku w formacie BIC/SWIFT|International bank code in BIC/SWIFT format
+do USA na rachunek bankowy|to a bank account in the USA
+Numer rachunku, którego jesteś właścicielem lub współwłaścicielem|Number of an account you own or co-own
+Pełna nazwa i adres banku macierzystego w USA|Full name and address of the home bank in the USA
+Kod identyfikacyjny banku macierzystego w USA|Identification code of the home bank in the USA
+Bieżący/Checking|Bieżący/Checking
+Oszczędnościowy/Savings|Oszczędnościowy/Savings
+Nazwa i adres banku pośredniczącego|Name and address of the intermediary bank
+Imię i nazwisko właściciela rachunku osoby upoważnionej do odbioru Twojego…|First name and surname of the account holder authorised to receive your…
+PESEL osoby upoważnionej|Authorised person’s PESEL
+Dokument osoby upoważnionej|Authorised person’s document
+Rodzaj, seria i numer|Type, series and number
+Wypełnij tylko, jeśli ta osoba nie ma numeru PESEL|Fill in only if this person has no PESEL number
+Dostarczę dodatkowe dokumenty do składanego wniosku|I will deliver additional documents for this application
+Zweryfikować|Verify
+Dołączone|Attached
+Nie mam ustalonego prawa do żadnego świadczenia pieniężnego finansowanego ze…|I have no right to any cash benefit financed from…
+Mam ustalone prawo do świadczenia pieniężnego finansowanego ze środków…|I have a right to a cash benefit financed from public…
+Rodzaj świadczenia|Type of benefit
+emerytura albo zasiłek stały|a pension or permanent allowance
+Jeśli nic nie pobierasz, zostaw puste|If you receive nothing, leave empty
+Kto wypłaca|Who pays it
+Nazwa i adres instytucji, np.|Name and address of the institution, e.g.
+ZUS albo ośrodek pomocy społecznej|ZUS or the social welfare centre
+Kwota miesięczna|Monthly amount
+Kwota przed odliczeniem podatku i składek|Amount before tax and contributions
+decyzja o przyznaniu|the decision granting it
+Złożyłem wniosek o inne świadczenie pieniężne finansowane ze środków…|I have applied for another cash benefit financed from…
+Jeśli złożyłeś wniosek o inne świadczenie, podaj: rodzaj tego świadczenia (np.…|If you have applied for another benefit, give: its type (e.g.…
+Jeśli złożyłeś wniosek o inne świadczenie, podaj: rodzaj tego świadczenia (np. emerytura, zasiłek stały), nazwę instytucji (ZUS / KRUS /|If you have applied for another benefit, give its type (e.g. pension, permanent allowance), the name of the institution (ZUS / KRUS /
+Jeśli wskazałeś, że masz ustalone prawo do zagranicznego świadczenia, podaj:…|If you said you have a right to a foreign benefit, give:…
+Jeśli wskazałeś, że masz ustalone prawo do zagranicznego świadczenia, podaj: rodzaj tego świadczenia (np. emerytura lub renta z tytułu|If you said you have a right to a foreign benefit, give its type (e.g. a pension or disability pension
+Złożyłem wniosek o świadczenie z zagranicznej instytucji właściwej do spraw…|I have applied for a benefit from a foreign institution responsible for…
+Jeśli wskazałeś, że złożyłeś wniosek o zagraniczne świadczenie, podaj: rodzaj…|If you said you have applied for a foreign benefit, give: its type…
+Jeśli wskazałeś, że złożyłeś wniosek o zagraniczne świadczenie, podaj: rodzaj tego świadczenia (np. emerytura lub renta z tytułu|If you said you have applied for a foreign benefit, give its type (e.g. a pension or disability pension
+Wniosek o świadczenie uzupełniające dla osób niezdolnych do samodzielnej egzystencji…|An application for the supplementary benefit for people unable to live independently…
+Wniosek o świadczenie uzupełniające dla osób niezdolnych do samodzielnej egzystencji złożyłem również w innym niż ZUS organie rentowym|I have also applied for the supplementary benefit for people unable to live independently to a pension body other than ZUS
+Jeśli zaznaczyłeś TAK, podaj nazwę instytucji|If you ticked TAK, give the name of the institution
+KRUS / WBE / ZER MSWiA / inny…|KRUS / WBE / ZER MSWiA / other…
+KRUS / WBE / ZER MSWiA / inny organ|KRUS / WBE / ZER MSWiA / other body
+oraz jej adres|and its address
+Przebywam w areszcie śledczym lub w zakładzie karnym|I am in custody or in prison
+Mam prawo pobytu na terytorium Rzeczypospolitej Polskiej|I have the right of residence in the Republic of Poland
+Pobyt od|Residence from
+Data z dokumentu pobytowego|Date from the residence document
+Obywatele Polski zostawiają puste|Polish citizens leave this empty
+karta pobytu|residence card
+Pobyt do|Residence until
+Prawo pobytu na stałe|Permanent right of residence
+Adres ostatniego miejsca zamieszkania / miejsca pobytu|Address of last residence / place of stay
+Załączam następującą liczbę dokumentów|I attach the following number of documents
+Załączam orzeczenie o niezdolności do samodzielnej egzystencji|I attach the certificate of inability to live independently
+Nazwa i adres urzędu|Name and address of the office
+„Wójt Gminy Wieliczka” i adres urzędu gminy|“Wójt Gminy Wieliczka” and the address of the gmina office
+złożenie informacji|filing the information
+korekta informacji #)|correction of the information #)
+Od kiedy|Since when
+Miesiąc i rok, od których dane są aktualne, zwykle miesiąc po zakupie|The month and year from which the data apply, usually the month after purchase
+Jesteś właścicielem czy współwłaścicielem|Are you the owner or a co-owner
+Przy wspólności z małżonkiem zaznacz współwłaściciela|If you own it jointly with your spouse, tick co-owner
+właściciel, użytkownik wieczysty lub posiadacz|owner, perpetual usufructuary or holder
+współwłaściciel, współużytkownik wieczysty lub współposiadacz|co-owner, joint perpetual usufructuary or joint holder
+Tylko dla osób prowadzących firmę|Only for people who run a business
+Grunty firmowe|Business land
+Powierzchnia działki używanej w firmie|Area of the plot used for the business
+Grunty pod jeziorami|Land under lakes
+Powierzchnia działki pod wodą|Area of the plot under water
+Pozostałe grunty|Other land
+Tu wpisujesz zwykłą działkę przy domu albo swój udział w gruncie pod blokiem|Enter an ordinary plot by the house here, or your share in the land under a block of flats
+Grunty do rewitalizacji|Land for regeneration
+Rzadki przypadek|A rare case
+Rodzaj przedmiotu opodatkowania|Type of taxed property
+Wypełnij tylko, jeśli uchwała Twojej gminy wymienia taki rodzaj nieruchomości|Fill in only if your gmina’s resolution lists this type of property
+Powierzchnia w m # / ha|Area in m # / ha
+Budynki mieszkalne ogółem|Residential buildings in total
+Powierzchnia użytkowa domu lub mieszkania w metrach kwadratowych|Usable area of the house or flat in square metres
+akt notarialny lub projekt domu|notarial deed or house design
+Część o wysokości od # do # m|Part between # and # m high
+Powierzchnia pod skosami|Area under sloping ceilings
+Liczy się w połowie|It counts as half
+Jeśli nie ma skosów, zostaw puste|If there are no sloping ceilings, leave empty
+Część wyższa niż # m|Part higher than # m
+Powierzchnia o normalnej wysokości|Area with normal ceiling height
+Budynki firmowe|Business buildings
+Powierzchnia zajęta na firmę|Area used for the business
+Materiał siewny|Seed material
+Świadczenia zdrowotne|Health services
+Powierzchnia zajęta na gabinet lekarski|Area used for a medical practice
+Pozostałe budynki|Other buildings
+garaż, budynek gospodarczy albo domek letniskowy|garage, outbuilding or summer house
+Powierzchnia, długość lub wartość|Area, length or value
+Wypełnij tylko razem z polem po lewej|Fill in only together with the field on the left
+Od # do # m|From # to # m
+Powyżej # m|Over # m
+Budowle|Structures
+Wartość budowli używanych w firmie|Value of structures used in the business
+Wartość|Value
+Liczba załączników ZIN-#|Number of ZIN-# attachments
+Zwykle #|Usually #
+Tylko przy nieruchomościach zwolnionych z podatku|Only for property exempt from tax
+Załącznik ZIN-#|Attachment ZIN-#
+Zaznacz „tak”, jeśli właścicieli jest kilku i dołączasz ich dane|Tick “tak” if there are several owners and you attach their details
+Telefon podatnika / osoby reprezentującej podatnika|Phone of the taxpayer / their representative
+E-mail podatnika / osoby reprezentującej podatnika|E-mail of the taxpayer / their representative
+Powód zgłoszenia|Reason for filing
+„kupno mieszkania” albo „spadek”|“kupno mieszkania” (buying a flat) or “spadek” (inheritance)
+Podpis podatnika / osoby reprezentującej podatnika|Signature of the taxpayer / their representative
+Miejsce dla kolejnych współwłaścicieli|Space for further co-owners
+Jeśli jesteś jedynym właścicielem, zostaw puste|If you are the only owner, leave empty
+Do kogo|Addressed to
+Wojewoda właściwy dla miejsca, gdzie mieszkasz, np.|The voivode for the place where you live, e.g.
+„Wojewoda Mazowiecki”|“Wojewoda Mazowiecki”
+Drukowanymi literami, tak jak w paszporcie|In capital letters, as in your passport
+paszport lub dowód|passport or ID card
+Nazwisko, ciąg dalszy|Surname, continued
+Wypełnij, jeśli nazwisko nie zmieściło się wyżej|Fill in if the surname did not fit above
+Poprzednie nazwisko|Previous surname
+nazwisko rodowe|birth surname
+Jeśli się nie zmieniło, zostaw puste|If it has not changed, leave empty
+Poprzednie nazwisko, ciąg dalszy|Previous surname, continued
+Wypełnij, jeśli nie zmieściło się wyżej|Fill in if it did not fit above
+Imię lub imiona|First name or names
+Tak jak w paszporcie|As in your passport
+Imiona, ciąg dalszy|First names, continued
+Wypełnij, jeśli imiona nie zmieściły się wyżej|Fill in if the names did not fit above
+Tylko imię, bez nazwiska|Only the first name, no surname
+Wpisz dzień, miesiąc i rok|Enter day, month and year
+Aplikacja ułoży je na druku od roku|The app will put them on the form starting with the year
+Płeć|Sex
+Wpisz M (mężczyzna) lub K (kobieta)|Enter M (male) or K (female)
+Miejscowość z paszportu|Town from the passport
+Polska nazwa kraju, np.|Polish name of the country, e.g.
+Niemcy|Niemcy (Germany)
+niemieckie|niemieckie (German)
+Drugie obywatelstwo|Second citizenship
+Jeśli masz tylko jedno, zostaw puste|If you have only one, leave empty
+Stan cywilny|Marital status
+Jedno słowo: panna, kawaler, mężatka, żonaty, rozwiedziona, rozwiedziony, wdowa, wdowiec, wolna lub wolny|One Polish word: panna, kawaler (single), mężatka, żonaty (married), rozwiedziona, rozwiedziony (divorced), wdowa, wdowiec (widowed), wolna or wolny
+Rysopis|Description of appearance
+Wzrost i oczy wpisujesz niżej|You enter height and eyes below
+Wzrost|Height
+W centymetrach, np. #|In centimetres, e.g. #
+Kolor oczu|Eye colour
+niebieskie|niebieskie (blue)
+Znaki szczególne|Distinguishing marks
+blizna na czole|blizna na czole (a scar on the forehead)
+Jeśli ich nie masz, wpisz „brak”|If you have none, enter “brak”
+Wpisz, jeśli masz już polski numer|Enter it if you already have a Polish number
+Seria dokumentu|Document series
+Litery przed numerem|Letters before the number
+Przepisz z paszportu lub dowodu|Copy from your passport or ID card
+Data ważności|Expiry date
+Kto wydał dokument|Who issued the document
+Nazwa urzędu z paszportu lub dowodu|Name of the authority from your passport or ID card
+Osoby wpisane do dokumentu|People entered in the document
+Zwykle zero|Usually zero
+Kiedyś wpisywano do paszportu dzieci|Children used to be entered in passports
+Miejscowość w Polsce, w której mieszkasz|The town in Poland where you live
+Bez skrótu „ul.”|Without “ul.”
+Pięć cyfr|Five digits
+Zameldowanie na stałe|Permanent registration
+Zaznacz, jeśli masz w Polsce meldunek na pobyt stały|Tick if you are registered in Poland for permanent residence
+Zameldowanie czasowe|Temporary registration
+Zaznacz, jeśli masz meldunek na dłużej niż # miesiące|Tick if you are registered for more than # months
+Bez meldunku zostaw oba pola puste|If you are not registered, leave both fields empty
+Miejscowość z meldunku|Town where you are registered
+Wypełnij tylko, jeśli jesteś zameldowany|Fill in only if you are registered
+Ulica z meldunku|Street where you are registered
+Numer domu z meldunku|House number where you are registered
+Numer mieszkania z meldunku|Flat number where you are registered
+Kod pocztowy z meldunku|Postcode where you are registered
+Rodzina obywatela Unii|Family of an EU citizen
+Zaznacz, jeśli mieszkasz z obywatelem innego kraju Unii, Norwegii, Islandii, Liechtensteinu lub Szwajcarii|Tick if you live with a citizen of another EU country, Norway, Iceland, Liechtenstein or Switzerland
+Dane obywatela Unii|EU citizen’s details
+Imię, nazwisko, data urodzenia, obywatelstwo i adres w Polsce osoby, z którą mieszkasz|First name, surname, date of birth, citizenship and Polish address of the person you live with
+dokument tej osoby|that person’s document
+Rodzina obywatela Polski|Family of a Polish citizen
+Zaznacz, jeśli mieszkasz z osobą, która ma polskie obywatelstwo|Tick if you live with a person who has Polish citizenship
+Dane obywatela Polski|Polish citizen’s details
+Imię, nazwisko, data urodzenia, obywatelstwo i adres osoby, z którą mieszkasz|First name, surname, date of birth, citizenship and address of the person you live with
+dowód osobisty tej osoby|that person’s ID card
+Inny powód|Another reason
+Zaznacz, jeśli nie pasuje żaden z punktów wyżej|Tick if none of the points above fits
+Opis powodu|Description of the reason
+Wypełnij tylko, jeśli zaznaczyłeś inny powód|Fill in only if you ticked another reason
+Załączniki|Attachments
+W każdym wierszu wpisz jeden dołączony dokument, np.|Enter one attached document per line, e.g.
+„zaświadczenie od pracodawcy”|“zaświadczenie od pracodawcy” (employer’s certificate)
+Dzisiejsza data|Today’s date
+Wzór podpisu|Specimen signature
+Podpisz się w ramce tak, jak zawsze|Sign inside the box as you always do
+Podpis nie może wyjść poza ramkę|The signature must not go outside the box
+Sprzedawca|Seller
+Nazwa sklepu, adres i e-mail|Shop name, address and e-mail
+Znajdziesz je w regulaminie lub na fakturze|You will find them in the terms or on the invoice
+potwierdzenie zamówienia|order confirmation
+Co zwracasz|What you are returning
+Nazwa rzeczy i numer zamówienia|Name of the item and order number
+Data zakupu i odbioru|Date of purchase and delivery
+„zakup # stycznia #, odbiór # stycznia #”|“zakup # stycznia #, odbiór # stycznia #”
+Twoje imię i nazwisko, takie jak w zamówieniu|Your first name and surname as in the order
+Twój adres: ulica, numer, kod i miejscowość|Your address: street, number, postcode and town
+Podpisz tylko na papierze|Sign only on paper
+W e-mailu podpis nie jest potrzebny|An e-mail does not need a signature
+Dzień wysłania pisma|The day you send the letter
+Urząd|Office
+Starosta albo prezydent miasta na prawach powiatu, np.|The starost or the mayor of a city with county rights, e.g.
+„Starosta Piaseczyński”|“Starosta Piaseczyński”
+Wypełnij tylko, jeśli listy mają przychodzić pod inny adres niż ten wyżej|Fill in only if letters should go to a different address than the one above
+Skrzynka e-Doręczeń, zaczyna się od AE:PL|e-Doręczenia mailbox, starts with AE:PL
+Nie masz jej?|Don’t have one?
+Zaznacz, jeśli ktoś prowadzi za Ciebie całą sprawę, np. architekt|Tick if someone handles the whole matter for you, e.g. an architect
+Zaznacz, jeśli ktoś ma tylko odbierać za Ciebie listy|Tick if someone should only collect letters for you
+Wypełnij tylko, jeśli ktoś załatwia budowę za Ciebie|Fill in only if someone handles the building matter for you
+Nowa budowa|New building
+Zaznacz, jeśli budujesz od zera, np. dom|Tick if you are building from scratch, e.g. a house
+Rozbudowa|Extension
+Zaznacz, jeśli powiększasz istniejący budynek na boki|Tick if you are extending an existing building sideways
+Nadbudowa|Adding a storey
+Zaznacz, jeśli dodajesz piętro|Tick if you are adding a floor
+Odbudowa|Reconstruction
+Zaznacz, jeśli odtwarzasz zniszczony budynek|Tick if you are rebuilding a destroyed building
+Inne roboty|Other works
+Zaznacz, jeśli żaden z powyższych punktów nie pasuje|Tick if none of the points above fits
+Nazwa zamierzenia|Name of the project
+Krótko, co budujesz, np.|Briefly, what you are building, e.g.
+„Budowa domu jednorodzinnego z garażem”|“Budowa domu jednorodzinnego z garażem” (a single-family house with a garage)
+projekt budowlany|building design
+Oświadczenie o prawie do działki|Declaration of the right to the plot
+Zaznacz, bo to druk obowiązkowy|Tick it, this form is required
+W aplikacji znajdziesz go jako PB-#|In the app you will find it as PB-#
+Pełnomocnictwo|Power of attorney
+Zaznacz, jeśli działa za Ciebie pełnomocnik|Tick if a representative acts for you
+Opłata to # zł|The fee is PLN #
+Potwierdzenie opłaty skarbowej|Proof of stamp duty payment
+Zaznacz, jeśli musisz zapłacić|Tick if you have to pay
+Budownictwo mieszkaniowe jest zwolnione z opłaty|Residential building is exempt from the fee
+Projekt budowlany|Building design
+Zaznacz, bo projekt jest obowiązkowy|Tick it, the design is required
+Na papierze składa się # egzemplarze|On paper you file # copies
+Decyzja o warunkach zabudowy|Zoning decision
+Zaznacz, jeśli dla działki nie ma planu miejscowego|Tick if there is no local plan for the plot
+Decyzję wydaje gmina|The gmina issues the decision
+Jakie inne załączniki|Which other attachments
+Wypisz nazwy dołączonych dokumentów|List the names of the attached documents
+Zaznacz, jeśli dołączasz coś jeszcze, np. opinie lub uzgodnienia|Tick if you attach anything else, e.g. opinions or approvals
+Czytelny podpis długopisem i dzisiejsza data|Legible signature in pen and today’s date
+Nazwa inspektoratu, np.|Name of the inspectorate, e.g.
+„Powiatowy Inspektor Nadzoru Budowlanego w Piasecznie”|“Powiatowy Inspektor Nadzoru Budowlanego w Piasecznie”
+Kto wydał decyzję|Who issued the decision
+Urząd, który dał pozwolenie lub przyjął zgłoszenie|The office that gave the permit or accepted the notification
+decyzja o pozwoleniu|permit decision
+Numer decyzji|Decision number
+Przepisz z pierwszej strony decyzji|Copy from the first page of the decision
+Przy zgłoszeniu zostaw puste|For a notification leave empty
+Znak sprawy|Case number
+Ciąg liter i cyfr z góry pisma z urzędu|The string of letters and digits at the top of the office’s letter
+pismo z urzędu|letter from the office
+Data wydania decyzji (złożenia zgłoszenia)|Date of the decision (or of the notification)
+Jakie roboty|What works
+Przepisz z decyzji lub zgłoszenia, np.|Copy from the decision or notification, e.g.
+„budowa domu jednorodzinnego”|“budowa domu jednorodzinnego” (building a single-family house)
+Kiedy zaczynasz|When you start
+Planowany pierwszy dzień robót|Planned first day of works
+Kierownik budowy|Site manager
+Imię i nazwisko osoby, która poprowadzi budowę|First name and surname of the person who will run the building site
+Inspektor nadzoru|Supervision inspector
+Wypełnij tylko, jeśli wyznaczono inspektora|Fill in only if an inspector was appointed
+Przy zwykłym domu zostaw puste|For an ordinary house leave empty
+Wpis kierownika do izby|Manager’s chamber membership
+Zaznacz, jeśli dołączasz kopię zaświadczenia|Tick if you attach a copy of the certificate
+Nie trzeba, gdy kierownik jest w centralnym rejestrze uprawnień|Not needed if the manager is in the central register of qualifications
+Uprawnienia kierownika|Manager’s qualifications
+Zaznacz, jeśli dołączasz kopię uprawnień|Tick if you attach a copy of the qualifications
+Wpis inspektora do izby|Inspector’s chamber membership
+Zaznacz tylko, jeśli budowa ma inspektora nadzoru|Tick only if the site has a supervision inspector
+Uprawnienia inspektora|Inspector’s qualifications
+Oświadczenie projektanta|Designer’s declaration
+Zaznacz, bo projektant potwierdza nim gotowy projekt techniczny|Tick it, the designer confirms that the technical design is ready
+Oświadczenie projektanta sprawdzającego|Checking designer’s declaration
+Zaznacz tylko, jeśli projekt musiał sprawdzić drugi projektant|Tick only if a second designer had to check the design
+Organ wydający decyzję albo przyjmujący zgłoszenie|Authority issuing the decision or accepting the notification
+Data wydania decyzji albo dokonania zgłoszenia|Date of the decision or of the notification
+Projekt techniczny|Technical design
+Zaznacz, bo projekt techniczny jest obowiązkowy|Tick it, the technical design is required
+projekt techniczny|technical design
+Oświadczenie kierownika budowy|Site manager’s declaration
+Zaznacz, bo kierownik potwierdza nim, że budynek jest zgodny z projektem|Tick it, the manager confirms that the building matches the design
+Tereny obok budynku|Land next to the building
+Zaznacz tylko, jeśli korzystanie z budynku zależy od urządzenia terenu obok|Tick only if using the building depends on arranging the land next to it
+Badanie instalacji gazowej|Gas installation test
+Zaznacz, jeśli w budynku jest gaz|Tick if the building has gas
+Urządzenia pod dozorem|Supervised equipment
+Zaznacz, jeśli masz np. windę lub zbiornik na gaz|Tick if you have e.g. a lift or a gas tank
+Dokumentacja od geodety|Surveyor’s documentation
+Zaznacz, bo mapa powykonawcza jest obowiązkowa|Tick it, the as-built map is required
+Rysunki ze zmianami|Drawings with changes
+Zaznacz tylko, jeśli w czasie budowy coś nieistotnie zmieniono|Tick only if something minor was changed during construction
+Pomiar powierzchni|Area measurement
+Zaznacz, jeśli budowałeś dom bez kierownika budowy i sam mierzyłeś powierzchnię|Tick if you built the house without a site manager and measured the area yourself
+Zgodność z projektem|Compliance with the design
+Zaznacz, jeśli budowałeś dom bez kierownika budowy|Tick if you built the house without a site manager
+Brak sprzeciwu służb|No objection from the services
+Zaznacz, jeśli budynek musiał sprawdzić sanepid lub straż pożarna|Tick if the sanitary inspectorate or fire service had to check the building
+Zwykłego domu to nie dotyczy|This does not apply to an ordinary house
+Potwierdzenie opłaty|Proof of payment
+Zaznacz, jeśli musisz zapłacić opłatę skarbową|Tick if you have to pay stamp duty
+Wypisz nazwy, np. protokół kominiarski|List the names, e.g. the chimney sweep’s report
+Zaznacz, jeśli dołączasz coś jeszcze|Tick if you attach anything else
+Własnym (w moich sprawach, np. jako osoba ubezpieczona, pobierająca świadczenia)|My own (my matters, e.g. as an insured person or benefit recipient)
+Mojej firmy (jako osoba prowadząca działalność lub komornik) NIP|My company’s (as a business owner or bailiff) NIP
+NIP firmy|Company NIP
+Tylko jeśli udzielasz pełnomocnictwa jako przedsiębiorca|Only if you give the power of attorney as a business
+Innego podmiotu, który reprezentuję (jako osoba prawna, np. spółka) Załączam…|Of another entity I represent (as a legal person, e.g. a company) I attach…
+Wpisz nazwę, adres siedziby, REGON podmiotu, który reprezentujesz|Enter the name, registered address and REGON of the entity you represent
+PESEL pełnomocnika|Representative’s PESEL
+Jedenaście cyfr numeru PESEL osoby, która ma działać za Ciebie|Eleven digits of the PESEL of the person who will act for you
+Dane osoby, która ma działać za Ciebie|Details of the person who will act for you
+Imię osoby, która ma działać za Ciebie|First name of the person who will act for you
+Nazwisko osoby, która ma działać za Ciebie|Surname of the person who will act for you
+Do załatwiania moich spraw w ZUS lub spraw mojej firmy/podmiotu, który…|To handle my matters at ZUS or those of my company/entity that…
+Do otrzymywania deklaracji PIT|To receive PIT statements
+Do wykonania konkretnej czynności/ załatwienia sprawy|To do a specific thing / handle one matter
+Wpisz, czego dotyczy pełnomocnictwo, np.|Enter what the power of attorney covers, e.g.
+„wypłaty zasiłku macierzyńskiego”|“wypłaty zasiłku macierzyńskiego” (payment of maternity benefit)
+Do załatwiania moich spraw lub spraw mojej firmy/podmiotu, który reprezentuję,…|To handle my matters or those of my company/entity I represent,…
+UBEZPIECZONY ograniczam tylko do|UBEZPIECZONY (insured person), limited only to
+Korespondencji|Correspondence
+ŚWIADCZENIOBIORCA ograniczam tylko do|ŚWIADCZENIOBIORCA (benefit recipient), limited only to
+PŁATNIK SKŁADEK ograniczam tylko do|PŁATNIK SKŁADEK (contribution payer), limited only to
+Jeśli chcesz udzielić pełnomocnictwa do korespondencji w ograniczonym zakresie…|If you want a power of attorney for correspondence with a limited scope…
+Jeśli chcesz udzielić pełnomocnictwa do korespondencji w ograniczonym zakresie|If you want a power of attorney for correspondence with a limited scope
+wpisz typy wniosków, których to dotyczy|enter the types of applications it covers
+Ważne od|Valid from
+Zostaw puste, jeśli pełnomocnictwo ma działać od razu|Leave empty if the power of attorney should work at once
+Ważne do|Valid until
+Zostaw puste, jeśli zgoda ma działać do odwołania|Leave empty if it should last until cancelled
+Jedenaście cyfr numeru, który chcesz zastrzec|Eleven digits of the number you want to block
+Wszystkie imiona, tak jak w dowodzie|All first names, as on the ID card
+Tak jak w dowodzie|As on the ID card
+Nie musisz go podawać|You do not have to give it
+Zgoda na przekazanie kontaktu|Consent to share contact details
+Zaznacz, jeśli chcesz, by telefon i e-mail trafiły do rejestru kontaktów|Tick if you want your phone and e-mail to go to the contact register
+Nie musisz|You do not have to
+Zgoda na telefon|Consent for phone
+Zaznacz, jeśli do rejestru ma trafić numer telefonu|Tick if the phone number should go to the register
+Zgoda na e-mail|Consent for e-mail
+Zaznacz, jeśli do rejestru ma trafić adres e-mail|Tick if the e-mail address should go to the register
+Zastrzegam PESEL|I block my PESEL
+Zaznacz, jeśli chcesz włączyć blokadę|Tick if you want to turn the block on
+Cofam zastrzeżenie|I cancel the block
+Zaznacz, jeśli chcesz zdjąć blokadę, np. przed kredytem|Tick if you want to remove the block, e.g. before taking a loan
+Imię opiekuna|Guardian’s first name
+Wypełnij tylko, jeśli jesteś opiekunem prawnym lub kuratorem|Fill in only if you are a legal guardian or curator
+Nazwisko opiekuna|Guardian’s surname
+Dokument opiekuna|Guardian’s document
+Rodzaj, seria i numer, np.|Type, series and number, e.g.
+„dowód osobisty ABC #”|“dowód osobisty ABC #”
+Dokument pełnomocnika|Representative’s document
+Dlaczego składa pełnomocnik|Why a representative files it
+choroba lub niepełnosprawność|illness or disability
+Sam składasz wniosek?|Are you filing it yourself?
+Miejscowość, w której składasz wniosek|The town where you file the application
+Zwykła korekta|Ordinary correction
+Zaznacz tylko, jeśli sam poprawiasz wcześniejsze zeznanie|Tick only if you are correcting an earlier return yourself
+Złożenie zeznania|Filing a return
+Zaznacz, jeśli składasz ten formularz pierwszy raz|Tick if you are filing this form for the first time
+Korekta zeznania|Correcting a return
+Zaznacz, jeśli poprawiasz wcześniejszy formularz|Tick if you are correcting an earlier form
+Korekta na wezwanie|Correction on request
+Rzadki przypadek, zwykle puste|A rare case, usually empty
+Dotyczy zawiadomienia z urzędu o unikaniu opodatkowania|It concerns a notice from the office about tax avoidance
+Przychód ze sprzedaży|Income from the sale
+Cena z aktu notarialnego pomniejszona o koszty sprzedaży, np. pośrednika|Price from the notarial deed minus selling costs, e.g. the agent’s fee
+akt notarialny sprzedaży|notarial deed of sale
+Koszty|Costs
+Cena zakupu i udokumentowane wydatki, które podniosły wartość, np. remont na faktury|Purchase price and documented spending that raised the value, e.g. renovation with invoices
+akt notarialny kupna i faktury|notarial deed of purchase and invoices
+Odpisy amortyzacyjne|Depreciation write-offs
+Tylko jeśli mieszkanie było amortyzowane w firmie lub najmie|Only if the flat was depreciated in a business or rental
+Odpłatne zbycie nieruchomości i praw majątkowych|Sale of property and property rights
+Dochód zwolniony|Exempt income
+Część dochodu, którą wydałeś lub wydasz na własne mieszkanie w ciągu # lat|The part of the income you spent or will spend on your own home within # years
+umowy i faktury na nowe mieszkanie|contracts and invoices for the new home
+Dotyczy np. dochodów kapitałowych z zagranicy|Concerns e.g. investment income from abroad
+Podatek za miesiąc|Tax for the month
+Informacje dodatkowe|Additional information
+Kraj, w którym zarobiłeś, np.|The country where you earned money, e.g.
+Kod kraju|Country code
+Dwie litery, np.|Two letters, e.g.
+SE dla Szwecji albo DE dla Niemiec|SE for Sweden or DE for Germany
+dochód z art. # ust. # ustawy|income under art. # par. # of the Act
+Dochód z kraju, w którym umowa z Polską zwalnia go z podatku|Income from a country whose treaty with Poland exempts it from tax
+Podnosi tylko stawkę od polskich zarobków|It only raises the rate on Polish earnings
+zagraniczne rozliczenie|foreign tax settlement
+dochód z art. # ust. # i #a ustawy|income under art. # par. # and #a of the Act
+Dochód z kraju, w którym od polskiego podatku odliczasz podatek zapłacony tam|Income from a country where you deduct the tax paid there from Polish tax
+podatek zapłacony za granicą od dochodów z kol. d|tax paid abroad on income from column d
+Podatek zapłacony w innym kraju, przeliczony na złote|Tax paid in another country, converted into złoty
+zagraniczne potwierdzenie podatku|foreign proof of tax
+przychód z art. # ust. # ustawy|revenue under art. # par. # of the Act
+Dochód z firmy na podatku liniowym|Income from a business on flat-rate tax
+Tylko dla przedsiębiorców na podatku liniowym|Only for business owners on flat-rate tax
+Dochód z akcji i funduszy|Income from shares and funds
+Zysk ze sprzedaży akcji lub funduszy za granicą|Profit from selling shares or funds abroad
+wyciąg od brokera|broker’s statement
+Podatek zapłacony za granicą od dochodów z poz. #|Tax paid abroad on income from item #
+Dochód z kryptowalut|Income from cryptocurrencies
+Zysk z kryptowalut uzyskany za granicą|Profit from cryptocurrencies earned abroad
+Dochód ze sprzedaży nieruchomości|Income from selling property
+Zysk ze sprzedaży mieszkania lub domu za granicą|Profit from selling a flat or house abroad
+Pierwszy dzień pobytu pod nowym adresem|First day of living at the new address
+Data podpisu|Date of signature
+Obywatel Unii|EU citizen
+Zaznacz, jeśli masz paszport kraju Unii, np.|Tick if you have a passport of an EU country, e.g.
+Niemiec lub Szwecji|Germany or Sweden
+Obywatel Norwegii, Islandii lub Liechtensteinu|Citizen of Norway, Iceland or Liechtenstein
+Zaznacz, jeśli masz paszport jednego z tych krajów|Tick if you have a passport of one of these countries
+Obywatel Szwajcarii|Citizen of Switzerland
+Zaznacz, jeśli masz szwajcarski paszport|Tick if you have a Swiss passport
+Członek rodziny|Family member
+Zaznacz, jeśli przyjeżdżasz do kogoś bliskiego i sam też masz paszport jednego z tych krajów|Tick if you are joining a relative and you also have a passport of one of these countries
+Rodzaj dokumentu|Type of document
+Wpisz „paszport” albo „dowód osobisty”|Enter “paszport” or “dowód osobisty”
+Praca lub własna firma|Work or own business
+Zaznacz, jeśli pracujesz w Polsce albo prowadzisz tu firmę|Tick if you work in Poland or run a business here
+Studia lub szkolenie|Studies or training
+Zaznacz, jeśli uczysz się w Polsce|Tick if you study in Poland
+Małżeństwo z obywatelem Polski|Marriage to a Polish citizen
+Zaznacz, jeśli Twój mąż lub żona ma polskie obywatelstwo|Tick if your husband or wife has Polish citizenship
+Zaznacz, jeśli np. utrzymujesz się z oszczędności|Tick if, for example, you live on savings
+Opisz to niżej|Describe it below
+„Utrzymuję się z oszczędności i mam ubezpieczenie zdrowotne”|“Utrzymuję się z oszczędności i mam ubezpieczenie zdrowotne” (I live on savings and have health insurance)
+Bliski #: imię i nazwisko|Relative #: first name and surname
+Osoba z rodziny, która mieszka w Polsce na Twoim utrzymaniu|A family member who lives in Poland and is supported by you
+Bliski #: płeć|Relative #: sex
+K to kobieta, M to mężczyzna|K means female, M means male
+Bliski #: data urodzenia|Relative #: date of birth
+Bliski #: pokrewieństwo|Relative #: relationship
+syn, córka, żona|syn (son), córka (daughter), żona (wife)
+Bliski #: obywatelstwo|Relative #: citizenship
+Bliski #: miejsce zamieszkania|Relative #: place of residence
+Kraków|Kraków
+Imię osoby, która wybiera|First name of the person choosing
+Przy dziecku wpisz imię dziecka|For a child enter the child’s first name
+Nazwisko osoby, która wybiera|Surname of the person choosing
+Dzień, miesiąc i rok|Day, month and year
+Bez numeru wpisz serię i numer dokumentu|Without the number, enter the document series and number
+Ulica, przy której mieszkasz|The street where you live
+Dom i mieszkanie|House and flat
+Kod i miejscowość|Postcode and town
+„#-# Warszawa”|“#-# Warszawa”
+Nie musisz go podawać, ale przychodnia łatwiej się z Tobą skontaktuje|You do not have to give it, but the clinic can contact you more easily
+Imię rodzica lub opiekuna|First name of the parent or guardian
+Wypełnij tylko, jeśli wybierasz dla dziecka lub osoby ubezwłasnowolnionej|Fill in only if you are choosing for a child or an incapacitated person
+Nazwisko rodzica lub opiekuna|Surname of the parent or guardian
+Telefon rodzica lub opiekuna|Phone of the parent or guardian
+Ulica rodzica lub opiekuna|Street of the parent or guardian
+Dom i mieszkanie rodzica lub opiekuna|House and flat of the parent or guardian
+Kod i miejscowość rodzica lub opiekuna|Postcode and town of the parent or guardian
+Imię drugiego rodzica|Second parent’s first name
+Wypełnij, jeśli podajesz drugiego rodzica lub opiekuna|Fill in if you give a second parent or guardian
+Nazwisko drugiego rodzica|Second parent’s surname
+Telefon drugiego rodzica|Second parent’s phone
+Ulica drugiego rodzica|Second parent’s street
+Dom i mieszkanie drugiego rodzica|Second parent’s house and flat
+Kod i miejscowość drugiego rodzica|Second parent’s postcode and town
+Przychodnia|Clinic
+Pełna nazwa wybranej przychodni|Full name of the chosen clinic
+Podadzą Ci ją w rejestracji|Reception will tell you
+Adres przychodni|Clinic address
+Pierwszy lub drugi wybór w roku|First or second choice this year
+Zaznacz, jeśli w tym roku wybierasz pierwszy albo drugi raz|Tick if you are choosing for the first or second time this year
+To nic nie kosztuje|It costs nothing
+Trzeci lub kolejny wybór|Third or later choice
+Zaznacz, jeśli zmieniasz już trzeci raz w roku|Tick if you are changing for the third time this year
+Taka zmiana kosztuje # zł, chyba że masz ważny powód|Such a change costs PLN #, unless you have a valid reason
+Powód bez opłaty|Reason for no fee
+Zaznacz, jeśli zmieniasz trzeci raz z jednego z powodów poniżej|Tick if you are changing a third time for one of the reasons below
+Przeprowadzka|Moving home
+Zaznacz, jeśli zmieniłeś miejsce zamieszkania|Tick if you changed your place of residence
+Lekarz już tam nie przyjmuje|The doctor no longer works there
+Zaznacz, jeśli przychodnia lub lekarz przestali przyjmować|Tick if the clinic or doctor has stopped seeing patients
+Skończone # lat|Turned #
+Zaznacz, jeśli dotąd leczył Cię pediatra, a skończyłeś # lat|Tick if a paediatrician treated you until now and you have turned #
+Inna przyczyna po stronie przychodni|Another reason on the clinic’s side
+Zaznacz i opisz ją w wierszu poniżej|Tick and describe it in the line below
+Jaka przyczyna|What reason
+Wypełnij tylko, jeśli zaznaczyłeś inną przyczynę po stronie przychodni|Fill in only if you ticked another reason on the clinic’s side
+Inna okoliczność|Another circumstance
+Zaznacz, jeśli powód jest inny|Tick if the reason is different
+Wtedy trzecia zmiana jest płatna|Then the third change is paid
+Lekarz|Doctor
+Imię i nazwisko lekarza, którego wybierasz|First name and surname of the doctor you choose
+Za dziecko podpisuje rodzic|A parent signs for a child
+Koniec przyjmowania|No longer seeing patients
+Zaznacz, jeśli przychodnia zamknęła się albo pielęgniarka już tam nie pracuje|Tick if the clinic closed or the nurse no longer works there
+Pielęgniarka|Nurse
+Imię i nazwisko osoby, którą wybierasz|First name and surname of the person you choose
+Zaznacz, jeśli przychodnia zamknęła się albo położna już tam nie pracuje|Tick if the clinic closed or the midwife no longer works there
+Położna|Midwife
+Kolejny nr egz. / ogółem liczba egzemplarzy|Copy number / total number of copies
+Wypełnia się tylko przy kilku egzemplarzach albo gdy podpisuje więcej osób|Filled in only with several copies or when more people sign
+Organ, do którego składasz pełnomocnictwo|Authority you file the power of attorney with
+Urząd, który prowadzi sprawę, np.|The office handling the matter, e.g.
+„Naczelnik Urzędu Skarbowego Kraków-Krowodrza”|“Naczelnik Urzędu Skarbowego Kraków-Krowodrza”
+Kto składa pełnomocnictwo|Who files the power of attorney
+Udzielasz go sam?|Are you granting it yourself?
+Zaznacz „mocodawca”|Tick “mocodawca” (principal)
+mocodawca #)|principal #)
+pełnomocnik #)|representative #)
+dalszy pełnomocnik #)|further representative #)
+adwokat #)|attorney #)
+radca prawny #)|legal counsel #)
+doradca podatkowy #)|tax adviser #)
+Rodzaj podmiotu|Type of entity
+podmiot niebędący osobą fizyczną|entity other than a natural person
+Nazwa pełna * / Nazwisko, pierwsze imię|Full name * / Surname, first name
+Rodzaj dokumentu potwierdzającego tożsamość lub innego numeru identyfikacyjnego|Type of identity document or other identification number
+Tylko dla cudzoziemca, który nie ma numeru PESEL ani NIP|Only for a foreigner with no PESEL or NIP number
+Numer i seria dokumentu potwierdzającego tożsamość|Number and series of the identity document
+Kraj wydania dokumentu potwierdzającego tożsamość lub nadania innego numeru…|Country that issued the identity document or another number…
+Kod kraju wydania dokumentu potwierdzającego tożsamość lub nadania innego…|Code of the country that issued the identity document or another…
+PESEL lub NIP pełnomocnika|Representative’s PESEL or NIP
+Numer osoby, która ma działać za Ciebie|Number of the person who will act for you
+Rodzaj listy, na którą wpisany jest adwokat, radca prawny lub doradca podatkowy|Type of list on which the attorney, legal counsel or tax adviser is registered
+Wypełnij tylko, gdy pełnomocnikiem jest adwokat, radca prawny lub doradca podatkowy|Fill in only if the representative is an attorney, legal counsel or tax adviser
+lista adwokatów|list of attorneys
+lista radców prawnych|list of legal counsels
+lista doradców podatkowych|list of tax advisers
+Numer wpisu na listę zgodnie z zaznaczonym kwadratem w poz. #|List entry number according to the square ticked in item #
+Tylko dla pełnomocnika, który nie ma numeru PESEL ani NIP|Only for a representative with no PESEL or NIP number
+Zaznacz, jeśli pisma w tej sprawie mają przychodzić do pełnomocnika|Tick if letters in this matter should go to the representative
+Drugi pełnomocnik|Second representative
+Jeśli masz jednego, zostaw puste|If you have one, leave empty
+Jakiej sprawy dotyczy|What matter it concerns
+Opisz sprawę, np.|Describe the matter, e.g.
+„kontrola PIT-# za # rok” albo „zwrot nadpłaty”|“kontrola PIT-# za # rok” or “zwrot nadpłaty” (refund of an overpayment)
+Dalsze pełnomocnictwo|Further power of attorney
+Zaznacz „tak”, jeśli pełnomocnik może przekazać sprawę komuś innemu|Tick “tak” if the representative may pass the matter to someone else
+Stanowisko|Position
+Tylko przy podpisie w imieniu firmy lub instytucji|Only when signing for a company or institution
+W swojej sprawie zostaw puste|In your own matter leave empty
+Data złożenia oświadczenia przez mocodawcę albo pełnomocnika|Date the principal or representative files the statement
+Wypełnia adwokat, radca prawny lub doradca podatkowy|Filled in by an attorney, legal counsel or tax adviser
+Data uwierzytelnienia odpisu pełnomocnictwa|Date the copy of the power of attorney was certified
+Opłata skarbowa|Stamp duty
+Zaznacz, czy dołączasz dowód wpłaty, czy doniesiesz go później|Tick whether you attach proof of payment or will bring it later
+dołączono dowód zapłaty|proof of payment attached
+dowód zapłaty zostanie dołączony nie później niż w ciągu # dni|proof of payment will be attached within # days
+Zwolnienie z opłaty|Fee exemption
+Zaznacz, jeśli nie musisz płacić, np. gdy pełnomocnikiem jest małżonek, rodzic lub dziecko|Tick if you do not have to pay, e.g. the representative is your spouse, parent or child
+załącznik #)|attachment #)
+Wymień, co jeszcze dołączasz|List what else you attach
+Narządu ruchu|Musculoskeletal system
+Układu krążenia|Circulatory system
+Układu oddechowego|Respiratory system
+Psychosomatycznych|Psychosomatic
+Po leczeniu nowotworu gruczołu piersiowego|After breast cancer treatment
+Narządu głosu|Voice
+Ośrodkowego układu nerwowego|Central nervous system
+Narządu ruchu po wypadku|Musculoskeletal system after an accident
+Innych prowadzonych przez ZUS|Other run by ZUS
+Inny profil rehabilitacji|Another rehabilitation profile
+Wpisz tylko, jeśli zaznaczyłeś „innych prowadzonych przez ZUS”|Enter only if you ticked “innych prowadzonych przez ZUS”
+Zawód wykonywany|Current occupation
+Czym zajmujesz się teraz w pracy|What you do at work now
+Zawód wyuczony|Trained occupation
+Zawód ze szkoły lub studiów|Occupation from school or university
+Fizyczna|Physical
+Umysłowa|Office work
+Urząd skarbowy, do którego jest adresowane zeznanie|Tax office the return is addressed to
+Rodzaj zeznania|Type of return
+Składasz tylko za siebie?|Are you filing only for yourself?
+Zaznacz „odrębne”|Tick “odrębne” (separate)
+odrębne|separate
+wspólne #)|joint #)
+Rodzaj zbywcy|Type of transferor
+Zwykle „osoba fizyczna”|Usually “osoba fizyczna”
+zbywca niebędący osobą fizyczną|transferor other than a natural person
+Nazwa pełna * / Nazwisko, pierwsze imię, data urodzenia, data śmierci|Full name * / Surname, first name, date of birth, date of death
+Osoba fizyczna wpisuje nazwisko, pierwsze imię i datę urodzenia|A natural person enters surname, first name and date of birth
+zasiedzenie|acquisition by long possession
+nabycie jednostek uczestnictwa na podstawie dyspozycji uczestnika funduszu inwestycyjnego otwartego albo specjalistycznego funduszu|acquisition of fund units under instructions of a participant in an open-end or specialised investment fund
+Zniesienie współwłasności|Dissolution of co-ownership
+Udział zbywcy|Transferor’s share
+Jaką część tej rzeczy miała osoba, od której ją dostałeś, np. #/# albo #/#|What part of the item belonged to the person you got it from, e.g. #/# or #/#
+Gdzie znajduje się ta rzecz lub nieruchomość|Where the item or property is
+Jaką część tej rzeczy dostałeś, np. #/# albo #/#|What part of the item you received, e.g. #/# or #/#
+Wartość w złotych|Value in złoty
+Wartość rynkowa Twojego udziału|Market value of your share
+W tym budynek mieszkalny|Including the residential building
+Ile z tej kwoty przypada na sam budynek|How much of this amount is the building itself
+Nazwa banku|Bank name
+Bank, z którego pochodzą pieniądze|The bank the money comes from
+Jednostki funduszu|Fund units
+Tu wpisujesz jednostki funduszu inwestycyjnego|Enter investment fund units here
+Nazwa towarzystwa funduszy|Name of the fund company
+Firma, która prowadzi fundusz|The company that runs the fund
+Inna rzecz|Another item
+Wszystko, czego nie ma w wierszach wyżej, np. biżuteria lub udziały w firmie|Anything not in the rows above, e.g. jewellery or company shares
+Łączna wartość majątku|Total value of the assets
+Suma ostatniej kolumny z tabeli wyżej|Sum of the last column of the table above
+Dług lub koszt|Debt or cost
+koszty pogrzebu, kredyt zmarłego albo koszt leczenia|funeral costs, the deceased’s loan or medical costs
+rachunki i umowy|bills and contracts
+Dowód długu|Proof of the debt
+Co dołączasz, np.|What you attach, e.g.
+„faktura za pogrzeb”|“faktura za pogrzeb” (funeral invoice)
+Suma długów|Total debts
+Suma kwot z tabeli wyżej|Sum of the amounts from the table above
+Długi przypadające na Ciebie|Your part of the debts
+Część długów odpowiadająca Twojemu udziałowi|The part of the debts that matches your share
+Czysta wartość|Net value
+Wartość majątku minus Twoja część długów|Value of the assets minus your part of the debts
+Kim był dla Ciebie zbywca|Who the transferor was to you
+„wujek”, „kuzynka” albo „osoba obca”|“wujek” (uncle), “kuzynka” (cousin) or “osoba obca” (stranger)
+Od tego zależy podatek|The tax depends on it
+Łączna wartość|Total value
+wartość rynkowa rzeczy lub praw majątkowych w dniu…|market value of the items or property rights on the day…
+Majątek od tej samej osoby z ostatnich # lat|Assets from the same person in the last # years
+Jeśli nic nie było, zostaw puste|If there was nothing, leave empty
+kwota podatku przypadającego z tytułu tego nabycia w|tax due on this acquisition in
+Liczba dołączonych załączników SD-#/A|Number of SD-#/A attachments
+Liczba dołączonych innych załączników|Number of other attachments
+Numer podmiotu zagranicznego|Foreign entity number
+Tylko dla firm zagranicznych|Only for foreign companies
+Numer egzemplarza|Copy number
+Tylko gdy składasz kilka egzemplarzy naraz|Only when you file several copies at once
+Zaznacz kwadrat i wpisz nazwę swojego urzędu skarbowego|Tick the square and enter the name of your tax office
+Drugi Urząd Skarbowy Warszawa-Śródmieście|Drugi Urząd Skarbowy Warszawa-Śródmieście
+Faks|Fax
+Zostaw puste, jeśli nie używasz faksu|Leave empty if you do not use a fax
+Numer osoby, która ma wysyłać deklaracje|Number of the person who will send returns
+Nazwisko osoby, która ma wysyłać deklaracje|Surname of the person who will send returns
+Imię osoby, która ma wysyłać deklaracje|First name of the person who will send returns
+Kraj wydania dokumentu|Country that issued the document
+Adres elektroniczny|Electronic address
+Obowiązkowy tylko dla adwokata, radcy prawnego i doradcy podatkowego|Required only for an attorney, legal counsel or tax adviser
+Pierwszy dzień, w którym pełnomocnik może działać|The first day the representative may act
+Imię osoby, która podpisuje|First name of the person signing
+Miejsce dla kolejnych osób z firmy lub instytucji|Space for further people from the company or institution
+Data obowiązku podatkowego|Date the tax obligation arose
+Dzień odbioru auta|The day you collected the car
+Jeśli faktura ma wcześniejszą datę, wpisz datę faktury|If the invoice has an earlier date, enter the invoice date
+Złożenie deklaracji|Filing a return
+Korekta deklaracji|Correcting a return
+Firma lub organizacja|Company or organisation
+Zaznacz, jeśli auto kupiła spółka lub inna organizacja|Tick if a company or other organisation bought the car
+Osoba fizyczna|Natural person
+Zaznacz, jeśli auto kupiłeś Ty, prywatnie|Tick if you bought the car privately
+Kto kupił auto|Who bought the car
+Nazwisko, pierwsze imię i data urodzenia|Surname, first name and date of birth
+Cena auta w złotych|Car price in złoty
+Cena z faktury przeliczona po kursie NBP, z transportem i prowizją|Price from the invoice converted at the NBP rate, with transport and commission
+Bez groszy|Without grosze
+Podatek do zapłaty|Tax to pay
+#% kwoty z poprzedniego pola|#% of the amount in the previous field
+Telefon kontaktowy|Contact phone
+Nazwisko osoby, która wyjeżdża|Surname of the person leaving
+Miejscowość wpisana w dowodzie|Town shown on the ID card
+Polska|Polska
+Nie musisz go podawać, ale urząd łatwiej się z Tobą skontaktuje|You do not have to give it, but the office can contact you more easily
+Wyjazd na stałe|Leaving permanently
+Zaznacz, jeśli nie planujesz wracać|Tick if you do not plan to come back
+Urząd wymelduje Cię z pobytu stałego i czasowego|The office will end your permanent and temporary registration
+Wyjazd czasowy|Leaving temporarily
+Zaznacz, jeśli wyjeżdżasz na dłużej niż # miesięcy, ale chcesz wrócić|Tick if you are leaving for more than # months but want to come back
+Meldunek stały zostaje, czasowy przepada|Permanent registration stays, temporary registration ends
+Data wyjazdu|Date of departure
+Dzień, w którym opuszczasz Polskę|The day you leave Poland
+Kraj wyjazdu|Destination country
+Niemcy, Norwegia albo Wielka Brytania|Niemcy (Germany), Norwegia (Norway) or Wielka Brytania (United Kingdom)
+Wypełnij tylko przy wyjeździe czasowym|Fill in only when leaving temporarily
+Planowana data powrotu|Planned date of return
+Miejscowość, w której składasz zgłoszenie|The town where you file the notification
+Urząd właściwy dla akcyzy w miejscu, gdzie mieszkasz|The office responsible for excise duty where you live
+podatki.gov.pl|podatki.gov.pl
+We własnym imieniu|On my own behalf
+Zaznacz, jeśli składasz wniosek za siebie|Tick if you are applying for yourself
+Jako pełnomocnik|As a representative
+Zaznacz, jeśli działasz za kogoś innego|Tick if you act for someone else
+Pełnomocnik: PESEL|Representative: PESEL
+Zaznacz tylko, jeśli działasz za kogoś i podajesz swój PESEL|Tick only if you act for someone and give your PESEL
+Pełnomocnik: NIP|Representative: NIP
+Zaznacz tylko, jeśli działasz za kogoś i podajesz swój NIP|Tick only if you act for someone and give your NIP
+Numer pełnomocnika|Representative’s number
+PESEL albo NIP osoby, która działa za Ciebie|PESEL or NIP of the person acting for you
+Telefon pełnomocnika|Representative’s phone
+E-mail pełnomocnika|Representative’s e-mail
+Zaznacz, jeśli podajesz PESEL|Tick if you give a PESEL
+Tak robi większość osób|Most people do this
+Zaznacz, jeśli auto sprowadza firma|Tick if a company is bringing the car in
+Twój PESEL lub NIP|Your PESEL or NIP
+Numer osoby, która sprowadziła auto|Number of the person who brought the car in
+Twoje dane albo nazwa firmy|Your details or company name
+Inny adres do listów|Different address for letters
+Wypełnij tylko, jeśli zaświadczenie ma przyjść gdzie indziej|Fill in only if the certificate should go somewhere else
+Przeprowadzka do Polski|Moving to Poland
+Zaznacz, jeśli wracasz lub przeprowadzasz się do Polski z autem używanym co najmniej # miesięcy|Tick if you are returning or moving to Poland with a car used for at least # months
+Auto elektryczne lub na wodór|Electric or hydrogen car
+Zaznacz, jeśli auto jeździ tylko na prąd albo na wodór|Tick if the car runs only on electricity or hydrogen
+Hybryda ładowana z gniazdka|Plug-in hybrid
+Zaznacz, jeśli silnik spalinowy ma najwyżej # cm³|Tick if the combustion engine has at most # cm³
+Auto kupione w Unii w drodze z dalekiego kraju|Car bought in the EU on the way from a distant country
+Zaznacz, jeśli wracasz spoza Unii i kupiłeś auto po drodze w Unii|Tick if you are returning from outside the EU and bought the car in the EU on the way
+Ambulans|Ambulance
+Zaznacz tylko przy karetce|Tick only for an ambulance
+Inne zwolnienie, np. spadek|Another exemption, e.g. inheritance
+Zaznacz, jeśli auto odziedziczyłeś za granicą|Tick if you inherited the car abroad
+Masz na to # lata od nabycia spadku|You have # years from acquiring the inheritance
+Czy dołączasz AKC-US|Whether you attach AKC-US
+Skreśl odpowiedź, która nie pasuje|Cross out the answer that does not fit
+Deklaracja AKC-US jest potrzebna|The AKC-US return is required
+Siedemnaście znaków z dowodu rejestracyjnego, pole E|Seventeen characters from the registration certificate, field E
+Pojemność silnika|Engine capacity
+W cm³, pole P.#|In cm³, field P.#
+Auto elektryczne nie ma pojemności, zostaw puste|An electric car has no engine capacity, leave empty
+Moc silnika|Engine power
+W kilowatach, pole P.#|In kilowatts, field P.#
+Kopia dowodu rejestracyjnego|Copy of the registration certificate
+Dokumenty zakupu lub własności|Purchase or ownership documents
+Deklaracja AKC-US|AKC-US return
+Skreśl „TAK”, jeśli składasz wniosek sam|Cross out “TAK” if you are applying yourself
+Opłata za zaświadczenie|Certificate fee
+„umowa najmu za granicą” albo „polisa auta”|“umowa najmu za granicą” (rental contract abroad) or “polisa auta” (car insurance)
+Nie masz więcej?|Nothing more?
+Imię osoby, która podpisuje wniosek|First name of the person signing the application
+Nazwisko osoby, która podpisuje wniosek|Surname of the person signing the application
+Numer do kontaktu w sprawie zaświadczenia|Contact number about the certificate
+Na ten adres może przyjść zaświadczenie|The certificate may be sent to this address
+Mieszkałem za granicą od|I lived abroad from
+Wypełnij tylko przy przeprowadzce|Fill in only when moving
+umowa najmu lub o pracę|rental or employment contract
+Mieszkałem za granicą do|I lived abroad until
+Kraj, z którego się przeprowadzasz, np.|The country you are moving from, e.g.
+Szwecja|Szwecja (Sweden)
+Kiedy kupiłeś auto|When you bought the car
+Data z umowy lub faktury|Date from the contract or invoice
+Podpis pod oświadczeniem|Signature under the statement
+Data i miejsce zgonu|Date and place of death
+Przepisz z aktu zgonu|Copy from the death certificate
+Pobierała świadczenia z ZUS|Received benefits from ZUS
+Była objęta ubezpieczeniami emerytalnym i rentowymi|Was covered by pension and disability insurance
+Z jakiego tytułu była ubezpieczona|On what basis they were insured
+„pracownik” oraz nazwa pracodawcy|“pracownik” (employee) and the employer’s name
+Jeśli nie wiesz, zostaw puste|If you do not know, leave empty
+Pobierała świadczenie wypłacane przez inny niż ZUS organ rentowy|Received a benefit paid by a pension body other than ZUS
+Podaj dane innego organu rentowego oraz numer przyznanego świadczenia|Give the details of the other pension body and the benefit number
+Oświadczam, że osoba zmarła była członkiem mojej rodziny|I declare that the deceased was a member of my family
+Kim była dla Ciebie|Who they were to you
+„matka”, „mąż” albo „dziadek”|“matka” (mother), “mąż” (husband) or “dziadek” (grandfather)
+Pobieram świadczenia z ZUS|I receive benefits from ZUS
+Oświadczam, że jestem objęty ubezpieczeniami emerytalnym i rentowymi|I declare that I am covered by pension and disability insurance
+Podaj tytuł ubezpieczeń (np. pracownik, zleceniobiorca), nazwę i adres płatnika…|Give the basis of insurance (e.g. employee, contractor), name and address of the payer…
+Podaj tytuł ubezpieczeń (np. pracownik, zleceniobiorca), nazwę i adres płatnika składek|Give the basis of insurance (e.g. employee, contractor), and the name and address of the contribution payer
+Pokryłem całość kosztów|I covered all the costs
+Zaznacz, jeśli tylko Ty płaciłeś za pogrzeb|Tick if only you paid for the funeral
+Pokryłem część kosztów|I covered part of the costs
+Zaznacz, jeśli płaciło kilka osób|Tick if several people paid
+Każda składa własny wniosek|Each files their own application
+Został|Was
+Nie został wypłacony z innego tytułu|Was not paid on another basis
+Na rachunek bankowy|To a bank account
+Na podany we wniosku adres|To the address given in the application
+Nazwa zakładu pogrzebowego|Name of the funeral home
+Wypełnij tylko, jeśli zasiłek ma trafić prosto do zakładu pogrzebowego|Fill in only if the grant should go straight to the funeral home
+faktura za pogrzeb|funeral invoice
+W całości zakładowi pogrzebowemu|In full to the funeral home
+W części zakładowi pogrzebowemu|In part to the funeral home
+Kwota dla mnie|Amount for me
+Ile pieniędzy ma trafić do Ciebie|How much money should go to you
+Kwota dla zakładu pogrzebowego|Amount for the funeral home
+Ile pieniędzy ma trafić do zakładu pogrzebowego|How much money should go to the funeral home
+Numer rachunku bankowego zakładu pogrzebowego|Funeral home’s bank account number
+Urlopu macierzyńskiego|Maternity leave
+Okres urlopu|Leave period
+Urlopu na warunkach urlopu macierzyńskiego|Leave on maternity leave terms
+Urlopu rodzicielskiego|Parental leave
+Która to część|Which part it is
+Wpisz numer, np.|Enter a number, e.g.
+„#”, jeśli bierzesz urlop pierwszy raz|“#” if you are taking the leave for the first time
+Uzupełniającego urlopu macierzyńskiego|Supplementary maternity leave
+Urlopu ojcowskiego|Paternity leave
+Koniec obecnego zasiłku|End of the current benefit
+Ostatni dzień zasiłku, który już pobierasz|The last day of the benefit you already receive
+Informuję, że zamierzam skorzystać z pełnego wymiaru urlopu macierzyńskiego /…|I intend to use the full maternity leave /…
+Wnioskuję o zasiłek macierzyński za okres|I apply for maternity benefit for the period
+Urodzeniem dziecka/dzieci|The birth of a child/children
+Przyjęciem na wychowanie dziecka/dzieci i wystąpieniem do sądu opiekuńczego w…|Taking a child/children into care and applying to the family court…
+Data przyjęcia dziecka|Date the child was taken in
+Dzień, w którym dziecko trafiło do Twojej rodziny|The day the child joined your family
+Przy własnym porodzie zostaw puste|If you gave birth yourself, leave empty
+Przyjęciem na wychowanie dziecka/dzieci w ramach rodziny zastępczej, z…|Taking a child/children into foster care, with…
+Dane dziecka|Child’s details
+Imię, nazwisko, data i miejsce urodzenia|First name, surname, date and place of birth
+Wypełnij w części, którą zaznaczyłeś|Fill in within the part you ticked
+akt urodzenia|birth certificate
+Dziecko z zaświadczeniem „Za życiem”|Child with a “Za życiem” certificate
+Zaznacz tylko, jeśli lekarz wydał takie zaświadczenie|Tick only if a doctor issued such a certificate
+Imię dziecka|Child’s first name
+Imię dziecka, które ma zaświadczenie „Za życiem”|First name of the child with the “Za życiem” certificate
+Przewidywaną datą porodu|Expected date of birth
+Przewidywana data porodu|Expected date of birth
+Data z zaświadczenia od lekarza|Date from the doctor’s certificate
+zaświadczenie od lekarza|doctor’s certificate
+Urodzeniem dziecka/dzieci po ustaniu zatrudnienia; mój pracodawca|The birth of a child/children after employment ended; my employer
+Ogłosił upadłość|Declared bankruptcy
+Ogłosił likwidację|Announced liquidation
+Rozwiązał ze mną umowę o pracę z naruszeniem przepisów prawa, stwierdzonym…|Ended my employment contract in breach of the law, as confirmed…
+Zmarł|Died
+Urodzeniem dziecka i jego pobytem w szpitalu|The birth of a child and its stay in hospital
+Urodzenie dziecka przed ukończeniem # tygodnia ciąży|Birth before the end of week # of pregnancy
+Masa urodzeniowa dziecka nie większa niż # g|Birth weight of no more than # g
+Urodzenie dziecka po ukończeniu #|Birth after the end of week #
+Urodzenie dziecka po ukończeniu # tygodnia ciąży i pobyt dziecka w szpitalu co…|Birth after the end of week # of pregnancy and a hospital stay of…
+Podaj okres (od–do)|Give the period (from–to)
+Sytuacją matki dziecka/dzieci|The situation of the child’s/children’s mother
+Skróceniem przez matkę okresu wypłaty zasiłku macierzyńskiego po wykorzystaniu…|The mother shortening the maternity benefit period after using…
+Przerwaniem na wniosek matki okresu wypłaty zasiłku macierzyńskiego z powodu…|The mother asking to interrupt the maternity benefit period because of…
+Przerwaniem przez matkę okresu wypłaty zasiłku macierzyńskiego z powodu…|The mother interrupting the maternity benefit period because of…
+Podjęciem pracy przez matkę w wymiarze nie niższym niż połowa pełnego etatu; o…|The mother starting work of at least half full time;…
+Porzuceniem dziecka/dzieci przez matkę|The mother abandoning the child/children
+Śmiercią matki|The mother’s death
+Data śmierci matki|Date of the mother’s death
+Wypełnij tylko w tej sytuacji|Fill in only in this situation
+Podaj dane matki: imię i nazwisko oraz PESEL, a jeśli nie ma nadanego numeru…|Give the mother’s details: first name, surname and PESEL, and if she has no…
+Podaj dane matki: imię i nazwisko oraz PESEL, a jeśli nie ma nadanego numeru PESEL, podaj serię i numer dokumentu tożsamości i datę|Give the mother’s first name, surname and PESEL, and if she has no PESEL, the series and number of her identity document and the date
+Wypisaniem ze szpitala|Discharge from hospital
+Mnie|Mine
+Dziecka|The child’s
+Data wypisania ze szpitala|Hospital discharge date
+Dzień wypisu Twojego lub dziecka|The day you or the child was discharged
+wypis ze szpitala|hospital discharge summary
+Zaznacz, jeśli odpowiedź na pytanie wyżej brzmi „tak”|Tick if the answer to the question above is “tak” (yes)
+Zaznacz, jeśli odpowiedź na pytanie wyżej brzmi „nie”|Tick if the answer to the question above is “nie” (no)
+Podaj tytuł i okres pobierania|Give the basis and period of payment
+Podaj okres od–do|Give the period from–to
+Identyfikator podatkowy numer PESEL|Tax ID PESEL number
+Urząd właściwy dla nowego miejsca zamieszkania|The office for your new place of residence
+Identyfikator podatkowy NIP|Tax ID NIP
+Zaznacz tylko, jeśli chcesz, żeby urząd usunął te dane|Tick only if you want the office to delete these details
+Czy podajesz ten adres?|Are you giving this address?
+Zaznacz „tak” tylko, gdy listy z urzędu mają przychodzić gdzie indziej niż do domu|Tick “tak” only if letters from the office should go somewhere other than your home
+Numer skrytki pocztowej|PO box number
+Tylko jeśli odbierasz listy w skrytce na poczcie|Only if you collect letters from a post office box
+Kraj siedziby banku (oddziału) (wypełnić wyłącznie dla rachunku zagranicznego)|Country of the bank (branch) (only for a foreign account)
+Kod SWIFT (wypełnić wyłącznie dla rachunku zagranicznego)|SWIFT code (only for a foreign account)
+Pełny numer rachunku Numer IBAN|Full account number, IBAN
+Imię osoby, która podpisuje zgłoszenie|First name of the person signing the notification
+Nazwisko osoby, która podpisuje zgłoszenie|Surname of the person signing the notification
+Adres do korespondencji|Correspondence address
+Tylko dla osoby, która działa za Ciebie|Only for a person acting for you
+Data wypełnienia zgłoszenia|Date the notification was filled in
+Podpis składającego / osoby reprezentującej składającego|Signature of the person filing / their representative
+Okres zwolnienia|Sick leave period
+Daty od–do ze zwolnienia lekarskiego|From–to dates from the sick note
+Jeśli znasz, dopisz serię i numer|If you know them, add the series and number
+zwolnienie lekarskie|sick note
+W czasie ubezpieczenia|While insured
+Zaznacz, jeśli zachorowałeś, gdy jeszcze pracowałeś lub prowadziłeś firmę|Tick if you fell ill while you still worked or ran a business
+Po zakończeniu ubezpieczenia|After insurance ended
+Zaznacz, jeśli zachorowałeś już po zakończeniu pracy lub zamknięciu firmy|Tick if you fell ill after your job ended or your business closed
+Data końca ubezpieczenia|Insurance end date
+Ostatni dzień pracy lub działalności|Last day of work or business
+Wypełnij tylko, jeśli zaznaczyłeś kwadrat obok|Fill in only if you ticked the square next to it
+Czy wniosek dotyczy niezdolności do pracy z powodu|Does the application concern inability to work because of
+Dokument o wypadku|Accident document
+Rodzaj, numer i data dokumentu, np. protokół powypadkowy|Type, number and date of the document, e.g. accident report
+Jeśli to zwykła choroba, zostaw puste|If it is an ordinary illness, leave empty
+Odpowiadają tylko marynarze|Only sailors answer
+Jeśli Cię to nie dotyczy, zostaw puste|If it does not apply to you, leave empty
+Wniosek pierwszorazowy|First application
+Wniosek o kontynuację świadczenia|Application to continue the benefit
+Ogólnym stanem zdrowia|General state of health
+Wypadkiem przy pracy|Accident at work
+Chorobą zawodową|Occupational disease
+Wojskowej renty inwalidzkiej|Military disability pension
+Renty z tytułu niezdolności do służby|Pension for inability to serve
+Czy masz ustalone prawo do emerytury renty z tytułu niezdolności do pracy wojskowej renty…|Do you have a right to a retirement pension, disability pension, military…
+Czy masz ustalone prawo do emerytury renty z tytułu niezdolności do pracy wojskowej renty inwalidzkiej renty z tytułu niezdolności do służby|Do you have a right to a retirement pension, disability pension, military disability pension or pension for inability to serve
+Kto i od kiedy przyznał|Who granted it and since when
+Nazwa instytucji i data|Name of the institution and date
+Czy masz ustalone prawo do zagranicznej emerytury lub zagranicznej renty z tytułu…|Do you have a right to a foreign retirement pension or foreign pension for…
+Czy masz ustalone prawo do zagranicznej emerytury lub zagranicznej renty z tytułu niezdolności do pracy|Do you have a right to a foreign retirement pension or foreign disability pension
+Wojskową rentę inwalidzką|Military disability pension
+Rentę z tytułu niezdolności do służby|Pension for inability to serve
+Czy złożyłeś wniosek o|Have you applied for
+Data złożenia wniosku|Date of application
+Kiedy złożyłeś tamten wniosek|When you filed that application
+Zasiłku dla bezrobotnych|Unemployment benefit
+Zasiłku przedemerytalnego|Pre-retirement allowance
+Świadczenia przedemerytalnego|Pre-retirement benefit
+Rodzicielskiego świadczenia uzupełniającego|Parental supplementary benefit
+Nauczycielskiego świadczenia kompensacyjnego|Teachers’ compensation benefit
+Czy jesteś uprawniony do zasiłku dla bezrobotnych zasiłku przedemerytalnego świadczenia…|Are you entitled to unemployment benefit, pre-retirement allowance, benefit…
+Czy jesteś uprawniony do zasiłku dla bezrobotnych zasiłku przedemerytalnego świadczenia przedemerytalnego rodzicielskiego świadczenia uzupełniającego nauczycielskiego świadczenia kompensacyjnego|Are you entitled to unemployment benefit, pre-retirement allowance, pre-retirement benefit, parental supplementary benefit or teachers’ compensation benefit
+Czy jesteś uprawniony do urlopu dla poratowania zdrowia na podstawie odrębnych przepisów|Are you entitled to health recovery leave under separate rules
+Jeżeli jesteś marynarzem podaj, czy za okres niezdolności do pracy przysługuje Ci…|If you are a sailor, say whether for the period of inability to work you are entitled to…
+Tę część wypełnia pracodawca lub inny płatnik składek|This part is filled in by the employer or another contribution payer
+Podaj symbol PKD|Give the PKD code
+Ubezpieczenie|Insurance
+Trwa|Continues
+Trwało do|Lasted until
+Kod zawodu|Occupation code
+Ubezpieczony jest niezdolny do pracy z powodu choroby od|The insured person is unable to work because of illness since
+Wynagrodzenie za okres niezdolności do pracy|Pay for the period of inability to work
+Okres zasiłkowy zakończy się z dniem|The benefit period will end on
+Strata|Loss
+Inne dochody zwolnione w Polsce|Other income exempt in Poland
+Inne dochody z odliczeniem podatku|Other income with tax deduction
+Podatek od innych dochodów|Tax on other income
+Uwierzytelnienie odpisu|Certification of the copy
+Podpis pełnomocnika|Representative’s signature
+Spółdzielcze mieszkanie: metraż|Cooperative flat: area
+Powierzchnia w metrach kwadratowych|Area in square metres
+Wypełnij tylko, jeśli ten wiersz Cię dotyczy|Fill in only if this row applies to you
+Znajdziesz go w akcie notarialnym|You will find it in the notarial deed
+Mieszkanie własnościowe: metraż|Owned flat: area
+Numer księgi wieczystej gruntu|Land register number of the land
+Pusta działka: powierzchnia|Empty plot: area
+Powierzchnia gruntu|Area of the land
+Dom: metraż|House: floor area
+Powierzchnia użytkowa domu|Usable area of the house
+Dom: powierzchnia działki|House: plot area
+Powierzchnia gruntu pod domem i wokół niego|Area of the land under and around the house
+Gospodarstwo rolne: powierzchnia|Farm: area
+Łączna powierzchnia gospodarstwa|Total area of the farm
+Dom w gospodarstwie: metraż|Farmhouse: floor area
+Marka auta|Car make
+Typ auta|Car type
+Model auta|Car model
+Rok produkcji auta|Car’s year of manufacture
+Paszport lub inny dokument pełnomocnika|Representative’s passport or other document
+Gmina, w której mieszkasz|The gmina where you live
+Miejscowość, w której mieszkasz|The town where you live
+Koniec po # dniach|End after # days
