@@ -109,7 +109,7 @@ function odcinek(d, szer, maly, duzy) {
   e.style.fontSize = (/[\u0400-\u04FF]/.test(n) ? Math.min(zw, szer / (.66 * Math.max(...n.split(/[ -]/).map(x => x.length)))) : zw) + 'px'; return e;
 }
 function wierszSprawy(s) {
-  const pl = s.koszt.split('.')[0].split(', a')[0]; let k = t(pl); if (k === pl && t(s.koszt) !== s.koszt) k = t(s.koszt).split('. ')[0].replace(/\.$/, ''); if (k.length > 42) k = k.slice(0, 40).replace(/ \S*$/, '') + '…';
+  const koszt = s.koszt ?? '', pl = koszt.split('.')[0].split(', a')[0]; let k = t(pl); if (k === pl && t(koszt) !== koszt) k = t(koszt).split('. ')[0].replace(/\.$/, ''); if (k.length > 42) k = k.slice(0, 40).replace(/ \S*$/, '') + '…';
   return h('a.ramka.wiersz', {href: '#sprawa:' + s.id}, h('span.reszta', null, h('b', null, s.nazwa), s.nieaktualna ? h('small.blad', null, 'Urząd zmienił informacje, sprawdź u źródła') : h('small', null, surowy(L.duza([t(s.online ? 'Online' : 'Bez drogi online'), /^.\p{Lu}/u.test(k) ? k : k.charAt(0).toLowerCase() + k.slice(1)].filter(Boolean).join(', '))))), ik('dalej'));
 }
 async function sprawdz() { try { await D.aktualizuj(); komunikat = 'Sprawdzone. Masz najnowsze dane, jakie przygotował Petent.'; } catch { komunikat = 'Nie udało się połączyć. Zostają dane zapisane w telefonie.'; } rysuj(true); }
@@ -119,6 +119,7 @@ const sprawdzTeraz = () => h('button.obrys', {disabled: D.trwa, onclick: e => { 
 const stareDane = () => { const n = D.dniOdSprawdzenia(); return n > 3 && uwaga(`Dane sprawdzono ${L.ile(n, 'dzień', 'dni', 'dni')} temu. Połącz się z internetem, żeby mieć pewność, że wzory są aktualne.`, false, sprawdzTeraz()); };
 const nowe = () => { const c = P.czytaj('czytane', []); return D.zmiany.filter(z => !c.includes(z.id)); };
 const szukajka = (w, zmien, podpowiedz) => { const i = h('input', {type: 'search', placeholder: podpowiedz, 'aria-label': podpowiedz, enterkeyhint: 'search', autocomplete: 'off', oninput: () => zmien(i.value)}); i.value = w; return h('label.szukajka', null, ik('szukaj'), i); };
+const rozwijana = (nazwa, wybrana, opcje, zmien) => { const s = h('select', {'aria-label': nazwa, onchange: () => zmien(s.value)}, opcje.map(([k, n]) => h('option', {value: k}, n))); s.value = wybrana; return h('label.szukajka.rozwijana', null, s, ik('dalej')); };
 const naTelefonie = () => navigator.standalone === false && !matchMedia('(display-mode: standalone)').matches && !P.czytaj('bezInstalacji');
 const teksty = (...x) => L.doSzukania(x.join(' ') + ' ' + x.map(y => t(y)).join(' '));
 
@@ -160,9 +161,9 @@ const EKRANY = {
       razem(d), zrodlo('Skąd jest ten wzór', d.wydawca, d.wersja, i.sprawdzono, d.plik, d.strona))];
   },
   sprawy: () => {
-    const l = h('div.lista'), ost = D.ix.dokumenty.find(d => d.id === zaczete()[0]), kat = h('div.zetony'), pokaz = () => {
+    const l = h('div.lista'), ost = D.ix.dokumenty.find(d => d.id === zaczete()[0]), kat = rozwijana('Rodzaj sprawy', pamiec.kat, ['Popularne', ...new Set(D.sprawy.map(s => s.kategoria))].map(k => [k, k]), k => { pamiec.kat = k; pokaz(); }), pokaz = () => {
       const w = pamiec.sprawy, x = w.trim() ? D.sprawy.filter(s => L.pasuje(L.temat(w), teksty(s.nazwa, s.kto, s.kategoria) + L.uprosc(' ' + (s.przygotuj ?? []).join(' ')))) : D.sprawy.filter(s => pamiec.kat === 'Popularne' ? s.popularna : s.kategoria === pamiec.kat);
-      kat.hidden = !!w.trim(); kat.replaceChildren(...['Popularne', ...new Set(D.sprawy.map(s => s.kategoria))].map(k => h('button.zeton', {'aria-pressed': '' + (k === pamiec.kat), onclick: () => { pamiec.kat = k; const g = kat.scrollLeft; pokaz(); kat.scrollLeft = g; }}, k)));
+      kat.hidden = !!w.trim();
       l.replaceChildren(...(x.length ? x.map(wierszSprawy) : [h('p', null, 'Nie ma takiej sprawy. Spróbuj innego słowa.')]));
     };
     pokaz(); return strona(gora('Petent', true), instalacja(), stareDane(), ost && [naglowek('Zaczęte'), numerek(ost)], szukajka(pamiec.sprawy, w => { pamiec.sprawy = w; pokaz(); }, 'Co chcesz załatwić?'), kat, l);
@@ -179,17 +180,16 @@ const EKRANY = {
       s.uwaga && uwaga(s.uwaga), zrodlo('Skąd są te informacje', s.wydawca, '', s.sprawdzono, '', s.zrodlo))];
   },
   urzedy: async () => {
-    const wsz = await D.urzedy(), {Mapa} = await import('./mapa.js'), miejsce = h('div.miejsce'), zet = h('div.zetony'), mapa = new Mapa({h, ik, t, surowy, link, P, L, okno, przyciskIk, kod: () => J.kod});
+    const wsz = await D.urzedy(), {Mapa} = await import('./mapa.js'), miejsce = h('div.miejsce'), rodzaj = rozwijana('Rodzaj urzędu', pamiec.rodzaj, Object.entries(L.RODZAJE), k => { pamiec.rodzaj = k; pokaz(); }), mapa = new Mapa({h, ik, t, surowy, link, P, L, okno, przyciskIk, kod: () => J.kod});
     const pokaz = () => {
       const w = pamiec.urzad, tego = wsz.filter(u => u.rodzaj === pamiec.rodzaj);
-      zet.replaceChildren(...Object.entries(L.RODZAJE).map(([k, n]) => h('button.zeton', {'aria-pressed': '' + (k === pamiec.rodzaj), onclick: () => { pamiec.rodzaj = k; const g = zet.scrollLeft; pokaz(); zet.scrollLeft = g; }}, n)));
       const pasz = pamiec.rodzaj === 'paszporty' && h('small', null, 'Paszport wyrobisz też w terenowych punktach paszportowych. Ich adresy są na stronie urzędu wojewódzkiego.');
       if (!w.trim()) { miejsce.className = 'miejsce'; miejsce.replaceChildren(...[pasz, mapa.e].filter(Boolean)); mapa.pokaz(tego); return; }
       const x = tego.filter(u => L.pasuje(w, u.szukane)).sort((a, b) => L.uprosc(b.miasto).startsWith(L.uprosc(w.trim())) - L.uprosc(a.miasto).startsWith(L.uprosc(w.trim())));
       miejsce.className = 'lista'; miejsce.replaceChildren(...[pasz, !x.length && h('p', null, 'Nie ma tu takiego urzędu. Sprawdź pisownię albo wpisz nazwę powiatu, bo niektóre urzędy obsługują kilka gmin.'), ...x.slice(0, 60).map(u => ramka(h('b', null, surowy(u.nazwa)), h('div', null, surowy(L.adresPocztowy(u))), u.ade && h('small', null, surowy('e-Doręczenia: ' + u.ade)), mapa.przyciski(u))), x.length > 60 && h('small', null, `Pokazuję 60 z ${x.length}. Doprecyzuj miejscowość.`), h('small', null, 'Dane: Katalog Podmiotów Publicznych, dane.gov.pl. Przed wizytą zadzwoń i sprawdź godziny przyjęć.')].filter(Boolean));
     };
-    if (pamiec.wPoblizu) { pamiec.wPoblizu = false; mapa.lokalizuj(); requestAnimationFrame(() => { const w = zet.querySelector('[aria-pressed=true]'); if (w) zet.scrollLeft = w.offsetLeft - zet.offsetLeft - 20; }); }   // wybrany rodzaj ma być widać od razu
-    pokaz(); return Object.assign(h('main.mapowy', null, h('h1', null, 'Znajdź urząd'), szukajka(pamiec.urzad, w => { pamiec.urzad = w; pokaz(); }, 'Miasto, gmina lub kod pocztowy'), zet, miejsce), {koniec: () => mapa.koniec()});
+    if (pamiec.wPoblizu) { pamiec.wPoblizu = false; mapa.lokalizuj(); }
+    pokaz(); return Object.assign(h('main.mapowy', null, h('h1', null, 'Znajdź urząd'), szukajka(pamiec.urzad, w => { pamiec.urzad = w; pokaz(); }, 'Miasto, gmina lub kod pocztowy'), rodzaj, miejsce), {koniec: () => mapa.koniec()});
   },
   powiadomienia: () => {
     const n = nowe().map(z => z.id); P.zapisz('czytane', D.zmiany.map(z => z.id)); const R = {nieaktualny: ['Nieaktualny', 'zly'], naprawiony: ['Znowu aktualny', 'dobry'], zmiana: ['Co się zmieniło', 'zmiana'], zapowiedz: ['Zapowiedź', 'zapowiedz']};

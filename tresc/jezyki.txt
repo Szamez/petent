@@ -2629,6 +2629,8 @@ Popularne|Popular|Beliebt|Популярні|Популярные
 Wszystkie|All|Alle|Усі|Все
 Sprawy urzędowe|Office matters|Behördengänge|Офіційні справи|Официальные дела
 Co chcesz załatwić?|What do you need to do?|Was möchtest du erledigen?|Що хочеш зробити?|Что хочешь сделать?
+Rodzaj sprawy|Type of matter|Art der Angelegenheit|Тип справи|Тип дела
+Rodzaj urzędu|Type of office|Art des Amtes|Тип установи|Тип учреждения
 Np. meldunek, samochód, urodzenie|E.g. registration, car, birth|Z. B. Meldung, Auto, Geburt|Напр. прописка, авто, народження|Напр. регистрация, авто, рождение
 Nie ma takiej sprawy. Spróbuj innego słowa.|No such matter. Try another word.|Nichts gefunden. Versuche ein anderes Wort.|Такої справи немає. Спробуй інше слово.|Такого дела нет. Попробуй другое слово.
 Nic nie pasuje do „{0}”. Spróbuj innego słowa, np. nazwy formularza albo urzędu.|Nothing matches “{0}”. Try another word, e.g. a form or office name.|Nichts passt zu „{0}“. Versuche ein anderes Wort, z. B. Formular oder Amt.|Нічого не знайдено за «{0}». Спробуй інше слово, напр. назву бланка чи установи.|Ничего не найдено по «{0}». Попробуй другое слово, напр. название бланка или учреждения.

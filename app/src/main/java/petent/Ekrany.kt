@@ -1,8 +1,6 @@
 package petent
 
 import android.Manifest
-
-
 import android.content.Intent
 import android.net.Uri
 import android.os.Build
@@ -14,6 +12,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.IntrinsicSize
@@ -29,9 +28,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.KeyboardOptions
@@ -44,6 +41,7 @@ import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material.icons.filled.Info
+import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Warning
@@ -54,7 +52,6 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -90,6 +87,8 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
@@ -150,6 +149,17 @@ private const val MOBYWATEL = "pl.nask.mobywatel"
 private fun nieznany(c: android.content.Context) = android.widget.Toast.makeText(c, t("Petent nie zna tego adresu, więc go nie otworzy. Wejdź na stronę urzędu samodzielnie."), android.widget.Toast.LENGTH_LONG).show()
 @Composable fun Szukajka(w: String, zmien: (String) -> Unit, podpowiedz: String, m: Modifier = Modifier) = OutlinedTextField(w, zmien, m.fillMaxWidth(), placeholder = { Text(podpowiedz, maxLines = 1, overflow = TextOverflow.Ellipsis) }, singleLine = true, shape = MaterialTheme.shapes.medium,
     leadingIcon = { Icon(Icons.Filled.Search, null) }, trailingIcon = if (w.isEmpty()) null else ({ IconButton({ zmien("") }) { Icon(Icons.Filled.Close, "Wyczyść") } }), keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search))
+
+/** Lista rozwijana na całą szerokość: na telefonie widać wszystkie możliwości naraz, bez przesuwania w bok. */
+@Composable fun Rozwijana(nazwa: String, wybrana: String, opcje: List<Pair<String, String>>, zmien: (String) -> Unit) = BoxWithConstraints(Modifier.fillMaxWidth()) {
+    var otwarta by remember { mutableStateOf(false) }; val szer = maxWidth
+    Surface({ otwarta = true }, Modifier.fillMaxWidth().semantics { role = Role.DropdownList; contentDescription = t(nazwa) + ": " + t(opcje.first { it.first == wybrana }.second) }, shape = MaterialTheme.shapes.medium, color = Color.Transparent, border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)) {
+        Row(Modifier.heightIn(56.dp).padding(16.dp, 8.dp, 12.dp, 8.dp), Arrangement.spacedBy(12.dp), Alignment.CenterVertically) {
+            Text(opcje.first { it.first == wybrana }.second, Modifier.weight(1f), style = MaterialTheme.typography.titleSmall); Icon(Icons.Filled.KeyboardArrowDown, null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+    DropdownMenu(otwarta, { otwarta = false }, Modifier.width(szer)) { opcje.forEach { (k, n) -> DropdownMenuItem({ Text(n, style = MaterialTheme.typography.bodyLarge) }, { otwarta = false; zmien(k) }, Modifier.semantics { selected = k == wybrana }, trailingIcon = if (k == wybrana) ({ Icon(Icons.Filled.Check, null) }) else null) } }
+}
 
 private const val DRUK_PO_POLSKU = "Druk zostaje po polsku, bo taki przyjmuje urząd. Przetłumaczone są objaśnienia."
 /** Przycisk z językiem i lista do wyboru. Nazwy są w swoich językach, żeby każdy znalazł swoją. */
@@ -290,7 +300,7 @@ private fun krotkiKoszt(k: String): String { val pl = k.substringBefore('.').sub
         item { StareDane(m) }
         m.szkice.firstNotNullOfOrNull { s -> m.dokumenty.find { it.id == s } }?.let { d -> item { Naglowek("Zaczęte") }; item { Numerek(d, true) { idz("dok:${d.id}") } } }
         item { Szukajka(w, { w = it }, "Co chcesz załatwić?") }
-        if (w.isBlank()) item { Row(Modifier.horizontalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp)) { (listOf("Popularne") + sprawy.map { it.kategoria }.distinct()).forEach { FilterChip(it == k, { k = it }, { Text(it) }) } } }
+        if (w.isBlank()) item { Rozwijana("Rodzaj sprawy", k, (listOf("Popularne") + sprawy.map { it.kategoria }.distinct()).map { it to it }) { k = it } }
         val l = if (w.isBlank()) sprawy.filter { if (k == "Popularne") it.popularna else it.kategoria == k } else sprawy.filter { pasuje(temat(w), doSzukania("${it.nazwa} ${it.kto} ${it.kategoria} ${it.przygotuj} ${t(it.nazwa)} ${t(it.kto)} ${t(it.kategoria)}")) }
         if (l.isEmpty()) item { Text("Nie ma takiej sprawy. Spróbuj innego słowa.", style = MaterialTheme.typography.bodyMedium) }
         items(l, { it.id }) { WierszSprawy(it) { idz("sprawa:${it.id}") } }
@@ -346,8 +356,7 @@ private fun krotkiKoszt(k: String): String { val pl = k.substringBefore('.').sub
     Column(Modifier.fillMaxSize().padding(20.dp, 12.dp, 20.dp, 0.dp), Arrangement.spacedBy(10.dp)) {
         Text("Znajdź urząd", Modifier.padding(vertical = 7.dp).semantics { heading() }, style = MaterialTheme.typography.headlineMedium)
         Szukajka(w, { w = it }, "Miasto, gmina lub kod pocztowy")
-        val pasek = rememberLazyListState(); LaunchedEffect(Unit) { if (odRazu) pasek.scrollToItem(RODZAJE.keys.indexOf(rodzaj)) }     // wybrany rodzaj ma być widać od razu
-        LazyRow(state = pasek, horizontalArrangement = Arrangement.spacedBy(8.dp)) { items(RODZAJE.toList(), { it.first }) { (k, n) -> FilterChip(k == rodzaj, { zmien(k) }, { Text(n) }) } }
+        Rozwijana("Rodzaj urzędu", rodzaj, RODZAJE.toList(), zmien)
         if (rodzaj == "paszporty") Text("Paszport wyrobisz też w terenowych punktach paszportowych. Ich adresy są na stronie urzędu wojewódzkiego.", style = MaterialTheme.typography.bodySmall)
         if (tego == null) CircularProgressIndicator() else if (w.isBlank()) MapaUrzedow(m, tego, odRazu, Modifier.weight(1f).padding(bottom = 12.dp)) else LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             val x = tego.filter { pasuje(w, it.szukane) }.sortedBy { if (uprosc(it.miasto).startsWith(uprosc(w.trim()))) 0 else 1 }
