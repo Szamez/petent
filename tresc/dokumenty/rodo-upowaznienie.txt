@@ -8,7 +8,7 @@ gdzie: Jeden egzemplarz dla firmy, drugi dla upoważnionego
 uwaga: Daj dostęp tylko do tego, co jest potrzebne na danym stanowisku. Odbierz go w dniu zakończenia pracy.
 przygotuj: zakres obowiązków
 razem: rodo-rejestr; nda
-strona: https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=pl
+strona: https://eli.gov.pl/eli/DU/2019/1781/ogl
 sposob: wlasny
 ==
 # Upoważnienie do przetwarzania danych

@@ -8,7 +8,7 @@ gdzie: Zostaje w firmie, pokazujesz go urzędowi na żądanie
 uwaga: Mała firma też zwykle musi go mieć, bo regularnie używa danych klientów lub pracowników. Dla każdej czynności wypełnij osobny arkusz.
 przygotuj: lista programów z danymi; lista firm, które mają dostęp
 razem: rodo-klauzula; rodo-powierzenie; rodo-upowaznienie
-strona: https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=pl
+strona: https://eli.gov.pl/eli/DU/2019/1781/ogl
 sposob: wlasny
 ==
 # Rejestr czynności przetwarzania

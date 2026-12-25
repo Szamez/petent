@@ -8,7 +8,7 @@ gdzie: Dla osoby, której dane zbierasz
 uwaga: Nie potrzebujesz podpisu, ale musisz umieć wykazać, że informacja była dostępna. Zgoda jest potrzebna tylko wtedy, gdy nie masz innej podstawy, np. umowy.
 przygotuj: lista celów; komu przekazujesz dane; jak długo je trzymasz
 razem: rodo-rejestr; rodo-powierzenie; rodo
-strona: https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=pl
+strona: https://eli.gov.pl/eli/DU/2019/1781/ogl
 sposob: wlasny
 ==
 # Informacja o przetwarzaniu danych

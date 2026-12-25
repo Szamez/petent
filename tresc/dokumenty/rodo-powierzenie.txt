@@ -8,7 +8,7 @@ gdzie: Dwa egzemplarze, po jednym dla każdej strony. Może być elektronicznie
 uwaga: Duże firmy, np. hosting, mają zwykle własną gotową umowę w regulaminie lub panelu klienta. Sprawdź, zanim wyślesz swoją.
 przygotuj: umowa główna; lista danych; lista podwykonawców
 razem: rodo-rejestr; rodo-klauzula; umowa-b2b
-strona: https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=pl
+strona: https://eli.gov.pl/eli/DU/2019/1781/ogl
 sposob: wlasny
 ==
 # Umowa powierzenia przetwarzania danych
