@@ -51,7 +51,7 @@ def teksty():
         for k in ("nazwa", "krotko", "kategoria", "kiedy", "gdzie", "trybOpis", "uwaga"): yield d.get(k, "")
         yield from d.get("przygotuj", [])
         for p in d["pola"]:
-            for k in ("t", "o", "p"): yield p.get(k, "")
+            for k in ("t", "o", "p", "sek"): yield p.get(k, "")
             for o in p.get("op", []): yield o.get("t", "")
     for i in json.loads((D/"indeks.json").read_text())["dokumenty"]: yield i.get("skrot", "")
     for s in json.loads((D/"sprawy.json").read_text()):

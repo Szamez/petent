@@ -57,7 +57,7 @@ export async function formularz(k) {
 
   const opis = p => { const v = w[p.id] ?? ''; return p.typ === 'podpis' ? t('Podpis długopisem po wydrukowaniu') : !v.trim() ? t('Puste') : p.typ === 'ptak' ? t('Zaznaczone') : p.typ === 'foto' ? t('zdjęcie') : p.typ === 'opcje' || p.typ === 'skresl' ? v.split(',').map(i => t(p.op[i]?.t ?? '')).filter(Boolean).join(', ') || t('Zaznaczone') : ladnie(p, v); };
   function pokazListe() {
-    lst.replaceChildren(...pola.flatMap((p, i) => { const q = pola[i - 1], b = blad(p, w[p.id]); return [(p.s !== q?.s || (p.sek ?? '') !== (q.sek ?? '')) && h('h2', null, surowy(p.sek || t(`Strona ${p.s + 1}`))), h('button.wpis', {onclick: () => wybierz(p)}, h('span', null, p.t), h('small' + (b ? '.blad' : w[p.id]?.trim() ? '.stan' : ''), null, b ? b : surowy(opis(p))))].filter(Boolean); }));
+    lst.replaceChildren(...pola.flatMap((p, i) => { const q = pola[i - 1], b = blad(p, w[p.id]); return [(p.s !== q?.s || (p.sek ?? '') !== (q.sek ?? '')) && h('h2', null, p.sek || `Strona ${p.s + 1}`), h('button.wpis', {onclick: () => wybierz(p)}, h('span', null, p.t), h('small' + (b ? '.blad' : w[p.id]?.trim() ? '.stan' : ''), null, b ? b : surowy(opis(p))))].filter(Boolean); }));
   }
   function wybierz(p, pisze) {
     const byla = lista, inna = p && p.s !== nr; wybrane = p; if (p) lista = false;

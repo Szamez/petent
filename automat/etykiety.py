@@ -38,13 +38,28 @@ def ladnie(t, S=None, mac=False):
 def jeden(t):
     p, b, kon = re.fullmatch(rf"((?:(?:Pytanie|Tak|Nie): )?)(.*?)({KONCOWKA[:-1]})", t, re.S).groups(); return p+DWA.get(b, b)+kon
 
+# nagłówki części formularza: bez kropek do wpisywania, a pisane w całości wielkimi literami zamienione na zwykłe zdanie
+SKROTY = set("PESEL NIP ZUS KRUS CEIDG REGON KRS VAT PIT CIT PCC CN PKD USA PLN EUR PUE BIC SWIFT IBAN DEK RFR AE OFE PFRON VIN UE ZY INF EFTA SKOK OPP WK CPAS RG NFZ CRN RD OC AC ICD ASX WBE ZER ZS ZR KW WM ZN RODO LPG SC IDNP PKO BP KDR IKZE ZL SD KP ZUA RP RTV AGD ZIL ZIN PPK ZIR WH GUS PZU EURODAC FGŚP FUS FP DT ERP RIA PB SSN MSZ EOG MON MSWIA ABW BHP TAK NIE EKUZ DRA RCA RSA GIIF KAS UOKIK EPUAP PO DEK-I INF-1 F-GAZ GMO SENT LGD WNI NATO".split()) - {"PO", "NIE", "TAK"}
+NAZWY = {r"rzeczypospolitej polskiej": "Rzeczypospolitej Polskiej", r"kart(a|y|ę|ą|cie) polaka": r"Kart\1 Polaka", r"zakład(u|zie|em)? ubezpieczeń społecznych": r"Zakład\1 Ubezpieczeń Społecznych", r"krajow(y|ego|ym) rejestr(u|ze|em)? sądow(y|ego|ym)": r"Krajow\1 Rejestr\2 Sądow\3",
+         r"unii europejskiej": "Unii Europejskiej", r"państwow(y|ego|ym) fundusz(u|em)? rehabilitacji osób niepełnosprawnych": r"Państwow\1 Fundusz\2 Rehabilitacji Osób Niepełnosprawnych", r"skarb(u|em|owi) państwa": r"Skarb\1 Państwa", r"w polsce\b": "w Polsce", r"stan(ów|ach) zjednoczonych": r"Stan\1 Zjednoczonych"}
+
+def naglowek(s):
+    s = jeden(re.sub(r"\s+", " ", re.sub(r"\(cid:\d*\)?|(?:[.…]\s*){4,}|…{2,}|(?<=\s)…+|[_└─┴┘│]{2,}", " ", s)).strip(" ,;:/–-"))
+    lit = [c for c in s if c.isalpha()]
+    if len(lit) > 5 and sum(c.isupper() for c in lit) > .8*len(lit):
+        num = re.match(r"(?:[IVX]+\.(?:\d+\.?)+|[A-Z]{1,2}\.|[IVX]+\.?(?=\s)|\d+(?:\.\d+)*[.)]?|[A-Z]\)|\s)*", s)[0]; r = s[len(num):]
+        r = re.sub(r"[^\W_]+(?:-[^\W_]+)*", lambda m: m[0] if m[0] in SKROTY or re.search(r"\d", m[0]) or re.fullmatch(r"[IVX]{2,}", m[0]) or m[0].split("-")[0] in SKROTY and len(m[0]) < 9 else m[0].lower(), r)
+        for a, b in NAZWY.items(): r = re.sub(a, b, r)
+        r = re.sub(r"(^[^\w]*|[.?!] )([^\W\d_])", lambda m: m[1]+m[2].upper(), r); s = num+r
+    return jeden(s)
+
 def dokument(d):
     mac = any("∏" in p.get("t", "") for p in d["pola"])
     for p in d["pola"]:
         for x in [p, *p.get("op", [])]:
             if isinstance(x.get("o"), str): x["o"] = DWA.get(x["o"]) or re.sub(r"(?<=ytanie: )(.+?)(?=\.?$)", lambda m: jeden(m[1]), re.sub(r"(?<!\.)\.\.$", ".", x["o"]))
             if x.get("t"): x["t"] = jeden(ladnie(jeden(x["t"]), mac=mac))
-        if p.get("sek"): p["sek"] = sklej(p["sek"], slowa())
+        if p.get("sek"): p["sek"] = naglowek(sklej(p["sek"], slowa()))
         if mac and p.get("wz"): p["wz"] = p["wz"].translate(MAC)
     return d
 
@@ -54,4 +69,5 @@ if __name__ == "__main__":
                  "02. (P, L) Nazwa": "02. Nazwa", "Nazwa*)": "Nazwa*)", "Załącza wnioskodawca)": "Załącza wnioskodawca", "a) powiat": "a) powiat", "Imię (imiona)": "Imię (imiona)", "____": "____", "N ieprawidłowe dane": "Nieprawidłowe dane", "Składki (od dnia ….. do …..), wiersz 2": "Składki, wiersz 2", "E) Numer (jeżeli jest)": "E) Numer (jeżeli jest)"}.items(): assert ladnie(a, S) == b, (a, ladnie(a, S))
     assert not DWA.keys() & set(DWA.values()), DWA.keys() & set(DWA.values())
     assert jeden("Nie: Tak/ yes") == "Nie: Tak" and jeden("Kobieta/ female, wiersz 3") == "Kobieta, wiersz 3" and jeden("Adres") == "Adres"
+    for a, b in {"F. PODPIS PODATNIKA (PODATNIKÓW)": "F. Podpis podatnika (podatników)", "7. ZAŁĄCZNIKI": "7. Załączniki", "DANE Z REJESTRU PESEL": "Dane z rejestru PESEL", "WNIOSEK DO ZAKŁADU UBEZPIECZEŃ SPOŁECZNYCH": "Wniosek do Zakładu Ubezpieczeń Społecznych", "Gmina........ Ulica......": "Gmina Ulica", "ENSK": "ENSK", "IV. DANE PŁATNIKA": "IV. Dane płatnika", "III.1 PODPISY OSÓB": "III.1 Podpisy osób"}.items(): assert naglowek(a) == b, (a, naglowek(a), b)
     print("OK")

@@ -139,7 +139,7 @@ private val BEZ_WPISU = setOf("podpis", "urzad")
         if (lista) LazyColumn(Modifier.padding(p), contentPadding = PaddingValues(20.dp, 8.dp, 20.dp, 32.dp)) {
             itemsIndexed(doWypelnienia, { _, x -> x.id }) { i, x ->
                 val poprz = doWypelnienia.getOrNull(i - 1)
-                if (x.s != poprz?.s || x.sek != poprz.sek) Surowy(x.sek.ifEmpty { t("Strona ${x.s + 1}") }, Modifier.padding(top = 18.dp, bottom = 6.dp).semantics { heading() }, style = MaterialTheme.typography.titleMedium)
+                if (x.s != poprz?.s || x.sek != poprz.sek) Text(x.sek.ifEmpty { "Strona ${x.s + 1}" }, Modifier.padding(top = 18.dp, bottom = 6.dp).semantics { heading() }, style = MaterialTheme.typography.titleMedium)
                 Column(Modifier.fillMaxWidth().clickable(role = Role.Button) { wybrane = x.id; nr = x.s }.padding(vertical = 10.dp)) {
                     Text(x.t, style = MaterialTheme.typography.bodyMedium); val v = w[x.id].orEmpty(); val b = blad(x, v)
                     Surowy(b?.let { t(it) } ?: opisWartosci(x, v), style = MaterialTheme.typography.bodySmall, color = if (b != null) MaterialTheme.colorScheme.error else if (v.isNotEmpty()) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant)
