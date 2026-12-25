@@ -22,7 +22,7 @@ def slownik():
         dz.append((re.compile(c[0], re.I), c[1], c[2], c[3]))
     return out
 
-CZYTELNE = r"[^\W\d_]{3}"
+CZYTELNE = r"[^\W\d_]{3}|\b[A-Z]{2}-\d{4}\b"
 OBCY = r"(?i)\b(the|and|your|from|der|und|oder|les|des|vous|votre|din|sau)\b|[А-Яа-я가-힣ăţş]|\.{4}"
 def obok_tematu(m, t):
     """Słowo ze słownika pada mimochodem w długim zdaniu („Na podstawie ustawy o… niewypłacalności pracodawcy”), więc nie mówi, co wpisać."""

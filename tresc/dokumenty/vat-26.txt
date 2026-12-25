@@ -15,3 +15,5 @@ uwaga: Musisz prowadzić ewidencję przebiegu. Jazda prywatna odbiera pełne odl
 przygotuj: marka i numer rejestracyjny; data pierwszego wydatku; regulamin używania auta
 razem: vat-r
 ==
+- 6,7
++ 1 66.4 45.3 1.51 1.1 ptak | Aktualizacja informacji | Zaznacz, jeśli zmieniasz dane podane wcześniej. | | ptak

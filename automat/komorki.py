@@ -105,12 +105,15 @@ def odkoduj(o):
     """Druki bez tabeli znaków: Arial i Times z Windows mają stałe numery kształtów liter."""
     m=re.fullmatch(r"\(cid:(\d+)\)",o.get("text","")) if re.search("Arial|TimesNewRoman",o.get("fontname","")) else None
     if m: n=int(m[1]); o["text"]=CID.get(n) or (chr(n+29) if 3<=n<=97 else chr(n+502) if 538<=n<=601 else o["text"])
-    if o.get("text")=="(cid:837)" or (o.get("text") in ("(cid:1)","\uf06f","\uf0a8","\uf0a3","\uf071") and "ding" in o.get("fontname","")): o["text"]="☐"
+    if o.get("text")=="(cid:837)" or (o.get("text") in ("(cid:1)","\uf06f","\uf0a8","\uf0a3","\uf071") and "ding" in o.get("fontname","")) or (o.get("text") in ("q","ß") and "Wingdings" in o.get("fontname","")): o["text"]="☐"
     return o
 def _strony(pdf):
     L=pdfplumber.open(pdf).pages
     for p in L:
         for c in p.chars: odkoduj(c)
+        kw={c["fontname"] for c in p.chars if c["text"]=="q" and "CIDFont" in c["fontname"]}-{c["fontname"] for c in p.chars if c["text"] not in "q "}      # bezimienna czcionka z samym „q” to Wingdings, czyli kwadraty
+        for c in p.chars:
+            if c["text"]=="q" and c["fontname"] in kw: c["text"]="☐"; c["x1"]-=3.2      # odstęp, żeby kwadrat nie skleił się z wyrazem
     return L
 def otworz(pdf,marg=0):
     """Strony bez znaków leżących poza kartką (zostają po rozcięciu arkusza)."""

@@ -11,3 +11,14 @@ sposob: num
 zsieci: 1
 przygotuj: dane pozostałych osób; ich udziały
 ==
+2 | Data powstania obowiązku podatkowego | Przy darowiźnie zwykle dzień jej otrzymania, przy spadku dzień uprawomocnienia się postanowienia sądu lub rejestracji aktu poświadczenia.
+3 | Numer załącznika | 1 dla pierwszej osoby, 2 dla drugiej i tak dalej.
+22 | PESEL lub NIP darczyńcy albo zmarłego | Numer osoby, od której pochodzi majątek. | PESEL darczyńcy lub zmarłego
+25 | Jak dostałeś majątek | Zaznacz właściwy kwadrat, np. darowizna albo dziedziczenie.
+26 | Zniesienie współwłasności | Zaznacz tylko, jeśli dotyczy jednego z tych rzadszych przypadków.
+30 | Czysta wartość majątku | Przepisz kwotę z rubryki 96 zeznania SD-3.
+31 | Kim był dla Ciebie zbywca | Np. „wujek”, „kuzynka” albo „osoba obca”. Od tego zależy podatek.
+t2:9,t2:15,t2:21,t2:27,t2:33,t2:39 | Co dostałeś wcześniej | Majątek od tej samej osoby z ostatnich 5 lat. Jeśli nic nie było, zostaw puste.
+t2:11,t2:17,t2:23,t2:29,t2:35,t2:41 | Adres | Gdzie znajduje się ta rzecz.
+32 | Łączna wartość wcześniejszego majątku | Suma wartości z tabeli wyżej.
+33 | Łączny podatek od wcześniejszego majątku | Suma podatku z tabeli wyżej.

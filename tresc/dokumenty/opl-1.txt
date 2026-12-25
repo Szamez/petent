@@ -12,3 +12,7 @@ zsieci: 1
 uwaga: Odwołuje pełnomocnictwo z druku UPL-1.
 przygotuj: dane pełnomocnika; data odwołania
 ==
+^ 4 | Naczelnik urzędu skarbowego
+^ 5 | Naczelnik Drugiego Urzędu Skarbowego
+4 | Adresat: Twój urząd skarbowy | Zaznacz, jeśli zawiadomienie idzie do urzędu właściwego dla Ciebie.
+5 | Adresat: urząd dla zagranicy | Zaznacz, jeśli podatnik ma siedzibę lub mieszka za granicą.

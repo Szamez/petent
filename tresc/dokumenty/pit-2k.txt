@@ -12,3 +12,6 @@ zsieci: 1
 uwaga: Dotyczy tylko starych kredytów, objętych dawną ulgą odsetkową.
 przygotuj: umowa kredytu; dokumenty budowy lub zakupu
 ==
+9 | Rodzaj inwestycji | Zaznacz, na co poszedł kredyt.
+10 | Łączne wydatki na inwestycję | Wszystko, co wydaliście do końca inwestycji.
+11 | W tym na faktury od podatników VAT | Część wydatków, na którą masz faktury.

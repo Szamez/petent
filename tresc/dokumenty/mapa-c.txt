@@ -2,7 +2,7 @@ nazwa: Dane z centralnego zasobu geodezyjnego (C)
 krotko: Zdjęcia lotnicze i mapy z całego kraju
 kategoria: Dom i budowa
 dzial: Mapy i geodezja
-wersja: Dz.U. 2026 poz. 1068
+wersja: Dz.U. 2026 poz. 1068, układ 2
 kiedy: Gdy potrzebujesz zdjęć lotniczych, ortofotomapy lub danych z zasobu centralnego.
 gdzie: Główny Urząd Geodezji i Kartografii, najłatwiej przez geoportal.gov.pl
 strona: https://eli.gov.pl/eli/DU/2026/1068/ogl
@@ -15,3 +15,26 @@ linie: etykiety
 uwaga: Wiele danych pobierzesz bezpłatnie z geoportal.gov.pl bez wniosku.
 przygotuj: obszar na mapie; rodzaj materiałów; cel
 ==
+1:1 | Data | Dzień, w którym składasz wniosek.
+1:2 | Imię i nazwisko albo nazwa | Twoje dane. Firma wpisuje pełną nazwę.
+1:3 | Adres | Ulica, numer, kod i miejscowość.
+1:4 | Adresat wniosku | Główny Geodeta Kraju w Warszawie. Adres: Wspólna 2, 00-926 Warszawa. |  | tekst
+1:5 | Dane kontaktowe | Telefon, e-mail albo adres do e-Doręczeń. Nieobowiązkowe.
+1:6 | Twoje oznaczenie wniosku | Własny numer pisma. Nieobowiązkowe.
+1:14 | Inne materiały: jakie | Wpisz, czego szukasz.
+1:17 | Na co potrzebujesz materiałów | Od tego zależy opłata.
+1:23 | Osoba do kontaktu: imię i nazwisko | Nieobowiązkowe.
+1:34 | Inny adres wysyłki | Wypełnij tylko, jeśli zaznaczyłeś inny adres.
+1:36 | Inny sposób odbioru: jaki | Wypełnij tylko, jeśli go zaznaczyłeś.
+1:37,3:31,4:47,5:22,6:16,7:22 | Dodatkowe wyjaśnienia i uwagi | Możesz zostawić puste.
+1:39,3:32,4:48,5:23,6:17,7:23 | Imię i nazwisko oraz podpis | Imię i nazwisko drukiem, a podpis długopisem po wydrukowaniu.
+3:17,4:33,5:8,6:2,7:8 | Dane szczegółowe o obszarze | Numery działek i obręb, godło mapy albo współrzędne. Skąd je wziąć, pokaże geoportal.gov.pl.
+3:10,4:13 | Inny format: jaki | Wypełnij tylko, jeśli go zaznaczyłeś.
+3:29,3:30,4:44,4:46,5:19,5:21,6:12,6:13,7:18,7:19 | Inny układ współrzędnych: jaki | Wypełnij tylko, jeśli go zaznaczyłeś.
+4:20,4:26 | Inna mapa: jaka | Wypełnij tylko, jeśli ją zaznaczyłeś.
+5:4 | Rok lub lata wykonania zdjęć | Wpisz, z których lat chcesz zdjęcia.
+7:4 | Inne materiały: jakie | Wypełnij tylko, jeśli je zaznaczyłeś.
+7:6 | Liczba egzemplarzy | Ile wydruków chcesz dostać.
+- p2.1,p3.2,p4.3,p5.4,p6.5,p7.6
+1:15 | Kartograficzne opracowania specjalne
+3:15,4:27 | Druk poligraficzny

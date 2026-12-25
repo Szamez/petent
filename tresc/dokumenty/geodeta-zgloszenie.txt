@@ -2,7 +2,7 @@ nazwa: Zgłoszenie prac geodezyjnych
 krotko: Składa geodeta przed pomiarami
 kategoria: Dom i budowa
 dzial: Mapy i geodezja
-wersja: Dz.U. 2020 poz. 1316
+wersja: Dz.U. 2020 poz. 1316, układ 2
 kiedy: Zanim geodeta zacznie pracę, której wynik trafi do zasobu geodezyjnego.
 gdzie: Starosta, a przy pracach krajowych Główny Geodeta Kraju
 strona: https://eli.gov.pl/eli/DU/2020/1316/ogl
@@ -15,3 +15,93 @@ linie: etykiety
 uwaga: Druk dla geodetów. Właściciel działki nic nie zgłasza.
 przygotuj: dane wykonawcy; cel i obszar prac; termin
 ==
+-1:48,1:50
+1:1 | Imię i nazwisko albo nazwa wykonawcy | Pełna nazwa firmy geodezyjnej albo imię i nazwisko geodety.
+1:2 | Data | Dzień, w którym składasz zgłoszenie.
+1:3 | Adres wykonawcy | Ulica, numer, kod i miejscowość.
+1:4 | Adresat zgłoszenia | Nazwa i adres starostwa, które prowadzi zasób geodezyjny.
+1:5 | Identyfikator wykonawcy | Firma podaje NIP, geodeta będący biegłym sądowym numer uprawnień.
+1:6 | Adres e-mail | Na ten adres przyjdzie wynik kontroli.
+1:14 | Imię i nazwisko, osoba 1 | Osoba, która wykonuje te prace albo nimi kieruje.
+1:15 | Numer uprawnień, osoba 1 | Wpisz numer uprawnień zawodowych albo numer wpisu w centralnym rejestrze.
+1:17 | Zakres czynności, osoba 1 | Co ta osoba robi w tej pracy.
+1:18 | Dane kontaktowe, osoba 1 | Nieobowiązkowe, np. telefon.
+1:20 | Imię i nazwisko, osoba 2 | Osoba, która wykonuje te prace albo nimi kieruje.
+1:21 | Numer uprawnień, osoba 2 | Wpisz numer uprawnień zawodowych albo numer wpisu w centralnym rejestrze.
+1:23 | Zakres czynności, osoba 2 | Co ta osoba robi w tej pracy.
+1:24 | Dane kontaktowe, osoba 2 | Nieobowiązkowe, np. telefon.
+1:26 | Imię i nazwisko, osoba 3 | Osoba, która wykonuje te prace albo nimi kieruje.
+1:27 | Numer uprawnień, osoba 3 | Wpisz numer uprawnień zawodowych albo numer wpisu w centralnym rejestrze.
+1:29 | Zakres czynności, osoba 3 | Co ta osoba robi w tej pracy.
+1:30 | Dane kontaktowe, osoba 3 | Nieobowiązkowe, np. telefon.
+1:32 | Mapa do celów projektowych | Zaznacz jeden cel pracy.
+1:34 | Inwentaryzacja powykonawcza budynku | Zaznacz jeden cel pracy.
+1:37 | Wznowienie lub wyznaczenie granic działki | Zaznacz jeden cel pracy.
+1:39 | Mapa z projektem podziału nieruchomości | Zaznacz jeden cel pracy.
+1:40 | Projekt scalenia i podziału nieruchomości | Zaznacz jeden cel pracy.
+1:41 | Inna mapa do celów prawnych | Zaznacz jeden cel pracy.
+1:42 | Projekt scalenia lub wymiany gruntów | Zaznacz jeden cel pracy.
+1:43 | Dokumentacja do rozgraniczenia nieruchomości | Zaznacz jeden cel pracy.
+1:44 | Inne czynności geodezyjne | Zaznacz jeden cel pracy.
+1:31 | Obszar: jednostki podziału kraju | Zaznacz, jak podajesz położenie obszaru. Można kilka sposobów.
+1:33 | Obszar: godło mapy | Zaznacz, jak podajesz położenie obszaru. Można kilka sposobów.
+1:35 | Obszar: zakres w załączniku | Zaznacz, jak podajesz położenie obszaru. Można kilka sposobów.
+1:36 | Obszar: współrzędne wielokąta | Zaznacz, jak podajesz położenie obszaru. Można kilka sposobów.
+1:38 | Dane szczegółowe o położeniu | Np. numery działek i obręb, godło mapy albo współrzędne.
+1:45 | Szerokość bufora w metrach | Nieobowiązkowa. O ile metrów powiększyć obszar.
+1:51 | Dodatkowe wyjaśnienia i uwagi | Możesz zostawić puste.
+1:52 | Podpis wykonawcy | Podpisz długopisem po wydrukowaniu. | | podpis
++ 1 24.5 60.7 9.6 1.4 | Termin rozpoczęcia prac | Dzień, miesiąc i rok, np. 15-03-2027.
++ 1 65.7 61.1 9.6 1.4 | Termin przekazania wyników | Dzień, miesiąc i rok, np. 15-03-2027. Najpóźniej rok od rozpoczęcia.
+- 2:1-2:47,3:2-3:32,p2.1
++ 2 10.4 15.56 37.8 1 | Imię i nazwisko albo nazwa wykonawcy | Tę stronę wypełniasz tylko przy pracach dla Głównego Geodety Kraju.
++ 2 49.8 15.56 34.9 1 | Data | Dzień, w którym składasz zgłoszenie.
++ 2 10.4 18.03 37.8 1.5 | Adres wykonawcy | Ulica, numer, kod i miejscowość.
++ 2 10.4 20.9 37.8 1.05 | Identyfikator wykonawcy | Firma podaje NIP, geodeta będący biegłym sądowym numer uprawnień.
++ 2 10.4 23.3 37.8 1.05 | Adres e-mail | Na ten adres przyjdzie wynik kontroli. | | email
++ 2 12.6 28.6 17.1 1.3 | Imię i nazwisko, osoba 1 | Osoba, która wykonuje te prace albo nimi kieruje.
++ 2 30 28.6 18.1 1.3 | Numer uprawnień, osoba 1 | Wpisz numer uprawnień zawodowych albo numer wpisu w centralnym rejestrze.
++ 2 56.8 28.6 13.2 1.3 | Zakres czynności, osoba 1 | Co ta osoba robi w tej pracy.
++ 2 70.2 28.6 20.9 1.3 | Dane kontaktowe, osoba 1 | Nieobowiązkowe, np. telefon.
++ 2 12.6 30.2 17.1 1.3 | Imię i nazwisko, osoba 2 | Osoba, która wykonuje te prace albo nimi kieruje.
++ 2 30 30.2 18.1 1.3 | Numer uprawnień, osoba 2 | Wpisz numer uprawnień zawodowych albo numer wpisu w centralnym rejestrze.
++ 2 56.8 30.2 13.2 1.3 | Zakres czynności, osoba 2 | Co ta osoba robi w tej pracy.
++ 2 70.2 30.2 20.9 1.3 | Dane kontaktowe, osoba 2 | Nieobowiązkowe, np. telefon.
++ 2 12.6 31.7 17.1 1.3 | Imię i nazwisko, osoba 3 | Osoba, która wykonuje te prace albo nimi kieruje.
++ 2 30 31.7 18.1 1.3 | Numer uprawnień, osoba 3 | Wpisz numer uprawnień zawodowych albo numer wpisu w centralnym rejestrze.
++ 2 56.8 31.7 13.2 1.3 | Zakres czynności, osoba 3 | Co ta osoba robi w tej pracy.
++ 2 70.2 31.7 20.9 1.3 | Dane kontaktowe, osoba 3 | Nieobowiązkowe, np. telefon.
++ 2 10.95 34.65 .95 .7 ptak | Zdjęcia lotnicze | Zaznacz, jeśli to dotyczy tej pracy. | | ptak
++ 2 10.95 35.95 .95 .7 ptak | Numeryczny model terenu | Zaznacz, jeśli to dotyczy tej pracy. | | ptak
++ 2 10.95 37.25 .95 .7 ptak | Ortofotomapa | Zaznacz, jeśli to dotyczy tej pracy. | | ptak
++ 2 10.95 40 .95 .7 ptak | Obszar: jednostki podziału kraju | Zaznacz, jak podajesz położenie obszaru. | | ptak
++ 2 30.45 40 .95 .7 ptak | Obszar: godło mapy | Zaznacz, jak podajesz położenie obszaru. | | ptak
++ 2 10.95 41.15 .95 .7 ptak | Obszar: zakres w załączniku | Zaznacz, jak podajesz położenie obszaru. | | ptak
++ 2 30.45 41.15 .95 .7 ptak | Obszar: współrzędne wielokąta | Zaznacz, jak podajesz położenie obszaru. | | ptak
++ 2 49.9 35.9 41.2 6.5 | Dane szczegółowe o położeniu | Np. godło mapy albo współrzędne.
++ 2 24.5 44.4 9.6 1.4 | Termin rozpoczęcia prac | Dzień, miesiąc i rok, np. 15-03-2027.
++ 2 65.7 44.6 9.6 1.4 | Termin przekazania wyników | Dzień, miesiąc i rok, np. 15-03-2027. Najpóźniej rok od rozpoczęcia.
++ 2 10.4 47.4 80.7 3.2 | Dodatkowe wyjaśnienia i uwagi | Możesz zostawić puste.
++ 2 49.9 52.2 41.2 4.4 | Podpis wykonawcy | Podpisz długopisem po wydrukowaniu. | | podpis
++ 3 10.4 15.55 37.8 1 | Imię i nazwisko albo nazwa wykonawcy | Tę stronę wypełniasz tylko wtedy, gdy zmieniasz wcześniejsze zgłoszenie.
++ 3 49.8 15.55 34.8 1 | Identyfikator wcześniejszego zgłoszenia | Nadało go starostwo.
++ 3 10.4 17.97 37.8 1 | Identyfikator wykonawcy | Firma podaje NIP, geodeta będący biegłym sądowym numer uprawnień.
++ 3 49.8 17.97 41.3 1 | Data | Dzień, w którym składasz uzupełnienie.
++ 3 10.4 20.45 37.8 1.9 | Adres e-mail | Na ten adres przyjdzie wynik kontroli. | | email
++ 3 49.9 20.87 41.2 1.5 | Adresat zgłoszenia | Nazwa i adres organu, który dostał pierwsze zgłoszenie.
++ 3 10.95 23.95 .95 .7 ptak | Zmiana: większy obszar | Zaznacz, jeśli zgłaszasz właśnie tę zmianę. | | ptak
++ 3 19.05 25.4 .95 .7 ptak | Obszar: jednostki podziału kraju | Zaznacz, jak podajesz położenie obszaru. | | ptak
++ 3 46.35 25.4 .95 .7 ptak | Obszar: godło mapy | Zaznacz, jak podajesz położenie obszaru. | | ptak
++ 3 54.25 25.4 .95 .7 ptak | Obszar: zakres w załączniku | Zaznacz, jak podajesz położenie obszaru. | | ptak
++ 3 68.1 25.4 .95 .7 ptak | Obszar: współrzędne wielokąta | Zaznacz, jak podajesz położenie obszaru. | | ptak
++ 3 48.5 26.5 42.5 1.1 | Dane szczegółowe o położeniu | Np. numery działek i obręb, godło mapy albo współrzędne.
++ 3 10.95 29.2 .95 .7 ptak | Zmiana: późniejszy termin | Zaznacz, jeśli zgłaszasz właśnie tę zmianę. | | ptak
++ 3 46.5 30.6 10.4 1.3 | Nowy termin przekazania wyników | Dzień, miesiąc i rok, np. 15-03-2027.
++ 3 10.95 32 .95 .7 ptak | Zmiana: nowy kierownik prac | Zaznacz, jeśli zgłaszasz właśnie tę zmianę. | | ptak
++ 3 12.6 35.5 17.1 1.3 | Imię i nazwisko, osoba 1 | Osoba, która wykonuje te prace albo nimi kieruje.
++ 3 30 35.5 18.1 1.3 | Numer uprawnień, osoba 1 | Wpisz numer uprawnień zawodowych albo numer wpisu w centralnym rejestrze.
++ 3 56.8 35.5 13.2 1.3 | Zakres czynności, osoba 1 | Co ta osoba robi w tej pracy.
++ 3 70.2 35.5 20.9 1.3 | Dane kontaktowe, osoba 1 | Nieobowiązkowe, np. telefon.
++ 3 10.95 37 .95 .7 ptak | Zmiana: dodatkowe prace przy granicach działek | Zaznacz, jeśli zgłaszasz właśnie tę zmianę. | | ptak
++ 3 10.4 39.6 80.7 4.4 | Dodatkowe wyjaśnienia i uwagi | Możesz zostawić puste.
++ 3 49.9 45.5 41.2 4.4 | Podpis wykonawcy | Podpisz długopisem po wydrukowaniu. | | podpis

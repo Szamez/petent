@@ -162,3 +162,15 @@ C.3.2/101 | Opis nietypowego miejsca | Np. „stoisko w przejściu podziemnym pr
 133 | Adres pełnomocnika | Tylko jeśli podpisuje pełnomocnik lub kurator.
 134 | Data wypełnienia | Dzisiejsza data. | | data
 135 | Podpis | Długopisem na wydruku. | | podpis
++ 3 26.39 52.80 1.9 1.5 ptak | Działam pod tym adresem | Kolejne miejsce działalności, jeśli je masz. | | ptak
++ 3 56.54 52.80 1.9 1.5 ptak | Już nie działam pod tym adresem | Kolejne miejsce działalności, jeśli je masz. | | ptak
++ 3 12.7 55.55 18 1.5 | Kraj | Kolejne miejsce działalności, jeśli je masz.
++ 3 31.5 55.55 33 1.5 | Województwo | Kolejne miejsce działalności, jeśli je masz.
++ 3 65.1 55.55 25 1.5 | Powiat | Kolejne miejsce działalności, jeśli je masz.
++ 3 12.7 58.05 21.6 1.4 | Gmina | Kolejne miejsce działalności, jeśli je masz.
++ 3 34.8 58.05 38.2 1.4 | Ulica | Kolejne miejsce działalności, jeśli je masz.
++ 3 73.5 58.05 8.1 1.4 | Numer domu | Kolejne miejsce działalności, jeśli je masz.
++ 3 82 58.05 8 1.4 | Numer lokalu | Kolejne miejsce działalności, jeśli je masz.
++ 3 12.7 60.5 21.6 1.4 | Kod pocztowy | Kolejne miejsce działalności, jeśli je masz.
++ 3 34.8 60.5 55 1.4 | Miejscowość | Kolejne miejsce działalności, jeśli je masz.
++ 3 12.7 63 77 1.4 | Opis nietypowego miejsca | Np. „stoisko w przejściu podziemnym przy dworcu”.

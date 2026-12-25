@@ -2,7 +2,7 @@ nazwa: Mapa zasadnicza i dane z powiatu (P)
 krotko: Mapa do projektu, warunków zabudowy lub własnych potrzeb
 kategoria: Dom i budowa
 dzial: Mapy i geodezja
-wersja: Dz.U. 2026 poz. 1068
+wersja: Dz.U. 2026 poz. 1068, układ 2
 kiedy: Gdy potrzebujesz mapy zasadniczej, mapy ewidencyjnej lub danych o działkach.
 gdzie: Starostwo, wydział geodezji, albo geoportal powiatu
 strona: https://eli.gov.pl/eli/DU/2026/1068/ogl
@@ -15,3 +15,31 @@ linie: etykiety
 uwaga: Wypełnij stronę P i tylko ten formularz szczegółowy, który dotyczy Twojej mapy.
 przygotuj: numer działki i obręb; skala mapy; cel
 ==
+1:1 | Data | Dzień, w którym składasz wniosek.
+1:2 | Imię i nazwisko albo nazwa | Twoje dane. Firma wpisuje pełną nazwę.
+1:3 | Adres | Ulica, numer, kod i miejscowość.
+1:4 | Adresat wniosku | Starosta powiatu, w którym leży działka. W dużym mieście prezydent miasta. |  | tekst
+1:5 | Dane kontaktowe | Telefon, e-mail albo adres do e-Doręczeń. Nieobowiązkowe.
+1:6 | Twoje oznaczenie wniosku | Własny numer pisma. Nieobowiązkowe.
+1:24 | Osoba do kontaktu: imię i nazwisko | Nieobowiązkowe.
+1:35 | Inny adres wysyłki | Wypełnij tylko, jeśli zaznaczyłeś inny adres.
+1:37 | Inny sposób odbioru: jaki | Wypełnij tylko, jeśli go zaznaczyłeś.
+1:38,3:20,4:39,5:25,6:23,7:21,8:19 | Dodatkowe wyjaśnienia i uwagi | Możesz zostawić puste.
+1:39,3:21,4:40,5:26,6:24,7:22,8:20 | Imię i nazwisko oraz podpis | Imię i nazwisko drukiem, a podpis długopisem po wydrukowaniu.
+3:7,4:28,5:14,6:12,7:20,8:8 | Dane szczegółowe o obszarze | Numery działek i obręb, godło mapy albo współrzędne. Skąd je wziąć, pokaże geoportal.gov.pl.
+3:15,3:19,4:36,4:38,5:21,5:22,6:19,6:20,8:16,8:18 | Inny układ współrzędnych: jaki | Wypełnij tylko, jeśli go zaznaczyłeś.
+4:25,7:17 | Interes prawny: z czego wynika | Podaj przepis albo dokument, np. artykuł ustawy lub postanowienie sądu.
+4:26,7:18 | Interes prawny: w związku z czym | Opisz sprawę, do której potrzebujesz tych danych.
+3:1 | Rodzaj mapy | Mapa zasadnicza pokazuje też sieci i zabudowę, ewidencyjna granice działek.
+^ 3:1 | Mapa zasadnicza; Mapa ewidencji gruntów i budynków
+3:2 | Postać mapy | Zaznacz, jak chcesz dostać mapę.
+^ 3:2 | Wektorowa; Rastrowa; Drukowana
+3:3 | Skala mapy | Dla działki w mieście zwykle 1:500, na wsi 1:1000.
+^ 3:3 | 1:500; 1:1000; 1:2000; 1:5000
+3:5 | Format wydruku | Tylko dla mapy drukowanej.
+3:6 | Kolorystyka wydruku | Tylko dla mapy drukowanej.
+^ 3:6 | Czarno-biała; Kolorowa
+7:1 | Postać dokumentu | Zaznacz, jak chcesz go dostać.
+8:2 | Inne materiały: jakie | Wypełnij tylko, jeśli je zaznaczyłeś.
+8:6 | Liczba egzemplarzy | Ile wydruków chcesz dostać.
+- p2.1,p3.2,p4.3,p5.4,p6.5,p8.7

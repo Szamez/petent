@@ -40,3 +40,5 @@ razem: pps-1
 46,50,54 | Podpis
 56 | Uwierzytelnienie odpisu
 57 | Podpis pełnomocnika
+^ 4 | Naczelnik urzędu skarbowego
+4 | Adresat: Twój urząd skarbowy | Zaznacz, jeśli pełnomocnictwo idzie do urzędu właściwego dla Ciebie.

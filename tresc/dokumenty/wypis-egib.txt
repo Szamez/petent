@@ -2,7 +2,7 @@ nazwa: Wypis i wyrys z ewidencji gruntów (EGiB)
 krotko: Dokument o działce do notariusza, sądu lub banku
 kategoria: Dom i budowa
 dzial: Mapy i geodezja
-wersja: Dz.U. 2026 poz. 1068
+wersja: Dz.U. 2026 poz. 1068, układ 2
 kiedy: Gdy sprzedajesz działkę, zakładasz księgę wieczystą lub dzielisz spadek.
 gdzie: Starostwo, wydział geodezji
 strona: https://eli.gov.pl/eli/DU/2026/1068/ogl
@@ -15,3 +15,28 @@ linie: etykiety
 uwaga: Pełny wypis z danymi właścicieli dostanie właściciel albo osoba z interesem prawnym.
 przygotuj: numer działki i obręb; dokument o interesie prawnym, jeśli nie jesteś właścicielem
 ==
+1:1 | Data | Dzień, w którym składasz wniosek.
+1:2 | Imię i nazwisko albo nazwa | Twoje dane. Firma wpisuje pełną nazwę.
+1:3 | Adres | Ulica, numer, kod i miejscowość.
+1:4 | Adresat wniosku | Starosta powiatu, w którym leży działka. W dużym mieście prezydent miasta. |  | tekst
+1:5 | PESEL albo REGON | Osoba wpisuje PESEL, firma REGON. | numer PESEL albo REGON | tekst
+1:7 | Dane kontaktowe | Telefon, e-mail albo adres do e-Doręczeń. Nieobowiązkowe.
+1:9 | Twoje oznaczenie wniosku | Własny numer pisma. Nieobowiązkowe.
+1:23 | Powiat | Powiat, w którym leży nieruchomość. |  | tekst
+1:24 | Numer jednostki rejestrowej | Wystarczy jeden z numerów po tej stronie. Jeśli go nie znasz, zostaw puste. |  | tekst
+1:25 | Gmina | Gmina, w której leży nieruchomość. |  | tekst
+1:26 | Numery działek | Znajdziesz je na geoportal.gov.pl albo w akcie notarialnym. |  | tekst
+1:27 | Obręb ewidencyjny | Część gminy w ewidencji, np. „0012 Łąki”. Znajdziesz go na geoportal.gov.pl. |  | tekst
+1:28 | Numery budynków | Wypełnij tylko, jeśli wniosek dotyczy budynku. |  | tekst
+1:29 | Adres nieruchomości | Możesz go podać zamiast obrębu. |  | tekst
+1:30 | Numery lokali | Wypełnij tylko, jeśli wniosek dotyczy mieszkania. |  | tekst
+1:31 | Numer księgi wieczystej | Jeśli go znasz. | akt notarialny | tekst
+1:38 | Interes prawny: z czego wynika | Podaj przepis albo dokument, np. artykuł ustawy lub postanowienie sądu.
+1:39 | Interes prawny: w związku z czym | Opisz sprawę, do której potrzebujesz tych danych.
+1:40 | Osoba do kontaktu: imię i nazwisko | Nieobowiązkowe.
+1:41 | Osoba do kontaktu: e-mail | Nieobowiązkowe. |  | email
+1:42 | Osoba do kontaktu: telefon | Nieobowiązkowe. |  | tel
+1:48 | Inny adres wysyłki | Wypełnij tylko, jeśli zaznaczyłeś inny adres.
+1:51 | Inny sposób odbioru: jaki | Wypełnij tylko, jeśli go zaznaczyłeś.
+2:0 | Dodatkowe wyjaśnienia i uwagi | Możesz zostawić puste.
+2:2 | Imię i nazwisko oraz podpis | Imię i nazwisko drukiem, a podpis długopisem po wydrukowaniu.

@@ -6,12 +6,24 @@ from komorki import wszystko, otworz
 LP = r"pierwsza|druga|trzecia|czwarta|piąta|szósta|siódma|ósma|dziewiąta|dziesiąta|jedenasta|dwunasta|trzynasta|czternasta|piętnasta|szesnasta|siedemnasta|osiemnasta|dziewiętnasta|dwudziesta(?: pierwsza| druga| trzecia| czwarta| piąta)?"
 czysc = lambda t: re.sub(r"\s+", " ", re.sub(r"(?<=\w)\d?\d\)(?=\s|$|,)", "", t)).strip(" ,;:")
 
-SKLEJ = ((r"(?i)(poło) ?(ż) ?(enie)", r"\1\2\3"), (r"\b([Kk]si) ?(ę) ?(gi)", r"\1\2\3"), (r"\b(obr) ?(ę) ?(bu)", r"\1\2\3"), (r"\b(u) ?(ż) ?(ytku)", r"\1\2\3"), (r"\b([Ii]mi) ę\b", r"\1ę"), (r"(?i)\b(podlegaj) ?(ą) ?(cych)", r"\1\2\3"), (r"\bm 2\b", "m²"))       # druki MF z odstępami w środku wyrazów
+SKLEJ = ((r"(?i)(poło) ?(ż) ?(enie)", r"\1\2\3"), (r"\b([Kk]si) ?(ę) ?(gi)", r"\1\2\3"), (r"\b(obr) ?(ę) ?(bu)", r"\1\2\3"), (r"\b(u) ?(ż) ?(ytku)", r"\1\2\3"), (r"\b([Ii]mi) ę\b", r"\1ę"), (r"(?i)\b(podlegaj) ?(ą) ?(cych)", r"\1\2\3"), (r"\bm 2\b", "m²"), (r"(?<=[a-z]\) )([wio]) (?=ynajem|płaty|nne)", r"\1"))       # druki MF z odstępami w środku wyrazów
+# zwroty, które niektóre druki mają bez spacji („Datapowstaniaobowiązkupodatkowego”)
+ZWROTY = """data powstania obowiązku podatkowego;obowiązku podatkowego w;podatkowego zgodnie z art;urząd skarbowy;do którego jest adresowane zeznanie;zeznanie SD;zaznaczyć właściwy;właściwy kwadrat;cel złożenia informacji;złożenie informacji;korekta informacji;pierwsze imię;imię matki;imię ojca;imię i nazwisko;data urodzenia;data śmierci spadkodawcy;nazwa pełna;nr domu;nr lokalu;kod pocztowy
+określenie tytułu nabycia własności;własności rzeczy lub praw majątkowych;nieodpłatna renta;nieodpłatne użytkowanie;nieodpłatna służebność;polecenie testamentowe;polecenie darczyńcy;nieodpłatne zniesienie współwłasności;współwłasności i tytuły określone w art;nabycie praw do wkładów oszczędnościowych na podstawie dyspozycji wkładcy;nabycie jednostek uczestnictwa na podstawie dyspozycji uczestnika funduszu inwestycyjnego otwartego albo specjalistycznego funduszu;inwestycyjnego otwartego na wypadek jego śmierci
+nieodpłatne nabycie własności rzeczy wspólnej;nieodpłatne nabycie własności części rzeczy wspólnej;wspólnego prawa majątkowego;na dalszą współwłasność;zwiększenie udziału;nieodpłatne wyodrębnienie własności lokalu;po potrąceniu długów i;od której lub po której nabyte zos;od której lub po której nabyte zostały rzeczy;kwota z poz;zeznania SD;stosunek pokrewieństwa;podatnika do osoby;lub prawa majątkowe;lub jego brak;rzeczy lub;rzeczy lub praw;prawa majątkowe według;data nabycia;miejsce położenia;wartość rynkowa;majątkowych w dniu;powstania obowiązku;kwota podatku;łączna wartość;łączna, czysta wartość;należy wpisać
+pełny numer;w przypadku;zlecenia przelewu;osoby reprezentującej;cel złożenia zawiadomienia;cel złożenia formularza;podatkowy NIP;NIP podatnika;telefon kontaktowy;identyfikacyjny podmiotu zagranicznego;kolejny nr;naczelnik urzędu skarbowego właściwy w sprawach ewidencji podatników i płatników;naczelnik drugiego urzędu skarbowego Warszawa;podmiot niebędący osobą;osoba fizyczna;adres elektroniczny;należy zaznaczyć;kwadraty z numerami;w których nastąpiła zmiana danych;uwierzytelnienie odpisu zawiadomienia o zmianie lub odwołaniu;odwołaniu pełnomocnictwa;pełnomocnictwa przez;podpis pełnomocnika będącego adwokatem;pełnomocnika będącego adwokatem;uwierzytelniającego zawiadomienie o zmianie lub;uwierzytelniającego udzielone mu pełnomocnictwo;płatnika lub inkasenta;numery zmienionych pozycji
+należy przekreślić rubryki od;przedmiot czynności;rodzaj czynności;adres poczty elektronicznej;wysokość podatku;wartość budynku;udział przychodu;ze świadczeń usług;wypełnić w;wskazać oznaczenie;nazwą aktu;wskazać organ;stroną postępowania;roku życia;jednego członka;jednego pełnomocnika;odjąć sumę kwot;liczbą ujemną;wartość świadczonych;zamówień publicznych;imię pracownika;wysokość miesięcznego;nazwa systemu ciepłowniczego;adres wykonawcy prac geodezyjnych;w centralnym rejestrze""".replace("\n", ";").split(";")
+ZWROTY = [(re.compile("(?i)"+" ?".join(f"({re.escape(w)})" for w in z.split())), " ".join(f"\\{i}" for i in range(1, len(z.split())+1))) for z in sorted(ZWROTY, key=len, reverse=True)]
 _czysc = czysc
 def czysc(t):
     t = re.sub(r"(?<!\S)(?:[^\W\d_] ){4,}[^\W\d_]{1,2}(?!\S)", lambda m: m[0].replace(" ", ""), _czysc(t))      # „p r z e d ł u ż e n ie”
     if re.search(r"(?<!\w)[a-ząćęłńóśźż]{4,}[A-ZŁŚŻ](?!\w)", t): t = t[::-1]      # napis obrócony o 180 stopni: „einelśerkyW”
+    if re.search(r"(?<!\w)(?:([^\W\d_])\1){5,}(?!\w)", t): t = re.sub(r"(?<!\w)(?:([^\W\d_])\1)+(?!\w)", lambda m: m[0][::2], t)      # „ggeeooddeezzjjii”: druk nałożony na siebie dwa razy
     for a, b in SKLEJ: t = re.sub(a, b, t)
+    s = t
+    for a, b in ZWROTY: t = a.sub(b, t)
+    if t != s:      # tam, gdzie brakowało spacji między wyrazami, brakuje ich też przy znakach
+        for a, b in ((r"(?<=[^\W\d_]),(?=[^\W\d_])", ", "), (r"\)(?=[^\W\d_]{3})", ") "), (r"(?<=[^\W\d_]{3})\((?=[^\W\d_]{3})", " ("), (r"\bw ?poz\.", "w poz."), (r"\b(art|poz)\.(\d+)", r"\1. \2"), (r"(?<=\d)(?=[^\W\d_]{4})", " ")): t = re.sub(a, b, t)
     return t
 
 def widgety(pdf):
@@ -280,7 +292,7 @@ def zwykle(pdf, strony, luzne=False, marg=0, czysto=False):
                 if re.fullmatch(r"(tak|nie)( ?\(\d*\)?)?", czysc(et).lower()):
                     lw = [w for w in ws if y0-.006 <= w["y"] <= y1+.02 and w["x1"] < x0-.01 and not re.fullmatch("tak|nie|так|ні|да|не|yes|no|oui|non", w["t"].lower()) and not re.search(OBCE, w["t"])]; q_ = " ".join(w["t"] for w in sorted(lw, key=lambda w: (round(w["y"]*150), w["x0"])))
                     if len(q_) < 8: q_ = next((czysc(l["text"]) for l in sorted(lin, key=lambda l: -l["top"]) if .004 < y0-l["top"]/H < .06 and not re.search(OBCE, l["text"]) and len(l["text"]) > 12 and not re.match("(tak|nie)\\b", l["text"].lower())), "")
-                    et = czysc(et)[:3]; c = dict(c, pytanie=re.sub(r"^[\d.]+\s+|\s*\(\d*\)?", "", q_).strip(" :,?–-")[:200])
+                    et = czysc(et)[:3]; c = dict(c, pytanie=re.sub(r"^[\d.]+\s+|\s*\(\d+\)?|\s*\(\)", "", q_).strip(" :,?–-")[:200])
             elif czysto and not c["t"] and (pr_ := next((q for q in C if len(q["t"]) > 3 and abs(q["x"]-x1) < .008 and abs(q["y"]-y0) < .008 and re.search("[ąćęłńóśźżĄĆĘŁŃÓŚŹŻ]|PESEL|Imi|Nazw|Adres|Kod|Ulica", q["t"])), None)) and not re.search("[ąćęłńśźż]", et): et = pr_["t"]       # polska nazwa po prawej (druki niemieckie)
             elif czysto and re.search(OBCE, et):        # druk dwujęzyczny: polska nazwa jest w wierszu niżej albo wyżej
                 lewo_ = max([q["x"]+q["w"] for q in pola if q is not c and q["x"]+q["w"] <= x0+.003 and q["y"] < (y0+y1)/2 < q["y"]+q["h"]] or [0]); rz_ = [l for l in lin if abs((l["top"]+l["bottom"])/2/H-(y0+y1)/2) < .022 and l["x0"]/W < x1]
