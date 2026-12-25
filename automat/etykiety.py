@@ -42,8 +42,8 @@ def dokument(d):
     mac = any("∏" in p.get("t", "") for p in d["pola"])
     for p in d["pola"]:
         for x in [p, *p.get("op", [])]:
-            if isinstance(x.get("o"), str): x["o"] = re.sub(r"(?<=ytanie: )(.+?)(?=\.?$)", lambda m: jeden(m[1]), x["o"])
-            if x.get("t"): x["t"] = ladnie(jeden(x["t"]), mac=mac)
+            if isinstance(x.get("o"), str): x["o"] = DWA.get(x["o"]) or re.sub(r"(?<=ytanie: )(.+?)(?=\.?$)", lambda m: jeden(m[1]), re.sub(r"(?<!\.)\.\.$", ".", x["o"]))
+            if x.get("t"): x["t"] = jeden(ladnie(jeden(x["t"]), mac=mac))
         if p.get("sek"): p["sek"] = sklej(p["sek"], slowa())
         if mac and p.get("wz"): p["wz"] = p["wz"].translate(MAC)
     return d
