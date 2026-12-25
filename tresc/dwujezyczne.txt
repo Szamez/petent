@@ -122,77 +122,200 @@
 /Tak Jeżeli “Tak”, należy podać kwotę otrzymanej rekompensaty odszkodowania → Tak Jeżeli “Tak”, należy podać kwotę otrzymanej rekompensaty odszkodowania
 /miesiąc /dzień /rok / Data → Miesiąc dzień rok
 0 = nie panuje nad oddawaniem moczu lub jest cewnikowany i przez to… → Kontrola oddawania moczu (punktacja od 0)
+01. Numer identyfikacyjny REGON podmiotu, którego _ _ _ _ _ _ _ _ _ _ _ _ _ _ → 01. Numer identyfikacyjny REGON podmiotu
 1 6.5 Numer rachunku bankowego → Numer rachunku bankowego
+1 Personal details Family name → 1. Dane osobowe
+1 Renseignements généraux sur la personne décédée → 1. Ogólne informacje dotyczące osoby zmarłej
+1 Renseignements généraux sur la personne qui fait la présente demande → 1. Ogólne informacje o osobie składającej wniosek
 1. / Spożywanie posiłków 0 = , / 0 = nie jest w stanie samodzielnie jeść, 5 = ,… → Spożywanie posiłków (punktacja od 0)
 1. / Spożywanie posiłków 0 = / 0 = nie jest w stanie samodzielnie jeść, 5 = ,… → Spożywanie posiłków (punktacja od 0)
+1. Angaben zur Person Dane osobowe → 1. Dane osobowe
+1. Czy Pan(i) lub osoba, w imieniu której Pan(i) występuje, ma jakieś problemy ze zdrowiem? / Do you or any person on be → 1. Problemy ze zdrowiem
+1. Czy kiedykolwiek wobec Pana(-ni) lub osób, w imieniu których Pan(i) występuje, było prowadzone postępowanie karne → 1. Postępowanie karne w Polsce
+1. Dane osoby zmarłej / Renseignements concernant la personne décédée → 1. Dane osoby zmarłej
+1. Dane osoby zmarłej / Renseignements concernant l’assuré/e décédé/e → 1. Dane osoby zmarłej
+1. Dane wnioskodawcy / Renseignements concernant le demandeur → 1. Dane wnioskodawcy
+1. Imię Nazwisko → 1. Imię i nazwisko
+1. Obecnie trwające lub ostatnie małżeństwo (jeśli brak, proszę wpisać „nie ma”) → 1. Obecnie trwające lub ostatnie małżeństwo
+1. Proszę podać, wykorzystując dowolną liczbę dodatkowych arkuszy, powody ubiegania się o udzielenie ochrony międzynarod → 1. Powody ubiegania się o ochronę międzynarodową
+1. Spożywanie posiłków / Споживання їжі → 1. Spożywanie posiłków
+1. Ustalenia, dotyczące pochodzenia/ narodowości wnioskodawcy → 1. Ustalenia dotyczące pochodzenia i narodowości wnioskodawcy
+1. Wykreślenia jednej i wpisania nowej osoby 3. Wykreślenia osoby → Wykreślenie lub wpisanie osoby
+1. Wykreślenia jednej osoby i wpisania nowej osoby 3. Wykreślenia osoby → Wykreślenie lub wpisanie osoby
+1. Споживання їжі / Spożywanie posiłków → 1. Spożywanie posiłków
 1. ’ / Imię i Nazwisko → 1. / Imię i Nazwisko
 1. ’ : / Imię i Nazwisko → 1. / Imię i Nazwisko
 1.11 Numer identyfikacyjny w Polsce / Polish Identification Number → 1.11 Numer identyfikacyjny w Polsce
+1.12 (suite / kontynuacja) → 1.12 (kontynuacja)
 1.12 Adres e-mail → Adres e-mail
 1.2 Imię, imię ojca → Imię, imię ojca
 1.5 Data urodzenia Miejsce urodzenia → Data i miejsce urodzenia
 1.8 Osoba zmarła do dnia śmierci: / Jusqu’ au jour du décès la personne décédée → 1.8 Osoba zmarła do dnia śmierci
+1.9 (suite / kontynuacja) → 1.9 (kontynuacja)
 1.9 Numer identyfikacyjny w Polsce / Numărul de identificare din Polonia → 1.9 Numer identyfikacyjny w Polsce
+10 Jednostka podziału administracyjnego – rodzaj 11 Kod pocztowy → Jednostka podziału administracyjnego i kod pocztowy
+10 Rentenbezug in Polen Pobieranie renty w Polsce → 10. Pobieranie renty w Polsce
 10 consecutive proposal from → 10 kolejnych lat kalendarzowych od
 10. : - , - : / Obrzęki: - nieobecne, - obecne podać lokalizację → 10. / Obrzęki: - nieobecne, - obecne podać lokalizację
 10. : / Nałogi → 10. / Nałogi
+10. Angaben zu Kindern Dane dotyczące dzieci → 10. Dane dotyczące dzieci
 10. Numer identyfikacyjny REGON 9.… → Numer identyfikacyjny REGON
 104. – Dane identyfikujące inny dokument (nazwa, numer, data wydania/sporządz → 104. Dane innego dokumentu (nazwa, numer, data)
 105. – Dane identyfikujące inny dokument (nazwa, numer, data wydania/sporządz → 105. Dane innego dokumentu (nazwa, numer, data)
 106. – Dane identyfikujące inny dokument (nazwa, numer, data wydania/sporządz → 106. Dane innego dokumentu (nazwa, numer, data)
 107. – Dane identyfikujące inny dokument (nazwa, numer, data wydania/sporządz → 107. Dane innego dokumentu (nazwa, numer, data)
 108. – Dane identyfikujące inny dokument (nazwa, numer, data wydania/sporządz → 108. Dane innego dokumentu (nazwa, numer, data)
+11 Sonstige Angaben Inne dane → 11. Inne dane
+11. Erklärung der Antragstellerin / des Antragstellers Oświadczenie Wnioskodawczyni/ Wnioskodawcy → 11. Oświadczenie wnioskodawcy
+11. Wypełnij, jeśli ubiegasz się o emeryturę zagraniczną z państw członkowskich UE/ EFTA albo z Wielkiej Brytanii → 11. Emerytura zagraniczna z UE, EFTA lub Wielkiej Brytanii
+12.1 Arbeitsentgelt Wynagrodzenie za pracę → 12.1 Wynagrodzenie za pracę
+12.2 Arbeitseinkommen Dochód z pracy → 12.2 Dochód z pracy
+12.3 Rente aus eigener Versicherung Emerytura z własnego ubezpieczenia → 12.3 Emerytura z własnego ubezpieczenia
 12.3 Rente aus eigener Versicherung Emerytura z własnego… → Emerytura z własnego ubezpieczenia
+13. 현재 치료 / Aktualne leczenie → 13. Aktualne leczenie
 14. Numer KRS 13. Numer PESEL / Data urodzenia / Numer… → Numer KRS, numer PESEL lub data urodzenia
+15 Numer domu i numer lokalu 16 Państwo → Numer domu, numer lokalu i państwo
+15. Przynależność wyznaniowa / Religious → 15. Przynależność wyznaniowa
+16. (P) Typ jednostki □ 1 – jednostka budżetowa 17. (L) Czy jednostka lokalna samodzielnie □ 1 – tak → 16. Typ jednostki
+17. (F, L) Data zawieszenia działalności 18. (F, L) Data wznowienia działalności → 17. Data zawieszenia i wznowienia działalności
+17.Zawiadomienie o prowadzeniu ksiąg 18.Prowadzenie dokumentacji rachunkowej → 17. Zawiadomienie o prowadzeniu ksiąg
+18 Seria i numer dokumentu 19 Data wydania dokumentu 20 Data ważności dokumentu → Seria, numer i daty dokumentu
+19. Adres w kraju poprzedniego zamieszkania (jeżeli kraj poprzedniego zamieszkania jest inny niż kraj pochodzenia) / Add → 19. Adres w kraju poprzedniego zamieszkania
 1er enfant → Pierwsze dziecko
 1er enfant / Pierwsze dziecko → Pierwsze dziecko
+1er médecin / 1. lekarz → Lekarz 1
+1re hospitalisation / 1. hospitalizacja → Hospitalizacja 1
 2 8.5 Numer rachunku bankowego → Numer rachunku bankowego
+2 Angaben zur Person der Witwe / des Witwers Dane osobowe wdowy / wdowca → 2. Dane osobowe wdowy lub wdowca
+2 Demande de prestation de décès → 2. Wniosek o przyznanie świadczenia z tytułu śmierci
+2 Demande de prestations pour invalidité → 2. Wniosek o świadczenia z tytułu niezdolności do pracy
+2 Début de la rente de retraite → 2. Początek wypłaty emerytury
+2. Czy Pan(i) lub członek Pana(-ni) rodziny* ubiegał(a) się wcześniej o udzielenie ochrony międzynarodowej w Rzeczypospo → 2. Wcześniejsze wnioski o ochronę międzynarodową
+2. Czy Pan(i) lub osoba, w imieniu której Pan(i) występuje, jest osobą niepełnosprawną? / Are you or is any person on be → 2. Niepełnosprawność
+2. Czy Pan(i) lub osoby, w imieniu których Pan(i) występuje, obawia/obawiają się powrotu do kraju pochodzenia? / Are you → 2. Obawa przed powrotem do kraju pochodzenia
+2. Dane adresowe / Informations relatives à l’adresse → 2. Dane adresowe
+2. Dane dodatkowe osoby zmarłej / Renseignements complémentaires concernant l’assuré/e décédé/e → 2. Dane dodatkowe osoby zmarłej
+2. Dane wnioskodawcy – osoby fi zycznej / Renseignements concernant le demandeur – personne physique → 2. Dane wnioskodawcy – osoby fizycznej
+2. Imię Nazwisko → 2. Imię i nazwisko
+2. Poprzednie małżeństwo (jeśli brak, proszę wpisać „nie ma”) → 2. Poprzednie małżeństwo
 2.10 / Czy osoba zmarła miała na utrzymaniu niezdolnych do pracy męża/ż → Czy osoba zmarła miała na utrzymaniu niezdolnego do pracy męża lub żonę
 2.10 – / , / Czy osoba zmarła miała na utrzymaniu niezdolnych do pracy męża/ż → Czy osoba zmarła miała na utrzymaniu niezdolnego do pracy męża lub żonę
+2.11. Czy adres do doręczeń jest → 2.11. Adres do doręczeń
+2.11. i C nn zy yandiż reasdrdeosdmoireęjcszceań jest → 2.11. Adres do doręczeń
 2.2 Imię, imię ojca → Imię, imię ojca
 2.3 Osoba ubezpieczona miała ustalony kapitał początkowy Insured individual had established initial capital → 2.3 Osoba ubezpieczona miała ustalony kapitał początkowy
 2.3 Osoba ubezpieczona miała ustalony kapitał początkowy Insured individual had… → 2.3 Osoba ubezpieczona miała ustalony kapitał początkowy
 2.6 Mam → Mam / nie mam ustalonego prawa do emerytury lub renty
+2.Czy stan psychiczny ubezpieczonego stwarza konieczność stałej lub długotrwałej opieki innych osób/가입자의 정신적인 상태로 → Czy stan psychiczny wymaga stałej lub długotrwałej opieki innych osób?
 20 calendar years immediately preceding the year of filing the application, I… → 20 lat kalendarzowych bezpośrednio przed rokiem zgłoszenia wniosku
 20 lat kalendarzowych poprzedzających bezpośrednio rok zgłoszenia wniosku baza… → 20 lat kalendarzowych poprzedzających bezpośrednio rok zgłoszenia wniosku
 20 lat kalendarzowych poprzedzających bezpośrednio rok zgłoszenia wniosku… → Okresy zatrudnienia z 20 lat przed rokiem zgłoszenia wniosku
 210°C i których co najmniej 65% objętości (włączając straty) destyluje w… → Olej, którego co najmniej 65% objętości destyluje w temperaturze do 210°C
+23 Obywatelstwo 24 Narodowość (w przypadku występowania z wnioskiem o przyznanie Karty → Obywatelstwo i narodowość
+27. Кінцівки: / Kończyny → 27. Kończyny
+29 Obywatelstwo 30 Narodowość (w przypadku występowania z wnioskiem o przyznanie Karty → Obywatelstwo i narodowość
 2e enfant → Drugie dziecko
 2e enfant / Drugie dziecko → Drugie dziecko
+2e hospitalisation / 2. hospitalizacja → Hospitalizacja 2
+2e médecin / 2. lekarz → Lekarz 2
+3 Demande de rente de conjoint survivant → 3. Wniosek o rentę dla współmałżonka
 3. / : / Płeć K/M → 3. / Płeć K/M
 3. : / Zgłaszane obecnie dolegliwości → 3. / Zgłaszane obecnie dolegliwości
+3. Czy władze Pana(-ni) kraju pochodzenia są w stanie udzielić Panu(-ni) lub osobom, w imieniu których Pan(i) występuje → 3. Czy władze kraju pochodzenia mogą udzielić ochrony?
+3. Dane wnioskodawcy – innego podmiotu / Renseignements concernant le demandeur – autre sujet de droit → 3. Dane wnioskodawcy – innego podmiotu
+3. Dokumenty potwierdzające tożsamość, wydane przez władze Rzeczypospolitej Polskiej / Identity documents issued by the → 3. Dokumenty tożsamości wydane przez władze polskie
+3. Imię Nazwisko → 3. Imię i nazwisko
+3. Informacja na temat wnioskodawcy i jego rodziny, z którą wnioskodawca → 3. Informacja na temat wnioskodawcy i jego rodziny
+3. Nazwa reprezentowanej organizacji / The name → 3. Nazwa reprezentowanej organizacji
+3. Okresy ubezpieczenia / Périodes d’assurance → 3. Okresy ubezpieczenia
 3. Utraciłem wszelkie… → Utrata zainteresowania sprawami seksualnymi
+3. Utrzymanie higieny osobistej / Дотримання особистої гігієни → 3. Utrzymanie higieny osobistej
+3. Дотримання особистої гігієни / Utrzymanie higieny osobistej → 3. Utrzymanie higieny osobistej
+3.1. Dłużnik wnosi o ogłoszenie swojej upadłości  ☐ TAK → 3.1. Dłużnik wnosi o ogłoszenie swojej upadłości
 3.2 – Entschädigungsbehörde / Aktenzeichen → Urząd odszkodowawczy / numer sprawy
+3.5 (suite / kontynuacja) → 3.5 (kontynuacja)
 3.7 Data zawarcia związku małżeńskiego → Data zawarcia związku małżeńskiego
 3.8 Data zawarcia związku małżeńskiego → Data zawarcia związku małżeńskiego
+36 Statement → Oświadczenie
+37. Wpis dotyczy → Wpis dotyczy
 3e enfant → Trzecie dziecko
 3e enfant / Trzecie dziecko → Trzecie dziecko
+3e hospitalisation / 3. hospitalizacja → Hospitalizacja 3
+4 Demande de rente d'orphelin → 4. Wniosek o przyznanie renty sierocej
+4 Déclaration de la personne qui fait la présente demande → 4. Oświadczenie osoby składającej wniosek
 4. , : / Dotychczasowe leczenie → 4. / Dotychczasowe leczenie
+4. Czy Pan(i) lub osoba, w imieniu której Pan(i) występuje, kiedykolwiek doświadczył(a) przemocy fizycznej, w tym seksua → 4. Doświadczenie przemocy
+4. Czy istniała lub nadal istnieje możliwość znalezienia schronienia w innej części kraju pochodzenia? / Was there or is → 4. Możliwość schronienia w innej części kraju pochodzenia
+4. Korzystanie z toalety (WC) / Koристування прибиральнею (WC) → 4. Korzystanie z toalety
+4. Koристування прибиральнею (WC) / Korzystanie z toalety (WC) → 4. Korzystanie z toalety
+4. Oświadczam, że / Je déclare → 4. Oświadczam, że
+4. Zakres wniosku / Nature de la demande → 4. Zakres wniosku
 4.3 – ( , / 18 ) Stan (odbywanie studiów wyższych, uznany za osobę niepełnos → Stan dziecka po ukończeniu 18 lat (studia lub niepełnosprawność)
 4.3 – ( / 18 ) Stan (odbywanie studiów wyższych, uznany za osobę niepełnos → Stan dziecka po ukończeniu 18 lat (studia lub niepełnosprawność)
 4.6 Zgłaszałem/am wniosek o ustalenie kapitału początkowego I am filing an application to establish initial capital → 4.6 Zgłaszałem/am wniosek o ustalenie kapitału początkowego
 4.6 Zgłaszałem/am wniosek o ustalenie kapitału początkowego I am filing an application to… → 4.6 Zgłaszałem/am wniosek o ustalenie kapitału początkowego
 4e enfant → Czwarte dziecko
+4e enfant / Czwarte dziecko → Czwarte dziecko
+4e hospitalisation / 4. hospitalizacja → Hospitalizacja 4
+5 Data urodzenia 6 Płeć → Data urodzenia i płeć
+5 Partie à faire remplir par l'institution compétente de la Pologne → 5. Wypełnia właściwa instytucja w Polsce
 5. : / Aktualnie stosowane leki → 5. / Aktualnie stosowane leki
+5. Aдреса: / Adres → 5. Adres
+5. Czy Pan(i) lub członek Pana(-ni) rodziny był(a) kiedykolwiek zatrzymany(-na) lub aresztowany(-na) w jakimkolwiek inny → 5. Zatrzymanie lub aresztowanie w innym kraju
+5. Identyfi kacja bankowa / Identification bancaire → 5. Identyfikacja bankowa
+5. Oświadczenia wnioskodawcy / Déclaration du demandeur → 5. Oświadczenia wnioskodawcy
+5.1. Dłużnik był przedsiębiorcą, a od wykreślenia z → 5.1. Dłużnik był przedsiębiorcą
+5.2. Dłużnik był przedsiębiorcą, który faktycznie → 5.2. Dłużnik faktycznie prowadził działalność
+5.4. Uzasadnienie wniosku o udzielenie zabezpieczenia przez przedłużenie → 5.4. Uzasadnienie wniosku o udzielenie zabezpieczenia przez przedłużenie nakazu
+5.6. Uzasadnienie wniosku o udzielenie zabezpieczenia (tę rubrykę formularza wypełniają → 5.6. Uzasadnienie wniosku o udzielenie zabezpieczenia
+57 Statement → Oświadczenie
+6 Déclaration de la personne qui fait la présente demande → 6. Oświadczenie osoby składającej wniosek
 6) wykonywanej wychowywanie dzieci zawodu lub pracy Veuillez od → Rodzaj wykonywanego zawodu lub pracy, wychowywanie dzieci, od kiedy
 6) wykonywanej wychowywanie dzieci zawodu lub pracy od → Rodzaj wykonywanego zawodu lub pracy, wychowywanie dzieci, od kiedy
 6. , / Wykształcenie, zawód wyuczony → 6. / Wykształcenie, zawód wyuczony
 6. , : / Wykształcenie, zawód wyuczony → 6. / Wykształcenie, zawód wyuczony
 6. : / Wypadki wraz z ich odległymi następstwami → 6. / Wypadki wraz z ich odległymi następstwami
+6. Czy wobec Pana(-ni) lub członka Pana(-ni) rodziny byłо kiedykolwiek prowadzone postępowanie karne w jakimkolwiek inny → 6. Postępowanie karne w innym kraju
+6. Informacje dotyczące męża/ żony11 / Renseignements concernant l’époux/se de l’assuré/e11 → 6. Informacje dotyczące męża lub żony
+6. Informacje dotyczące męża/ żony8 / Renseignements concernant l’époux/se de l’assuré/e8 → 6. Informacje dotyczące męża lub żony
+6. Poruszanie się (po powierzchniach płaskich) / Pух (по пласких поверхнях) → 6. Poruszanie się po powierzchniach płaskich
+6. Pух (по пласких поверхнях) / Poruszanie się (po powierzchniach płaskich) → 6. Poruszanie się po powierzchniach płaskich
+6. Załączam / Je joins → 6. Załączam
 6. Załączniki (należy wymienić wszystkie dokumenty dołączone do wniosk → 6. Załączniki (wymień wszystkie dokumenty dołączone do wniosku)
 6.4 Data → Data
 6.5 Numer rachunku bankowego / Bank account number → 6.5 Numer rachunku bankowego
 60세 도달/ Osiągnięcie wieku 60 lat → Osiągnięcie wieku 60 lat
+7 IMPORTANT INFORMATION Privacy and your personal information → 7. Ważne informacje o prywatności
+7 Partie à faire remplir par l'institution compétente de la Pologne → 7. Wypełnia właściwa instytucja w Polsce
 7. , / Zawód wykonywany → 7. / Zawód wykonywany
 7. , : / Zawód wykonywany → 7. / Zawód wykonywany
 7. / Wchodzenie i schodzenie po schodach 0 = , / 0 = nie jest samodzielny, 5 =… → Wchodzenie i schodzenie po schodach (punktacja od 0)
 7. / Wchodzenie i schodzenie po schodach 0 = / 0 = nie jest samodzielny, 5 =… → Wchodzenie i schodzenie po schodach (punktacja od 0)
+7. Czy Pan(i) lub członek Pana(-ni) rodziny był(a) kiedykolwiek skazany(-na) wyrokiem sądu w jakimkolwiek innym kraju ni → 7. Skazanie wyrokiem sądu w innym kraju
+7. Czy osoby trzecie odebrały Panu(-ni) lub osobom, w imieniu których Pan(i) występuje, dokumenty tożsamości? / Has anyo → 7. Czy osoby trzecie odebrały dokumenty tożsamości?
+7. Dauerhafter Wohnsitz in Polen ab 1991 Stały pobyt w Polsce od 1991 r. → 7. Stały pobyt w Polsce od 1991 r.
+7. Identyfi kacja bankowa / Identification bancaire → 7. Identyfikacja bankowa
+7. Imię i nazwisko rodowe matki / Mother's name → 7. Imię i nazwisko rodowe matki
+7. w innej sprawie → 7. W innej sprawie
+7.3. Przedmioty wartościowe, np. pojazdy mechaniczne, maszyny, biżuteria (należy wpisać przedmioty → 7.3. Przedmioty wartościowe (np. pojazdy, maszyny, biżuteria)
+8 Obywatelstwo 9 Narodowość → Obywatelstwo i narodowość
 8. : / Przebyte zabiegi operacyjne → 8. / Przebyte zabiegi operacyjne
+8. Czy w okresie ostatnich 5 lat Pan(i) lub osoby, w imieniu których Pan(i) występuje, wyjeżdżał(a)/wyjeżdżały z kraju p → 8. Wyjazdy z kraju pochodzenia w okresie ostatnich 5 lat
+8. Rentenbezug in Polen Pobieranie emerytury/renty w Polsce → 8. Pobieranie emerytury lub renty w Polsce
+8. Ubieranie i rozbieranie się / Одягання та роздягання → 8. Ubieranie i rozbieranie się
 8. Wykaz załączników (proszę zaznaczyć właściwy kwadrat i wpisać liczb → 8. Wykaz załączników (zaznacz właściwy kwadrat i wpisz liczbę)
+8. Одягання та роздягання / Ubieranie i rozbieranie się. → 8. Ubieranie i rozbieranie się
 8.4 Data → Data
+9 Angaben zu Kindern Dane dotyczące dzieci → 9. Dane dotyczące dzieci
 9. : - , - , : / Sinica: - nieobecna, - obecna centralna, obwodowa → 9. / Sinica: - nieobecna, - obecna centralna, obwodowa
 9. : / Wywiad rodzinny → 9. / Wywiad rodzinny
+9. Czy zostały Panu(-ni) lub osobom, w imieniu których Pan(i) występuje, wydane przez organy innych państw wizy lub zezw → 9. Wizy i zezwolenia wydane przez organy innych państw
+9. Kontrolowanie stolca / zwieracza odbytu / Koнтролювання стулу / утримання випорожнень → 9. Kontrolowanie stolca
+9. Koнтролювання стулу / утримання випорожнень / Kontrolowanie stolca / zwieracza odbytu → 9. Kontrolowanie stolca
 9. Wykaz dokumentów potwierdzających, że osoba ubiegająca się o kompen → 9. Wykaz dokumentów osoby ubiegającej się o kompensatę
+9. Wykaz dokumentów potwierdzających, że osoba ubiegająca się o kompensatę była → 9. Wykaz dokumentów osoby ubiegającej się o kompensatę
+9. Wypełnia instytucja Quebecu / Section à remplir par l’organisme de liaison du Québec → 9. Wypełnia instytucja Quebecu
+9.1. Nazwa banku 9.2. Numer rachunku 9.3. Stan konta → Nazwa banku, numer rachunku i stan konta
 950,00 – Kwoty świadczeń należnych za dany rok kalendarzowy (świadczenia rehabi → Kwoty świadczeń należnych za dany rok kalendarzowy
 = potrzebuje pomocy przy wykonywaniu czynności osobistych / → = potrzebuje pomocy przy wykonywaniu czynności osobistych
 = potrzebuje pomocy w krojeniu, smarowaniu masłem itp. / → = potrzebuje pomocy w krojeniu, smarowaniu masłem itp.
@@ -217,8 +340,20 @@ A) geboren am (Tag / Monat / Jahr) → Data urodzenia (dzień / miesiąc / rok)
 A) geboren am a) urodzone dnia (Tag / Monat / Jahr) → A) urodzone dnia
 A) geboren am urodzone dnia (Tag / Monat / Jahr) → Urodzone dnia
 A. : - , - : / ocieplenie: - prawidłowe, - nieprawidłowości → A. / ocieplenie: - prawidłowe, - nieprawidłowości
+A. Dane osobowe / personal data / données personnelles → A. Dane osobowe
+A. Dane osobowe/ Personal data → A. Dane osobowe
+A. Dane osobowe/ Personne examinée → A. Dane osobowe
+A. Dane osobowe/Personal data → A. Dane osobowe
+A. Dane osobowe/개인정보 → A. Dane osobowe
+A. Dane wnioskodawcy * dotyczy wnioskodawców będących osobami fizycznymi ** dotyczy wnioskodawców niebędących osobami fizycznymi → A. Dane wnioskodawcy
+A. Dane zapraszającego / data of the inviting person / donnees de l’invitant → A. Dane zapraszającego
+A. Informacje dotyczące wyjazdu wnioskodawcy i osób, w imieniu których wnioskodawca → A. Informacje dotyczące wyjazdu wnioskodawcy
+A. Miejsce i cel składania informacji [Place and purpose of furnishing this document] → A. Miejsce i cel składania informacji
+A. Oświadczenie wnioskodawcy/ заявление → A. Oświadczenie wnioskodawcy
 A. ocieplenie: - prawidłowe, - nieprawidłowości → Ocieplenie skóry: prawidłowe lub nieprawidłowe
 A. ocieplenie: - prawidłowe, - nieprawidłowości : / → Ocieplenie skóry: prawidłowe lub nieprawidłowe
+A. 일반정보/informacje ogólne → A. Informacje ogólne
+A.1 Dane fundacji rodzinnej, którego dotyczy wpis → A.1 Dane fundacji rodzinnej, której dotyczy wpis
 A.1.4. Odprowadzenie wód opadowych n re atewnłcaysjnnyycte h r en inwestycji,… → A.1.4. Odprowadzenie wód opadowych i roztopowych na własny teren
 ASX* code (if known) (jeżeli akcje NIE są notowane notowane na ASX*) papierów… → Akcje, które nie są notowane na giełdzie ASX
 AUS140_PL.1011 1 of 19 → Rubryka na stronie 1 z 19
@@ -261,13 +396,18 @@ Address of residence in the United States → Adres zamieszkania w Stanach Zjedn
 Address/Adres → Adres
 Adres / Adresa → Adres
 Adres do korespondencji (의사 성명) 본인은 한국 → Adres do korespondencji
+Adres do korespondencji / Contact address → Adres do korespondencji
 Adres instytucji / adresa instituţiei → Adres instytucji
 Adres instytucji/ address of the institution → Adres instytucji
 Adres instytucji/ adresa instituţiei → Adres instytucji
 Adres jednostki ZUS i numer świadczenia adresa ustanove ZUS-a i broj izjave → Adres jednostki ZUS i numer świadczenia
 Adres jednostki ZUS i numer świadczenia indirizzo della filiale del ZUS e… → Adres jednostki ZUS i numer świadczenia
+Adres organu właściwego do rozpatrzenia wniosku w sprawie wydania decyzji ustalającej poziom potrzeby wsparcia (1) → Adres organu, który rozpatrzy wniosek
+Adres ostatniego miejsca zamieszkania w Polsce / adres miejsca pobytu → Adres ostatniego miejsca zamieszkania w Polsce lub adres miejsca pobytu
+Adres ostatniego miejsca zamieszkania w Polsce/ adres miejsca pobytu → Adres ostatniego miejsca zamieszkania w Polsce lub adres miejsca pobytu
 Adres zamieszkania w Kanadzie/ Current address in Canada → Adres zamieszkania w Kanadzie
 Adres zamieszkania w Mołdawii / Adresa curentă în Moldova → Adres zamieszkania w Mołdawii
+Adres zamieszkania/ adres ostatniego miejsca zamieszkania/ adres miejsca pobytu → Adres zamieszkania, ostatniego miejsca zamieszkania lub miejsca pobytu
 Adres/Address → Adres
 Adresa curentă în Polonia /Adres zamieszkania w Polsce → Adres zamieszkania w Polsce
 Adresa curentă în Polonia/ Adres zamieszkania w Polsce → Adres zamieszkania w Polsce
@@ -285,6 +425,7 @@ Adresse au moment du décès Adres w chwili śmierci → Adres w chwili śmierci
 Aktenzeichen → Numer sprawy
 Aktenzeichen Zahlende Stelle → Numer sprawy, instytucja wypłacająca
 Aktualnie stosowane leki: / → Aktualnie stosowane leki
+Aktualny adres zamieszkania / Current residence address → Aktualny adres zamieszkania
 Albo właścicielem, współwłaścicielem lub posiadaczem gospodarstwa… → Jest właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego
 Allocated annuity → Renta kapitałowa
 Allocated pension → Emerytura kapitałowa
@@ -314,6 +455,7 @@ Anspruch auf die Hinterbliebenenrente erstmalig prawa do renty rodzinnej po raz�
 Any other names you have been known as → Inne używane imiona i nazwiska
 Any other names your partner had → Inne imiona i nazwiska partnera/ki
 Any other names your partner had been known as → Inne imiona i nazwiska używane przez partnera/kę
+Application → Wniosek
 Arbeitsentgelt → Wynagrodzenie
 Arbeitsstelle / Arbeitgeber → Miejsce pracy / pracodawca
 Are you (and/or your partner) involved in any type of → Czy Pani/Pan (lub partner/ka) uczestniczy w jakimkolwiek
@@ -358,14 +500,51 @@ B) Ort, Kreis, Gebiet → Miejscowość, powiat, region
 B) Zaczął(-ęła) Pan(i)… → Czy zacząłeś opiekować się niepełnosprawnym dzieckiem?
 B) geboren am (Tag / Monat / Jahr) → Data urodzenia (dzień / miesiąc / rok)
 B) 사망장소/Miejsce zgonu → Miejsce zgonu
+B. DANE PODATNIKA * - dotyczy podatnika niebędącego osobą fizyczną ** - dotyczy podatnika będącego osobą fizyczną → B. Dane podatnika
 B. DANE PODATNIKA * - dotyczy podatnika niebędącego osobą…, poz. 34 → Dane podatnika niebędącego osobą fizyczną, poz. 34
+B. DANE PODATNIKA DOKONUJĄCEGO ZAPŁATY LUB ZWOLNIONEGO Z PODATKU NA PODSTAWIE ART. 9 PKT 10 LIT. B USTAWY * - dotyczy podatnika niebędącego → B. Dane podatnika
+B. Dane dotyczą ce środków transportowych → B. Dane dotyczące środków transportowych
+B. Dane dotyczące dłużnika i wierzytelności wynikającej z transakcji handlowej zawartej w ramach działalności gospodarczej, jeżeli do dnia z → B. Dane dłużnika i wierzytelności – działalność gospodarcza
+B. Dane dotyczące kwalifikowanych praw własności intelektualnej, w tym ekspektatyw ich uzyskania, zwanych dalej „kwalifikowanymi prawami” → B. Dane dotyczące kwalifikowanych praw własności intelektualnej
+B. Dane identyfikacyjne składającego * - dotyczy składającego niebędącego osobą fizyczną ** - dotyczy składającego będącego osobą fizyczną → B. Dane identyfikacyjne składającego
+B. Dane kuratora/przedstawiciela organizacji międzynarodowej lub pozarządowej, który → B. Dane kuratora lub przedstawiciela organizacji międzynarodowej
+B. Dane osobowe wnioskodawcy/ личные данные заявителя → B. Dane osobowe wnioskodawcy
+B. Dane zapraszanego cudzoziemca / data of the invited foreigner / donnees de l’etranger invite → B. Dane zapraszanego cudzoziemca
+B. Dokument podróży / travel document / document de voyage → B. Dokument podróży
+B. Informacja o wysokości wartości rynkowej składnika majątku, o którym mowa w art. 30DC ust. 1 ustawy → B. Wartość rynkowa składnika majątku
+B. Odliczenia od dochodu (przychodu) Suma kwot z wierszy od 1 do 11 w kolumnie „podatnik” oraz w kolumnie „małżonek” nie może przekroczyć wy → B. Odliczenia od dochodu (przychodu)
+B. Odliczenie od podstawy obliczenia podatku kosztów kwalifikowanych oraz obliczenie kwoty przysługującej podatnikowi, o której mowa w art. → B. Odliczenie kosztów kwalifikowanych i kwota przysługująca podatnikowi
 B. Schorzenia układu oddechowego oraz wyniki aktualnych badań dodatkowych (rtg… → Schorzenia układu oddechowego i wyniki badań dodatkowych
+B. Tożsamość ustalono na podstawie dowodu osobistego/paszportu seria / nr → B. Tożsamość ustalono na podstawie dowodu osobistego lub paszportu
 B. Tożsamość ustalono na podstawie dowodu osobistego/paszportu seria Identité… → B. Tożsamość ustalono na podstawie dowodu osobistego/paszportu seria
+B. Tożsamość ustalono na podstawie dowodu osobistego/paszportu seria nr → B. Tożsamość ustalono na podstawie dowodu osobistego lub paszportu
 B. Tożsamość ustalono na podstawie dowodu… → Tożsamość ustalono na podstawie dowodu osobistego lub innego dokumentu
 B. Tożsamość ustalono na podstawie/ Identity document dowodu… → Tożsamość ustalono na podstawie dowodu osobistego lub innego dokumentu
+B. Wyczerpujące przedstawienie zaistniałego stanu faktycznego (stanów faktycznych), zdarzenia przyszłego (zdarzeń przyszłych) i pytania (pyt → B. Stan faktyczny lub zdarzenie przyszłe i pytania
+B. ZAŁĄCZNIK – DANE DOTYCZĄCE BUDYNKU | Nr egzemplarza, 13): . → B. Załącznik – dane dotyczące budynku
+B. Zarzàdzanie zbiorami → B. Zarządzanie zbiorami
+B. 의사 작성란/ do wypełnienia przez lekarza → B. Wypełnia lekarz
+B.1. Dane identyfikacyjne Poz. 7-9 należy wypełnić tylko w przypadku dokonujących pierwszego zgłoszenia ZAP-3: - poz. 7 i 8 dotyczą osób, kt → B.1. Dane identyfikacyjne
+B.1. Dane identyfikacyjne [Identification data] → B.1. Dane identyfikacyjne
+B.1. Łączny przychód, koszty, dochód lub strata podatnika z działalności gospodarczej, w tym objętej zwolnieniem na podstawie art. 44 ust. 7 → B.1. Łączny przychód, koszty, dochód lub strata z działalności gospodarczej
+B.1.1. USTALENIE DOPUSZCZALNEJ WARTOŚCI POMOCY PUBLICZNEJ (od dnia uzyskania zezwolenia lub decyzji o wsparciu do ostatniego dnia roku, któr → B.1.1. Ustalenie dopuszczalnej wartości pomocy publicznej
+B.2. Adres siedziby * / aktualny adres zamieszkania ** → B.2. Adres siedziby / aktualny adres zamieszkania
+B.2. Adres siedziby / zamieszkania [Full Address] → B.2. Adres siedziby / zamieszkania
+B.2. Przychód, koszty, dochód lub strata podatnika z działalności gospodarczej nieobjętej zwolnieniem na podstawie art. 44 ust. 7A ustawy (w → B.2. Działalność nieobjęta zwolnieniem z art. 44 ust. 7a ustawy
+B.2.1. USTALENIE DOPUSZCZALNEJ WARTOŚCI POMOCY PUBLICZNEJ (od dnia uzyskania zezwolenia lub decyzji o wsparciu do ostatniego dnia roku, któr → B.2.1. Ustalenie dopuszczalnej wartości pomocy publicznej
+B.3. ADRES DO KORESPONDENCJI (należy podać, jeżeli jest inny niż adres zamieszkania) → B.3. Adres do korespondencji
+B.3. Dane kontaktowe Podanie informacji w części B.3. nie jest obowiązkowe. Wpisane niżej dane aktualizują poprzedni stan danych. → B.3. Dane kontaktowe
+B.3. Przychód, koszty, dochód lub strata podatnika z działalności gospodarczej objętej zwolnieniem na podstawie art. 44 ust. 7A ustawy (w zł → B.3. Działalność objęta zwolnieniem z art. 44 ust. 7a ustawy
+B.3.1. Adres do doręczeń Należy wypełnić tylko wówczas, gdy adres do doręczeń jest inny niż adres miejsca zamieszkania (w części B.2.). → B.3.1. Adres do doręczeń
+B.3.2. Adres skrytki pocztowej Podanie informacji o skrytce pocztowej nie jest obowiązkowe. → B.3.2. Adres skrytki pocztowej
+B.4. Rachunek osobisty - do zwrotu podatku lub nadpłaty Podanie informacji o rachunku bankowym lub rachunku w spółdzielczej kasie oszczędnoś → B.4. Rachunek osobisty do zwrotu podatku lub nadpłaty
+B.4. Wskazanie sposobu wypłaty świadczenia wraz z podaniem danych niezbędnych do jego wypłaty → B.4. Sposób wypłaty świadczenia
+B.5. Łączny przychód, koszty, dochód lub strata podatnika z działalności gospodarczej, z wyodrębnieniem dochodu z działalności gospodarczej → B.5. Łączny przychód, koszty, dochód lub strata z działalności gospodarczej
 B.5.3. Projektowany kierunek głównej kalenicy w stosunku do frontu dzi – Bez zmian → Kierunek głównej kalenicy: bez zmian
 B.5.3. Projektowany kierunek głównej kalenicy w stosunku do frontu dzi – Inny → Kierunek głównej kalenicy: inny
 B.5.3. Projektowany kierunek głównej kalenicy w stosunku do frontu dzi – Wielospadowy → Kierunek głównej kalenicy: dach wielospadowy
+B.6. Odległość budynku zwróconego ścianą z oknami lub drzwiami od granicy działki budowlanej → B.6. Odległość ściany z oknami lub drzwiami od granicy działki budowlanej
+B.7. Odległość budynku zwróconego ścianą bez okien i drzwi od granicy działki budowlanej → B.7. Odległość ściany bez okien i drzwi od granicy działki budowlanej
 Bank account details → Dane rachunku bankowego
 Bank accounts → Rachunki bankowe
 Basis for from → Podstawa od
@@ -401,8 +580,37 @@ C) Aviez-vous un enfant de moins de 18 ans à votre charge? Opiekował(a) się�
 C) Date of last visit Data ostatniej wizyty Year Month Day Rok Miesiąc Dzień → Data ostatniej wizyty Rok Miesiąc Dzień
 C) Miejscowość, powiat, obszar, Kraj Okres od – do miesiąc / rok – miesiąc / rok → C) Miejscowość, powiat, obszar, kraj i okres od–do
 C) Ort, Kreis, Gebiet → Miejscowość, powiat, region
+C. Adnotacje urzędowe / official notes / annotations de l’office → C. Adnotacje urzędowe
+C. DANE PEŁNOMOCNIKA UPOWAŻNIONEGO DO PODPISYWANIA DEKLARACJI SKŁADANEJ W POSTACI PAPIEROWEJ (nie wypełnia się , jeżeli zawiadomienie dotycz → C. Dane pełnomocnika upoważnionego do podpisywania deklaracji składanej w postaci papierowej
 C. DANE PEŁNOMOCNIKA UPOWAŻNIONEGO DO PODPISYWANIA…, poz. 60 → Dane pełnomocnika upoważnionego do podpisywania deklaracji, poz. 60
+C. DANE PODATNIKA * - dotyczy osoby fizycznej ** - dotyczy rolniczej spółdzielni produkcyjnej → C. Dane podatnika
+C. DANE PODATNIKA * - dotyczy podatnika niebędącego osobą fizyczną ** - dotyczy podatnika będącego osobą fizyczną → C. Dane podatnika
+C. DOCHODY / PRZYCHODY Z ZAGRANICY I ZAPŁACONY PODATEK (po przeliczeniu na złote) → C. Dochody i przychody z zagranicy oraz zapłacony podatek
+C. Dane dotyczące osób, w imieniu których wnioskodawca występuje / data on the persons → C. Dane dotyczące osób, w imieniu których wnioskodawca występuje
+C. Dane dotyczące wierzyciela i zobowiązania wynikającego z transakcji handlowej zawartej w ramach działalności gospodarczej, jeżeli do dnia → C. Dane wierzyciela i zobowiązania – działalność gospodarcza
+C. Danepojazdu samochodowegowykorzystywanegowyłączniedodziałalnościgospodarczej 1) → C. Dane pojazdu wykorzystywanego wyłącznie do działalności gospodarczej
+C. Dochody z niezrealizowanych zysków z przeniesienia składnika majątku, o którym mowa w art. 30DA ust. 2 pkt 1 i art. 30DH ustawy wypełnia → C. Dochody z niezrealizowanych zysków z przeniesienia składnika majątku
+C. Informacja o wysokości wartości rynkowej składnika majątku, w tym przedsiębiorstwa lub zorganizowanej części przedsiębiorstwa → C. Wartość rynkowa składnika majątku
+C. Informacje dodatkowe Należy zaznaczyć właściwe kwadraty. W przypadku zaznaczenia kwadratu w poz. 42 lub 43 należy wypełnić załącznik PIT → C. Informacje dodatkowe
+C. Koszty uzyskania przychodów poniesione na działalność sportową, kulturalną oraz wspierającą szkolnictwo wyższe i naukę, określone w art. → C. Koszty działalności sportowej, kulturalnej oraz wspierającej naukę
+C. Miejsce urodzenia/ место рождения → C. Miejsce urodzenia
+C. Odliczenia od podatku Suma kwot z wierszy od 1 do 5 w kolumnie „podatnik” oraz w kolumnie „małżonek” nie może przekroczyć wysokości podat → C. Odliczenia od podatku
+C. Podpis składającego / Dane i podpis osoby reprezentującej składającego Osobą reprezentującą składającego może być jedynie osoba uprawnion → C. Podpis składającego lub osoby reprezentującej składającego
+C. Przekazanie 1,5% podatku należnego na rzecz OPP 1) Jeśli podasz numer wpisu do Krajowego Rejestru Sądowego (numer KRS) OPP wybranej z wyk → C. Przekazanie 1,5% podatku na rzecz organizacji pożytku publicznego (OPP)
+C. Przychody z pozarolniczej działalności gospodarczej zwolnione od podatku na podstawie art. 21 ust. 1 pkt 152, 153 i 154 ustawy o podatku → C. Przychody zwolnione od podatku
+C. Razem przysługujące odliczenie z tytułu zatrudnienia w roku podatkowym żołnierzy terytorialnej służby wojskowej lub żołnierzy aktywnej re → C. Razem odliczenie z tytułu zatrudnienia żołnierzy
+C. Rodzaje działalności badawczo-rozwojowej, w ramach których są ponoszone koszty kwalifikowane przysługujące podatnikowi, posiadającemu sta → C. Rodzaje działalności badawczo-rozwojowej
 C. Schorzenia układu pokarmowego oraz wyniki aktualnych badań dodatkowych (USG… → Schorzenia układu pokarmowego i wyniki badań dodatkowych
+C. Ustalenie wielkości dochodu podlegającego zwolnieniu z podatku z działalności gospodarczej prowadzonej na podstawie zezwoleń na terenie s → C. Dochód zwolniony z podatku z działalności na podstawie zezwoleń
+C. 분할연금 청구/ wniosek o emeryturę dzieloną → C. Wniosek o emeryturę dzieloną
+C.1. Dane identyfikacyjne [Identification data] → C.1. Dane identyfikacyjne
+C.1. PRZENIESIENIE SKŁADNIKA MAJĄTKU W PRZYPADKU, O KTÓRYM MOWA W ART. 30DA UST. 2 PKT 1 I ART. 30DH USTAWY Wypełnia podatnik, o którym mowa → C.1. Przeniesienie składnika majątku
+C.1. PRZYCHÓD, KOSZTY, DOCHÓD LUB STRATA PODATNIKA Z DZIAŁALNOŚCI GOSPODARCZEJ (w zł i gr) W poz. od 27 do 30 należy wpisać odpowiednio kwot → C.1. Przychód, koszty, dochód lub strata z działalności gospodarczej
+C.2 Otwarcie likwidacji fundacji rod zinnej → C.2 Otwarcie likwidacji fundacji rodzinnej
+C.2. Adres zamieszkania [Full adress] → C.2. Adres zamieszkania
+C.2. ZMIANA REZYDENCJI PODATKOWEJ W PRZYPADKU, O KTÓRYM MOWA W ART. 30DA UST. 2 PKT 2 USTAWY Wypełnia podatnik, o którym mowa w art. 3 ust. → C.2. Zmiana rezydencji podatkowej
+C.3. Łączny przychód, koszty, dochód lub strata podatnika z działalności gospodarczej na podstawie art. 44 ust. 7F i 7L ustawy 4) (w zł i gr → C.3. Łączny przychód, koszty, dochód lub strata z działalności gospodarczej
+C.4. Państwo lub terytorium wystąpienia skutków transgranicznych transakcji, zespołu transakcji lub innego zdarzenia opisanego we wniosku → C.4. Państwo lub terytorium wystąpienia skutków transgranicznych
 CAISSE D’ASSURANCE SOCIALE AGRICOLE Nr akt/Dossier n°. → Nr akt
 Cachet Pieczęć → Pieczęć
 Call Centrelink International Services. → Zadzwoń do Centrelink International Services
@@ -425,6 +633,7 @@ Chód: - sprawny, - samodzielny ale utrudniony, - z pomocą (zaopatrzenie… →
 City Miasto → Miasto
 Claimed → Złożono wniosek
 Co było przyczyną utraty zdolności do pracy na Kiedy pracownik został uznany za… → Przyczyna utraty zdolności do pracy i data uznania pracownika za osobę niepełnosprawną
+Co zała twisz tym wnioskiem / Qu’est-ce que vous réglerez en déposant cette demande → Co załatwisz tym wnioskiem
 Co zostało darowane lub sprzedane poniżej wartości udział partnera/ki (np.… → Co zostało darowane lub sprzedane poniżej wartości
 Code postal → Kod pocztowy
 Code postal Kod pocztowy → Kod pocztowy
@@ -460,6 +669,7 @@ Czy dziecko ma prawo do renty po zmarłych rodzicach? Does child have right to p
 Czy dziecko ma prawo do renty po zmarłych rodzicach? ☐☐ Does child have right to pension through deceased parents → Czy dziecko ma prawo do renty po zmarłych rodzicach?
 Czy dziecko ma prawo do renty po zmarłych rodzicach? ☐☐ Does child have right to pension… → Czy dziecko ma prawo do renty po zmarłych rodzicach? ☐☐
 Czy dziecko mieszkało z w Australii LUB było stałym mieszkańcem Australii? → Czy dziecko mieszkało w Australii lub było jej stałym mieszkańcem?
+Czy istnieją dokumenty potwierdzające główne dolegliwości pacjenta ? Należy je dołączyć. → Czy istnieją dokumenty potwierdzające główne dolegliwości pacjenta?
 Czy jest to… → Czy jest to dziecko biologiczne lub adoptowane osoby zmarłej?
 Czy ma Pan(i) lub oczekuje… → Czy masz lub oczekujesz dziecka z osobą zmarłą?
 Czy mogą zapewnić mu utrzymanie? Are they able to care for him → Czy mogą zapewnić mu utrzymanie?
@@ -480,28 +690,77 @@ Czy rodzina pozostawała głównie → Czy rodzina pozostawała głównie na utr
 Czy w ciągu ostatnich pięciu lat Pani/Pan (lub Pani/Pana partner/ka)… → Czy w ciągu ostatnich pięciu lat Ty lub Twój partner…
 Czy wdowiec / wdowa zawarł/a nodem → Czy wdowiec lub wdowa zawarł/a nowe małżeństwo
 Czy wierzyciel jest osobą fizyczną? (Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 44 i 45 w części C.1.1 należy przekreślić.) 38. Nazwa / firma / nazwisko lub pierwszy człon nazwiska 39. Drugi cz → Czy wierzyciel jest osobą fizyczną?
+Czy wnioskodawca lub osoby, w imieniu których wnioskodawca występuje, mogą kwalifikować się jako: / May the applicant or → Szczególna sytuacja wnioskodawcy lub osób, w imieniu których występuje
 Czy wracał/a Pan/Pani codziennie do… → Czy wracał/a Pan/Pani codziennie do getta?
 Czy w… → Czy nadal w jakikolwiek sposób uczestniczysz w pracach firmy?
 Część I Oświadczenie osoby ubiegającej się o świadczenia właściwe proszę… → Część I. Oświadczenie osoby ubiegającej się o świadczenia
 Część wypełnia właściwa instytucja w Polsce année → Część wypełnia właściwa instytucja w Polsce
+Członkowie rodziny zmarłej osoby/ na jej utrzymaniu → Członkowie rodziny na utrzymaniu zmarłej osoby
 Célibataire Kawaler → Kawaler
 Căsătorit(ă)/żonaty/zamężna → Żonaty/zamężna
 Căsătorit(ă)/żonaty/zamężna małżeńskiego → Żonaty/zamężna
 D'un autre accessoire, précisez : za Renseignements pomocą innego sprzętu, sur… → Za pomocą innego sprzętu
 D'un fauteuil roulant na wózku inwalidzkim → Na wózku inwalidzkim
 D'une canne laski → Laski
+D. DANE DOTYCZĄCE ROZLICZENIA POMOCY PUBLICZNEJ 9) W poz. 31 i 32 należy wskazać zezwolenia / decyzje o wsparciu, w ramach których podatnik → D. Dane dotyczące rozliczenia pomocy publicznej
+D. Dane dotyczące dłużnika i wierzytelności wynikającej z transakcji handlowej zawartej w ramach działalności gospodarczej, jeżeli wierzytel → D. Dane dłużnika i wierzytelności – działalność gospodarcza
+D. Dane dotyczące zwolnienia na podstawie art. 44 ust. 7A ustawy → D. Dane dotyczące zwolnienia na podstawie art. 44 ust. 7a ustawy
+D. Dane kontaktowe Możesz podać telefon lub e-mail, które ułatwią urzędowi skarbowemu kontakt z Tobą w sprawie tego formularza. → D. Dane kontaktowe
+D. Dane spółki niebędącej osobą prawną (posiadającej status centrum badawczo-rozwojowego), której podatnik jest wspólnikiem 7) , oraz odlicz → D. Dane spółki niebędącej osobą prawną, której podatnik jest wspólnikiem
+D. Informacja o wysokości przychodów i kosztów uzyskania przychodów, o których mowa w art. 30b ust. 2 ustawy 5) → D. Przychody i koszty uzyskania przychodów z art. 30b ust. 2 ustawy
+D. Narodowość/pochodzenie/ национальность/ происхождение → D. Narodowość i pochodzenie
+D. OBLICZENIE DOCHODU W kolumnie b należy wpisywać dwucyfrowe oznaczenia działów specjalnych produkcji rolnej z listy podanej w części F. W → D. Obliczenie dochodu
 D. OŚWIADCZENIE O ZMIANIE PEŁNOMOCNICTWA DO PODPISYWANIA…, poz. 61 → Zmiana pełnomocnictwa do podpisywania deklaracji, poz. 61
 D. OŚWIADCZENIE O ZMIANIE PEŁNOMOCNICTWA DO PODPISYWANIA…, poz. 81 → Zmiana pełnomocnictwa do podpisywania deklaracji, poz. 81
+D. Przychody objęte ulgą dla młodych, ulgą na powrót, ulgą dla rodzin 4+ oraz ulgą dla pracujących seniorów W części D.1. zaznacz kwadraty p → D. Przychody objęte ulgą dla młodych, na powrót, dla rodzin 4+ i dla pracujących seniorów
+D. Przychody zwolnione od podatku na podstawie art. 21 ust. 1 pkt 148, 152, 153 i 154 ustawy Należy zaznaczyć właściwe kwadraty oraz wykazać → D. Przychody zwolnione od podatku
 D. RAZEM PRZYCHODY Z DZIAŁALNOŚCI PROWADZONEJ W FORMIE…, poz. 66 → Razem przychody z działalności opodatkowanej ryczałtem, poz. 66
+D. Razem przychody z działalności prowadzonej w formie spółki (spółek) objęte ryczałtem według poszczególnych stawek kwoty wynikające z częś → D. Razem przychody z działalności prowadzonej w formie spółki objęte ryczałtem
+D. Rodzaje przychodów (dochodów) i wysokość pobranego zryczałtowanego podatku [Type of revenue (income) and amount of tax withheld] → D. Rodzaje przychodów (dochodów) i wysokość pobranego zryczałtowanego podatku
 D. Schorzenia układu endokrynnego oraz wyniki aktualnych badań dodatkowych… → Schorzenia układu endokrynnego i wyniki badań dodatkowych
+D. Udost´pnianie zbiorów → D. Udostępnianie zbiorów
+D. Wycofanie zgody na przekazanie 1,5% podatku należnego na rzecz OPP Jeśli zaznaczysz kwadrat w poz. 12, to wycofasz zgodę na przekazanie 1 → D. Wycofanie zgody na przekazanie 1,5% podatku na rzecz OPP
 D. Wyniki Wzrost → Wyniki Wzrost
+D. Wyniki badania przedmiotowego/ Outcomes of basic medical examinations → D. Wyniki badania przedmiotowego
+D. Wyniki badania przedmiotowego/ Résultats de l’examen objectif → D. Wyniki badania przedmiotowego
+D. Wyniki badania przedmiotowego/Outcomes of basic medical examinations → D. Wyniki badania przedmiotowego
+D. Wyniki badania przedmiotowego/기초 의료 검진 결과 → D. Wyniki badania przedmiotowego
+D. Zmiana oświadczenia mocodawcy w zakresie możliwości udzielenia dalszego pełnomocnictwa Wypełnia się, jeśli nastąpiła zmiana oświadczenia → D. Zmiana oświadczenia mocodawcy o możliwości udzielenia dalszego pełnomocnictwa
+D. 장애연금 청구/wniosek o rentę z tytułu niezdolności do pracy → D. Wniosek o rentę z tytułu niezdolności do pracy
+D.1. Informacja o pełnomocniku do doręczeń lub dane przedstawiciela 8) Poz. od 35 do 41 należy wypełnić w celu wskazania pełnomocnika do dor → D.1. Pełnomocnik do doręczeń lub przedstawiciel
+D.2. Adres do doręczeń przedstawiciela Poz. od 42 do 51 należy wypełnić tylko wówczas, gdy wnioskodawca działa przez przedstawiciela, o któr → D.2. Adres do doręczeń przedstawiciela
+D.3.1. DANE DOTYCZĄCE ZATRUDNIONYCH CZŁONKÓW RODZINY Należy wymienić członków rodziny mających miejsce pobytu stałego lub czasowego to samo → D.3.1. Dane dotyczące zatrudnionych członków rodziny
+D.3.2. DANE DOTYCZĄ CE WSPÓLNIKA(ÓW) ORAZ PRACOWNIKA(ÓW) Należy wymienić wspólnika(ów)/pracownika(ów). W przypadku pracowników należy wymien → D.3.2. Dane dotyczące wspólników oraz pracowników
+D.3.3. DANE DOTYCZĄ CE OSÓB ZATRUDNIONYCH W CELU NAUKI ZAWODU LUB PRZYUCZENIA DO WYKONYWANIA OKREŚ LONEJ PRACY W przypadku zatrudnienia staż → D.3.3. Dane dotyczące osób zatrudnionych w celu nauki zawodu
+D.3.4. Dane dotyczące zatrudnienia bezrobotnych absolwentów, o których mowa w art. 25 ust. 6 pkt 2 lit. F ustawy, skierowanych przez właściw → D.3.4. Dane dotyczące zatrudnienia bezrobotnych absolwentów
+D.3.5. Dane dotyczą ce zatrudnionych bezrobotnych lub absolwentów, o których mowa w art. 25 ust. 6 pkt 2 lit. G ustawy → D.3.5. Dane dotyczące zatrudnionych bezrobotnych lub absolwentów
+D.3.6. DANE DOTYCZĄ CE POZOSTAŁYCH OSÓB ZATRUDNIONYCH Należy wymienić między innymi pracowników niezatrudnionych bezpośrednio przy prowadzen → D.3.6. Dane dotyczące pozostałych osób zatrudnionych
+D.4. POZOSTAŁE DANE DOTYCZĄCE DZIAŁALNOŚCI Należy wypełnić te części, które dotyczą prowadzonej działalności. → D.4. Pozostałe dane dotyczące działalności
+DANE FUNDACJI RODZINNEJ (zgodne z podanymi we wniosku) → Dane fundacji rodzinnej
+DANE PODMIOTU (zgodne z podanymi we wniosku) → Dane podmiotu
 DE RETRAITE POLONAISE DE PENSION AU TITRE D’INAPTITUDE AU TRAVAIL POLONAISE → Wniosek o polską emeryturę lub rentę z tytułu niezdolności do pracy
 Da/ tak → Tak
 Da/ tak să indicaţi/ → Tak
 Da/tak → Tak
 Dalsi wstępni (dziadkowie, pradziadkowie) wpisać dane jak w ppkt 1 lub 2 → Dalsi wstępni (dziadkowie, pradziadkowie) – takie same dane jak wyżej
 Dane dodatkowe osoby zmarłej / Renseignements complémentaires concernant l’assuré/e décédé/e → Dane dodatkowe osoby zmarłej
+Dane dotyczące renty inwalidy wojennego/wojskowego lub świadczenia pieniężnego dla cywilnych → Dane dotyczące świadczenia
+Dane dziecka/ dzieci → Dane dziecka lub dzieci
+Dane dziecka/dzieci → Dane dziecka lub dzieci
+Dane matki dziecka/dzieci → Dane matki dziecka
+Dane o zatrudnieniu i kształceniu osób niepełnosprawnych oraz o działalności na ich rzecz15 → Dane o zatrudnieniu i kształceniu osób niepełnosprawnych oraz o działalności na ich rzecz
 Dane osoby (osób) wnoszącej (wnoszących) – uprawnionej (uprawnionych) do… → Dane osób uprawnionych do reprezentacji
+Dane osoby składającej WNIOSEK5 → Dane osoby składającej wniosek
+Dane osoby ubezpieczonej/ świadczeniobiorcy → Dane osoby ubezpieczonej lub świadczeniobiorcy
+Dane osoby uprawnionej 1 udział procentowy % → Dane osoby uprawnionej 1 i jej udział procentowy
+Dane osoby uprawnionej 2 udział procentowy % → Dane osoby uprawnionej 2 i jej udział procentowy
+Dane osoby uprawnionej 3 udział procentowy % → Dane osoby uprawnionej 3 i jej udział procentowy
+Dane osoby/podmiotu, do których załatwiania spraw pełnomocnik został upoważniony → Dane osoby lub podmiotu, których sprawy załatwia pełnomocnik
+Dane pełnoletniej osoby / Renseignements concernant la personne majeure → Dane pełnoletniej osoby
+Dane przedstawicieli, którzy udzielają pełnomocnictwa odwołują pełnomocnictwo → Dane przedstawicieli, którzy udzielają lub odwołują pełnomocnictwo
+Dane wnioskodawcy (uprawnionego/ spadkobiercy lub osoby małoletniej lub współmałżonka) → Dane wnioskodawcy
+Dane wnioskodawcy/uczestnika postępowania → Dane wnioskodawcy lub uczestnika postępowania
+Dane wnioskodawcy/uczestnika postępowania*) → Dane wnioskodawcy lub uczestnika postępowania
 Data Data → Data
 Data Datum → Data
 Data exactă de cînd aţi dobîndit custodia copilului → Dokładna data przyjęcia dziecka na wychowanie
@@ -511,6 +770,7 @@ Data otrzymania wniosku année → Data otrzymania wniosku
 Data przyjazdu do Kanady Data wyjazdu z Kanady année → Data przyjazdu do Kanady Data wyjazdu z Kanady
 Data solicitării → Data złożenia wniosku
 Data survenirii decesului/ Data zgonu → Data zgonu
+Data urodzenia (RRRR/MM/DD)/ Date de naissance (Année/Mois/Jour) Adres/ Adresse → Data urodzenia i adres
 Data urodzenia / Data naşterii → Data urodzenia
 Data urodzenia Data naşterii → Data urodzenia
 Data urodzenia Data zawarcia związku małżeńskiego année → Data urodzenia Data zawarcia związku małżeńskiego
@@ -524,11 +784,14 @@ Data urodzenia année → Data urodzenia
 Data urodzenia pokrewieństwa (odbywanie studiów wyższych uznany za osobę… → Data urodzenia, pokrewieństwo, studia lub niepełnosprawność
 Data urodzenia – ( ) Informacje dotyczące wnioskodawcy (wypełnia się w przypadku renty → Data urodzenia wnioskodawcy (wypełnia się w przypadku renty)
 Data urodzenia – / WNIOSKODAWCA → Data urodzenia / WNIOSKODAWCA
+Data urodzenia(RRRR/MM/DD)/Date of birth (YYYY/MM/DD) → Data urodzenia i adres
 Data urodzenia(RRRR/MM/DD)/Date of birth (YYYY/MM/DD). → Data urodzenia (RRRR/MM/DD)
 Data urodzenia/ Data naşterii → Data urodzenia
 Data urodzenia/ Date of birth → Data urodzenia
+Data urodzenia/ Date of birth (RRRR/MM/DD) Adres/ Address → Data urodzenia i adres
 Data urodzenia/ Date of birth (RRRR/MM/DD). → Data urodzenia
 Data urodzenia/ Date of birth Miejsce urodzenia/ Place of birth → Data urodzenia Miejsce urodzenia
+Data urodzenia/생년월일(YYYY/MM/DD) Adres/주소 → Data urodzenia i adres
 Data uzyskania rozwodu Data rozpoczęcia prawnej separacji année → Data uzyskania rozwodu Data rozpoczęcia prawnej separacji
 Data zaistnienia zmiany (dla odp. 3 w informacji nr 03 wniosku RG-OP lub dla… → Data zaistnienia zmiany
 Data zawarcia związku małŜeńskiego → Data zawarcia związku małżeńskiego
@@ -540,6 +803,7 @@ Data zgonu Miejsce zgonu (miasto, prowincja lub stan, państwo) année → Data 
 Data zgonu – / Stan cywilny ■ ( ) ■ ( ) żonaty/ zamężna wolny (a) → Data zgonu i stan cywilny
 Data złoŜenia wniosku → Data złożenia wniosku
 Data înregistrării căsătoriei / Data zawarcia związku małżeńskiego → Data zawarcia związku małżeńskiego
+Data, imię, nazwisko, stanowisko służbowe oraz podpis osoby upoważnionej do przyjęcia dokumentu podróży do depozytu / Da → Przyjęcie dokumentu podróży do depozytu
 Data: / → Data
 Date Data → Data
 Date approximative → Przybliżona data
@@ -558,6 +822,7 @@ Date stamp Datownik → Datownik
 Date you plan to stop working Data planowanego zakończenia pracy → Data planowanego zakończenia pracy
 Datę naleŜy wpisać podając rok, miesiąc, dzień np. → Datę należy wpisać podając rok, miesiąc, dzień np.
 Datę, od której ustalono kwotę potrąceń dokonywanych wysokość świadczenia prawo… → Data ustalenia prawa do świadczenia, jego wysokość i kwota potrąceń
+Dauerhafter Wohnsitz in Polen ab 1991 → Stały pobyt w Polsce od 1991 r.
 Dauerhafter Wohnsitz in Polen ab 1991 Stały pobyt w Polsce od 1991 r. → 1991 Stały pobyt w Polsce od 1991 r.
 Day Dzień Month Miesiąc Year Rok → Dzień Miesiąc Rok
 Day Month Year Dzień Miesiąc Rok Date/Data → Dzień Miesiąc Rok
@@ -581,6 +846,7 @@ Degree of blood relationship or affinity of deceased in relation to applicant �
 Degree of blood relationship or affinity of decedent in relation to applicant → Stopień pokrewieństwa lub powinowactwa osoby zmarłej w stosunku do wnioskodawcy
 Deklaracja To jest zwykła / okres (nr kolejny deklaracji za → Deklaracja zwykła za okres
 Deklaracją7 składana wraz z → Składana wraz z deklaracją
+Demande → Wniosek
 Demande de prestation de décès → Wniosek o świadczenie z tytułu śmierci
 Demande de prestations pour invalidité → Wniosek o świadczenie z tytułu niezdolności do pracy
 Demande de rente d'orphelin → Wniosek o rentę sierocą
@@ -594,6 +860,7 @@ Departure/Wyjazd – Place of arrival or departure/ Miejsce przylotu lub wylotu 
 Departure/Wyjazd – Ship or Airline/ Statek lub linia lotnicza → Wyjazd / Statek lub linia lotnicza
 Dependent children → Dzieci na utrzymaniu
 Depuis quelle date votre état de santé vous rend-il incapable de travailler… → Od kiedy stan zdrowia uniemożliwia pracę
+Der Rentenbewerber lebt und hat Reisepass Personalausweis Einbürgerungsurkunde → Potwierdzenie, że osoba ubiegająca się o rentę żyje
 Dernier diplôme obtenu ou dernière année d'étude complétée → Ostatni dyplom lub ostatni ukończony rok nauki
 Des au → Do
 Des enfants mineurs → Małoletnie dzieci
@@ -613,18 +880,25 @@ Dniu wypełniona w → Data wypełnienia
 Do (rok–miesiąc–dzień ) to (year-month-day) → Do (rok–miesiąc–dzień )
 Do NOT include a vehicle, boat, caravan or trailer in → Nie wpisuj tu pojazdu, łodzi ani przyczepy
 Do NOT include real estate inside or outside Australia, Current value of… → Nie wpisuj tu nieruchomości. Obecna wartość
+Do wniosku dołączam dokumentów → Dokumenty dołączone do wniosku
 Do you (and/or your partner) → Czy Pani/Pan (lub partner/ka)
 Do you (and/or your partner) own any motor vehicles, Rok produkcji Wartość… → Rok produkcji i wartość
 Do you (and/or your partner) own any shares, options or → Czy Pani/Pan (lub partner/ka) ma udziały lub opcje
 Dobre/good → Dobre
 Dobre/양호 → Dobre
+Dochód miesięczny/roczny → Dochód miesięczny lub roczny
 Dochód miesięczny/roczny netto (należy podać wysokość dochodu i właści → Dochód miesięczny lub roczny netto (podaj kwotę i zaznacz właściwy okres)
+Document of the applicant / проездной документ заявителя → Dokument podróży wnioskodawcy
 Documents which show details → Dokumenty zawierające szczegóły
 Documents which show details of → Dokumenty zawierające szczegóły
+Dodatkowe informacje/ uwagi → Dodatkowe informacje i uwagi
+Dodatkowe informacje/uwagi → Dodatkowe informacje i uwagi
 Dokonywanie wypłat z rachunku bankowego Ważne → Dokonywanie wypłat z rachunku bankowego
+Dokument dołączony do WNIOSKU6 → Dokumenty dołączone do wniosku
 Dokument przekazany pierwszorazowo (wpisać → Dokument przekazany pierwszorazowo
 Dokument stwierdzający udzielenie pełnomocnictwa wraz złożenie. z dowodem… → Pełnomocnictwo wraz z dowodem zapłaty opłaty skarbowej
 Dokument □ dowód osobisty □ paszport □ prawo jazdy potwierdzający rodzaj* □… → Rodzaj dokumentu potwierdzającego prawo do świadczeń
+Dokumenty dołączone do WNIOSKU6 → Dokumenty dołączone do wniosku
 Dokumenty z informacjami o dodatkowych Latest schedule of information for… → Dokumenty z informacjami o dodatkowych
 Dokła → Dokładnie określić rodzaj wykonywanego zawodu lub pracy
 Dokładnie określić Wymienić od do od ukończenia 15 lat życia: studia, rodzaj… → Przebieg życia od ukończenia 15 lat: rodzaj zajęcia, okres, dowody
@@ -637,6 +911,7 @@ Dokładnie określić rodzaj wykonywanego zawodu lub pracy Veuillez préci → D
 Dokładnie określić rodzaj wykonywanego zawodu lub pracy dalszy… → Rodzaj wykonywanego zawodu lub pracy, dalszy ciąg
 Domicile → Miejsce zamieszkania
 Dotychczasowe leczenie: / → Dotychczasowe leczenie
+Dotyczy Cię, jeśli przebywałeś w więzieniu z powodów politycznych, doświadczyłeś represji lub byłeś internowany → Pobyt w więzieniu z powodów politycznych, represje lub internowanie
 Dowód uiszczenia opłaty za udostępnienie danych Nie art. dotyczy 46 ust. 1… → Dowód uiszczenia opłaty za udostępnienie danych
 Duży przedsiębiorca ≤ pracowników, 50 mln EUR, suma roczny obrót → Duży przedsiębiorca
 Dysponowanie (uzyskany:28 → Status uzyskany
@@ -652,7 +927,23 @@ Décrivez brièvement votre travail → Opisz krótko swoją pracę
 E / d / Adres /Kod pocztowy Adres e-mail → E / d / Adres Kod pocztowy Adres e-mail
 E /Adres → E Adres
 E-mail3): Nr tel.3) → E-mail i numer telefonu
+E. 1.Czy ubezpieczony(a) wymaga stałej bądź długotrwałej opieki innych osób/ Does the insured require permanent or long → Czy ubezpieczony wymaga stałej lub długotrwałej opieki innych osób?
+E. 1.Czy ubezpieczony(a) wymaga stałej bądź długotrwałej opieki innych osób/ 가입자가 영구적 또는 장기적으로 타인의 보살핌이 → Czy ubezpieczony wymaga stałej lub długotrwałej opieki innych osób?
+E. Dane dotyczące wierzyciela i zobowiązania wynikającego z transakcji handlowej zawartej w ramach działalności gospodarczej, jeżeli zobowią → E. Dane wierzyciela i zobowiązania – działalność gospodarcza
+E. Dane kontaktowe Możesz podać telefon lub e-mail, które ułatwią urzędowi skarbowemu kontakt z Tobą w sprawie tego formularza . → E. Dane kontaktowe
+E. Dane o uż ytkach rolnych stanowią cych gospodarstwo rolne - podlegających opodatkowaniu → E. Dane o użytkach rolnych stanowiących gospodarstwo rolne
+E. Dochody z żeglugi morskiej, żeglugi śródlądowej i transportu lotniczego [Income from shipping, inland waterways and air transport] 6) → E. Dochody z żeglugi morskiej, żeglugi śródlądowej i transportu lotniczego
+E. Informacja o wysokości przychodów niewykazanych w części D 6) → E. Przychody niewykazane w części D
+E. Obywatelstwo/ гражданство → E. Obywatelstwo
+E. Osoby zajmujàce si´ dzia∏alnoÊcià podstawowà muzeum → E. Osoby zajmujące się działalnością podstawową muzeum
+E. Podpis podatnika i osób reprezentujących podatnika wymienionego w części b → E. Podpis podatnika i osób reprezentujących podatnika
 E. Schorzenia układu moczowo-płciowego oraz wyniki aktualnych badań… → Schorzenia układu moczowo-płciowego i wyniki badań dodatkowych
+E. Uzasadnienie wniosku/ justification of the application / justification de la demande → E. Uzasadnienie wniosku
+E. Zmiana okresu obowiązywania pełnomocnictwa Wypełnia się, jeśli nastąpiła zmiana okresu obowiązywania pełnomocnictwa. → E. Zmiana okresu obowiązywania pełnomocnictwa
+E.1. Odliczenia od przychodów na podstawie art. 11 ust. 1 ustawy 6) Suma odliczeń nie może przekroczyć sumy przychodów z poz. 63 i 74. → E.1. Odliczenia od przychodów na podstawie art. 11 ust. 1 ustawy
+E.2. Ł ąki i pastwiska → E.2. Łąki i pastwiska
+E.4. GRUNTY POD STAWAMI ZARYBIONYMI - łososiem, trocią , głowacicą , palią i pstrągiem, GRUNTY ROLNE ZABUDOWANE oraz UŻYTKI ROLNE O NIEUSTA → E.4. Grunty pod stawami zarybionymi i grunty rolne zabudowane
+E.4. Odliczenia na podstawie art. 11 ust. 1a i 3a ustawy Odliczeń dokonuje się wyłącznie od przychodów z pozarolniczej działalności gospodar → E.4. Odliczenia na podstawie art. 11 ust. 1a i 3a ustawy
 E1 01 E1 02 BRAK od do dd / mm / rrrr dd / mm / rrrr → Formularz E101, E102 lub brak: okres od–do
 E101 E102 BRAK od do dd / mm / rrrr dd / mm / rrrr → Formularz E101, E102 lub brak: okres od–do
 EURODAC Number → Numer EURODAC
@@ -678,7 +969,25 @@ Ewidencja rachunków lub z kasy faktur/ fiskalnej raportów → Ewidencja rachun
 Ewidencyjne i adresowe wszystkich aktualnych na dzień udostępniania danych… → Dane ewidencyjne i adresowe aktualne na dzień udostępnienia
 Ewidencyjnych7): Identyfikator działki lub działek → Identyfikator działki lub działek ewidencyjnych
 F K de famille → Płeć, nazwisko
+F. Adnotacje urzędowe / official notes / annotations de l'office → F. Adnotacje urzędowe
+F. Adres kor.espondencyjny → F. Adres korespondencyjny
+F. Dane dotyczące dłużnika i wierzytelności wynikającej z transakcji handlowej zawartej w ramach działalności polegającej na sprzedaży przet → F. Dane dłużnika i wierzytelności – sprzedaż przetworzonych produktów
+F. Dane dotyczące dłużnika i wierzytelności wynikającej z transakcji handlowej zawartej w ramach działów specjalnych produkcji rolnej, jeżel → F. Dane dłużnika i wierzytelności – działy specjalne produkcji rolnej
+F. Dywidendy [Dividends] 6) → F. Dywidendy
+F. Informacja o załącznikach 1 → F. Informacja o załącznikach
+F. Odliczenie strat i składek na ubezpieczenia społeczne Suma odliczeń podatnika nie może przekroczyć dochodu z poz. 137 i 201, suma odlicze → F. Odliczenie strat i składek na ubezpieczenia społeczne
+F. Odsetki, o których mowa w art. 8 ust. 2 pkt 2 ustawy o pomocy państwa w oszczędzaniu na cele mieszkaniowe 9) → F. Odsetki od oszczędności na cele mieszkaniowe
 F. Schorzenia narządu ruchu oraz wyniki aktualnych badań dodatkowych: /… → Schorzenia narządu ruchu i wyniki badań dodatkowych
+F. Stan cywilny/ cемейное положение → F. Stan cywilny
+F. ZRYCZAŁTOWANY PODATEK DOCHODOWY, O KTÓRYM MOWA W ART. 44 UST. 1B USTAWY Wypełniają osoby niemające miejsca zamieszkania na terytorium Rze → F. Zryczałtowany podatek dochodowy (art. 44 ust. 1b ustawy)
+F. Zmiana oświadczenia mocodawcy w zakresie możliwości udzielenia dalszego pełnomocnictwa Wypełnia się, jeśli nastąpiła zmiana oświadczenia. → F. Zmiana oświadczenia mocodawcy o możliwości udzielenia dalszego pełnomocnictwa
+F. 일시금 지급청구/wniosek o świadczenie ryczałtowe → F. Wniosek o świadczenie ryczałtowe
+F.1. Numer i dane właściciela rachunku bankowego lub rachunku w spółdzielczej kasie oszczędnościowo- -kredytowej (SKOK) właściwego do zwrotu → F.1. Rachunek do zwrotu nienależnej opłaty
+F.2. Adres siedziby * / aktualny adres zamieszkania ** 1 → F.2. Adres siedziby / aktualny adres zamieszkania
+F.2. Dane adresowe do zwrotu nienależnej opłaty przekazem pocztowym (należy wypełnić, jeżeli w poz. 58 zaznaczono kwadrat nr 3) * dotyczy ad → F.2. Adres do zwrotu opłaty przekazem pocztowym
+F.3. Dane kontaktowe 6), 1 → F.3. Dane kontaktowe
+F.3. Zwiększenia i zmniejszenia podstawy obliczenia podatku o wartość wierzytelności i zobowiązań wynikających z transakcji handlowych zawar → F.3. Zwiększenia i zmniejszenia z transakcji handlowych
+F.4. Oświadczenie i podpis 1 → F.4. Oświadczenie i podpis
 Falls nein: Sterbedatum (Tag / Monat / Jahr) → Jeśli nie, data zgonu (dzień / miesiąc / rok)
 Falls nein: Sterbedatum Jeżeli nie, proszę podać datę zgo- (Tag / Monat / Jahr) → Jeżeli nie, proszę podać datę
 Falls nein: Sterbedatum Jeżeli nie, proszę podać datę zgo- (Tag / Monat / Jahr)… → Jeżeli nie, proszę podać datę
@@ -698,7 +1007,11 @@ Firma ma kilku kluczowych klientów 5 dostawców (więcej i mniej niż niż → 
 Firma ma wielu odbiorców i 5 wielu klientów dostawców i 5 dostawców) – (więcej… → Firma ma wielu odbiorców i więcej niż 5 dostawców
 Firma ma wielu odbiorców, ale dostawców dostawy (nawet realizuje 80% kilku… → Firma ma wielu odbiorców, ale niewielu dostawców
 For example → Na przykład
+For polish disability pension → Wniosek o polską rentę z tytułu niezdolności do pracy
+For polish old age pension → Wniosek o polską emeryturę
+For polish retirement pension for polish inability to work pension → Wniosek o polską emeryturę lub rentę z tytułu niezdolności do pracy
 Foreigners in → Ośrodek dla cudzoziemców w
+Forma opodatkowania/ sprawozdań finansowych (dotyczy przedsiębiorców) → Forma opodatkowania lub rodzaj sprawozdań finansowych
 Forma opodatkowania/ sprawozdań finansowych (dotyczy przedsiębiorców) (dotyczy… → Forma opodatkowania lub rodzaj sprawozdań finansowych
 Forma spłaty egzekucja prowadzona przez → Forma spłaty i kto prowadzi egzekucję
 Formularz dotyczący firm prywatnych (Jeżeli… → Formularz dotyczący firm prywatnych
@@ -718,11 +1031,23 @@ G /Miejsce urodzenia → G Miejsce urodzenia
 G Niepodleganie obowiązkowi wpłat miesięcznych np. z uwagi na zbyt niskie… → Niepodleganie obowiązkowi wpłat miesięcznych (np. zbyt niski stan zatrudnienia)
 G) Majątek prywatny zł zł zł h) Zobowiązania firmowe ( → Majątek prywatny i zobowiązania firmowe
 G) 전자우편주소/ Adres e-mail → Adres e-mail
+G. Adnotacje urzędowe / official notes / annotations de l'office → G. Adnotacje urzędowe
+G. Dane dotyczące wierzyciela i zobowiązania wynikającego z transakcji handlowej zawartej w ramach działalności polegającej na sprzedaży prz → G. Dane wierzyciela i zobowiązania – sprzedaż przetworzonych produktów
+G. Dane dotyczące wierzyciela i zobowiązania wynikającego z transakcji handlowej zawartej w ramach działów specjalnych produkcji rolnej, jeż → G. Dane wierzyciela i zobowiązania – działy specjalne produkcji rolnej
+G. Dokument tożsamości/ документ удостоверяющий личность → G. Dokument tożsamości
+G. INFORMACJE DODATKOWE W przypadku: - umowy spółki należy podać adres siedziby spółki (rzeczywistego ośrodka zarządzania), - umowy sprzedaż → G. Informacje dodatkowe
+G. Informacje na temat posiadanego w Rzeczypospolitej Polskiej źródła → G. Informacje o źródle utrzymania w Polsce
+G. KONTAKT DO OSOBY ODPOWIEDZIALNEJ ZA SPORZĄDZENIE DEKLARACJI I DODATKOWE INFORMACJE Podanie informacji w części G nie jest obowiązkowe. 11 → G. Kontakt do osoby odpowiedzialnej za sporządzenie deklaracji i dodatkowe informacje
+G. Odliczenia od dochodu / zwolnienie Suma odliczeń podatnika nie może przekroczyć dochodu z poz. 210, suma odliczeń małżonka nie może przek → G. Odliczenia od dochodu / zwolnienie
 G. Podsumowanie/ Conclusion → G. Podsumowanie
 G. Podsumowanie/ Summary → G. Podsumowanie
 G. Podsumowanie/Summary → G. Podsumowanie
 G. Podsumowanie/요약 → G. Podsumowanie
+G. Przychody po odliczeniach Od przychodów objętych ryczałtem według poszczególnych stawek należy odjąć przysługujące odliczenia według posz → G. Przychody po odliczeniach
 G. Schorzenia układu nerwowego oraz wyniki aktualnych badań dodatkowych: /… → Schorzenia układu nerwowego i wyniki badań dodatkowych
+G. Wyczerpujące przedstawienie zaistniałego stanu faktycznego (stanów faktycznych), zdarzenia przyszłego (zdarzeń przyszłych) i pytania (pyt → G. Stan faktyczny lub zdarzenie przyszłe i pytania
+G. 급여수급 방법/sposób wypłaty świadczenia → G. Sposób wypłaty świadczenia
+G.2. Rzeczy lub prawa majątkowe nabyte od tej samej osoby lub po tej samej osobie w okresie 5 lat poprzedzających rok, w którym nastąpiło os → G.2. Rzeczy lub prawa majątkowe nabyte wcześniej od tej samej osoby
 Geboren in → Miejsce urodzenia
 Geburtsdatum (Tag / Monat / Jahr) → Data urodzenia (dzień / miesiąc / rok)
 Geburtsort (Kreis, Land) → Miejsce urodzenia (powiat, kraj)
@@ -763,6 +1088,25 @@ H) Zobowiązania firmowe zł zł zł i) Zobowiązania firmowe krótkoterminowe �
 H) Zobowiązania firmowe zł zł zł i) Zobowiązania firmowe krótkoterminowe j)… → Zobowiązania firmowe i zobowiązania krótkoterminowe
 H) Zobowiązania firmowe zł zł zł i) Zobowiązania firmowe krótkoterminowe,… → Zobowiązania firmowe i zobowiązania krótkoterminowe
 H. Choroby psychiczne: - upośledzenie umysłowe, - trudności w nauce, -… → Choroby psychiczne i trudności w nauce
+H. Dane dotyczące dłużnika i wierzytelności wynikającej z transakcji handlowej zawartej w ramach działalności polegającej na sprzedaży przet → H. Dane dłużnika i wierzytelności – sprzedaż przetworzonych produktów
+H. Dane dotyczące dłużnika i wierzytelności wynikającej z transakcji handlowej zawartej w ramach działów specjalnych produkcji rolnej, jeżel → H. Dane dłużnika i wierzytelności – działy specjalne produkcji rolnej
+H. Dokument podróży/ проездной документ → H. Dokument podróży
+H. Należności licencyjne [Royalties] 6) → H. Należności licencyjne
+H. Wzór podpisu / signature specimen / modèle de signature → H. Wzór podpisu
+H. Wzór podpisu / signature specimen / modèle de signature* → H. Wzór podpisu
+H. Wzór podpisu / signature specimen / spècimen de signature → H. Wzór podpisu
+H. Wzór podpisu / signature specimen / spécimen de signature → H. Wzór podpisu
+H. Wzór podpisu / signature specimen / spécimen de signature* → H. Wzór podpisu
+H. Wzór podpisu* / signature specimen / modèle de signature → H. Wzór podpisu
+H. Wzór podpisu* / signature specimen / spècimen de signature → H. Wzór podpisu
+H. Zryczałtowany podatek dochodowy, o którym mowa w art. 44 ust. 1b ustawy Wypełniają osoby niemające miejsca zamieszkania na terytorium Rze → H. Zryczałtowany podatek dochodowy (art. 44 ust. 1b ustawy)
+H.1. Zwiększenia podstawy obliczenia podatku / zmniejszenia straty zł, gr zł, gr → H.1. Zwiększenia podstawy obliczenia podatku / zmniejszenia straty
+H.2. Rzeczy lub prawa majątkowe nabyte od tej samej osoby lub po tej samej osobie w okresie 5 lat poprzedzających rok, w którym nastąpiło os → H.2. Rzeczy lub prawa majątkowe nabyte wcześniej od tej samej osoby
+H.4. Państwo lub terytorium wystąpienia skutków transgranicznych transakcji, zespołu transakcji lub innego zdarzenia opisanego we wniosku → H.4. Państwo lub terytorium wystąpienia skutków transgranicznych
+H.4. Zwiększenia / zmniejszenia straty o wartość wierzytelności i zobowiązań wynikających z transakcji handlowych zawartych w ramach działal → H.4. Zwiększenia i zmniejszenia straty z transakcji handlowych
+H.6.1. Zwiększenia podstawy obliczenia podatku zł, gr zł, gr → H.6.1. Zwiększenia podstawy obliczenia podatku
+H.6.2. Zmniejszenia podstawy obliczenia podatku zł, gr zł, gr → H.6.2. Zmniejszenia podstawy obliczenia podatku
+H.6.3. Podstawa obliczenia podatku po uwzględnieniu kwot z części H.6.1. i H.6.2. zł, gr zł, gr → H.6.3. Podstawa obliczenia podatku po zwiększeniach i zmniejszeniach
 Haben Sie sich um die Arbeit inner → Czy starał(a) się Pan(i) o pracę w
 Has → Tak – ma problemy ze zdrowiem
 Hat die / der Versicherte Kinder er- Czy osoba ubezpieczona zogen, die vor dem… → Czy osoba ubezpieczona
@@ -778,9 +1122,12 @@ Hipoteka na nieruchomości położonej w .… → Hipoteka na nieruchomości po�
 Hospitalizacje (załączona dokumentacja medyczna): / Госпіталізації (з… → Hospitalizacje (załączona dokumentacja medyczna)
 Hospitalizacje… → Hospitalizacje
 Household contents → Wyposażenie domu
+Household contents include → Wyposażenie domu
 How many hours do you work? Ile godzin Pan/i pracuje? → Ile godzin Pan/i pracuje?
 Husband → Mąż
 Héritier Spadkobierca Apportez les précisions suivantes → Spadkobierca
+I Am attaching → Załączam
+I Swear that → Oświadczam, że
 I am I am not właścicielem, współwłaścicielem lub posiadaczem gospodarstwa… → Jest właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego
 I am attending school → Uczę się
 I am collecting retirement / pension – pre-retirement benefits – social pension → Pobieram emeryturę, rentę, świadczenie przedemerytalne lub rentę socjalną
@@ -798,6 +1145,7 @@ I am receiving old age pension or disability pension or pre-retirement benefit o
 I am still employed → Nadal pracuję
 I authorise → Upoważniam
 I declare that → Oświadczam, że
+I declare that data and information showed in this application are current and actual. → Oświadczam, że podane dane są prawdziwe
 I declare that: • the information I have given on this form is correct. → Oświadczam, że podane informacje są prawdziwe
 I have covered the cost of burial – w całości * in total * – w części *;… → W całości lub w części
 I have covered the cost of funeral – w całości * in total * – w części *;… → W całości lub w części
@@ -816,13 +1164,56 @@ I understand that → Rozumiem, że
 I ’ : / Imię i → I / Imię i
 I ’ :/ Imię i nazwisko → I / Imię i nazwisko
 I. : / Schorzenia onkologiczne → I. / Schorzenia onkologiczne
+I. Adres zamieszkania / Place of residence / Adresse du domicile → I. Adres zamieszkania
+I. Adres zamieszkania lub siedziby zapraszającego / Place of residence or the seat of the inviting person / Adresse du d → I. Adres zamieszkania lub siedziby zapraszającego
+I. Dane dotyczące wierzyciela i zobowiązania wynikającego z transakcji handlowej zawartej w ramach działalności polegającej na sprzedaży prz → I. Dane wierzyciela i zobowiązania – sprzedaż przetworzonych produktów
+I. Dane dotyczące wierzyciela i zobowiązania wynikającego z transakcji handlowej zawartej w ramach działów specjalnych produkcji rolnej, jeż → I. Dane wierzyciela i zobowiązania – działy specjalne produkcji rolnej
+I. Miejsce zamieszkania/ местожительство → I. Miejsce zamieszkania
+I. Obliczenie podatku zł, gr zł, gr → I. Obliczenie podatku
+I. Pobyt związany z / Residence related with / Séjour lié → I. Pobyt związany z
+I. Rodzaj świadczenia, o które pan/pani się ubiega → I. Rodzaj świadczenia, o które się ubiegasz
 I. Schorzenia onkologiczne / → I. Schorzenia onkologiczne
 I. Schorzenia onkologiczne: / → I. Schorzenia onkologiczne
+I. Życiorys matki, ze szczególnym uwzględnieniem miejsc zamieszkania, zatrudnienia; jeżeli mieszkała → I. Życiorys matki
+I.1 Określenie sposobu zmiany informacji o przedmiocie działalności gospdarczej → I.1 Określenie sposobu zmiany informacji o przedmiocie działalności gospodarczej
+I.2. Adres siedziby */ aktualny adres zamieszkania ** 1 → I.2. Adres siedziby / aktualny adres zamieszkania
+I.3. Dane kontaktowe 6), 1 → I.3. Dane kontaktowe
+I.4. Oświadczenie i podpis 1 → I.4. Oświadczenie i podpis
 IBAN (International Bank Account Number) BIC (Bank Identifier Code) → Międzynarodowy numer rachunku bankowego (IBAN) i kod banku (BIC)
 ICD : / Rozpoznanie dodatkowo ICD → ICD / Rozpoznanie dodatkowo ICD
+II. Badanie podmiotowe / об’єктиbне тестування → II. Badanie podmiotowe
+II. Czy wstępni osoby, której dotyczy wniosek, posiadają/posiadali polskie dokumenty tożsamości? → II. Czy wstępni osoby, której dotyczy wniosek, mieli polskie dokumenty tożsamości?
+II. Dane adresowe (1) → II. Dane adresowe
+II. Dane osoby, której wniosek DOTYCZY1 → II. Dane osoby, której wniosek dotyczy
+II. Dane rozliczeniowe1) → II. Dane rozliczeniowe
+II. Об’єктиbне тестування / badanie podmiotowe → II. Badanie podmiotowe
 II.1.1 Czy podmiot jest zarejestrowany w Krajowym Rejestrze Sądowym?W przypadku zaznaczenia odpowiedzi „TAK” należy wypełnić pola oznaczone numerami 2 i 6. W przypadku zaznaczenia odpowiedzi „NIE” nal → Czy podmiot jest zarejestrowany w Krajowym Rejestrze Sądowym?
+II.2 Adres dla korespondecji członka organu → II.2 Adres do korespondencji członka organu
 II.2.1 Czy podmiot jest zarejestrowany w Krajowym Rejestrze Sądowym?W przypadku zaznaczenia odpowiedzi „TAK” należy wypełnić pola oznaczone numerami 2 i 6. W przypadku zaznaczenia odpowiedzi „NIE” nal → Czy podmiot jest zarejestrowany w Krajowym Rejestrze Sądowym?
+II.4 Adres dla korespondecji członka organu → II.4 Adres do korespondencji członka organu
+II.A. Adres miejsca zameldowania osoby niepełnosprawnej ubiegającej się o wydanie decyzji ustalającej poziom potrzeby ws → II.A. Adres miejsca zameldowania osoby niepełnosprawnej
+III. B. Kwota przychodu wypłaconego w danym miesiącu, ale należnego za inny rok kalendarzowy, który stanowił podstawę → III. B. Przychód wypłacony w danym miesiącu, ale należny za inny rok
+III. Badanie przedmiotowe / медичне обстеження → III. Badanie przedmiotowe
+III. C. Kwota przychodu wypłaconego w danym miesiącu, ale należnego za inny rok kalendarzowy, który stanowił podstawę → III. C. Przychód wypłacony w danym miesiącu, ale należny za inny rok
+III. Cel pobytu / Purpose of the stay / Objet du séjour → III. Cel pobytu
+III. D. Kwota przychodu wypłaconego w danym miesiącu, obok wynagrodzenia za czas niezdolności do pracy, zasiłku → III. D. Przychód wypłacony obok wynagrodzenia za czas niezdolności do pracy i zasiłku
+III. D. Zestawienie wypłaconych świadczeń i wynagrodzeń za czas absencji chorobowej oraz rodzaje i okresy przerw → III. D. Zestawienie wypłaconych świadczeń i wynagrodzeń za czas absencji chorobowej
+III. E. Kwota przychodu wypłaconego w danym miesiącu, ale należnego za inny rok kalendarzowy, który stanowił podstawę → III. E. Przychód wypłacony w danym miesiącu, ale należny za inny rok
+III. E. Kwota przychodu wypłaconego w danym miesiącu, obok wynagrodzenia za czas niezdolności do pracy, zasiłku → III. E. Przychód wypłacony obok wynagrodzenia za czas niezdolności do pracy i zasiłku
+III. F. Kwota przychodu wypłaconego w danym miesiącu, ale należnego za inny rok kalendarzowy, który stanowił podstawę → III. F. Przychód wypłacony w danym miesiącu, ale należny za inny rok
+III. G. Kwota przychodu wypłaconego w danym miesiącu, obok wynagrodzenia za czas niezdolności do pracy, zasiłku → III. G. Przychód wypłacony obok wynagrodzenia za czas niezdolności do pracy i zasiłku
+III. H. Kwota przychodu wypłaconego w danym miesiącu, obok wynagrodzenia za czas niezdolności do pracy, zasiłku → III. H. Przychód wypłacony obok wynagrodzenia za czas niezdolności do pracy i zasiłku
+III. Oświadczenie o stosunkach majątkowych ubezpieczonego ze współmałżonkiem (1) (2) → III. Oświadczenie o stosunkach majątkowych ubezpieczonego ze współmałżonkiem
+III. Poprzednia karta pobytowa / Former residence card / La carte de séjour précédente → III. Poprzednia karta pobytowa
+III. Poprzednia karta stałego pobytu / Former permanent residence card / La carte de séjour permanent → III. Poprzednia karta stałego pobytu
+III. Медичне обстеження / badanie przedmiotowe → III. Badanie przedmiotowe
+III.2 Nowy adres dla korespondecji członka organu → III.2 Nowy adres do korespondencji członka organu
 INF-1 po → Informacja INF-1
+IV. Część d – wzór podpisu i zdjęcie → IV. Część D – wzór podpisu i zdjęcie
+IV. Dane osoby upoważnionej do reprezentowania pełnoletniej osoby niepełnosprawnej (1) → IV. Dane osoby upoważnionej do reprezentowania pełnoletniej osoby niepełnosprawnej
+IV. Warunki zakwaterowania cudzoziemca / Conditions of accommodation of the invited foreigner / Conditions d’habitation → IV. Warunki zakwaterowania cudzoziemca
+IV. Świadczeniodawca albo niebędąca świadczeniodawcą osoba uprawniona, którzy przyjmują oświadczenie → IV. Świadczeniodawca lub osoba uprawniona, która przyjmuje oświadczenie
+IX.3. Wykonywanie prac domowych (4) → IX.3. Wykonywanie prac domowych
 Ich habe mich zu folgenden Zeiten dauerhaft im Ausland aufgehalten: a) – nein / nie → A) – nie
 Ich wurde zu allen angegebenen Arbeiten gegen meinen Willen gezwungen und hätte sie nicht → Do wszystkich podanych prac zmuszono mnie wbrew mojej woli
 Identity was established on the basis of identity card/passport → Tożsamość ustalono na podstawie dowodu osobistego lub paszportu
@@ -838,10 +1229,14 @@ If you need more space, attach a separate sheet with details. → Jeśli brakuje
 Ihren dauerhaften Wohnsitz unun- ja / tak dał/a Pan/i swoje stałe miejsce za-… → Czy opuścił/a Pan/i swoje stałe miejsce zamieszkania
 Ihren dauerhaften Wohnsitz unun- ja tak dał/a Pan/i swoje stałe miejsce za-… → Czy opuścił/a Pan/i swoje stałe miejsce zamieszkania
 Ihren dauerhaften Wohnsitz unun- ja terbrochen in Polen → Czy stałe miejsce zamieszkania było nieprzerwanie w Polsce, tak
+Ile lat pobierał(a) Pan(i) naukę? / How many → Ile lat pobierał(a) Pan(i) naukę?
 Imiona / Prenume → Imiona
 Imiona/ Given names → Imiona
 Imiona/ Prenume → Imiona
+Imię (imiona) / Nazwisko / Data i miejsce Stopień Adres miejsca Tytuł prawny do → Dane członków rodziny
+Imię (imiona) / Nazwisko / Surname / Data urodzenia / Płeć / Imiona rodziców – nie dotyczy wniosku → Imię, nazwisko, data urodzenia, płeć i imiona rodziców
 Imię Ime → Imię
+Imię Nazwisko → Imię i nazwisko
 Imię Nome → Imię
 Imię [Name] → Imię
 Imię i Nazwisko / ’ → Imię i Nazwisko
@@ -854,8 +1249,12 @@ Imię i nazwisko funkcja imię i nazwisko funkcja dokonał w dniach od → Skła
 Imię i nazwisko funkcja imię i nazwisko funkcja dokonał w dniach od do ustaleń… → Skład zespołu: imię i nazwisko, funkcja, okres ustaleń
 Imię i nazwisko lub nazwa zamieszkania lub siedziby (dodatkowo można podać… → Imię i nazwisko lub nazwa, adres zamieszkania lub siedziby
 Imię i nazwisko lub nazwa zamieszkania lub siedziby (dodatkowo wnoszącego skargę → Imię i nazwisko lub nazwa, adres zamieszkania lub siedziby skarżącego
+Imię i nazwisko, numer PESEL, a w wypadku przedsiębiorców dodatkowo NIP → Imię i nazwisko, numer PESEL, a w przypadku przedsiębiorców także NIP
 Imię i nazwisko/ → Imię i nazwisko
+Imię i nazwisko/ Name and given names → Imię i nazwisko
 Imię i nazwisko/ Name and given names. → Imię i nazwisko
+Imię i nazwisko/ Prénom et nom → Imię i nazwisko
+Imię i nazwisko/ 이름 → Imię i nazwisko
 Imię i nazwisko/ 이름. → Imię i nazwisko
 Imię i nazwisko/Name and surname → Imię i nazwisko
 Imię i nazwisko: / Iм’я та прізвище → Imię i nazwisko
@@ -878,14 +1277,21 @@ Include: • payments for retirement or old age → Uwzględnij świadczenia eme
 Indiquez le numéro de dossier (CNESST) : Proszę wpisać numer sprawy (CNESST) → Proszę wpisać numer sprawy
 Indiquez le numéro de dossier : Proszę wpisać numer sprawy → Proszę wpisać numer sprawy
 Indiquez le numéro du dossier (SAAQ) : Proszę wpisać numer sprawy (SAAQ) → Proszę wpisać numer sprawy
+IndywiduRaeljensyt rnaucjma oedr bidioernnitkyaf ikacyjny użytkownikZam iana danych → Indywidualny numer identyfikacyjny użytkownika lub zmiana danych
 IndywiduRaeljensyt rnaucjma oedr bidioernnitkyaf ikacyjny użytkownikZam iana… → Indywidualny numer identyfikacyjny użytkownika
 Indywidualny kod ubezpieczenia społecznego w Mołdawii (CPAS) / Codul personal… → Indywidualny kod ubezpieczenia społecznego w Mołdawii (CPAS)
 Informacja, czy wartość przychodu podano w kwocie netto (kwota otrzyma → Informacja, czy wartość przychodu podano w kwocie netto
 Informacje dotyczące męża/ żony11 / Renseignements concernant l’époux/se de l’assuré/e11 → Informacje dotyczące męża/ żony11
 Informacje dotyczące męża/ żony8 / Renseignements concernant l’époux/se de l’assuré/e8 → Informacje dotyczące męża/ żony8
+Informacje dotyczące stanu zdrowia (kontynuacja) → Informacje dotyczące stanu zdrowia
+Informacje dotyczące sytuacji zawodowej (kontynuacja) → Informacje dotyczące sytuacji zawodowej
 Informacje na temat ubiegania się o australijską rentę starczą na podstawie… → Informacje o ubieganiu się o australijską rentę starczą na podstawie umowy z Polską
+Information on applicant → Dane wnioskodawcy
+Information on deceased → Dane osoby zmarłej
+Information on deceased person → Dane osoby zmarłej
 Initiales → Inicjały
 Initials → Inicjały
+Inne dane, jeśli masz adres inny niż polski, tj. zagraniczny kod pocztowy, nazwa państwa oraz symbol państwa → Inne dane, jeśli masz adres zagraniczny
 Inne inne okresowe za → Inne świadczenie okresowe za okres
 Inne nieprawidłowości/other irregularities → Inne nieprawidłowości
 Inne nieprawidłowości/기타 비정상 → Inne nieprawidłowości
@@ -916,13 +1322,19 @@ Ist sie / er täglich in das Ghetto Czy osoba ta wracała codzien- ja / tak nein
 Ist sie / er täglich in das Ghetto Czy osoba ta wracała codzien- zurückgekehrt? → Czy osoba ta wracała
 It is important that you include the complete number (including country and… → Podaj pełny numer, razem z numerem kraju i kierunkowym
 Iм’я та прізвище:/ Imię i nazwisko → Imię i nazwisko
+J. Dane dotyczące dłużnika i wierzytelności wynikającej z transakcji handlowej zawartej w ramach działalności polegającej na sprzedaży przet → J. Dane dłużnika i wierzytelności – sprzedaż przetworzonych produktów
 J. I : / Inne → J. I / Inne
+J. Odliczenia od podatku zł, gr zł, gr → J. Odliczenia od podatku
+J. Wniosek o przekazanie 1,5% podatku należnego na rzecz organizacji pożytku publicznego (OPP) Należy podać numer wpisu do Krajowego Rejestr → J. Wniosek o przekazanie 1,5% podatku na rzecz organizacji pożytku publicznego (OPP)
+J. Wykształcenie/ образование → J. Wykształcenie
+J. Wynagrodzenie dyrektorów [Directors’ fees] 6) → J. Wynagrodzenie dyrektorów
 Ja / tak → Tak
 Ja tak nein nie → Tak nie
 Ja tak… → Tak – podaj szczegóły
 Ja, am tak, dnia → Tak, od dnia
 Jahr __ / __ / → Rok
 Jakie jest Pana(-i) tygodniowe… → Tygodniowe wynagrodzenie brutto
+Jakie ma Pan(i) wykształcenie? / What is your → Jakie ma Pan(i) wykształcenie?
 Jama ustna, śluzówki: - prawidłowa, - nieprawidłowości (opisać jakie) / Ротова… → Jama ustna, śluzówki: - prawidłowa, - nieprawidłowości (opisać jakie)
 Je joins à ma demande → Załączam do wniosku
 Je n'ai pas encore reçu de réponse. Nie otrzymałem(-am) jeszcze odpowiedzi. → Nie otrzymałem(-am) jeszcze odpowiedzi.
@@ -943,6 +1355,7 @@ Jestem Nie jestem 본인 해당 본인 비해당 właścicielem, współwłaści
 Jestem Nie jestem 해당 비해당 właścicielem, współwłaścicielem lub posiadaczem… → Jestem / nie jestem właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego
 Jestem je suis → Jestem
 Jestem sunt → Jestem
+Jestem świadomy(-ma) odpowiedzialności karnej za złożenie fałszywego oświadczenia → Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia
 Jestem/ Eu sunt → Jestem
 Jestem/ Eu sunt Nie jestem/ Eu nu sunt właścicielem, współwłaścicielem lub… → Jestem / nie jestem właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego
 Jestem/ I am → Jestem
@@ -976,8 +1389,15 @@ Jeżeli wymagane w pytaniu 1 Documents which show details of payments → Jeżel
 Jour → Dzień
 J’invite l’étranger indiqué ci-dessus pour une période du → Zapraszam wyżej wymienionego cudzoziemca na okres od
 K) 전자우편주소/ Adres e-mail → Adres e-mail
+K. Dane dotyczące wierzyciela i zobowiązania wynikającego z transakcji handlowej zawartej w ramach działalności polegającej na sprzedaży prz → K. Dane wierzyciela i zobowiązania – sprzedaż przetworzonych produktów
+K. Dane kontaktowe W poz. 70 można podać numer telefonu, a w poz. 71 adres e-mail, ułatwiające kontakt z podatnikiem. → K. Dane kontaktowe
+K. Dochody (przychody) wykazane na podstawie art. 45 ust. 3c ustawy Poz. 150 wypełnij, jeśli jesteś polskim rezydentem podatkowym i w roku p → K. Dochody (przychody) wykazane na podstawie art. 45 ust. 3c ustawy
+K. Kwalifikacje zawodowe/ профессиональная квалификация → K. Kwalifikacje zawodowe
 KASA Oddział/Filiale → KASA Oddział
 Kamiennego w latach 2003–2006 → Praca w górnictwie węgla kamiennego w latach 2003–2006
+Kasa rolniczego ubezpieczenia społecznego / agricultural social insurance fund (KRUS) → Kasa Rolniczego Ubezpieczenia Społecznego (KRUS)
+Kasa rolniczego ubezpieczenia społecznego / caisse d’assurance sociale agricole (KRUS) → Kasa Rolniczego Ubezpieczenia Społecznego (KRUS)
+Kasa rolniczego ubezpieczenia społecznego / 농업사회보험기금 → Kasa Rolniczego Ubezpieczenia Społecznego (KRUS)
 Kategoria zaspokojenia Kwota/Wartość∗∗ Tytuł wierzytelności w kategorii I → Kategoria zaspokojenia, kwota i tytuł wierzytelności w kategorii I
 Kategoria zaspokojenia Kwota/Wartość∗∗ Tytuł wierzytelności w kategorii I w… → Kategoria zaspokojenia, kwota i tytuł wierzytelności w kategorii I
 Kiedy osoba ta zgłosiła gotowość przystąpienia do Kiedy została rozwiązana… → Data zgłoszenia gotowości do pracy i data rozwiązania umowy
@@ -1010,10 +1430,14 @@ Korzystanie z toalety WC / Ko WC 0 = zależny / 0 = 5 = częściowo potrzebuje�
 Kończyny / → Kończyny
 Kraj (jeżeli akcje NIE są Liczba akcji lub innych notowane na ASX*) → Kraj (jeżeli akcje nie są notowane na ASX) i liczba akcji
 Kraj (jeżeli akcje NIE są Liczba akcji lub innych notowane na ASX*) papierów… → Kraj (jeżeli akcje nie są notowane na ASX) i liczba akcji
+Kraj / Rok / Rodzaj decyzji (pozytywna, negatywna, brak Czy po wydaniu decyzji ostatecznej Pan(i) lub członek → Kraj, rok i rodzaj decyzji
 Kraj wydania dokumentu stwierdzającego / kraj nadania numeru identyfikacyjnego 1 → Kraj wydania dokumentu lub nadania numeru identyfikacyjnego
 Książka przychodów książka przychodów książka przychodów książka przychodów i… → Książka przychodów i rozchodów
 Księgi dawnej księgi wieczystej zaginionej księgi wieczystej zniszczonej zbioru… → Dawna, zaginiona lub zniszczona księga wieczysta albo zbiór dokumentów
 Kto wypłaca odszkodowania, ubezpieczenia lub poniesionych szkód. Będzie o nich… → Kto wypłaca odszkodowanie
+Która placówka KRUS rozpatrzy Twój wniosek / Quelle agence de la KRUS traitera-t-elle votre demande → Która placówka KRUS rozpatrzy Twój wniosek
+Która placówka ZUS rozpatrzy Twój wniosek / Quell e agence du ZUS traitera-t-elle votre demande → Która placówka ZUS rozpatrzy Twój wniosek
+Która placówka ZUS rozpatrzy Twój wniosek / Quelle agence du ZUS traitera-t-elle votre demande → Która placówka ZUS rozpatrzy Twój wniosek
 Której ono się znajduje używane są dla celów komercyjnych → Nieruchomość używana do celów komercyjnych
 Kwota do zapłaty (p. 01 + p. → Kwota do zapłaty (suma podanych pól)
 Kwota należnych składek do przekazania przez płatnika składek (p. 01 + p. → Kwota należnych składek do przekazania (suma podanych pól)
@@ -1022,6 +1446,12 @@ L Brak obowiązku składania informacji INF-1 z uwagi na nie bycie sprzedającym
 L Nie dotyczy16 → Nie dotyczy
 L Numer rachunku → Numer rachunku
 L'un de vous a-t-il adopté un enfant de l'autre ou avez-vous adopté un enfant… → Czy jedno z Was przysposobiło dziecko drugiego lub oboje przysposobiliście dziecko
+L. 1,5% podatku należnego na rzecz organizacji pożytku publicznego (OPP) Jeśli podasz numer wpisu do Krajowego Rejestru Sądowego (numer KRS) → L. Wniosek o przekazanie 1,5% podatku na rzecz organizacji pożytku publicznego (OPP)
+L. Dane dotyczące dłużnika i wierzytelności wynikającej z transakcji handlowej zawartej w ramach działalności polegającej na sprzedaży przet → L. Dane dłużnika i wierzytelności – sprzedaż przetworzonych produktów
+L. Dochód z emerytury lub renty i innych podobnych świadczeń [Pension and other similar payments] 6) → L. Dochód z emerytury lub renty i innych podobnych świadczeń
+L. Informacje o załącznikach W poz. 72 należy podać liczbę załączników. → L. Informacje o załącznikach
+L.1. Zaliczki, o których mowa w art. 44 ust. 1 ustawy, oraz podatek, o którym mowa w art. 30g ustawy – podatnik → L.1. Zaliczki z art. 44 ust. 1 i podatek z art. 30g ustawy – podatnik
+L.2. Zaliczki, o których mowa w art. 44 ust. 1 ustawy, oraz podatek, o którym mowa w art. 30g ustawy – małżonek → L.2. Zaliczki z art. 44 ust. 1 i podatek z art. 30g ustawy – małżonek
 La (les) date(s) d'admission Data/y przyjęcia Année Mois Jour Rok Miesiąc Dzień → Przyjęcia Rok Miesiąc Dzień
 La (les) raison(s) de l'admission Powód/y przyjęcia → Powód/y przyjęcia
 La CNESST a accepté ma demande. CNESST przyjął mój wniosek. → Przyjął mój wniosek.
@@ -1068,20 +1498,36 @@ Lp. Imię i nazwisko/ Adres miejsca Waluta Wysokość Termin nazwa podmiotu�
 Lp. Imię i nazwisko/nazwa Adres wierzyciela Wysokość Termin Zaznaczenie… → Wierzyciel: nazwa, adres, wysokość i termin zapłaty
 Lp. Imię i nazwisko/nazwa Adres wierzyciela Wysokość Termin zapłaty wierzyciela → Wierzyciel: nazwa, adres, wysokość i termin zapłaty
 Lp. Imię i nazwisko/nazwa Adres wierzyciela Wysokość Termin zapłaty… → Wierzyciel: nazwa, adres, wysokość i termin zapłaty
+Lp. Marka Model Numer rejestracyjny Rok produkcji Data nabycia pojazdu Data poniesienia pierwszego wydatku Data zmiany w → Wykaz pojazdów
 Lp. Nazwa Adres siedziby Waluta Wysokość Termin banku/kasy → Bank lub kasa: nazwa, siedziba, waluta, wysokość, termin
 Lp. Nazwa Adres siedziby Waluta Wysokość Termin banku/kasy banku/kasy… → Bank lub kasa: nazwa, siedziba, waluta, wysokość, termin
+Lp. Nazwa formularza Liczba załączników → Nazwa formularza i liczba załączników
 Lp. Nazwa załącznika 1 RFR-ZY Numer identyfikacyjny REGON, numer identyfikacji… → Nazwa załącznika
+Lp. Nazwa załącznika Liczba załączników → Nazwa i liczba załączników
 Lp. Okres pobytu (od – do) → Okres pobytu (od – do)
+Lp. Opis dowodu Fakt podlegający stwierdzeniu → Dowody i fakty podlegające stwierdzeniu
 Lp. Opis składnika Informacja, czy Data Szacunkowa Miejsce, w którym majątku na… → Składnik majątku: opis, data nabycia, szacunkowa wartość, miejsce
 Lp. Opis wyrobów Kod CN Ilość Jednostka Stawka akcyzy Kwota akcyzy miary → Wykaz wyrobów: opis, kod CN, ilość, stawka i kwota akcyzy
 Lp. Opis wyrobów** Kod CN Szacowana Stawka akcyzy Kwota akcyzy podlega- ilość w… → Wykaz wyrobów: opis, kod CN, szacowana ilość, stawka i kwota akcyzy
+Lp. Położenie (adres, w tym dzielnica) N (z r b k io sriuęgdo ikwuimec eznytsótwe ) j N ( rmaroakbpurysę ) z 2 b a ) u N → Nieruchomości: położenie i numer księgi wieczystej
+Lp. Położenie (adres, w tym dzielnica) Nr księgi wieczystej N ( rarokbursęzbauNr działki Powierzchni a w m2 / Podstawa p → Nieruchomości: położenie i numer księgi wieczystej
+Lp. Przedmiot czynności prawnej Rodzaj czynności prawnej Uwagi → Przedmiot i rodzaj czynności prawnej, uwagi
+Lp. Symbol i nazwa załącznika Liczba załączników → Nazwa i liczba załączników
 Lp. Tytuł uzyskania Wartość przychodu Informacja, czy Uwagi (np. informacje,… → Przychód: tytuł uzyskania, wartość, uwagi
+Lp. Wysokość Termin zapłaty Tytuł wierzytelności → Wysokość, termin zapłaty i tytuł wierzytelności
+Lp. Ze strony matki/ Со стороны матери Dziadek/ Дедушка Babka/ Бабушка → Dziadkowie ze strony matki
+Lp. Ze strony ojca/ Со стороны отца Dziadek/ Дедушка Babka/ Бабушка → Dziadkowie ze strony ojca
 Lp. przestrzennego działki lub obejmuje całość działek działki lub działek… → Działki objęte pismem: identyfikator i czy pismo obejmuje całość działek
 L’assuré/e décédé/e. → Osoba zmarła
 L’autorité qui a inscrit l’invitation au registre des invitations → Organ, który wpisał zaproszenie do ewidencji zaproszeń
 M , / Mycie, kąpiel całego ciała 0 = , / 0 = zależny, 5 = / 5 = niezależny. → Mycie i kąpiel całego ciała (0 = zależny, 5 = niezależny)
 M / Mycie, kąpiel całego ciała 0 = / 0 = zależny, 5 = / 5 = niezależny. → Mycie i kąpiel całego ciała (0 = zależny, 5 = niezależny)
 M M à la naissance, si différent → Nazwisko w chwili urodzenia, jeśli inne
+M. Dane dotyczące wierzyciela i zobowiązania wynikającego z transakcji handlowej zawartej w ramach działalności polegającej na sprzedaży prz → M. Dane wierzyciela i zobowiązania – sprzedaż przetworzonych produktów
+M. Dodatkowy zwrot z tytułu ulgi na dzieci podatnik małżonek zł, gr zł, gr → M. Dodatkowy zwrot z tytułu ulgi na dzieci
+M. Informacje o załącznikach W poz. od 155 do 158 podaj liczbę załączników, które składasz. Poz. 159 i poz. 160 wypełnij, jeśli załącznik PI → M. Informacje o załącznikach
+M. Odliczenia od ryczałtu 1 → M. Odliczenia od ryczałtu
+M. Rachunek osobisty do zwrotu nadpłaty Jeżeli z zeznania wynika nadpłata, w tej części można wskazać rachunek bankowy lub rachunek w spółdz → M. Rachunek osobisty do zwrotu nadpłaty
 MSWiA, Wojskowe Biuro Emerytalne, Biuro Emerytalne Służby Więziennej, właściwa… → Jednostka wypłacająca: MSWiA, Wojskowe Biuro Emerytalne, Służba Więzienna lub inna
 Ma has → Ma
 Ma/ a prawa do emerytury–renty → Ma / nie ma prawa do emerytury lub renty
@@ -1100,14 +1546,19 @@ Masculin/ mężczyzna cywilny → Mężczyzna cywilny
 Mały przedsiębiorca ≤ pracowników, 10 mln EUR, roczny suma obrót → Mały przedsiębiorca
 MałŜonek my spouse is the owner, co-owner, or in possession of a farm of → Małżonek
 MałŜonek my spouse is the owner, co-owner, or in possession of a farm with… → Małżonek
+Medical report - raport lekarski → Raport lekarski
 Miała* * – miała/ nie ustalone prawo do polskiej emerytury/ renty → Miała / nie miała ustalonego prawa do polskiej emerytury lub renty
 Miało to miejsce, jakie były powody poddania przemocy oraz inne istotne okoliczności) / Please state who it was and desc → Kto, kiedy i gdzie stosował przemoc oraz z jakich powodów
 Miejsce pobytu nie → Miejsce pobytu
 Miejsce urodzenia (prowincja lub… → Miejsce urodzenia (prowincja lub kraj)
 Miejsce urodzenia / Locul naşterii → Miejsce urodzenia
 Miejsce urodzenia [Place of birth] → Miejsce urodzenia
+Miejsce urodzenia matki (opiekuna prawnego) wnioskodawcy/ место рождения матери → Miejsce urodzenia matki (opiekuna prawnego) wnioskodawcy
 Miejsce urodzenia/ Locul naşterii → Miejsce urodzenia
+Miejsce zamieszkania/siedziba → Miejsce zamieszkania lub siedziba
+Miejsce zamieszkania/siedziba*) → Miejsce zamieszkania lub siedziba
 Miejsce zgonu / Locul survenirii decesului → Miejsce zgonu
+Miejscowość Kod pocztowy → Miejscowość i kod pocztowy
 Miejscowość Località → Miejscowość
 Miejscowość Mjesto → Miejscowość
 Miejscowość [Locality] → Miejscowość
@@ -1172,6 +1623,9 @@ MęŜczyzna male → Mężczyzna
 MęŜczyzna/ male civil → Mężczyzna
 Mężczyzna / masculin civilă → Mężczyzna
 N I E ( należy przekreślić rubryki od 2 1 2 d o 2 1 7 ) N I E ( należy… → Nie (przekreśl rubryki od 212 do 217)
+N. Karta Dużej Rodziny (KDR) Wypełnienie poz. 76 nie jest obowiązkowe. → N. Karta Dużej Rodziny (KDR)
+N. Przychód określony zgodnie z art. 29 ustawy [Income determined pursuant to Article 29 of the Act] 7) → N. Przychód określony zgodnie z art. 29 ustawy
+N. Rachunek osobisty do zwrotu nadpłaty Jeśli z zeznania wynika nadpłata lub dodatkowy zwrot z tytułu ulgi na dzieci, możesz wpisać rachunek → N. Rachunek osobisty do zwrotu nadpłaty
 NIE TAK od do dd / mm / rrrr dd / mm / rrrr → Okres od–do
 NIE podawać w tym miejscu pojazdu, łodzi,… → Nie podawaj w tym miejscu pojazdu ani łodzi
 NIE podawać w tym miejscu… → Nie podawaj w tym miejscu…
@@ -1235,6 +1689,7 @@ Nazwa banku i oddziału / Kod banku i oddziału / Adres… → Nazwa, kod i adre
 Nazwa czynności / → Nazwa czynności
 Nazwa dokumentu tożsamości (wypełnić tylko w przypadku 26 Seria i numer… → Nazwa oraz seria i numer dokumentu tożsamości
 Nazwa dokumentu tożsamości (wypełnić tylko w przypadku 32 Seria i numer… → Nazwa oraz seria i numer dokumentu tożsamości
+Nazwa fi rmy i adres miejsca wykonywania pracy lub działalności za granicą → Nazwa firmy i adres miejsca pracy lub działalności za granicą
 Nazwa firmy rights, convertible notes, warrants or other securities LISTED on… → Nazwa firmy
 Nazwa i adres banku Pełna macierzystego w USA → Pełna nazwa i adres banku macierzystego w USA
 Nazwa instytucji… → Nazwa instytucji
@@ -1247,6 +1702,7 @@ Nazwa szkoły lub uczelni Name of school or college → Nazwa szkoły lub uczeln
 Nazwa szpitala lub kliniki medycznej Data Pana(-i) ostatniej wizyty u tego… → Nazwa szpitala lub kliniki i data ostatniej wizyty
 Nazwa wyrobu i → Nazwa wyrobu
 Nazwa władz wojskowych)/(name of military authorities → Nazwa władz wojskowych
+Nazwa załączonego dokumentu Liczba egzemplarzy → Nazwa i liczba załączonych dokumentów
 Nazwiska i imiona Daty urodzenia année → Nazwiska i imiona Daty urodzenia
 Nazwiska poprzednie /Previous surnames → Nazwiska poprzednie
 Nazwisko / Nume → Nazwisko
@@ -1412,6 +1868,16 @@ Nr PESEL (jeżeli osoba, której wpis 8. Obywatelstwo dotyczy, go posiada) → N
 Nr PESEL(jeżeli osoba, której wpis 8. Obywatelstwo dotyczy, go posiada) → Nr PESEL (jeżeli osoba, której dotyczy wpis, go posiada)
 Nr akt/ Patient’s No. → Nr akt
 Nr domu [Building number] → Nr domu
+Nr działki Po w w m ie 2 r z / chhan 3) i a Pod zswtoalwnaie p n r ia aw 4) na Stawka podatku → Działki: numer, powierzchnia, podstawa prawna zwolnienia, stawka podatku
+Nr działki Pow w ie h rz a c 3 h ) nia Podstawa prawna zwolnienia → Działki: numer, powierzchnia, podstawa prawna zwolnienia
+Nr działki Pow w ie rhzac 3 h ) nia Podstawa prawna zwolnienia → Działki: numer, powierzchnia, podstawa prawna zwolnienia
+Nr działki Powierzch w n m ia 2 użytkowa Podstawa prawna zwolnienia → Działki: numer, powierzchnia użytkowa, podstawa prawna zwolnienia
+Nr działki Powierzchnia Forma władania → Działki: numer, powierzchnia, forma władania
+Nr działki Powierzchnia Podstawa prawna zwolnienia → Działki: numer, powierzchnia, podstawa prawna zwolnienia
+Nr działki Wartość w zł P S o ta d w at k k a u 4) Forma władania → Działki: numer, wartość, stawka podatku, forma władania
+Nr działki Wartość w zł Pod zswtoalwnaie p n r ia aw 4) na Stawka podatku → Działki: numer, wartość, podstawa prawna zwolnienia, stawka podatku
+Nr działki Wartość w zł Podstawa prawna zwolnienia → Działki: numer, wartość, podstawa prawna zwolnienia
+Nr działki uPżoywtk ioewrz achwnmia 2 Pod zswtoalwnaie p n r ia aw 4) na Stawka podatku → Działki: numer, powierzchnia użytkowa, podstawa prawna zwolnienia, stawka podatku
 Nr lokalu [Flat number] → Nr lokalu
 Nr ubezpieczenia/ Insurance No → Nr ubezpieczenia
 Nu/ nie → Nie
@@ -1428,7 +1894,10 @@ Numele, Prenumele Nazwisko i imię → Nazwisko i imię
 Numer ( ) Numer ( ) kierunkowy kraju kierunkowy → Numer kierunkowy kraju i miejscowości
 Numer /Number → Numer
 Numer Dz. Kw → Numer dziennika ksiąg wieczystych (Dz. Kw)
+Numer EURODAC PL → Numer EURODAC
 Numer Międzynarodowy rachunku bankowego → Międzynarodowy numer rachunku bankowego
+Numer PESEL 1) Obywatelstwo Data urodzenia → Numer PESEL, obywatelstwo i data urodzenia
+Numer PESEL Obywatelstwo → Numer PESEL i obywatelstwo
 Numer VIN znaków lub niestandardowy nr VIN → Numer VIN (17 znaków) lub niestandardowy numer VIN
 Numer domu Kućni broj → Numer domu
 Numer domu Numero civico → Numer domu
@@ -1446,6 +1915,7 @@ Numer rachunku bankowego (22)/ Numărul contului bancar → Numer rachunku banko
 Numer sprawy / numărul dosarului → Numer sprawy
 Numer sprawy/ file number → Numer sprawy
 Numer systemowy osoby System number of the person → Numer systemowy osoby
+Numer telefonu (nieobowiązkowo) Adres poczty elektronicznej – e-mail (nieobowiązkowo) → Numer telefonu i adres e-mail (nieobowiązkowo)
 Numer telefonu [Phone number] → Numer telefonu
 Numer telefonu/Telephone number → Numer telefonu
 Numer ubezpieczenia (SSN) w USA U.S. → Numer ubezpieczenia społecznego (SSN) w USA
@@ -1476,9 +1946,14 @@ Numărul dosarului/numer sprawy → Numer sprawy
 N° de téléphone Numer telefonu → Numer telefonu
 N’était soumise à l’assurance à ces régimes → Nie podlegała tym ubezpieczeniom
 O jakie płatności Pani/Pan się ubiegał(a) lub otrzymywał(a) O jakie płatności… → O jakie płatności się ubiegasz lub jakie otrzymujesz
+O mołdawską emeryturę niezdolności do pracy → Wniosek o mołdawską emeryturę lub rentę z tytułu niezdolności do pracy
+O polską emeryturę – rentę z tytułu niezdolności do pracy → Wniosek o polską emeryturę lub rentę z tytułu niezdolności do pracy
+O polską rentę rodzinną → Wniosek o polską rentę rodzinną
 O siągnięcia zawodowe (np. stopnie i tytuły naukowe lub zawodowe, prace… → Osiągnięcia zawodowe (np. stopnie i tytuły naukowe lub zawodowe, prace…
+O transfer/ wypłatę środków z subkonta osoby ubezpieczonej na rzecz → Wniosek o transfer lub wypłatę środków z subkonta
 O trzymałem więcej niż jedną informację → Otrzymałem więcej niż jedną informację
 O udzielenie ochrony międzynarodowej złożonego w jednym z… → W sprawie wniosku o udzielenie ochrony międzynarodowej złożonego w jednym z państw
+O. Karta Dużej Rodziny (KDR) Możesz nie podawać tej informacji. → O. Karta Dużej Rodziny (KDR)
 OBSERVAŢII/ UWAGI Rugăm să indicaţi data în modul următor anul, luna, ziua, Ex → UWAGI
 OSOBY MAŁOLETNIEJ (nie i nie ukończyła zawarła małżeństwa) 18 lat → Oświadczenie osoby małoletniej (nie ukończyła 18 lat i nie zawarła małżeństwa)
 OWYPŁATĘŚWIADCZENIAWYRÓWPNoAdWpis CZEGO → Podpis przy wniosku o wypłatę świadczenia wyrównawczego
@@ -1490,6 +1965,8 @@ Obiektu wykracza poza teren inwestycji3) → Obszar oddziaływania obiektu wykra
 Objectif kg RR → Wyniki badania, waga w kg, ciśnienie
 Obrzęki: - nieobecne, - obecne podać lokalizację : / → Obrzęki: - nieobecne, - obecne podać lokalizację
 Observations ou commentaires → Uwagi lub komentarze
+Obwody kończyn w → Obwody kończyn
+Ocena pacjenta wg. zmodyfikowanej skali Barthel → Ocena pacjenta według zmodyfikowanej skali Barthel
 Oczekuję na odpowiedź. Data… → Oczekuję na odpowiedź – data złożenia wniosku
 Od (rok–miesiąc–dzień ) from (year-month-day) → Od (rok–miesiąc–dzień )
 Od [From] → Od
@@ -1503,6 +1980,8 @@ Odchylenia od stanu prawidłowego/ → Odchylenia od stanu prawidłowego
 Odchylenia od stanu prawidłowego/ /deviation → Odchylenia od stanu prawidłowego
 Oddział/ → Oddział
 Oddział/Branch → Oddział
+Oddział/Branch Nr akt/ Patient’s No → Oddział i numer akt
+Oddział/Filiale Nr akt/Dossier n° → Oddział i numer akt
 Odpis skrócony aktu urodzenia osoby małoletniej – oryginał z oryginałem bądź… → Odpis skrócony aktu urodzenia osoby małoletniej
 Odpis skrócony aktu zgonu abridged extract of death certificate → Odpis skrócony aktu zgonu
 Odpis skrócony aktu zgonu… → Odpis skrócony aktu zgonu
@@ -1525,6 +2004,7 @@ Okres, którego do → Okres, którego dotyczą udostępnione dane, do
 Okres, którego dotyczą od udostępnione dane → Okres, którego dotyczą udostępnione dane, od
 Okres, na jaki zostało od przyznane świadczenie → Okres, na jaki zostało przyznane świadczenie, od
 Okresy nauki w szkole / szkole… → Okresy nauki w szkole
+Okresy ubezpieczenia zmarłej osoby ubezpieczonej / Renseignements sur la carrière d’assurance de l’assuré/e → Okresy ubezpieczenia zmarłej osoby ubezpieczonej
 Omnipraticien → Lekarz ogólny
 On date of death deceased person – podlegała → Podlegała
 On date of death, decedent – podlegała → Podlegała
@@ -1533,11 +2013,13 @@ Opiekował(a) się… → Czy opiekowałeś się dzieckiem, które nie ukończy�
 Opiekuna prawnego małoletnich dzieci legal guardian for minor children → Opiekuna prawnego małoletnich dzieci
 Opiekuna prawnego małoletnich dzieci the legal guardian for minor children → Opiekuna prawnego małoletnich dzieci
 Opiekuna prawnego małoletnich dzieci tutore legal al copiilor → Opiekuna prawnego małoletnich dzieci
+Opis badania / опис дослідження → Opis badania
 Opis majątku Jeżeli przedsiębiorstwo to posiada jakieś… → Opis majątku
 Opis majątku details (Mod F). Jeżeli przedsiębiorstwo to posiada jakieś… → Opis majątku
 Opisz swoją obecną sytuację, np. finansową, zdrowotną, materialną. Określ, z… → Opisz swoją obecną sytuację, np. finansową, zdrowotną, materialną
 Opodatku akcyzowym (Dz. U. z 2022 r. poz. 143, z późn. zm.) → O podatku akcyzowym (Dz. U.)
 Opowierzchni → O powierzchni
+Oraz o decyzji o pozwoleniu na rozbiórkę lub zgłoszeniu rozbiórki → Informacje o decyzji o pozwoleniu na rozbiórkę lub zgłoszeniu rozbiórki
 Ordinary annuity → Zwykła renta
 Organisme de charité reconnu qui a payé les frais funéraires Uznana Veuillez… → Uznana
 Organu uprawnionego do W przypadku reprezentacji zaznaczenia podmiotu kwadratu… → Zmiana organu uprawnionego do reprezentacji podmiotu
@@ -1556,6 +2038,7 @@ Ostatni adres zamieszkania w Polsce / Ultima adresă de domiciliu din Polonia �
 Ostatni adres zamieszkania w Polsce/ Last home address in Poland → Ostatni adres zamieszkania w Polsce
 Ostatnie dokumenty dotyczące polisy Documents which show details of other… → Ostatnie dokumenty dotyczące polisy
 Ostatniego miejsca zamieszkania / granicą: miejsca pobytu → Ostatnie miejsce zamieszkania lub miejsce pobytu za granicą
+Ostatnio przed śmiercią zamieszkałej pod adresem → Ostatni adres zamieszkania osoby zmarłej
 Oszczędnościowe (savings) → Rachunek oszczędnościowy
 Osób Niepełnosprawnych (PFRON) za miesiąc z poz. 2, w którym zaistniały… → Informacja o wpłatach na PFRON za miesiąc, w którym zaistniały okoliczności
 Other (give details below) → Inne (podaj szczegóły poniżej)
@@ -1589,16 +2072,40 @@ Oui. Pour quelle raison et quelle durée? → Tak. Z jakiego powodu i na jak dł
 Oui. Précisez. → Tak. Podaj szczegóły
 Oznaczony, jaki ? → Oznaczony – podaj jaki
 Oświadczam, Ŝe:/ Je déclare que → Oświadczam, że
+Oświadczam, że dane w oświadczeniu podaję zgodnie z prawdą, co potwierdzam złożonym podpisem. → Oświadczam, że podane dane są prawdziwe
+Oświadczam, że dane we wniosku podaję zgodnie z prawdą, co potwierdzam złożonym podpisem. → Oświadczam, że podane dane są prawdziwe
+Oświadczam, że dane zawarte w formularzu podaję zgodnie z prawdą, co potwierdzam złożonym podpisem. → Oświadczam, że podane dane są prawdziwe
+Oświadczam, że dane zawarte w oświadczeniu podaję zgodnie z prawdą, co potwierdzam podpisem. → Oświadczam, że podane dane są prawdziwe
+Oświadczam, że dane zawarte w oświadczeniu podaję zgodnie z prawdą, co potwierdzam złożonym podpisem. → Oświadczam, że podane dane są prawdziwe
+Oświadczam, że dane zawarte w zawiadomieniu podaję zgodnie z prawdą, co potwierdzam złożonym podpisem. → Oświadczam, że podane dane są prawdziwe
+Oświadczam, że dane zawarte we wniosku podaję zgodnie z prawdą, co potwierdzam podpisem. → Oświadczam, że podane dane są prawdziwe
+Oświadczam, że dane zawarte we wniosku podaję zgodnie z prawdą, co potwierdzam złożonym podpisem → Oświadczam, że podane dane są prawdziwe
+Oświadczam, że dane zawarte we wniosku podaję zgodnie z prawdą, co potwierdzam złożonym podpisem. → Oświadczam, że podane dane są prawdziwe
+Oświadczam, że dane zawarte we wniosku podałem zgodnie z prawdą, co potwierdzam złożonym podpisem. → Oświadczam, że podane dane są prawdziwe
+Oświadczam, że dostarczę wymienione niżej dokumenty w ciągu 14 dni od daty złożenia wniosku. Zdaję sobie sprawę → Oświadczam, że dostarczę wymienione dokumenty w ciągu 14 dni
+Oświadczam, że osoba zmarła była członkiem mojej rodziny TAK NIE → Czy osoba zmarła była członkiem rodziny wnioskodawcy
 Oświadczenia wnioskodawcy / Déclaration du demandeur → Oświadczenia wnioskodawcy
+Oświadczenia wnioskodawcy / Statement of an applicant → Oświadczenia wnioskodawcy
+Oświadczenie / Dichiarazione → Oświadczenie
+Oświadczenie / Izjava → Oświadczenie
+Oświadczenie Wnioskodawczyni / Wnioskodawcy o zgodności z prawdą → Oświadczenie wnioskodawcy zgodne z prawdą
+Oświadczenie opiekuna małoletniego dziecka / małoletnich dzieci → Oświadczenie opiekuna małoletniego dziecka
+Oświadczenie pełnoletniego dziecka / Déclaration de l’enfant majeur → Oświadczenie pełnoletniego dziecka
+Oświadczenie wdowy/ wdowca / Déclaration de la veuve/ du veuf → Oświadczenie wdowy lub wdowca
 Oświadczenie… → Oświadczenie
+Oцінка стану хворого згідно з модифікованою шкалою Бартель (Barthel) → Ocena pacjenta według zmodyfikowanej skali Barthel
 P / Poruszanie się po powierzchniach płaskich 0 = , <50 , , , / 0 = nie porusza… → Poruszanie się po powierzchniach płaskich (punktacja od 0)
 P / Poruszanie się po powierzchniach płaskich 0 = , <50 / 0 = nie porusza… → Poruszanie się po powierzchniach płaskich (punktacja od 0)
 P Numer → Numer
+P. Dane kontaktowe Możesz podać telefon lub e-mail, które ułatwią urzędowi skarbowemu kontakt z Tobą w sprawie tego formularza. → P. Dane kontaktowe
+P. Przychód określony zgodnie z art. 30a ustawy [Income determined pursuant to Article 30a of the Act] 7) → P. Przychód określony zgodnie z art. 30a ustawy
+P. Ryczałt do zapłaty / nadpłata 2 → P. Ryczałt do zapłaty / nadpłata
 PESEL Identifikacijski broj PESEL → PESEL
 PESEL PESEL (Codice fiscale|) → PESEL
 PESEL w związku z najmem były stosowane miesięcy którego stosowano dopłaty do… → Liczba miesięcy, w których stosowano dopłaty do czynszu
 PESEL/Nr paszportu lub innego dokumentu, na podstawie którego ustalono… → PESEL albo numer dokumentu, na podstawie którego ustalono tożsamość
 PKO BP Bankowy → PKO BP Bankowy OFE
+PODPIS (należy podpisać drukowanymi literami lub przystawić pieczątkę) → Podpis
 PPPPMM : / Data urodzenia RRRRMMDD → PPPPMM / Data urodzenia RRRRMMDD
 Pan partner/ka If you (and/or your partner) will be claiming more than two → Pan
 Pan(i) w miesiącu na ich potrzeby (świadczenia alimentacyjne, jeśli dotyczy,… → Miesięczna kwota przeznaczana na potrzeby dzieci
@@ -1664,6 +2171,7 @@ Pobieram mołdawską… → Pobieram mołdawskie świadczenie
 Pobieram polską emeryturę–rentę I am collecting a Polish pension-annuity → Pobieram polską emeryturę–rentę
 Pobieram polską emeryturę–rentę I am receiving a Polish pension–annuity → Pobieram polską emeryturę–rentę
 Pocztowy3): Kod → Kod pocztowy
+Podaj adres pobytu pracownika w okresie czasowej niezdolności do pracy i dane do kontaktu z pracownikiem w tym okresie → Adres pobytu pracownika w czasie niezdolności do pracy i dane do kontaktu
 Podaj charakter zawodu lub pracy Veuillez préciser la nature de la pro → Podaj charakter zawodu lub pracy
 Podaj imię i nazwisko oraz adres zamieszkania osoby, która pokryła pozostałe… → Podaj imię, nazwisko i adres osoby, która pokryła pozostałe koszty pogrzebu
 Podaj kolejno – od ukończenia 15 lat charakter życia – wszystkie… → Podaj kolejno wszystkie okresy życia od ukończenia 15 lat
@@ -1685,6 +2193,7 @@ Podlega/ este subiect la ubezpieczeniu społecznemu rolników/ → Podlega ubezp
 Podlega/ is subject to → Podlega
 Podlegam* Podlegam/ nie ubezpieczeniu → Podlegam / nie podlegam ubezpieczeniu
 Podpis wyznaczonego przedstawiciela władz wojskowych/signature of the military… → Podpis wyznaczonego przedstawiciela władz wojskowych
+Podstawa prawna, która upoważnia Cię do pozyskania danych (należy zaznaczyć właściwy kwadrat) → Podstawa prawna, która upoważnia Cię do pozyskania danych
 Podstawa wymiaru składek na ubezpieczenia społeczne podstawy wymiaru z… → Podstawa wymiaru składek na ubezpieczenia społeczne
 Podstawa wymiaru składek na ubezpieczenia wymiar czasu pracy społeczne z… → Podstawa wymiaru składek i wymiar czasu pracy
 Podstawę wymiaru emerytury lub → Podstawa wymiaru emerytury lub renty
@@ -1718,7 +2227,10 @@ Poste Poczta → Poczta
 Postępowania egzekucyjne administracyjnej inny wniosek (np. sprzeciw; o… → Postępowanie egzekucyjne w administracji lub inny wniosek (np. sprzeciw)
 Potwierdzamy, że dane osobowe zawarte w tym wniosku są zgodne z danymi… → Potwierdzamy, że dane osobowe we wniosku są zgodne z danymi w dokumentach
 Powiat [District] → Powiat
+Powierzchnia Rodzaj Klasa użytku Podstawa prawna zwolnienia → Grunty: powierzchnia, rodzaj i klasa użytku, podstawa prawna zwolnienia
+Powierzchnia Rodzaj użytku Klasa użytku Podstawa prawna zwolnienia → Grunty: powierzchnia, rodzaj i klasa użytku, podstawa prawna zwolnienia
 Powierzchnia ewidencyjnej → Powierzchnia działki ewidencyjnej
+Powierzchnia g runtów Rodzaj Klasa użytku Podstawa prawna zwolnienia → Grunty: powierzchnia, rodzaj i klasa użytku, podstawa prawna zwolnienia
 Powiększone/enlarged → Powiększone
 Powiększone/확장 → Powiększone
 Powolne/slow → Powolne
@@ -1729,10 +2241,14 @@ Pozostawanie bez pracy, zawodu lub pracy pracy dowody od do… → Okresy bez pr
 Pozostawanie bez pracy, zawodu lub pracy pracy dowody od/ From do/ To… → Okresy bez pracy, rodzaj zawodu lub pracy, dołączone dowody, daty od–do
 Pozostałym zł i pozostałym zakresie20 → Pozostała kwota wpłaty
 PołoŜonego w Polsce, w Kanadzie lub w innym państwie owner, co-owner or holder… → Położonego w Polsce, w Kanadzie lub w innym państwie
+Położenie (adres, w tym dzielnica) Nr księgi wieczystej Nr obrębu Nr działki Powierzchnia Rodzaj Klasa Forma Podstawa pr → Nieruchomości: położenie i numer księgi wieczystej
 Położonego w Polsce, w Mołdawii lub w innym państwie proprietar, co-proprietar… → Położonego w Polsce, w Mołdawii lub w innym państwie
 Połączeniu sposobu połączenia, podziału lub przekształcenia → Określenie sposobu połączenia, podziału lub przekształcenia
+Poświadczenie podpisu / Autenticazione di firma → Poświadczenie podpisu
+Poświadczenie podpisu / Izjava potpisa → Poświadczenie podpisu
 Praca wymagająca: dobrego słuchu wzroku głosowego (podaj jakie) → Praca wymagająca dobrego słuchu, wzroku lub wysiłku głosowego
 Pracodawcy:18 pracodawcy:19 adresu:20 Struktura (27) → Struktura i stan pracodawcy, identyfikator adresu
+Pracuję zarobkowo TAK NIE → Pracuję zarobkowo
 Pracy na podstawie: – – umowy umowy zlecenia agencyjnej → Praca na podstawie umowy zlecenia lub umowy agencyjnej
 Pravo na primanje mirovine od ZUS-a. → Prawo do pobierania świadczenia z ZUS
 Prawa do renty rodzinnej po raz… → Prawo do renty rodzinnej po raz pierwszy
@@ -1741,6 +2257,7 @@ Prawidłowa /normal → Prawidłowa
 Prawidłowa/normal → Prawidłowa
 Prawidłowa/regular → Prawidłowa
 Prawidłowa/정상 → Prawidłowa
+Prawidłowe wypełnienie tabeli (str. 3 zaświadczenia) dla przykładu 2 → Prawidłowe wypełnienie tabeli dla przykładu 2
 Prawidłowe/normal → Prawidłowe
 Prawidłowe/normaux → Prawidłowe
 Prawidłowe/regular → Prawidłowe
@@ -1765,9 +2282,14 @@ Prosimy dołączyć dokumenty z How often paid przeznaczona jest na dzieci –�
 Prosimy dołączyć dokumenty z przeznaczona jest na dzieci –… → Dołącz dokumenty
 Prosimy dołączyć najnowsze dokumenty z Wysokość świadczenia Currency of payment… → Prosimy dołączyć najnowsze dokumenty z Wysokość świadczenia
 Proszę dołączyć wszystkie posia- dane dokumenty! → Proszę dołączyć wszystkie posiadane dokumenty!
+Proszę opisać, w jakiej sytuacji zostały odebrane dokumenty tożsamości, komu, przez kogo i w jakim celu / Please describ → Okoliczności odebrania dokumentów tożsamości
 Proszę podać dane dotyczące wszystkich swoich (lub (np. oszczędnościowe… → Podaj dane wszystkich swoich rachunków
+Proszę podać okres i cel pobytu w odniesieniu do każdej osoby, której dotyczy wniosek / Please state the period and the → Okres i cel pobytu każdej osoby, której dotyczy wniosek
 Proszę podać stany Stan E ogółem to → Stan zatrudnienia ogółem w etatach
+Proszę podać, komu zostały wydane, kiedy, przez kogo, oraz wskazać nazwę dokumentu / Please state, who they were issued → Komu, kiedy i przez kogo wydano dokumenty
+Proszę wskazać tę osobę, określić rodzaj niepełnosprawności oraz jej stopień / Please indicate that person and define th → Rodzaj i stopień niepełnosprawności
 Proszę wymienić wszystkie inne państwa, Proszę wymienić wszystkie inne państwa… → Wymień wszystkie inne państwa
+Proszę zaznaczyć krzyżykiem odpowiedź w kratkach występujących w formularzu/해당란에 표기하시오. → Zaznacz odpowiedzi krzyżykiem
 Proszę… → Podaj szczegóły
 Province → Prowincja
 Province or Territory Prowincja lub terytorium → Prowincja lub terytorium
@@ -1782,6 +2304,7 @@ Przejdź do 5 przejdź do pytania o wskazanym → Przejdź do pytania o wskazany
 Przejdź do 5, przejdź do pytania o wskazanym → Przejdź do pytania o wskazanym numerze
 Przejdź… → Przejdź do wskazanego pytania
 Przekazał(a) majątek innej osobie w zamian za dożywotnie → Przekazanie majątku innej osobie w zamian za dożywotnie utrzymanie
+Przelew na własne indywidualne konto dolarowe w banku Pekao SA w systemie amerykańskim. → Przelew na własne konto dolarowe w banku Pekao SA
 Przerwy w wychowywaniu dzieci nie wychowywałam/wychowywałem dzieci dd / mm /… → Przerwy w wychowywaniu dzieci: daty i przyczyny
 Przybliżona data Powód année → Przybliżona data Powód
 Przyczyny nie wychowywałam/wychowywałem dzieci dd / mm / rrrr dd / mm / rrrr → Przyczyny i daty przerw w wychowywaniu dzieci
@@ -1801,6 +2324,10 @@ Pînă la/ do (Anul-luna-ziua) (rok–miesiąc–dzień) → Do (rok–miesiąc�
 Płci będących w związku, w tym w związku → Związek osób tej samej płci
 Płci będących w związku, w tym w związku de facto) Partner’s employment → Związek osób tej samej płci
 Płeć K/M : / / → Płeć K/M
+Q. Oświadczenie i podpis podatnika/małżonka/osoby reprezentującej podatnika lub małżonka Jeśli rozliczasz podatek wspólnie z małżonkiem i sa → Q. Oświadczenie i podpis podatnika / małżonka
+Q. Ryczałt obliczony za poszczególne miesiące (kwartały), w tym ryczałt obliczony przez podatnika, o którym mowa w art. 15 ust. 3 ustawy (po → Q. Ryczałt obliczony za poszczególne miesiące (kwartały)
+Q.1. Należne zaliczki, o których mowa w art. 44 ust. 1a, 1c i 7 ustawy – podatnik → Q.1. Należne zaliczki z art. 44 ustawy – podatnik
+Q.2. Należne zaliczki, o których mowa w art. 44 ust. 1a, 1c i 7 ustawy – małżonek → Q.2. Należne zaliczki z art. 44 ustawy – małżonek
 Quand le prenez-vous? Częstotliwość przyjmowania → Częstotliwość przyjmowania
 Quel est votre salaire brut par semaine? Jakie jest Pana(-i) tygodniowe… → Tygodniowe wynagrodzenie brutto
 Quel était votre lien avec la personne Jaki był Pana(-i) związek z osobą zmarłą? → Jaki był Pana(-i) związek z osobą zmarłą?
@@ -1810,6 +2337,7 @@ RRRR/MM) czynszu → Miesiąc (RRRR/MM) i kwota czynszu
 RTN/ABA banku cyfr → Numer RTN/ABA banku (9 cyfr)
 Raison Powód → Powód
 Raison du départ Powód odejścia → Powód odejścia
+Rapport médical → Raport lekarski
 Rapport médical: F → Raport medyczny
 Real Estate details (Mod R) dla każdej z Obecna cena rynkowa Currency… → Obecna cena rynkowa
 Received by: Otrzymywany przez: Panią/Pana → Otrzymywany przez: Panią/Pana
@@ -1834,7 +2362,13 @@ Renty rolniczej z tytułu niezdolności do pracy – w związku z wypadkiem przy
 Renty z tytułu niezdolności do pracy spowodowanej: pensie pentru incapacitate… → Renty z tytułu niezdolności do pracy spowodowanej
 Renty z tytułu niezdolności do pracy – w związku z wypadkiem przy pracy (z… → Renta z tytułu niezdolności do pracy w związku z wypadkiem przy pracy
 Reprezentującej / osób reprezentujących spółdzielnię socjalną numer telefonu… → Osoby reprezentujące spółdzielnię socjalną: numer telefonu
+Request → Wniosek
 Request for Information → Prośba o informacje
+Request for payment of polish burial allowance → Wniosek o wypłatę polskiego zasiłku pogrzebowego
+Request for payment of polish funeral grant → Wniosek o wypłatę polskiego zasiłku pogrzebowego
+Request for polish family pension → Wniosek o polską rentę rodzinną
+Request for polish retirement – annuity for inability to work * → Wniosek o polską emeryturę lub rentę z tytułu niezdolności do pracy
+Request for polish survivors’ pension → Wniosek o polską rentę rodzinną
 Residence → Miejsce zamieszkania
 Residence details → Dane o zamieszkaniu
 Residential address Adres zamieszkania → Adres zamieszkania
@@ -1848,6 +2382,7 @@ Rodzaj produktu/opcji (np. zrównoważony, nastawiony na No Go to next question�
 Rodzaj prześladowania nie → Rodzaj prześladowania
 Rodzaj świadczenia: renta z tytułu niezdolności do pracy, renta inwalidzka, renta socjalna. → Rodzaj świadczenia: renta z tytułu niezdolności do pracy, inwalidzka lub socjalna
 Rodzaj świadczenia: renta z tytułu niezdolności do pracy, renta inwalidzka, renta socjalna. / Type de prestation → Rodzaj świadczenia: renta z tytułu niezdolności do pracy, inwalidzka lub socjalna
+Rodzinnych CZŁONKOWIE ZGROMADZENIA BENEFICJENTÓW → Członkowie zgromadzenia beneficjentów
 Rok . → Rok
 Rok mois → Rok
 Rok produkcji Wartość… → Rok produkcji i wartość
@@ -1874,7 +2409,9 @@ Rugăm să indicaţi data în modul următor: anul, luna, ziua, Ex → Datę wpi
 Rugăm să indicaţi tipul activităţii profesionale sau a ocupaţiei Dokła → Dokładnie określić rodzaj wykonywanego zawodu lub pracy
 Rugăm să numiţi documentele anexate Wymienić dołączone dowody → Wymienić dołączone dowody
 Rytmu wymuszonego (akord, produkcyjnej praca itp.) przy taśmie → Praca w wymuszonym rytmie (np. na akord, przy taśmie)
+Rzeczypospolitej Polskiej lub innego państwa członkowskiego Unii Europejskiej? / Does any member of your family*, includ → Członkowie rodziny w Polsce lub innym państwie UE
 S'il s'agit d'un médecin spécialiste, indiquez sa spécialité → Jeśli to lekarz specjalista, podaj jego specjalizację
+S. Wniosek o przekazanie 1,5% podatku należnego na rzecz organizacji pożytku publicznego (OPP) Należy podać numer wpisu do Krajowego Rejestr → S. Wniosek o przekazanie 1,5% podatku na rzecz organizacji pożytku publicznego (OPP)
 SAAQ Compagnie d’assurance. Indiquez le nom année mois Hôpital. Indiquez le nom… → SAAQ, towarzystwo ubezpieczeniowe lub szpital, podaj nazwę
 SECTION A - To be completed by Applicant CZĘŚĆ A - Wypełnia wnioskodawca → CZĘŚĆ A - Wypełnia wnioskodawca
 SECTION B - Doit être remplie par le médecin CZĘŚĆ B - Wypełnia lekarz → CZĘŚĆ B - Wypełnia lekarz
@@ -1905,6 +2442,7 @@ Si oui, indiquez le numéro du dossier → Jeśli tak, podaj numer sprawy
 Si oui, inscrivez la date à laquelle l’entreprise a été vendue, dissoute ou… → Jeśli tak, podaj datę sprzedaży lub rozwiązania firmy
 Si oui, inscrivez sous quel numéro d'assurance sociale → Jeśli tak, podaj numer ubezpieczenia społecznego
 Si oui, pour un enfant adoptif, inscrivez la date d'adoption → Jeśli tak, podaj datę przysposobienia dziecka
+Siedziba fundacji rodzinnej, którego dotyczy wpis → Siedziba fundacji rodzinnej, której dotyczy wpis
 Siedziba władz wojskowych)/(the seat of military authorities → Siedziba władz wojskowych
 Siedziba władz wojskowych)/(the seat of military authorities) (organ… → Siedziba władz wojskowych i organ rejestrujący
 Signature : Date : Podpis: Data → Podpis
@@ -1927,11 +2465,17 @@ Skóra (zabarwienie, ukrwienie): - prawidłowa, - nieprawidłowości (zażółce
 Skąpo/underdeveloped → Skąpo
 Skąpo/발육부진 → Skąpo
 Składanie informacji INF-1 w związku ze zwolnieniem z wpłat na podstaw → Składanie informacji INF-1 w związku ze zwolnieniem z wpłat
+Składanie informacji INF-115 jako sprzedający → Składanie informacji INF-1 jako sprzedający
 Składek pobranych świadczeń zobowiązany z innego tytułu – wpisz źródło Twojej… → Zadłużenie z tytułu składek, pobranych świadczeń lub innego tytułu
+Social Security Agreement between Poland and Australia → Umowa o zabezpieczeniu społecznym między Polską a Australią
 Solicitant wnioskodawcy → Wnioskodawcy
+Solicitare → Wniosek
+Solicitare pentru pensie de urmaş din polonia → Wniosek o polską rentę rodzinną
 Sources? Czy Pani/Pan (lub Pani/Pana partner/ka) otrzymuje dochód → Czy Pani/Pan (lub Pani/Pana partner/ka) otrzymuje dochód
 Soţul meu este proprietar, co-proprietar sau deţinător al unei ferme de → Małżonek jest właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego
 Specialty Specjalizacja → Specjalizacja
+Sposób odbioru odpowiedzi / The method of receiving the answer → Sposób odbioru odpowiedzi
+Sposób odbioru odpowiedzi / The method of receiving the reply → Sposób odbioru odpowiedzi
 Spouse jest/ is nie jest/ is not właścicielem, współwłaścicielem lub… → Jest / nie jest właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego
 Społeczne lub na ubezpieczenia → Przeciętna podstawa wymiaru składki na ubezpieczenie społeczne
 Społecznego w Mołdawii (CPAS) → Kod ubezpieczenia społecznego w Mołdawii (CPAS)
@@ -1940,6 +2484,7 @@ Sprawny/regular → Sprawny
 Sprawny/정상 → Sprawny
 Sprawowania osobistej Dzień rozpoczęcia opieki nad dzieckiem → Dzień rozpoczęcia sprawowania osobistej opieki nad dzieckiem
 Sprawowania osobistej Dzień zakończenia opieki nad dzieckiem → Dzień zakończenia sprawowania osobistej opieki nad dzieckiem
+Sprawozdanie Sprawozdanie → Sprawozdanie
 Sprzeciwiam się udostępnieniu ww. danej** Dotyczy Nie ma zastosowania kadencji… → Sprzeciwiam się udostępnieniu tej danej
 Spécialiste. Précisez → Specjalista. Podaj jaki
 Spécialité Specjalizacja → Specjalizacja
@@ -1948,6 +2493,7 @@ Staatsangehörigkeit obywatelstwo → Obywatelstwo
 Stan psychiczny: - prawidłowy, - pobudzony, - agresywny, - lęk, - anhedonia, -… → Stan psychiczny
 Stan świadomości / kontakt słowno-logiczny / zachowanie / mowa → Stan świadomości, kontakt słowno-logiczny, zachowanie, mowa
 Stan świadomości / kontakt słowno-logiczny / zachowanie / mowa / Стан… → Stan świadomości, kontakt słowno-logiczny, zachowanie, mowa
+Standardowy przelew zagraniczny na własne indywidualne lub wspólne konto dolarowe w Pekao → Standardowy przelew zagraniczny
 Stanie → Stanie w miejscu
 Stan… → Stan ogólny
 Started paying → Początek płatności
@@ -1957,6 +2503,7 @@ Statement showing details of loans → Wyciąg ze szczegółami pożyczek
 Stelle → Instytucja
 Sterbedatum (Tag / Monat / Jahr) → Data zgonu (dzień / miesiąc / rok)
 Sterbedatum (Tag / Monat / Jahr) – männlich weiblich męska żeńska → Męska żeńska
+Stopień pokrewieństwa wdowa/ wdowiec → Stopień pokrewieństwa
 Stopień pokrewieństwa ze zmarłym / Relaţia cu persoana decedată → Stopień pokrewieństwa ze zmarłym
 Stopień znaczny sądu pracy i ubezpieczeń społecznych w sprawie orzeczenia o… → Stopień znaczny – orzeczenie zespołu lub wyrok sądu pracy
 Stosunek do Pana/Pani Ilość posiłków oferowanych Day/Dzień Month/Miesiąc… → Stosunek do Ciebie i liczba oferowanych posiłków
@@ -1990,6 +2537,7 @@ Swobodne/regular → Swobodne
 Swobodne/정상 → Swobodne
 Syndyka, osobie powołanej w toku postępowania → Dane syndyka lub osoby powołanej w toku postępowania
 Syndyka, osób powołanych w toku postępowania → Dane syndyka lub osób powołanych w toku postępowania
+Sytuacja pracodawcy i czynności za miesiąc:13 1 2 3 4 5 6 7 8 9 10 11 12 → Sytuacja pracodawcy i czynności za miesiąc
 Szmer oddechowy: – szmer pęcherzykowy prawidłowy obustronnie, - zmiany (opisać… → Szmer oddechowy: prawidłowy lub zmiany
 Szyja: - symetryczna, ruchomość prawidłowa, -nieprawidłowości (opisać jakie): /… → Szyja: symetria i ruchomość
 Séparé légalement f) W prawnej coché la separacji case b), c), d), e) → W prawnej separacji
@@ -2001,6 +2549,8 @@ Słabe/빈약 → Słabe
 Słuch: - prawidłowy, - słuch społecznie wydolny, - słuch wymagający… → Słuch: prawidłowy lub osłabiony
 Służba wojskowa Pobyt w więzieniu Inny Nazwisko / Imiona… → Nazwisko i imiona przedstawiciela lub pełnomocnika
 Służby Więziennej, właściwa jednostka organizacyjna wymiaru sprawiedliwości). → Jednostka wypłacająca: MSWiA, Wojskowe Biuro Emerytalne, Służba Więzienna lub inna
+T. Dane kontaktowe W poz. 514 można podać numer telefonu, a w poz. 515 adres e-mail, ułatwiające kontakt z podatnikiem. → T. Dane kontaktowe
+T. Wniosek o przekazanie 1,5% podatku należnego na rzecz organizacji pożytku publicznego (OPP) Należy podać numer wpisu do Krajowego Rejestr → T. Wniosek o przekazanie 1,5% podatku na rzecz organizacji pożytku publicznego (OPP)
 Tag Monat Jahr dzień miesiąc → Dzień i miesiąc
 Tag Monat Jahr dzień miesiąc rok → Dzień, miesiąc, rok
 Tag Monat Jahr dzień miesiąc rok ausgestellt am wystawiony dnia → Data wystawienia: dzień, miesiąc, rok
@@ -2053,6 +2603,7 @@ Telefax, E-Mail (Angabe freiwillig) → Faks, e-mail (dane dobrowolne)
 Telefax, E-Mail (Angabe freiwillig) Fax, e-mail (dane dobrowolne) → (dane dobrowolne)
 Telephone No. Numer telefonu → Numer telefonu
 Tension artérielle → Ciśnienie krwi
+The applicant / личные данные заявителя → Dane osobowe wnioskodawcy
 The average basis of the contribution base as required by Polish law during the… → Średnia podstawa wymiaru składek według prawa polskiego
 The conjugal union existed prior to the death of my spouse → Wspólność małżeńska istniała do śmierci małżonka
 The date(s) of admission Data/y przyjęcia Year Month Day Rok Miesiąc Dzień → Przyjęcia Rok Miesiąc Dzień
@@ -2070,6 +2621,10 @@ Traitement Leczenie → Leczenie
 Travail suite à → Niezdolność do pracy w następstwie
 Treatment: List type and response. Leczenie: Podać rodzaj i reakcję. 9 → Leczenie: Podać rodzaj i reakcję. 9
 Tutore legal al copiilor opiekuna prawnego małoletnich dzieci → Opiekuna prawnego małoletnich dzieci
+Twoje dane (świadczeniobiorcy) / Dati anagrafici del pensionato (beneficiario) → Twoje dane (świadczeniobiorcy)
+Twoje dane (świadczeniobiorcy) / Tvoji podaci (korisnika) → Twoje dane (świadczeniobiorcy)
+Twój adres zamieszkania / Domicilio → Twój adres zamieszkania
+Twój adres zamieszkania / Tvoja adresa prebivališta → Twój adres zamieszkania
 Type de document → Rodzaj dokumentu
 Type of account (e.g. savings, cheque) → Rodzaj rachunku (np. oszczędnościowy, czekowy)
 Type of investment → Rodzaj inwestycji
@@ -2083,9 +2638,12 @@ Téléphone Poste → Telefon, numer wewnętrzny
 Téléphone au Telefon domowy → Telefon domowy
 Téléphone au domicile → Telefon domowy
 Téléphone au domicile Telefon domowy → Telefon domowy
+U. Dane kontaktowe W poz. 257 można podać numer telefonu, a w poz. 258 adres e-mail, ułatwiające kontakt z podatnikiem. → U. Dane kontaktowe
+U. Informacje o załącznikach W poz. 516–532 należy podać liczbę załączników. Poz. 533 i 534 wypełniają podatnicy, którzy załącznik PIT/D doł → U. Informacje o załącznikach
 UNIQA OFE Vienna OFE → UNIQA OFE
 Ubezpieczenie za granicą po raz pierwszy, ponieważ w okresie 20 lat… → Ubezpieczenie za granicą po raz pierwszy
 Uchylenie czynności egzekucyjnych Ważne → Uchylenie czynności egzekucyjnych
+Ulica Numer domu Numer mieszkania → Ulica, numer domu i mieszkania
 Ulica Via → Ulica
 Ultima adresă de domiciliu din Moldova / Ostatni adres zamieszkania w Mołdawii → Ostatni adres zamieszkania w Mołdawii
 Ultima adresă de domiciliu din Moldova/ Ostatni adres zamieszkania w Mołdawii → Ostatni adres zamieszkania w Mołdawii
@@ -2109,22 +2667,42 @@ Utrudniony/dysbasia → Utrudniony
 Utrudniony/곤란 → Utrudniony
 Utrzymywania higieny osobistej//personal → Utrzymywania higieny osobistej
 Utrzymywania higieny osobistej//개인위생 → Utrzymywania higieny osobistej
+Uwaga/Remark → Uwaga
 Uwagi (np. informacje, czy otrzymywane przychody są objęte egzekucją k → Uwagi (np. czy przychody są objęte egzekucją)
+Uwagi / notes → Uwagi
+Uwagi / observaţii → Uwagi
 Użytkowanie wieczyste wraz z budynkami i urządzeniami na użytkowanym gr → Użytkowanie wieczyste wraz z budynkami i urządzeniami na gruncie
 Użytkowanie wieczyste wraz z budynkami i urządzeniami na użytkowanym gr 2. udział w prawie użytkowania wieczystego wraz → Udział w prawie użytkowania wieczystego wraz z budynkami i urządzeniami
 Używane nazwiska wraz → Używane nazwiska wraz z datą ich zmiany
+V. Czy w codziennym funkcjonowaniu korzysta Pani/Pan z technologii wspomagającej? → V. Czy na co dzień korzysta Pani/Pan z technologii wspomagającej?
+V. Informacje o załącznikach W poz. od 259 do 262 należy podać liczbę dołączonych załączników. Poz. 263 i 264 wypełniają podatnicy, którzy z → V. Informacje o załącznikach
+V. Kwota przychodu należnego za inny rok kalendarzowy niż rok, w którym został wypłacony, a przychód ten stanowił → V. Przychód należny za inny rok niż rok wypłaty
 V. Lekarz sporządzający raport i przeprowadzający badanie: / Лікар, який… → V. Lekarz sporządzający raport i przeprowadzający badanie
+V. Rachunek osobisty do zwrotu nadpłaty Jeżeli z zeznania wynika nadpłata, w tej części można wskazać rachunek bankowy lub rachunek w spółdz → V. Rachunek osobisty do zwrotu nadpłaty
+V. Świadczeniodawca albo niebędąca świadczeniodawcą osoba uprawniona przyjmujący oświadczenie → V. Świadczeniodawca lub osoba uprawniona, która przyjmuje oświadczenie
+VI. Kwota przychodu należnego za inny rok kalendarzowy niż rok, w którym został wypłacony, a przychód ten stanowił → VI. Przychód należny za inny rok niż rok wypłaty
+VII. Inne dane dotyczące osoby ubiegającej sie o świadczenia → VII. Inne dane dotyczące osoby ubiegającej się o świadczenia
+VII. Kwota przychodu, za lata kalendarzowe, wypłaconego obok wynagrodzenia za czas niezdolności do pracy, zasiłku → VII. Przychód wypłacony obok wynagrodzenia za czas niezdolności do pracy i zasiłku
+VII. Zestawienie należnych składek na FP i fs oraz FGŚP → VII. Zestawienie należnych składek na FP i FS oraz FGŚP
+VII.4. Chodzenie po powierzchniach płaskich w obrębie mieszkania lub domu oraz bezpośrednim jego otoczeniu → VII.4. Chodzenie po powierzchniach płaskich w domu i jego otoczeniu
+VII.6. Poruszanie się poza domem oraz jego bezpośrednim otoczeniem → VII.6. Poruszanie się poza domem
+VIII.1. Utrzymywanie higieny (mycie i osuszanie ciała, mycie zębów, czesanie się, golenie) → VIII.1. Utrzymywanie higieny
+VIII.5. Troska o własne zdrowie (3) → VIII.5. Troska o własne zdrowie
 Vehicles Pojazdy → Pojazdy
 Versicherungsnummer / numer ubezpieczeniowy: AIGR → Niemiecki numer ubezpieczenia
 Versicherungsnummer AIGR → Niemiecki numer ubezpieczenia
 Versicherungsnummer der / des Hinterbliebenen → Numer ubezpieczenia osoby pozostałej przy życiu
+Versicherungsnummer der / des Numer ubezpieczeniowy członka → Numer ubezpieczeniowy członka rodziny
 Versicherungsträger → Instytucja ubezpieczeniowa
 Veuf Wdowiec → Wdowiec
 Veuillez → Proszę
 Veuillez indiquer dans l’ordre Veuillez Veuillez rok/miesiąc/dzień… → Rok, miesiąc, dzień
 Veuillez écrire la date dans l’ordre suivant année, mois, jour, p.e x. → Datę wpisz w kolejności: rok, miesiąc, dzień
+Vii. Miejsce na uzupełnienie odpowiedzi na pytania i informacje zawarte w formularzu → VII. Miejsce na uzupełnienie odpowiedzi
+Vii. dane małżonka cudzoziemca → VII. Dane małżonka cudzoziemca
 Ville → Miejscowość
 Ville Miasto → Miasto
+Vollmacht oder Beschluss des Gerichts bitte beifügen. Proszę dołączyć pełnomocnictwo lub postanowienie sądu. → Pełnomocnictwo lub postanowienie sądu
 Vorübergehend (besuchsweise) tymczasowy (z wizytą) → Tymczasowy (z wizytą)
 Votre demande sera traitée au ZUS par → Wniosek rozpatrzy jednostka ZUS
 Votre demande sera traitée par → Wniosek rozpatrzy
@@ -2132,6 +2710,7 @@ Votre demande sera traitée à la KRUS par → KRUS
 Votre nom de famille Pana(-i) nazwisko → Pana(-i) nazwisko
 Votre prénom Pana(-i) imię → Pana(-i) imię
 Votre retraite sera calculée non pas seulement d’après les nouvelles règles… → Emerytura zostanie obliczona nie tylko według nowych zasad
+Vîrstă din polonia din polonia → Wniosek o polską emeryturę
 W Polsce wynagrodzenie za czas niezdolności do pracy, zasiłek chorobowy z… → Świadczenia pobierane w Polsce: wynagrodzenie za czas choroby lub zasiłek chorobowy
 W Polsce, w Australii lub w innym państwie an owner, co-owner, or in possession… → W Polsce, w Australii lub w innym państwie
 W Polsce, w Kanadzie lub w innym państwie owner, co-owner or holder of a farm of → W Polsce, w Kanadzie lub w innym państwie
@@ -2140,6 +2719,7 @@ W Polsce, w Stanach Zjednoczonych lub w innym państwie an owner, co-owner, or�
 W całości * * – w części *;… → W całości lub w części
 W całości*… → W całości lub w części
 W części finansowanej przez ubezpieczonego, zgodnie z otrzymanym pismem z dd /… → W części finansowanej przez ubezpieczonego, zgodnie z otrzymanym pismem
+W dniu zgonu, osoba zmarła: była zatrudniona → Sytuacja osoby zmarłej w dniu zgonu
 W etatach (E) i Stan O ogółem to → Stan zatrudnienia ogółem w osobach
 W granicach normy /en norme → W granicach normy
 W granicach normy/within limits → W granicach normy
@@ -2161,12 +2741,15 @@ W separacji separated → W separacji
 W separacji separaţi → W separacji
 W separacji séparé/e → W separacji
 W spoczynku TAK, opisz jak często → Dolegliwości w spoczynku – opisz, jak często
+W szczególności dowodem mogą być dokumenty, zeznania świadków, opinie biegłych oraz protokoły oględzin. / Anything that → Dowody dołączone do wniosku
 W tym wysokość podatku pobranego na podstawie art. 41 ust. 12 ustawy [Including… → W tym wysokość podatku pobranego na podstawie art. 41 ust. 12 ustawy
 W tym wysokość podatku pobranego na podstawie art. 41 ust. 12 ustawy [including… → W tym wysokość podatku pobranego na podstawie art. 41 ust. 12 ustawy
 W y k re śl e n iu c a łe j do ty chczasowejtreści → Wykreślenie całej dotychczasowej treści
 W zaniku/disappearing → W zaniku
 W zaniku/소실 → W zaniku
 W związku g), cywilnym → W związku cywilnym
+W. Karta Dużej Rodziny (KDR) Wypełnienie poz. 266 nie jest obowiązkowe. → W. Karta Dużej Rodziny (KDR)
+W. Karta Dużej Rodziny (KDR) Wypełnienie poz. 540 nie jest obowiązkowe. → W. Karta Dużej Rodziny (KDR)
 WZÓR s ta → Wzór
 Waga/ → Waga
 Waga/Weight. → Waga
@@ -2178,6 +2761,7 @@ Wartość (zaznaczyć rynkowa właściwy została kwadrat) potwierdzona przez w�
 Was decedent or his/her spouse established as the child's caregiver by the court → Czy sąd ustanowił osobę zmarłą lub jej małżonka opiekunem dziecka
 Was the deceased person or his/her spouse established as the child's caregiver by the court → Czy sąd ustanowił osobę zmarłą lub jej małżonka opiekunem dziecka
 Was the deceased person or his/her spouse established as the child's caregiver by the… → Czy sąd ustanowił osobę zmarłą lub jej małżonka opiekunem dziecka
+Ważne! Wypłata renty rodzinnej na adres wskazanej osoby dotyczy wyłącznie pełnoletniego dziecka → Wypłata renty rodzinnej na adres wskazanej osoby
 Wchodzenie i schodzenie po schodach / 0 = nie jest samodzielny / 0 = 5 =… → Wchodzenie i schodzenie po schodach (punktacja od 0)
 Wdowcom – emerytom lub rencistom po kombatantach i osobach uprawnionych → Wdowom i wdowcom – emerytom lub rencistom po kombatantach
 Wdowiec/ wdowa văduv(ă) → Wdowiec/ wdowa
@@ -2198,10 +2782,22 @@ Wife → Żona
 Will you (and/or your partner) be claiming any pension → Czy Pani/Pan (lub partner/ka) będzie wnioskować o emeryturę
 With a tick or → Znakiem √ lub
 Więziennej, właściwą jednostkę organizacyjną wymiaru sprawiedliwości), oraz… → Jednostka wypłacająca: MSWiA, Wojskowe Biuro Emerytalne, Służba Więzienna lub inna
+Wniosek kombatanta / osoby represjonowanej → Wniosek kombatanta lub osoby represjonowanej
+Wniosek kombatanta/ osoby represjonowanej / Application of the veteran / person repressed → Wniosek kombatanta lub osoby represjonowanej
+Wniosek o polską → Wniosek o polską emeryturę lub rentę z tytułu niezdolności do pracy
+Wniosek o przyznanie emerytury-renty (1) → Wniosek o przyznanie emerytury lub renty
+Wniosek o rehabilitację leczniczą w ramach prewencji rentowej ZUS w zakresie schorzeń → Wniosek o rehabilitację leczniczą w ramach prewencji rentowej ZUS
+Wnioskodawca/pełnomocnik/przedstawiciel ustawowy → Wnioskodawca, pełnomocnik lub przedstawiciel ustawowy
+Wnioskodawca/pełnomocnik/przedstawiciel ustawowy*) → Wnioskodawca, pełnomocnik lub przedstawiciel ustawowy
 Wnioskodawcy applicant → Wnioskodawcy
 Wnioskodawcy la solicitant → Wnioskodawcy
 Wnioskodawcy the applicant → Wnioskodawcy
 Wnioskuję o wypłatę środków o wypłatę → Wnioskuję o wypłatę środków
+Wnoszę o wydanie dokumentu potwierdzającego brak obowiązku zapłaty akcyzy: * → Wniosek o dokument potwierdzający brak obowiązku zapłaty akcyzy
+Wnoszę o wydanie wizy krajowej w celu repatriacji. → Wnoszę o wydanie wizy krajowej w celu repatriacji
+Wnoszę o wypłatę niezrealizowanych świadczeń należnych do dnia śmierci osoby → Wypłata niezrealizowanych świadczeń należnych do dnia śmierci osoby
+Wnoszę o/I apply for rejestrację/registration → Wnoszę o rejestrację
+Wnoszę o: / I apply for → Wnoszę o
 Wohnort, Land / Miejscowość, państwo → Miejscowość i państwo
 Województwo [Province] → Województwo
 Wojskowe Biuro Emerytalne, Biuro Emerytalne Służby Więziennej, właściwa… → Jednostka wypłacająca: MSWiA, Wojskowe Biuro Emerytalne, Służba Więzienna lub inna
@@ -2227,16 +2823,24 @@ Wpisz, jakie Wpisz, jakie Wpisz za jaki okres nie dotyczy nie dotyczy inne → W
 Wpłaty („ulga za zł wykorzystuję30 → Wykorzystywana kwota obniżenia wpłaty
 Wpłaty:26 to27 Podstawa prawna złagodzenia obowiązku → Podstawa prawna złagodzenia obowiązku wpłaty
 Wskaźnik zatrudnienia lub słuchaczy to:20 → Wskaźnik zatrudnienia lub udziału słuchaczy
+Wskaż okres rozliczeniowy, którego dotyczy Twój wniosek (możesz podać maksymalnie 6 okresów rozliczeniowych) → Okres rozliczeniowy, którego dotyczy wniosek
+Wskaż właściwy kod tytułu ubezpieczenia (objaśnienie kodów znajdziesz w Informacji dołączonej do wniosku) → Kod tytułu ubezpieczenia
 Współpraca osoby badanej przy badaniu: / Співпраця обстежуваної особи з… → Współpraca osoby badanej przy badaniu
 Współpraca osoby… → Współpraca osoby badanej
 Wszystkich akt sądowych i… → Kopie wszystkich akt sądowych i urzędowych
 Wurde, ist beizufügen. → Należy dołączyć
 Wychowanków, Stan K ogółem to → Liczba wychowanków, uczniów lub słuchaczy ogółem
+Wydana karta pobytowa / Issued residence card / Carte de séjour délivrée → Wydana karta pobytowa
+Wydana karta pobytowa / Issued residence card / Carte deséjour → Wydana karta pobytowa
+Wydana karta stałego pobytu / Issued permanent residence card / Carte de séjour permanent → Wydana karta stałego pobytu
+Wydana karta stałego pobytu / Issued permanent residence card / Carte de séjour permanent délivrée → Wydana karta stałego pobytu
+Wykaz pracowników, których wynagrodzenie będzie podlegało zwrotowi z funduszu → Wykaz pracowników, których wynagrodzenie będzie podlegało zwrotowi z funduszu gwarantowanych świadczeń pracowniczych
 Wykonawcy pracy nakładczej, o których mowa w art. 28 ust. 3 ustawy w e → Wykonawcy pracy nakładczej, o których mowa w art. 28 ust. 3 ustawy, w etatach
 Wykreślenie w wyniku połączenia lub podziału ( J e śl i z a z n a c z o n o odpowiedź „TAK”, należy wypełnić załącznik KRS-ZS Zmiana – połączenie, podział, p r ze k s z t a łc e n i e ). → Wykreślenie w wyniku połączenia lub podziału
 Wykształcenie, zawód wyuczony / → Wykształcenie, zawód wyuczony
 Wykształcenie, zawód wyuczony: / → Wykształcenie, zawód wyuczony
 Wymiar czasu WYPADKOWE → Wymiar czasu pracy
+Wymienić dokumenty załączane do wniosku/ следует перечислить прилагаемые документы → Dokumenty dołączone do wniosku
 Wymienić dołączone dowody Note additional evidence → Wymienić dołączone dowody
 Wymienić dołączone dowody Please list the documents attached → Wymienić dołączone dowody
 Wymienić dołączone dowody Rugăm să numiţi documentele anexate → Wymienić dołączone dowody
@@ -2258,8 +2862,14 @@ Wypadku przy pracy z dnia dd / mm / rrrr choroby zawodowej stwierdzonej decyzją
 Wypadku w drodze do pracy lub z pracy accident on way to or from work → Wypadku w drodze do pracy lub z pracy
 Wypadku w drodze do pracy lub z pracy an accident on way to or from work → Wypadku w drodze do pracy lub z pracy
 Wypadku w drodze do pracy – z prac → Świadczenie z powodu wypadku w drodze do pracy lub z pracy
+Wypełnia konsul/ Заполняется консулом → Wypełnia konsul
 Wypełnia się wyłącznie w przypadku wniosku o ustalenie lokalizacji inwestycji celu publicznego. → Dotyczy tylko wniosku o ustalenie lokalizacji inwestycji celu publicznego
+Wypełnia ur z ą d Miejsce i data złożenia wniosku → Miejsce i data złożenia wniosku (wypełnia urząd)
 Wyprowadzenie → Wyprowadzenie wyrobów
+Wypłata dla wnioskodawcy zamieszkałego w Polsce. → Wypłata dla wnioskodawcy zamieszkałego w Polsce
+Wypłata dla wnioskodawcy zamieszkałego za granicą. → Wypłata dla wnioskodawcy zamieszkałego za granicą
+Wypłata za granicą / The payment abroad → Wypłata za granicą
+Wypłata/ przekazanie na subkonto środków dla współmałżonka jako osoby uprawnionej/ spadkobiercy → Wypłata lub przekazanie środków na subkonto współmałżonka
 Wysokość aktualnej % inwestycji Waluta Udzielona… → Wysokość aktualnej inwestycji, waluta, kto jej udzielił
 Wysokość aktualnej Currency Lent by you Lent by inwestycji → Wysokość aktualnej inwestycji
 Wysokość aktualnej Currency inwestycji → Wysokość aktualnej inwestycji
@@ -2270,13 +2880,39 @@ Wywiad rodzinny: / → Wywiad rodzinny
 Wywiad zawodowy: - obecnie pozostaje w zatrudnieniu, - prowadzi działalność… → Wywiad zawodowy: zatrudnienie lub działalność
 Wzrok: -prawidłowy, - niedowidzenie lub ślepota jedno/obuocznie, - ograniczenie… → Wzrok: prawidłowy, niedowidzenie, ślepota lub ograniczenie pola widzenia
 Wzrost/ → Wzrost
+Wzrost/ Taille Waga/ Poids kg RR/ Tension artérielle → Wzrost, waga i ciśnienie
+Wzrost/Height Waga/Weight kg RR/Blood Pressure → Wzrost, waga i ciśnienie
 Wzrost/Height. → Wzrost
 Wzrost/Height. Waga/Weight. kg RR/Blood Pressure. → Wzrost/Height. Waga
 Wzrost/Height. Waga/Weight. kg RR/Blood Pressure. mmHg Tętno/Pulse. → Wzrost/Height. Waga Tętno
+Wzrost/신장 Waga/몸무게 kg RR/혈압 mmHg Tętno/맥박. . → Wzrost, waga, ciśnienie i tętno
+Wzór formularza wniosku o wydanie dokumentu potwierdzającego prawo stałego → Wniosek o wydanie dokumentu potwierdzającego prawo stałego pobytu
+Wzór formularza wniosku o wydanie karty pobytowej członkowi rodziny → Wniosek o wydanie karty pobytowej członkowi rodziny
+Wzór formularza wniosku o wydanie karty stałego pobytu członkowi rodziny → Wniosek o wydanie karty stałego pobytu członkowi rodziny
+Wzór formularza wniosku o zarejestrowanie pobytu obywatela → Wniosek o zarejestrowanie pobytu
+Wzór wniosku o przyznanie lub przedłużenie ważności → Wniosek o przyznanie lub przedłużenie ważności Karty Polaka
 Własności w ogólnej wartości kapitału → Udział własności w ogólnej wartości kapitału
+Właściciela/użytkownika wieczystego/uprawnionego → Dane właściciela, użytkownika wieczystego lub uprawnionego
 Właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego o powierzchni… → Jest właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego o powierzchni
 Właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego o… → Jest właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego o powierzchni
 Właścicielem, współwłaścicielem lub posiadaczem gospodarstwa… → Jest właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego
+X. Informacje dodatkowe (należy zaznaczyć właściwe kwadraty) → X. Informacje dodatkowe
+X. Okresy wykonywania pracy w szczególnych warunkach lub w szczególnym charakterze, o której mowa w art. 32 → X. Okresy wykonywania pracy w szczególnych warunkach lub w szczególnym charakterze
+X. Oświadczenie i podpis podatnika / małżonka / osoby reprezentującej podatnika lub małżonka W przypadku zastosowania art. 6 ust. 2a ustawy → X. Oświadczenie i podpis podatnika / małżonka
+X.1. Porozumiewanie się za pomocą języka mówionego (mówienie i rozumienie mowy) → X.1. Porozumiewanie się za pomocą języka mówionego
+X.2. Porozumiewanie się za pomocą języka pisanego (pisanie i czytanie) → X.2. Porozumiewanie się za pomocą języka pisanego
+XI.1. Nawiązywanie i utrzymywanie kontaktów (6) → XI.1. Nawiązywanie i utrzymywanie kontaktów
+XI.2. Załatwianie spraw urzędowych (7) → XI.2. Załatwianie spraw urzędowych
+XI.3. Organizowanie i spędzanie wolnego czasu (8) → XI.3. Organizowanie i spędzanie wolnego czasu
+XII. Roczne rozliczenie składki na ubezpieczenie zdrowotne 1 → XII. Roczne rozliczenie składki na ubezpieczenie zdrowotne
+XII.1. Zdolność do zapamiętywania nowych informacji i zdarzeń oraz pamiętanie informacji nabytych → XII.1. Zapamiętywanie nowych informacji i zdarzeń
+XII.2. Zdolność do skupiania uwagi (9) → XII.2. Zdolność do skupiania uwagi
+XII.3. Zdolność do myślenia i rozwiązywania problemów (1 → XII.3. Zdolność do myślenia i rozwiązywania problemów
+XII.4. Opanowanie nowej umiejętności (1 → XII.4. Opanowanie nowej umiejętności
+XII.5. Kontrola emocji i zachowania (1 → XII.5. Kontrola emocji i zachowania
+XIII.1. Odbiór bodźców wzrokowych (1 → XIII.1. Odbiór bodźców wzrokowych
+XIII.2. Odbiór bodźców słuchowych (1 → XIII.2. Odbiór bodźców słuchowych
+Y. Rachunek osobisty do zwrotu nadpłaty Jeżeli z zeznania wynika nadpłata, w tej części można wskazać rachunek bankowy lub rachunek w spółdz → Y. Rachunek osobisty do zwrotu nadpłaty
 Year Month Day → Rok Miesiąc Dzień
 Year Month Day Rok Miesiąc Dzień → Rok Miesiąc Dzień
 Years to → Lata do
@@ -2320,6 +2956,7 @@ Zaczerwienione/red → Zaczerwienione
 Zaczerwienione/redden → Zaczerwienione
 Zaczerwienione/적화 → Zaczerwienione
 Zaczął(-ęła)… → Czy zacząłeś opiekować się dzieckiem, które nie ukończyło 18 lat?
+Zahlungserklärung Oświadczenie o płatności → Oświadczenie o płatności
 Zakwestionowanie sposobu rozpatrzenia wniosku z dd / mm / rrrr który dotyczy → Zakwestionowanie sposobu rozpatrzenia wniosku z dnia
 Zamierzam przestać prowadzić od działalność gospodarczą → Zamierzam przestać prowadzić działalność gospodarczą od
 Zamierzam w wysokości → Zamierzam osiągać przychód w wysokości
@@ -2327,6 +2964,7 @@ Zamieszkania dotyczy osób zamieszkałych → Miejsce zamieszkania (dotyczy osó
 Zamieszkania) ubezpieczoną → Dane osoby ubezpieczonej
 Zaniki mięśniowe/muscular athropy → Zaniki mięśniowe
 Zaniki mięśniowe/근위축증 → Zaniki mięśniowe
+Zapytanie o udzielenie informacji o osobie**) → Zapytanie o udzielenie informacji o osobie
 Zarejestrowany zgodnie z prawem australijskich Partner’s illness stanów i… → Związek zarejestrowany zgodnie z prawem australijskich stanów i terytoriów
 Zarejestrowany zgodnie z prawem australijskich stanów i… → Związek zarejestrowany zgodnie z prawem australijskich stanów i terytoriów
 Zarobki Full-time → Zarobki
@@ -2342,6 +2980,9 @@ Załatwiania potrzeb życiowych poza domem/집밖 생활 필요 충족 → Zała
 Załatwiania potrzeb życiowych poza opieki innych osób → Nie może załatwiać potrzeb życiowych bez opieki innych osób
 Załatwiania potrzeb życiowych poza opieki innych osób/Does the insured's mental → Nie może załatwiać potrzeb życiowych bez opieki innych osób
 Załączam dokumentów → Liczba załączonych dokumentów
+Załączniki / Annex → Załączniki
+Załączniki do wniosku / Annexes to the application / Pièces jointes à la demande → Załączniki do wniosku
+Załączniki do wniosku / Attachments to the application / Annexes à la demande → Załączniki do wniosku
 Zdrowy/healthy → Zdrowy
 Zdrowy/건강 → Zdrowy
 Zeiten des Schul- / Fachschul- oder Hochschul- Okresy nauki w szkole / szkole… → Okresy nauki w szkole
@@ -2353,13 +2994,18 @@ Zeitraum von – bis Monat / Jahr – Monat / Jahr Aufenthaltsort → Okres od �
 Zeitraum von – bis Okres od - do → Okres od - do
 Zeitraum von – bis Tag / Monat / Jahr – Tag / Monat / Jahr In → Okres od – do (dzień / miesiąc / rok), w
 Zeitraum von – bis Tag / Monat / Jahr – Tag / Monat / Jahr In – ↓ nein nie ↓ → Nie ↓
+Zespół do spraw orzekania o niepełnosprawności (miejski (MZOON), powiatowy (PZOON) lub wojewódzki (WZOON)) → Zespół do spraw orzekania o niepełnosprawności
 Zgłaszam pełny wykaz działalności Przedmiot przeważającej działalności 1 _ _ _… → Zgłaszam pełny wykaz działalności: przedmiot przeważającej działalności
 Zgłaszane obecnie dolegliwości / → Zgłaszane obecnie dolegliwości
 Zgłaszane obecnie dolegliwości: / → Zgłaszane obecnie dolegliwości
 Zgłaszałem/ am w przeszłości wniosek o polską emeryturę–rentę → Zgłaszałem w przeszłości wniosek o polską emeryturę–rentę
 Zgłaszałem/ am wniosek o ustalenie kapitału początkowego → Zgłaszałem wniosek o ustalenie kapitału początkowego
 Zgłoszenie dotyczy: 1. Organu uprawnionego do reprezentacji podmiotu 2. Organu… → Zgłoszenie dotyczy: organu do reprezentacji, organu nadzoru lub innych osób
+Zgłoszenie/ zmiana adresu do korespondencji → Zgłoszenie lub zmiana adresu do korespondencji
+Zgłoszenie/ zmiana numeru rachunku bankowego → Zgłoszenie lub zmiana numeru rachunku bankowego
+Zmiana danych identyfi kacyjnych → Zmiana danych identyfikacyjnych
 Zmiana danych identyfi kacyjnych danych identyfi kacyjnych → Zmiana danych identyfikacyjnych
+Zmiana nazwiska/ imienia → Zmiana nazwiska lub imienia
 Zmiany danych oddziału polach przypadku od 8 zaznaczenia do 18 wpisać kwadratu… → Zmiana danych oddziału
 Zmiany danych oddziału przypadku 8 do 18 wpisać zaznaczenia dane dotyczące… → Zmiana danych oddziału
 Zmiany danych osoby zaznaczenia kwadratu 1 należy w polach oznaczonych numerami → Zmiana danych osoby
@@ -2376,14 +3022,22 @@ Zł, w pozostałym zł, art. 33b ust. 8 ustawy18 (część niepotrącona) → Kw
 Złożyłem również inny wniosek o na świadczenie decyzję w tej i czekam sprawie → Złożyłem również inny wniosek o świadczenie i czekam na decyzję w tej sprawie
 Złożyłem również inny wniosek o w świadczenie tej sprawie i czekam na decyzję → Złożyłem również inny wniosek o świadczenie i czekam na decyzję w tej sprawie
 Zśawłą ia cdznczik enidia owwynrio óswknuaowcwzyegpoła tę → Rubryka bez czytelnej nazwy na druku
+a) Czy w okresie ostatnich 5 lat Pan(i) lub osoby, w imieniu których Pan(i) występuje, przebywał(a)/przebywały na teryto → Pobyt w Polsce w okresie ostatnich 5 lat
 a) geboren am (Tag / Monat / Jahr) geboren in → Data urodzenia (dzień / miesiąc / rok), miejsce urodzenia
+a) kraj ostatniego pobytu po wyjeździe z kraju pochodzenia, z uwzględnieniem charakteru i celu pobytu / country of the l → Kraj ostatniego pobytu po wyjeździe z kraju pochodzenia
 an award for a period of disability, sick pay from social insurance or rehabilitation benefits → Świadczenie za okres niezdolności do pracy, zasiłek chorobowy lub świadczenie rehabilitacyjne
 année → Rok
+b) Czy kiedykolwiek wydano wobec Pana(-ni) decyzję zobowiązującą do powrotu do kraju pochodzenia z terytorium → Czy wydano decyzję zobowiązującą do powrotu?
 b) Zeitraum vom – bis Tag / Monat / Jahr – Tag / Monat / Jahr in – nein / nie → Nie
 b) geboren am (Tag / Monat / Jahr) geboren in → Data urodzenia (dzień / miesiąc / rok), miejsce urodzenia
 b) geboren am (Tag / Monat / Jahr) geboren in – ja / tak → Tak
+b) inne (dotyczy języków, w których wnioskodawca jest w stanie swobodnie się porozumieć) / other (applies to the languag → Inne języki, w których wnioskodawca swobodnie się porozumiewa
 b) w ynajem pokoi, mieszkania itp. → Wynajem pokoi, mieszkania itp.
+c) Czy aktualny pobyt na terytorium Rzeczypospolitej Polskiej Pana(-ni) i osób, w imieniu których Pan(i) występuje, jest → Czy aktualny pobyt w Polsce jest legalny?
 c) Zeitraum vom – bis Tag / Monat / Jahr – Tag / Monat / Jahr in – nein / nie → Nie
+c) maszyny, urządzenia, środki transportu nie posiadam posiadam → Maszyny, urządzenia, środki transportu
+c) powiat / region / dystrykt → Powiat, region lub dystrykt
+d) Aktualne lub deklarowane miejsce pobytu na terytorium Rzeczypospolitej Polskiej / The current or declared place of re → Aktualne lub deklarowane miejsce pobytu w Polsce
 do → Do
 do (rok–miesiąc– dzień) → Do (rok–miesiąc– dzień)
 do (rok–miesiąc– dzień) ( ) → Do (rok–miesiąc– dzień) ( )
@@ -2396,9 +3050,15 @@ do/ până la (rok–miesiąc–dzień) (Anul-luna-ziua) → Do (rok–miesiąc�
 drat):  1. złożenie oświadczenia → Złożenie oświadczenia
 el złożenia formularza (zaznaczyć w 1. złożenie deklaracji 2 → Cel złożenia formularza (1. złożenie deklaracji, 2. korekta)
 family pension → Renta rodzinna
+g) numer domu / house h) numer mieszkania → Numer domu i mieszkania
 geboren am (Tag / Monat / Jahr) → Data urodzenia (dzień / miesiąc / rok)
 geboren am (Tag / Monat / Jahr) – ↓ ja tak ↓ → Tak ↓
 geboren am urodzona/-y dnia → Data urodzenia
+h) imię i nazwisko rodowe matki / mother’s → Imię i nazwisko rodowe matki
+i. dane cudzoziemca ubiegającego się o nadanie obywatelstwa → I. Dane cudzoziemca ubiegającego się o nadanie obywatelstwa
+i. dane identyFikacyjne płatnika składek* → I. Dane identyfikacyjne płatnika składek
+i. dane wnioskodawcy → I. Dane wnioskodawcy
+iV. pozostałe inForMacje → IV. Pozostałe informacje
 in der Eigenschaft als Gesetzlicher Vertreter Vormund Betreuer Bevollm → Jako przedstawiciel ustawowy, opiekun, kurator, pełnomocnik
 inne (np. podatek od gier, podatek od niektórych instytucji finansowych, zasady ewidencji i identyfikacji podatników i p → Inne sprawy podatkowe (np. podatek od gier, ewidencja podatników)
 inne, pozwalające uznać, że prowadzi → Inne okoliczności, pozwalające uznać, że podatnik prowadzi działalność
@@ -2423,8 +3083,10 @@ od/ de la (rok–miesiąc–dzień) (Anul-luna-ziua) → Od (rok–miesiąc–dz
 osoba fizyczna [natural person] → Osoba fizyczna
 osobą fizyczną? Jeśli zaznaczono odpowiedź „TAK”, pola o numerach 8 i 9 należy przekreślić. → Czy to osoba fizyczna?
 osób samotnie wychowujących dzieci, a → Dla osób samotnie wychowujących dzieci
+p) przynależność wyznaniowa / religious → Przynależność wyznaniowa
 posiadam po → Miałem w Polsce ośrodek interesów życiowych co najmniej 10 lat
 płatnik/podmiot niebędący osobą fizyczną [tax remitter/entity other than natural person] → Płatnik lub podmiot niebędący osobą fizyczną
+r) adres w kraju poprzedniego zamieszkania (jeżeli kraj poprzedniego zamieszkania jest inny niż kraj pochodzenia) → Adres w kraju poprzedniego zamieszkania
 tak nein → Tak
 użytkowanie wieczyste wraz z budynkami i urządzeniami na użytkowanym gruncie stanowiącymi własność użytkownika wieczyste → Użytkowanie wieczyste wraz z budynkami i urządzeniami na gruncie
 weiblich → Kobieta
@@ -2450,6 +3112,7 @@ złożenie informacji [submitting the information] → Złożenie informacji
 În prezent beneficiez de pensie pentru limită de vîrstă din Moldova/ Pobieram mołdawską emeryturę → Pobieram mołdawską emeryturę
 În prezent beneficiez de pensie pentru limită de vîrstă din Moldova/ Pobieram mołdawską… → Pobieram mołdawskie świadczenie
 Ł ączył nas inny rodzaj więzi niż wymienione wyżej → Łączył nas inny rodzaj więzi niż wymienione wyżej
+Ł. Stosunek do służby wojskowej/ отношение к воинской обязанности → Ł. Stosunek do służby wojskowej
 Łączny ( -na) → Łączny
 Łączny (-na) → Łączny
 Średni przedsiębiorca ≤ pracowników, 50 mln EUR, suma roczny obrót → Średni przedsiębiorca
@@ -2459,11 +3122,14 @@ złożenie informacji [submitting the information] → Złożenie informacji
 Średnie/보통 → Średnie
 Środki pieniężne w Waluta Kwota Miejsce, w którym gotówce znajdują się środki… → Środki pieniężne w gotówce: waluta, kwota, miejsce
 Świadczenia uzupełniającego że dla zamieszkuję osób niezdolnych pod adresem do… → Świadczenie uzupełniające dla osób niezdolnych do samodzielnej egzystencji
+Świadczenia z innych źródeł (kontynuacja) → Świadczenia z innych źródeł
 Świadczenia związane np. z rodzicielstwem świadczenie wychowawcze, świadczenia… → Świadczenia związane z rodzicielstwem (np. świadczenie wychowawcze)
 Świadczenia związane np. z sytuacją zasiłek stały, finansową okresowy, celowy,… → Świadczenia związane z sytuacją finansową (np. zasiłek stały, okresowy, celowy)
 Świadczenia związane np. ze zdrowiem świadczenie pielęgnacyjne, wspierające,… → Świadczenia związane ze zdrowiem (np. świadczenie pielęgnacyjne, wspierające)
 Świadczeniach → Informacje o świadczeniach
 Świadczenie pieniężne przysługujące cywilnym niewidomym oÞ arom działań… → Świadczenie pieniężne dla cywilnych niewidomych ofiar działań wojennych
+Świadczenie proszę przekazywać: / Please provide the beneÞ t → Świadczenie proszę przekazywać
+Świadczenie proszę przekazywać: / Please transfer the beneÞ t → Świadczenie proszę przekazywać
 Świadczenie przedemerytalne instytucję → Świadczenie przedemerytalne – podaj instytucję
 Świadczenie uzupełniające dla egzystencji osób niezdolnych do samodzielnej → Świadczenie uzupełniające dla osób niezdolnych do samodzielnej egzystencji
 Ŝonaty → Żonaty
@@ -2495,6 +3161,7 @@ złożenie informacji [submitting the information] → Złożenie informacji
 Не здійснює трудову діяльність з / nie wykonuje działalności zawodowej od dnia → Nie wykonuje działalności zawodowej od dnia
 Ні / nie → Nie
 Ні/ nie → Nie
+Опис дослідження / opis badania → Opis badania
 Пенсія за вислугу років emerytura za wysługę lat → Emerytura za wysługę lat
 Пенсія по інвалідності renta z tytułu niezdolności do pracy → Renta z tytułu niezdolności do pracy
 Постава: - нормальна, - неправильна (oписати відхилення від норми) / Postawa: -… → Postawa: -…
@@ -2523,13 +3190,19 @@ złożenie informacji [submitting the information] → Złożenie informacji
 • payments as a war widow → Świadczenia dla wdowy wojennej
 • payments for children • superannuation payments → Świadczenia na dzieci, wypłaty z funduszu emerytalnego
 • podawanie fałszywych informacji jest poważnym • wykroczeniem. Centrelink może… → Podawanie fałszywych informacji jest poważnym wykroczeniem
+− miejscowość / city → Miejscowość
+− numer domu / house − numer mieszkania → Numer domu i mieszkania
+□ nie przebywam ani członek mojej rodziny, w tym współmałżonek lub drugi rodzic dziecka/dzieci → Pobyt członków rodziny za granicą
 □ nie/ non □ tak/ oui w zakresie/ pour → □ nie □ tak w zakresie
 □ nie/no □ tak ze względu/yes, in relation to → □ nie □ tak ze względu
+□ przebywam lub członek mojej rodziny, w tym współmałżonek lub drugi rodzic dziecka/dzieci → Pobyt członków rodziny za granicą
+□ zalegalizowanych tablic (tablicy) rejestracyjnych z nowym numerem rejestracyjnym dla pojazdu → Zalegalizowane tablice rejestracyjne z nowym numerem
 ☐☐ Czy dziecko ma prawo do renty po zmarłych rodzicach? → Czy dziecko ma prawo do renty po zmarłych rodzicach?
 ☐☐ Czy dziecko ma prawo do renty po zmarłych rodzicach? Does child have right to pension through deceased parents → Czy dziecko ma prawo do renty po zmarłych rodzicach?
 ☐☐ Czy dziecko ma prawo do renty po zmarłych rodzicach? Does child have right to pension… → Czy dziecko ma prawo do renty po zmarłych rodzicach?
 ☐☐ Czy rodzice dziecka Ŝyją? Are parents of child living → Czy rodzice dziecka żyją?
 ☐☐ Czy rodzice dziecka żyją? → Czy rodzice dziecka żyją?
+❑ Wpis właściciela (współwłaściciela), użytkownika wieczystego (współużytkownika wieczystego), uprawnionego → Wpis właściciela, użytkownika wieczystego lub uprawnionego
 가입자 사망/ Zgon osoby ubezpieczonej → Zgon osoby ubezpieczonej
 국적상실(국외이주)/Zrzeczenie się obywatelstwa koreańskiego (Emigracja z Korei) → Zrzeczenie się obywatelstwa koreańskiego (Emigracja z Korei)
 군복무/Służba wojskowa → Służba wojskowa
@@ -2591,8 +3264,10 @@ złożenie informacji [submitting the information] → Złożenie informacji
 질병/ Choroba → Choroba
 질병/Choroba → Choroba
 한정자 또는 금치산자/Ubezwłasnowolnienie → Ubezwłasnowolnienie
+해당사항에 (x) 표기하시오. / Prosimy o zaznaczenie właściwego punktu (X). → Zaznacz właściwy punkt
 해외송금/ Wypłata za granicę → Wypłata za granicę
 해외체류/Pobyt za granicą → Pobyt za granicą
+ 3. Kartoteka osób pozbawionych wolności oraz poszukiwanych listem gończym → 3. Kartoteka osób pozbawionych wolności oraz poszukiwanych listem gończym
  ester → Ester
 � Inne → Inne
 � Seria i numer aktualnego dowodu osobistego → Seria i numer aktualnego dowodu osobistego

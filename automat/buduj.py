@@ -288,10 +288,7 @@ def dokument(id_, pdf, kat=None, wzorzec=None):
     d = dict(id=id_, nazwa=h["nazwa"], krotko=h["krotko"], kategoria=h["kategoria"], skrot=h.get("skrot", h["nazwa"]), wersja=h["wersja"], kiedy=h["kiedy"], gdzie=h["gdzie"], tryb=h.get("tryb", "druk"), trybOpis=h.get("tryb_opis", "To wzór ułożony w Petencie na podstawie przepisów, a nie druk urzędowy. Sprawdź, czy pasuje do Twojej sytuacji." if h["sposob"] == "wlasny" else ""), uwaga=h.get("uwaga", ""), przygotuj=lista("przygotuj"),
              strona=h["strona"], waznyOd=h.get("wazny_od", ""), waznyDo=h.get("wazny_do", ""), nastepca=h.get("nastepca", ""), razem=lista("razem"), **(dict(dzial=h["dzial"]) if h.get("dzial") else {}), **(dict(zSieci=True) if h.get("zsieci") == "1" else {}), **(dict(wydawca=WLASNY) if h["sposob"] == "wlasny" else {}), kreskuj=h.get("kreskuj") == "1", strony=obrazy(str(pdf), id_, kat or D/"dokumenty", h.get("zsieci") == "1"), pola=poz)
     assert all((T/"dokumenty"/f"{x}.txt").exists() for x in d["razem"]), f"nie ma dokumentu z „razem: {d['razem']}”"
-    import etykiety
-    if d.get("zSieci"): etykiety.dokument(d)
-    else:
-        for p in d["pola"]: p.update({"sek": etykiety.naglowek(p["sek"])} if p.get("sek") else {})
+    import etykiety; (etykiety.dokument if d.get("zSieci") else etykiety.naglowki)(d)
     sprawdz_dok(d); return d, meta
 
 if __name__ == "__main__":

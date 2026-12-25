@@ -6,6 +6,7 @@ from pathlib import Path
 R = Path(__file__).resolve().parent.parent; D = R/"dane"; JEZYKI = ("en", "de", "uk", "ru")
 ZDANIA = re.compile(r'(?<=[.!?…”]) (?=[A-ZĄĆĘŁŃÓŚŹŻ„])'); LICZBA = re.compile(r"\d+(?:[.,]\d+)*")
 PRZED = re.compile(r"^(Tak|Nie|Pytanie|Powód|Zgoda|Zaznacz, jeśli to właściwa odpowiedź na pytanie)(: ?)(.+)$|^(Np\.)( )(.+)$"); NUMER = re.compile(r"^((?:[A-Z]\.)?\d+[.)] ?|\d+\) ?|[a-z]\) ?)(.+)$")
+NAGL = re.compile(r"^((?:(?:[IVX]+|[A-ZŁ])\.(?:\d+\.?)*(?:[A-Z]\.)?|\d+(?:\.\d+)*[.)]?)(?:\s+|(?<=\.)(?=[A-ZŁŚŻ]))(?:[A-Z]\.\s+)?|[☐□❑─—–−]\s*)(.+?)((?:[\s,]*(?:\(?\d+\)|\*+\)?))*)$")      # nagłówki części: „A.3 Dane”, „III. J. Okresy 5)”, „☐ budowa”
 OZDOBY = re.compile(r"^((?:[−•❑*\s]|[A-Za-z]{1,2}\)|[IVX]{1,4}\.(?=\s)|\((?=[^)]*$))*\s*)(.*?)(\s*(?:[└─┴┘_❑*:/(\s]|\.{4,}|…{2,}|(?<=\s)…|\d+(?=[\s└─_:]*$)|(?<=[┘\s])\d+)*)$")
 def slownik():
     s = {}
@@ -30,6 +31,7 @@ def jedno(z, j):
         a, sep, b = (m[1], m[2], m[3]) if m[1] else (m[4], m[5], m[6]); t = jedno(b, j); return None if t is None else S[a][j]+sep+t
     m = NUMER.match(z)
     if m: t = jedno(m[2], j); return None if t is None else m[1]+t
+    if (m := NAGL.match(z)) and (t := jedno(m[2], j)) is not None: return m[1]+t+m[3]
     if m := re.match(r"^(.+), (pozycja|stawka|wiersz|rubryka|dalszy ciąg)(?: (\S+))?$", z):     # rubryki tabel: „Kwota VAT, pozycja 3”
         t = jedno(m[1], j); return None if t is None else f"{t}, {S[m[2]][j]}"+(f" {m[3]}" if m[3] else "")
     if m := re.match(r"^([^:„]{2,45}): (.+)$", z):                # „Najemca: adres”

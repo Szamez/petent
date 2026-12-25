@@ -44,7 +44,8 @@ NAZWY = {r"rzeczypospolitej polskiej": "Rzeczypospolitej Polskiej", r"kart(a|y|�
          r"unii europejskiej": "Unii Europejskiej", r"państwow(y|ego|ym) fundusz(u|em)? rehabilitacji osób niepełnosprawnych": r"Państwow\1 Fundusz\2 Rehabilitacji Osób Niepełnosprawnych", r"skarb(u|em|owi) państwa": r"Skarb\1 Państwa", r"w polsce\b": "w Polsce", r"stan(ów|ach) zjednoczonych": r"Stan\1 Zjednoczonych"}
 
 def naglowek(s):
-    s = jeden(re.sub(r"\s+", " ", re.sub(r"\(cid:\d*\)?|(?:[.…]\s*){4,}|…{2,}|(?<=\s)…+|[_└─┴┘│]{2,}", " ", s)).strip(" ,;:/–-"))
+    s = jeden(re.sub(r"\s+", " ", re.sub(r"\(cid:\d*\)?|(?:[.…]\s*){4,}|…{2,}|(?<=\s)…+|[_└─┴┘│]{2,}|(?:\s_){2,}|(?<=^\d\d\.) \([PFL](?:, [PFL])*\)|(?<=[a-ząćęłńóśźż]{4})\d{1,2}$", " ", s)).strip(" ,;:/–-"))
+    s = re.sub(r"(?:[\s,]*(?:(?<![(\d.-])\d{1,2}\)|\*+\)?))+(?=$|\s/)", "", s)      # odsyłacze do przypisów: „Dane kontaktowe 5)”
     lit = [c for c in s if c.isalpha()]
     if len(lit) > 5 and sum(c.isupper() for c in lit) > .8*len(lit):
         num = re.match(r"(?:[IVX]+\.(?:\d+\.?)+|[A-Z]{1,2}\.|[IVX]+\.?(?=\s)|\d+(?:\.\d+)*[.)]?|[A-Z]\)|\s)*", s)[0]; r = s[len(num):]
@@ -53,15 +54,24 @@ def naglowek(s):
         r = re.sub(r"(^[^\w]*|[.?!] )([^\W\d_])", lambda m: m[1]+m[2].upper(), r); s = num+r
     return jeden(s)
 
+ZBEDNE = set((DOK.parent.parent/"tresc"/"naglowki_zbedne.txt").read_text().splitlines())
+def naglowki(d):
+    """Czyste nagłówki; kawałek zdania albo wers w obcym języku to nie nagłówek, więc rubryka zostaje przy poprzednim."""
+    ost = ""
+    for p in d["pola"]:
+        s = naglowek(sklej(p.get("sek") or "", slowa()) if d.get("zSieci") else p.get("sek") or "")
+        if s and (s in ZBEDNE or re.match(r"[a-ząćęłńóśźż]{2,}|[a-ząćęłńóśźż] |[^\w\s(☐□❑„]*[a-ząćęłńóśźż]{2}", s)): s = ost
+        p["sek"] = s; ost = s or ost
+    return d
+
 def dokument(d):
     mac = any("∏" in p.get("t", "") for p in d["pola"])
     for p in d["pola"]:
         for x in [p, *p.get("op", [])]:
             if isinstance(x.get("o"), str): x["o"] = DWA.get(x["o"]) or re.sub(r"(?<=ytanie: )(.+?)(?=\.?$)", lambda m: jeden(m[1]), re.sub(r"(?<!\.)\.\.$", ".", x["o"]))
             if x.get("t"): x["t"] = jeden(ladnie(jeden(x["t"]), mac=mac))
-        if p.get("sek"): p["sek"] = naglowek(sklej(p["sek"], slowa()))
         if mac and p.get("wz"): p["wz"] = p["wz"].translate(MAC)
-    return d
+    return naglowki(d)
 
 if __name__ == "__main__":
     S = Counter({"wynajem": 9, "brak": 9, "pozostających": 9, "imię": 9, "matki": 9, "w": 99, "kolor": 9, "adres": 9})
@@ -69,5 +79,6 @@ if __name__ == "__main__":
                  "02. (P, L) Nazwa": "02. Nazwa", "Nazwa*)": "Nazwa*)", "Załącza wnioskodawca)": "Załącza wnioskodawca", "a) powiat": "a) powiat", "Imię (imiona)": "Imię (imiona)", "____": "____", "N ieprawidłowe dane": "Nieprawidłowe dane", "Składki (od dnia ….. do …..), wiersz 2": "Składki, wiersz 2", "E) Numer (jeżeli jest)": "E) Numer (jeżeli jest)"}.items(): assert ladnie(a, S) == b, (a, ladnie(a, S))
     assert not DWA.keys() & set(DWA.values()), DWA.keys() & set(DWA.values())
     assert jeden("Nie: Tak/ yes") == "Nie: Tak" and jeden("Kobieta/ female, wiersz 3") == "Kobieta, wiersz 3" and jeden("Adres") == "Adres"
-    for a, b in {"F. PODPIS PODATNIKA (PODATNIKÓW)": "F. Podpis podatnika (podatników)", "7. ZAŁĄCZNIKI": "7. Załączniki", "DANE Z REJESTRU PESEL": "Dane z rejestru PESEL", "WNIOSEK DO ZAKŁADU UBEZPIECZEŃ SPOŁECZNYCH": "Wniosek do Zakładu Ubezpieczeń Społecznych", "Gmina........ Ulica......": "Gmina Ulica", "ENSK": "ENSK", "IV. DANE PŁATNIKA": "IV. Dane płatnika", "III.1 PODPISY OSÓB": "III.1 Podpisy osób"}.items(): assert naglowek(a) == b, (a, naglowek(a), b)
+    for a, b in {"F. PODPIS PODATNIKA (PODATNIKÓW)": "F. Podpis podatnika (podatników)", "7. ZAŁĄCZNIKI": "7. Załączniki", "DANE Z REJESTRU PESEL": "Dane z rejestru PESEL", "WNIOSEK DO ZAKŁADU UBEZPIECZEŃ SPOŁECZNYCH": "Wniosek do Zakładu Ubezpieczeń Społecznych", "Gmina........ Ulica......": "Gmina Ulica", "ENSK": "ENSK", "IV. DANE PŁATNIKA": "IV. Dane płatnika", "III.1 PODPISY OSÓB": "III.1 Podpisy osób", "C.3. Dane kontaktowe 5), 6)": "C.3. Dane kontaktowe", "E.1. Dane dziecka (1)": "E.1. Dane dziecka (1)"}.items(): assert naglowek(a) == b, (a, naglowek(a), b)
+    assert [p.get("sek") for p in naglowki(dict(pola=[dict(sek="I. DANE OSOBY"), dict(sek="oraz podpis"), dict()]))["pola"]] == ["I. Dane osoby", "I. Dane osoby", ""]
     print("OK")
