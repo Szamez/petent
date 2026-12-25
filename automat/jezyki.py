@@ -6,6 +6,7 @@ from pathlib import Path
 R = Path(__file__).resolve().parent.parent; D = R/"dane"; JEZYKI = ("en", "de", "uk", "ru")
 ZDANIA = re.compile(r'(?<=[.!?…”]) (?=[A-ZĄĆĘŁŃÓŚŹŻ„])'); LICZBA = re.compile(r"\d+(?:[.,]\d+)*")
 PRZED = re.compile(r"^(Tak|Nie|Pytanie|Powód|Zgoda|Zaznacz, jeśli to właściwa odpowiedź na pytanie)(: ?)(.+)$|^(Np\.)( )(.+)$"); NUMER = re.compile(r"^((?:[A-Z]\.)?\d+[.)] ?|\d+\) ?|[a-z]\) ?)(.+)$")
+OZDOBY = re.compile(r"^((?:[−•❑*\s]|[A-Za-z]{1,2}\)|[IVX]{1,4}\.(?=\s)|\((?=[^)]*$))*\s*)(.*?)(\s*(?:[└─┴┘_❑*:/(\s]|\.{4,}|…{2,}|(?<=\s)…|\d+(?=[\s└─_:]*$)|(?<=[┘\s])\d+)*)$")
 def slownik():
     s = {}
     for l in (R/"tresc"/"jezyki.txt").read_text().splitlines():
@@ -33,8 +34,12 @@ def jedno(z, j):
         t = jedno(m[1], j); return None if t is None else f"{t}, {S[m[2]][j]}"+(f" {m[3]}" if m[3] else "")
     if m := re.match(r"^([^:„]{2,45}): (.+)$", z):                # „Najemca: adres”
         a, b = jedno(m[1], j), jedno(m[2], j); return None if None in (a, b) else f"{a}: {b}"
-    if " – " in z:
-        t = [jedno(x, j) for x in z.split(" – ")]; return None if None in t else " – ".join(t)
+    for sep in (" – ", " / "):
+        if sep in z: t = [jedno(x, j) for x in z.split(sep)]; return None if None in t else sep.join(t)
+    if (m := OZDOBY.match(z)) and m[2] and m[2] != z:             # „C) powiat”, „− gmina”, „Numer KRS └─┴─┘ #”: tłumaczy sam środek
+        t = jedno(m[2], j); return None if t is None else m[1]+t+m[3]
+    if m := re.match(r"^(.{3,}?) (\([^()]+\)|\[[^\[\]]+\])$", z):      # „Adres (jeżeli jest inny)”
+        a, b = jedno(m[1], j), jedno(m[2][1:-1], j); return None if None in (a, b) else f"{a} {m[2][0]}{b}{m[2][-1]}"
     return None
 def przeloz(s, j):
     t = jedno(s, j)
