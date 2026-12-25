@@ -9,7 +9,7 @@ PRZED = re.compile(r"^(Tak|Nie|Pytanie|Powód|Zgoda|Zaznacz, jeśli to właściw
 def slownik():
     s = {}
     for l in (R/"tresc"/"jezyki.txt").read_text().splitlines():
-        if l.strip(): c = l.split("|"); assert len(c) in (2, 5), l[:120]; s[c[0]] = c[1:] if len(c) == 5 else c[1:]*4      # sam angielski służy też pozostałym językom
+        if l.strip(): c = l.split("|"); assert len(c) in (2, 5), l[:120]; assert len(c) == 5 or c[0] == c[1], "brak de/uk/ru: "+l[:120]; s[c[0]] = c[1:] if len(c) == 5 else c[1:]*4      # dwie kolumny tylko dla nazw bez tłumaczenia
     return s
 S = slownik()
 def male(z): return bool(re.search(r"[a-ząćęłńóśźż]{2}", z))
