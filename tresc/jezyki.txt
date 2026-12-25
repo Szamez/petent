@@ -21187,3 +21187,683 @@ lub występuje konieczność wykonania lewatywy|or an enema is needed|oder ein E
 ma|has|hat|має|имеет
 Majątku Waluta|Assets Currency|Vermögen Währung|Майна Валюта|Имущества Валюта
 Mam|I have|Ich habe|Я маю|У меня есть
+Mam świadomość tego, że|I am aware that|Mir ist bekannt, dass|Я усвідомлюю, що|Я осознаю, что
+Mam/ nie mam* ustalone prawo do emerytury/ renty|I have/ do not have* an established right to a pension|Ich habe/ habe keinen* festgestellten Rentenanspruch|Я маю/ не маю* встановлене право на пенсію|У меня есть/ нет* установленного права на пенсию
+Mam/ nie mam* ustalone prawo do polskiej emerytury/ renty|I have/ do not have* an established right to a Polish pension|Ich habe/ habe keinen* festgestellten polnischen Rentenanspruch|Я маю/ не маю* встановлене право на польську пенсію|У меня есть/ нет* установленного права на польскую пенсию
+Marka (np|Make (e.g|Marke (z. B|Марка (напр|Марка (например
+Matki|Mother's|Der Mutter|Матері|Матери
+Małoletnie dzieci|Minor children|Minderjährige Kinder|Неповнолітні діти|Несовершеннолетние дети
+Małżeństwo lub związek cywilny, podaj datę zawarcia|Marriage or civil union, give the date|Ehe oder Lebenspartnerschaft, Datum angeben|Шлюб або цивільний союз, вкажіть дату укладення|Брак или гражданский союз, укажите дату заключения
+Małżonek jest właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego|The spouse is the owner, co-owner or holder of a farm|Der Ehepartner ist Eigentümer, Miteigentümer oder Besitzer eines Hofs|Чоловік/дружина є власником, співвласником або володільцем сільського господарства|Супруг является собственником, совладельцем или владельцем сельского хозяйства
+Medyczny|Medical|Medizinisch|Медичний|Медицинский
+miasto, prowincja lub stan, państwo|town, province or state, country|Stadt, Provinz oder Bundesstaat, Land|місто, провінція або штат, держава|город, провинция или штат, государство
+Miała|Had (she)|Hatte|Мала|Имела
+Miejsce przyjazdu|Place of arrival|Ankunftsort|Місце приїзду|Место приезда
+Miejsce przylotu lub wylotu|Airport or port of arrival or departure|Ort der Ankunft oder des Abflugs|Місце прильоту або вильоту|Место прилёта или вылета
+Miejsce wyjazdu|Place of departure|Abreiseort|Місце виїзду|Место выезда
+Miejsce wykonania badania|Place of the examination|Untersuchungsort|Місце проведення обстеження|Место проведения обследования
+Miejsce zamieszkania/ państwo|Place of residence/ country|Wohnort/ Staat|Місце проживання/ держава|Место жительства/ государство
+Miejscowość, powiat, region|Town, county, region|Ort, Kreis, Gebiet|Населений пункт, повіт, регіон|Населённый пункт, повят, регион
+Miejscowość, powiat, region, kraj, okres od|Town, county, region, country, period from|Ort, Kreis, Gebiet, Land, Zeitraum ab|Населений пункт, повіт, регіон, країна, період від|Населённый пункт, повят, регион, страна, период с
+Miejscowość/Kod pocztowy|Town/Postal code|Ort/Postleitzahl|Населений пункт/Поштовий індекс|Населённый пункт/Почтовый индекс
+Miesiąc dzień rok|Month day year|Monat Tag Jahr|Місяць день рік|Месяц день год
+Miesiąc następujący po Pana(-i)|Month after your|Monat nach Ihrem|Місяць, наступний після вашого|Месяц, следующий после вашего
+Miesięczną wysokość przychodów brutto|Gross monthly income|Monatliche Bruttoeinnahmen|Щомісячний розмір доходів брутто|Ежемесячный размер доходов брутто
+Mod F|Form Mod F|Formular Mod F|Бланк Mod F|Бланк Mod F (форма)
+Mod PC|Form Mod PC|Formular Mod PC|Бланк Mod PC|Бланк Mod PC (форма)
+Mod PT|Form Mod PT|Formular Mod PT|Бланк Mod PT|Бланк Mod PT (форма)
+Mod R|Form Mod R|Formular Mod R|Бланк Mod R|Бланк Mod R (форма)
+Model (np|Model (e.g|Modell (z. B|Модель (напр|Модель (например
+Mołdawii|Moldova|Moldau|Молдови|Молдовы
+Można to upoważnienie wycofać w każdej chwili|This authorisation can be withdrawn at any time|Die Vollmacht kann jederzeit widerrufen werden|Це уповноваження можна відкликати будь-коли|Это полномочие можно отозвать в любое время
+Mycie, kąpiel całego ciała|Washing, bathing the whole body|Waschen, Baden des ganzen Körpers|Миття, купання всього тіла|Мытьё, купание всего тела
+Mycie, kąpiel całego ciała # =|Washing, bathing the whole body # =|Waschen, Baden des ganzen Körpers # =|Миття, купання всього тіла # =|Мытьё, купание всего тела # =
+Mąż|Husband|Ehemann|Чоловік|Муж
+Męska|Male|Männlich|Чоловіча|Мужской
+Męska żeńska|Male Female|Männlich Weiblich|Чоловіча Жіноча|Мужской Женский
+Mężczyzna cywilny|Man civil|Mann Zivil|Чоловік цивільний|Мужчина гражданский
+Mężczyzna Kobieta|Man Woman|Mann Frau|Чоловік Жінка|Мужчина Женщина
+Na czyje nazwisko otrzymywana jest płatność|In whose name the payment is received|Auf wessen Namen die Zahlung eingeht|На чиє прізвище надходить платіж|На чью фамилию поступает платёж
+na który przekazywane będą Państwo czeki|to which your cheques will be sent|an die Ihre Schecks geschickt werden|на яку вам надсилатимуть чеки|на который вам будут отправлять чеки
+Na przykład|For example|Zum Beispiel|Наприклад|Например
+Na Ukrainie|In Ukraine|In der Ukraine|В Україні|В Украине
+na Ukrainie pomoc pieniężną w związku z czasową niezdolnością do pracy|in Ukraine cash aid for temporary incapacity for work|in der Ukraine Geldhilfe wegen vorübergehender Arbeitsunfähigkeit|в Україні грошову допомогу у зв’язку з тимчасовою непрацездатністю|в Украине денежную помощь в связи с временной нетрудоспособностью
+Na wózku inwalidzkim|In a wheelchair|Im Rollstuhl|На інвалідному візку|В инвалидной коляске
+Nadal pracuję|I still work|Ich arbeite noch|Я досі працюю|Я всё ещё работаю
+Nadal wykonywała|She still did|Sie übte noch aus|Досі виконувала|Всё ещё выполняла
+Nadal wykonywała pracę zarobkową|She was still in paid work|Sie war noch erwerbstätig|Досі виконувала оплачувану роботу|Всё ещё выполняла оплачиваемую работу
+Nadane|Given|Vergeben|Надані|Присвоенные
+Nadmiernie|Excessively|Übermäßig|Надмірно|Чрезмерно
+Należy dołączyć|Must be attached|Beizufügen ist|Слід додати|Следует приложить
+Narządy płciowe|Genitals|Geschlechtsorgane|Статеві органи|Половые органы
+Następujące|Following|Folgende|Наступні|Следующие
+Nazwa badania|Name of the examination|Bezeichnung der Untersuchung|Назва обстеження|Название обследования
+Nazwa banku i oddziału|Name of the bank and branch|Name der Bank und Filiale|Назва банку та відділення|Название банка и отделения
+Nazwa firmy ubezpieczeniowej|Name of the insurance company|Name der Versicherungsgesellschaft|Назва страхової компанії|Название страховой компании
+Nazwa i adres posiadanej nieruchomości|Name and address of the property owned|Bezeichnung und Adresse der eigenen Immobilie|Назва й адреса власної нерухомості|Название и адрес собственной недвижимости
+Nazwa instutycji|Name of the institution|Name der Einrichtung|Назва установи (instytucji)|Название учреждения (instytucji)
+Nazwa instytucji|Name of the institution|Name der Stelle|Назва установи|Название учреждения
+Nazwa instytucji wypłacającej świadczenie|Name of the institution paying the benefit|Name der Stelle, die die Leistung zahlt|Назва установи, що виплачує допомогу|Название учреждения, выплачивающего пособие
+Nazwa instytucji, która przyznała emeryturę-rentę|Name of the institution that granted the pension|Name der Stelle, die die Rente bewilligt hat|Назва установи, яка призначила пенсію|Название учреждения, назначившего пенсию
+Nazwa instytucji, która wypłaciła zasiłek pogrzebowy|Name of the institution that paid the funeral grant|Name der Stelle, die das Sterbegeld gezahlt hat|Назва установи, яка виплатила допомогу на поховання|Название учреждения, выплатившего пособие на погребение
+Nazwa organizacji/firmy|Name of the organisation/company|Name der Organisation/Firma|Назва організації/фірми|Название организации/фирмы
+Nazwa ostatniego pracodawcy|Name of the last employer|Name des letzten Arbeitgebers|Назва останнього роботодавця|Название последнего работодателя
+Nazwa pracodawcy Nazwa stanowiska Powód odejścia|Name of the employer Job title Reason for leaving|Name des Arbeitgebers Bezeichnung der Stelle Austrittsgrund|Назва роботодавця Назва посади Причина звільнення|Название работодателя Название должности Причина ухода
+Nazwa produktu|Product name|Produktname|Назва продукту|Название продукта
+Nazwa stanowiska|Job title|Bezeichnung der Stelle|Назва посади|Название должности
+Nazwa szpitala|Name of the hospital|Name des Krankenhauses|Назва лікарні|Название больницы
+Nazwa szpitala/i lub zakładu/ów|Name of the hospital(s) or facility(ies)|Name des/der Krankenhauses/Krankenhäuser oder Einrichtung(en)|Назва лікарні (лікарень) або закладу (закладів)|Название больницы (больниц) или учреждения (учреждений)
+Nazwa zakładu|Name of the establishment|Name des Betriebs|Назва закладу|Название заведения
+Nazwa zakładu pracy|Name of the workplace|Name des Betriebs (Arbeitsort)|Назва місця роботи|Название места работы
+Nazwa, adres i daty|Name, address and dates|Name, Adresse und Daten|Назва, адреса та дати|Название, адрес и даты
+Nazwiska i imiona Daty urodzenia|Surnames and names Dates of birth|Nachnamen und Vornamen Geburtsdaten|Прізвища та імена Дати народження|Фамилии и имена Даты рождения
+Nazwisko Dane osobowe|Surname Personal details|Nachname Personendaten|Прізвище Персональні дані|Фамилия Персональные данные
+Nazwisko i data urodzenia przedstawiciela firmy|Surname and date of birth of the company's representative|Nachname und Geburtsdatum des Firmenvertreters|Прізвище та дата народження представника фірми|Фамилия и дата рождения представителя фирмы
+Nazwisko i imiona|Surname and names|Nachname und Vornamen|Прізвище та імена|Фамилия и имена
+Nazwisko i imię osoby zmarłej|Surname and name of the deceased|Nachname und Vorname des Verstorbenen|Прізвище та ім’я померлої особи|Фамилия и имя умершего
+Nazwisko i imię upoważnionej osoby|Surname and name of the authorised person|Nachname und Vorname der bevollmächtigten Person|Прізвище та ім’я уповноваженої особи|Фамилия и имя уполномоченного лица
+Nazwisko Imię|Surname Name|Nachname Vorname|Прізвище Ім’я|Фамилия Имя
+Nazwisko Imię i inicjał|Surname Name and initial|Nachname Vorname und Initiale|Прізвище Ім’я та ініціал|Фамилия Имя и инициал
+Nazwisko lekarza|Doctor's surname|Nachname des Arztes|Прізвище лікаря|Фамилия врача
+Nazwisko lokatora|Lodger's surname|Nachname des Untermieters|Прізвище квартиранта|Фамилия квартиранта
+Nazwisko małżonka|Spouse's surname|Nachname des Ehepartners|Прізвище чоловіка/дружини|Фамилия супруга
+Nazwisko nadane przy urodzeniu Imię Data urodzenia|Surname given at birth Name Date of birth|Geburtsname Vorname Geburtsdatum|Прізвище при народженні Ім’я Дата народження|Фамилия при рождении Имя Дата рождения
+Nazwisko ojca Imię|Father's surname Name|Nachname des Vaters Vorname|Прізвище батька Ім’я|Фамилия отца Имя
+Nazwisko posiadacza(y) konta|Surname(s) of the account holder(s)|Nachname(n) des/der Kontoinhaber(s)|Прізвище власника (-ів) рахунку|Фамилия владельца (-ев) счёта
+Nazwisko posiadacza(y) konta Numer konta|Surname(s) of the account holder(s) Account number|Nachname(n) des/der Kontoinhaber(s) Kontonummer|Прізвище власника (-ів) рахунку Номер рахунку|Фамилия владельца (-ев) счёта Номер счёта
+Nazwisko rodowe oraz|Surname at birth and|Geburtsname sowie|Прізвище при народженні та|Фамилия при рождении и
+Nazwisko w chwili urodzenia, jeśli inne|Surname at birth, if different|Nachname bei der Geburt, falls anders|Прізвище на час народження, якщо інше|Фамилия при рождении, если другая
+Nazwisko, imię, imię ojca|Surname, name, father's name|Nachname, Vorname, Vorname des Vaters|Прізвище, ім’я, ім’я батька|Фамилия, имя, имя отца
+Nazwisko, na które otrzymywane są płatności|Surname in which the payments are received|Name, auf den die Zahlungen eingehen|Прізвище, на яке надходять платежі|Фамилия, на которую поступают платежи
+Nazwisko, na które wypłacane są świadczenia|Surname in which the benefits are paid|Name, auf den die Leistungen gezahlt werden|Прізвище, на яке виплачують допомогу|Фамилия, на которую выплачивают пособия
+Nazwisko, na które wypłacono świadczenie|Surname in which the benefit was paid|Name, auf den die Leistung gezahlt wurde|Прізвище, на яке виплачено допомогу|Фамилия, на которую выплачено пособие
+Nałogi|Addictions|Suchtverhalten|Шкідливі звички|Вредные привычки
+Nerwy czaszkowe|Cranial nerves|Hirnnerven|Черепні нерви|Черепные нервы
+Nerwy czaszkowe badanie orientacyjne|Cranial nerves screening examination|Hirnnerven orientierende Untersuchung|Черепні нерви орієнтовне обстеження|Черепные нервы ориентировочное обследование
+Nie było przyznane|Was not granted|Wurde nicht bewilligt|Не було призначено|Не было назначено
+Nie jest|Is not|Ist nicht|Не є|Не является
+nie jest akceptowany Właściciel konta|is not accepted Account holder|wird nicht akzeptiert Kontoinhaber|не приймається Власник рахунку|не принимается Владелец счёта
+Nie jest posiadaczem gospodarstwa rolnego o powierzchni|Is not the holder of a farm with an area of|Ist nicht Besitzer eines Hofs mit einer Fläche von|Не є володільцем сільського господарства площею|Не является владельцем сельского хозяйства площадью
+Nie jestem posiadaczem gospodarstwa rolnego o powierzchni|I am not the holder of a farm with an area of|Ich bin nicht Besitzer eines Hofs mit einer Fläche von|Я не є володільцем сільського господарства площею|Я не являюсь владельцем сельского хозяйства площадью
+Nie ma|Has no|Hat nicht|Не має|Не имеет
+Nie otrzymałem(-am) jeszcze odpowiedzi|I have not had an answer yet|Ich habe noch keine Antwort erhalten|Я ще не отримав (-ла) відповіді|Я ещё не получил (-а) ответа
+Nie podlega|Is not subject to|Unterliegt nicht|Не підлягає|Не подлежит
+Nie podlegała tym ubezpieczeniom|Was not covered by these insurances|War diesen Versicherungen nicht unterstellt|Не підлягала цим видам страхування|Не подлежала этим видам страхования
+Nie Przejdź do|No Go to|Nein Weiter zu|Ні Перейдіть до|Нет Перейдите к
+Nie wiadomo|Not known|Nicht bekannt|Невідомо|Неизвестно
+Nie wpisuj tu nieruchomości|Do not enter property here|Hier keine Immobilie eintragen|Не вписуйте сюди нерухомість|Не вписывайте сюда недвижимость
+Nie wpisuj tu pojazdu, łodzi ani przyczepy|Do not enter a vehicle, boat or trailer here|Hier kein Fahrzeug, Boot oder Anhänger eintragen|Не вписуйте сюди транспорт, човен або причіп|Не вписывайте сюда транспорт, лодку или прицеп
+Nie wykonuje działalności zawodowej|Is not professionally active|Ist nicht erwerbstätig|Не веде професійної діяльності|Не ведёт профессиональной деятельности
+Nie wykonuje działalności zawodowej od dnia|Has not been professionally active since|Ist nicht erwerbstätig seit|Не веде професійної діяльності з дня|Не ведёт профессиональной деятельности с
+Nie wykonywała już pracy zarobkowej|She was no longer in paid work|Sie war nicht mehr erwerbstätig|Уже не виконувала оплачуваної роботи|Уже не выполняла оплачиваемую работу
+Nie wykonywała pracy zarobkowej|She was not in paid work|Sie war nicht erwerbstätig|Не виконувала оплачуваної роботи|Не выполняла оплачиваемую работу
+Nie wypełniaj, jeśli|Do not fill in if|Nicht ausfüllen, falls|Не заповнюйте, якщо|Не заполняйте, если
+Nie ↓|No ↓|Nein ↓|Ні ↓|Нет ↓
+Niedołężne|Clumsy|Unbeholfen|Незграбна|Неуклюжая
+Nieletność|Being a minor|Minderjährigkeit|Неповноліття|Несовершеннолетие
+Niemiecki numer ubezpieczeniowy Znak (o ile znany) Pieczęć wpływu|German insurance number Reference (if known) Receipt stamp|Deutsche Versicherungsnummer Zeichen (falls bekannt) Eingangsstempel|Німецький страховий номер Номер справи (якщо відомий) Штамп надходження|Немецкий страховой номер Номер дела (если известен) Штамп поступления
+Niepowiększone|Not enlarged|Nicht vergrößert|Не збільшені|Не увеличены
+Niezdolności do pracy|Incapacity for work|Arbeitsunfähigkeit|Непрацездатності|Нетрудоспособности
+Niezdolność do pracy w następstwie|Incapacity for work as a result of|Arbeitsunfähigkeit infolge|Непрацездатність унаслідок|Нетрудоспособность вследствие
+niezdolnym do pracy uprawnionym do renty rodzinnej|unable to work and entitled to a survivor's pension|arbeitsunfähig mit Anspruch auf Hinterbliebenenrente|непрацездатним із правом на пенсію у зв’язку з втратою годувальника|нетрудоспособным с правом на пенсию по потере кормильца
+Niezmieniona|Unchanged|Unverändert|Незмінена|Неизменённая
+Niezmienione|Unchanged|Unverändert|Незмінені|Неизменённые
+Nieznacznie ograniczona zdolność do pracy|Slightly limited ability to work|Leicht eingeschränkte Arbeitsfähigkeit|Незначно обмежена працездатність|Незначительно ограниченная трудоспособность
+Notowane na ASX|Listed on the ASX|An der ASX notiert|Торгуються на ASX|Торгуются на ASX
+np. akcja zwyczajna, opcja|e.g. ordinary share, option|z. B. Stammaktie, Option|напр. звичайна акція, опціон|напр. обыкновенная акция, опцион
+np. fundusz inwestycyjny|e.g. investment fund|z. B. Investmentfonds|напр. інвестиційний фонд|напр. инвестиционный фонд
+np. nazwisko po urodzeniu|e.g. surname at birth|z. B. Geburtsname|напр. прізвище після народження|напр. фамилия после рождения
+np. oszczędnościowy, czekowy|e.g. savings, cheque|z. B. Spar-, Scheckkonto|напр. ощадний, чековий|напр. сберегательный, чековый
+np. panieńskie|e.g. maiden|z. B. Mädchenname|напр. дівоче|напр. девичья
+np. zasiłek edukacyjny, renta dla wdowy po kombatancie|e.g. education allowance, pension for a veteran's widow|z. B. Ausbildungsbeihilfe, Rente für Veteranenwitwen|напр. допомога на навчання, пенсія для вдови комбатанта|напр. пособие на обучение, пенсия для вдовы комбатанта
+np. znajomy, kuzyn|e.g. friend, cousin|z. B. Bekannter, Cousin|напр. знайомий, двоюрідний брат|напр. знакомый, двоюродный брат
+np. zrównoważony, nastawiony na wzrost|e.g. balanced, growth|z. B. ausgewogen, wachstumsorientiert|напр. збалансований, орієнтований на зростання|напр. сбалансированный, ориентированный на рост
+Nr ewidencyjny PESEL/ Numer NIP/REGON|PESEL number/ NIP/REGON number|PESEL-Nr./ NIP-/REGON-Nummer|Обліковий № PESEL/ Номер NIP/REGON|Учётный № PESEL/ Номер NIP/REGON
+Nr ubezpieczenia|Insurance No|Versicherungs-Nr|№ страхування|№ страхования
+Numer Centrelink|Centrelink number|Centrelink-Nummer|Номер Centrelink|Номер Centrelink
+Numer Identyfikacyjny Klienta Centrelink|Centrelink Customer Identification Number|Centrelink-Kundenkennnummer|Ідентифікаційний номер клієнта Centrelink|Идентификационный номер клиента Centrelink
+Numer identyfikacyjny na Ukrainie|Identification number in Ukraine|Identifikationsnummer in der Ukraine|Ідентифікаційний номер в Україні|Идентификационный номер в Украине
+Numer identyfikacyjny w|Identification number in|Identifikationsnummer in|Ідентифікаційний номер у|Идентификационный номер в
+Numer identyfikacyjny w Macedonii|Identification number in Macedonia|Identifikationsnummer in Mazedonien|Ідентифікаційний номер у Македонії|Идентификационный номер в Македонии
+Numer kierunkowy|Area code|Vorwahl|Телефонний код|Телефонный код
+Numer klienta Centrelink|Centrelink customer number|Centrelink-Kundennummer|Номер клієнта Centrelink|Номер клиента Centrelink
+Numer konta bankowego|Bank account number|Bankkontonummer|Номер рахунку в банку|Номер счёта в банке
+Numer NIP w Polsce|NIP number in Poland|NIP-Nummer in Polen|Номер NIP у Польщі|Номер NIP в Польше
+Numer NIP/REGON|NIP/REGON number|NIP-/REGON-Nummer|Номер NIP/REGON|Номер NIP/REGON
+Numer polisy|Policy number|Policennummer|Номер поліса|Номер полиса
+Numer polisy, wartość wykupu|Policy number, surrender value|Policennummer, Rückkaufswert|Номер поліса, викупна вартість|Номер полиса, выкупная стоимость
+numer rachunku IBAN|IBAN account number|IBAN-Kontonummer|номер рахунку IBAN|номер счёта IBAN
+Numer referencyjny|Reference number|Referenznummer|Довідковий номер|Справочный номер
+Numer rejestracyjny firmy lub REGON|Company registration number or REGON|Registernummer der Firma oder REGON|Реєстраційний номер фірми або REGON|Регистрационный номер фирмы или REGON
+Numer sprawy w Polsce|Case number in Poland|Aktenzeichen in Polen|Номер справи в Польщі|Номер дела в Польше
+Numer sprawy, instytucja wypłacająca|Case number, paying institution|Aktenzeichen, auszahlende Stelle|Номер справи, установа, що виплачує|Номер дела, выплачивающее учреждение
+Numer tel. komórkowego|Mobile phone number|Handynummer|Номер мобільного телефону|Номер мобильного телефона
+Numer telefonu Poczta|Phone number Post|Telefonnummer Post|Номер телефону Пошта|Номер телефона Почта
+Numer telefonu wraz z numerem kierunkowym|Phone number with area code|Telefonnummer mit Vorwahl|Номер телефону разом із кодом|Номер телефона вместе с кодом
+Numer ubezpieczenia osoby pozostałej przy życiu|Insurance number of the surviving person|Versicherungsnummer des Hinterbliebenen|Страховий номер особи, яка залишилася живою|Страховой номер пережившего лица
+Numer ubezpieczenia społecznego w|Social insurance number in|Sozialversicherungsnummer in|Номер соціального страхування в|Номер социального страхования в
+Numer ubezpieczenia społecznego w Kan|Social insurance number in Canada|Sozialversicherungsnummer in Kanada|Номер соціального страхування в Канаді|Номер социального страхования в Канаде
+Numer ubezpieczenia w Kanadzie|Insurance number in Canada|Versicherungsnummer in Kanada|Страховий номер у Канаді|Страховой номер в Канаде
+Numer ubezpieczenia w Stanach Zjednoczonych|Insurance number in the United States|Versicherungsnummer in den USA|Страховий номер у Сполучених Штатах|Страховой номер в Соединённых Штатах
+Numer ubezpieczenia zdrowotnego|Health insurance number|Krankenversicherungsnummer|Номер медичного страхування|Номер медицинского страхования
+Numer ubezpieczeniowy członka rodziny|Family member's insurance number|Versicherungsnummer des Angehörigen|Страховий номер члена сім’ї|Страховой номер члена семьи
+Numer wewnętrzny|Extension|Durchwahl|Внутрішній номер|Внутренний номер
+numer, ulica, mieszkanie|number, street, flat|Nummer, Straße, Wohnung|номер, вулиця, квартира|номер, улица, квартира
+o ile znany|if known|falls bekannt|якщо відомий (o ile)|если известен (o ile)
+O kulach|On crutches|An Krücken|На милицях|На костылях
+o określonym świadczeniu|with a defined benefit|mit festgelegter Leistung|з визначеною виплатою|с определённой выплатой
+Obciążenie długiem|Debt|Schuldenlast|Боргове навантаження|Долговая нагрузка
+Obecna cena rynkowa majątku|Current market price of the assets|Aktueller Marktpreis des Vermögens|Поточна ринкова ціна майна|Текущая рыночная цена имущества
+Obecna wartość|Current value|Aktueller Wert|Поточна вартість|Текущая стоимость
+Obecna wartość inwestycji|Current value of the investment|Aktueller Wert der Anlage|Поточна вартість інвестиції|Текущая стоимость инвестиции
+Obecna wartość rynkowa|Current market value|Aktueller Marktwert|Поточна ринкова вартість|Текущая рыночная стоимость
+Obecna wartość rynkowa emerytalnych, którymi się zarządza samemu|Current market value of self-managed pension funds|Aktueller Marktwert selbst verwalteter Pensionsfonds|Поточна ринкова вартість пенсійних фондів, якими керуєте самі|Текущая рыночная стоимость пенсионных фондов, которыми управляете сами
+Obecna wartość rynkowa inwestycji|Current market value of the investment|Aktueller Marktwert der Anlage|Поточна ринкова вартість інвестиції|Текущая рыночная стоимость инвестиции
+Obecny adres|Current address|Aktuelle Adresse|Поточна адреса|Текущий адрес
+Obejmuje on|It covers|Er umfasst|Він охоплює|Он включает
+Obligacje i skrypty dłużne|Bonds and debentures|Anleihen und Schuldverschreibungen|Облігації та боргові зобов’язання|Облигации и долговые обязательства
+Obrzęki|Swelling|Ödeme|Набряки|Отёки
+ocieplenie|warmth|Erwärmung|потепління|потепление
+Oczekuję na odpowiedź|I am waiting for an answer|Ich warte auf Antwort|Чекаю на відповідь|Жду ответа
+Od (rok–miesiąc–dzień )|From (year–month–day )|Ab (Jahr–Monat–Tag )|Від (рік–місяць–день )|С (год–месяц–день )
+Od (rok–miesiąc–dzień)|From (year–month–day)|Ab (Jahr–Monat–Tag)|Від (рік–місяць–день)|С (год–месяц–день)
+Od do|From to|Von bis|Від до|С по
+Od kiedy lekarz zna i leczy pacjenta|Since when the doctor has known and treated the patient|Seit wann der Arzt den Patienten kennt und behandelt|Відколи лікар знає та лікує пацієнта|С какого времени врач знает и лечит пациента
+Od kiedy stan zdrowia uniemożliwia pracę|Since when health has made work impossible|Seit wann der Gesundheitszustand die Arbeit verhindert|Відколи стан здоров’я унеможливлює роботу|С какого времени состояние здоровья не позволяет работать
+Od lokatorów zamieszkujących z Państwem?|From lodgers living with you?|Von Untermietern, die bei Ihnen wohnen?|Від квартирантів, які живуть із вами?|От квартирантов, живущих с вами?
+Od rok/miesiąc/dzień|From year/month/day|Ab Jahr/Monat/Tag|Від рік/місяць/день|С год/месяц/день
+Oddawaniem stolca|Bowel movements|Stuhlgang|Випорожненням|Дефекацией
+Oddział|Branch|Zweigstelle|Відділення|Отделение
+Oddzielny formularz|Separate form|Eigenes Formular|Окремий бланк|Отдельный бланк
+Odliczeń|Deductions|Abzüge|Відрахувань|Вычетов
+Odpowiedz na wszystkie pytania o partnera|Answer all the questions about the partner|Beantworte alle Fragen zum Partner|Дайте відповідь на всі питання про партнера|Ответьте на все вопросы о партнёре
+Odrzucił mój wniosek|Rejected my application|Hat meinen Antrag abgelehnt|Відхилив мою заяву|Отклонил моё заявление
+Odszkodowań|Compensation|Entschädigungen|Відшкодувань|Возмещений
+Odwiedzić nasz serwis internetowy pod|Visit our website at|Besuchen Sie unsere Website unter|Відвідайте наш вебсайт за адресою|Посетите наш веб-сайт по адресу
+Odżywienie|Nutrition|Ernährungszustand|Харчування|Питание
+Ogólne informacje dotyczące osoby składającej wniosek|General information about the person applying|Allgemeine Angaben zum Antragsteller|Загальна інформація про особу, яка подає заяву|Общая информация о заявителе
+Ojca|Father's|Des Vaters|Батька|Отца
+Okres małżeństwa|Period of marriage|Ehezeit|Період шлюбу|Период брака
+Okres od - do|Period from - to|Zeitraum von - bis|Період від - до|Период с - по
+Okresy nauki w szkole|Periods of school education|Schulzeiten|Періоди навчання в школі|Периоды учёбы в школе
+Okresy w Niemczech|Periods in Germany|Zeiten in Deutschland|Періоди в Німеччині|Периоды в Германии
+Opiekuna|Guardian|Des Betreuers|Опікуна|Опекуна
+Opiekuna prawnego małoletnich dzieci|Legal guardian of minor children|Des Vormunds minderjähriger Kinder|Законного опікуна неповнолітніх дітей|Законного опекуна несовершеннолетних детей
+Opis majątku|Description of the assets|Beschreibung des Vermögens|Опис майна|Описание имущества
+opisać jakie|describe which|beschreiben, welche|описати які|описать какие
+opisać nieprawidłowości|describe the abnormalities|Auffälligkeiten beschreiben|описати відхилення|описать отклонения
+Opisz krótko swoją pracę|Describe your work briefly|Beschreibe kurz deine Arbeit|Коротко опишіть свою роботу|Кратко опишите свою работу
+Osiedle dla emerytów|Retirement village|Seniorensiedlung|Селище для пенсіонерів|Посёлок для пенсионеров
+Osiągnięcie wieku # lat|Reaching the age of #|Vollendung des # . Lebensjahrs|Досягнення віку # років|Достижение возраста # лет
+Osoba ubezpieczona miała ustalone prawo do polskiej emerytury lub renty|The insured person had an established right to a Polish pension|Die versicherte Person hatte einen festgestellten polnischen Rentenanspruch|Застрахована особа мала встановлене право на польську пенсію|Застрахованное лицо имело установленное право на польскую пенсию
+Osoba upoważniona do uzyskiwania informacji|Person authorised to get information|Auskunftsberechtigte Person|Особа, уповноважена отримувати інформацію|Лицо, уполномоченное получать информацию
+Osoba zmarła|Deceased person|Verstorbene Person|Померла особа|Умерший
+Osoba zmarła była głównym źródłem mojego utrzymania|The deceased was my main source of support|Der Verstorbene war meine Hauptunterhaltsquelle|Померла особа була головним джерелом мого утримання|Умерший был главным источником моего содержания
+Osoby sprawującej opiekę, która nie jest rodzicem|Caring person who is not a parent|Der Betreuungsperson, die kein Elternteil ist|Особи, яка доглядає, але не є одним із батьків|Лица, осуществляющего уход, но не являющегося родителем
+Ostatni adres zamieszkania na Ukrainie|Last home address in Ukraine|Letzte Wohnadresse in der Ukraine|Остання адреса проживання в Україні|Последний адрес проживания в Украине
+Ostatni adres zamieszkania w Mołdawii|Last home address in Moldova|Letzte Wohnadresse in Moldau|Остання адреса проживання в Молдові|Последний адрес проживания в Молдове
+Ostatni dyplom lub ostatni ukończony rok nauki|Last diploma or last completed year of study|Letzter Abschluss oder letztes abgeschlossenes Schuljahr|Останній диплом або останній завершений рік навчання|Последний диплом или последний оконченный год учёбы
+Ostatni odcinek wypłaty|Latest payslip|Letzte Lohnabrechnung|Останній розрахунковий листок|Последний расчётный листок
+Ostatni wykaz informacji dla posiadanych|Latest information list for the held|Letzte Informationsübersicht zu den vorhandenen|Останній перелік інформації щодо наявних|Последний перечень сведений об имеющихся
+Ostatnie badanie lekarskie|Last medical examination|Letzte ärztliche Untersuchung|Останнє медичне обстеження|Последнее медицинское обследование
+Ostatnie dokumenty dotyczące polisy|Latest policy documents|Letzte Unterlagen zur Police|Останні документи щодо поліса|Последние документы по полису
+Ostatnie dokumenty polisy ubezpieczeniowej|Latest insurance policy documents|Letzte Unterlagen der Versicherungspolice|Останні документи страхового поліса|Последние документы страхового полиса
+Ostatnie wyciągi dotyczące akcji notowanych na giełdzie|Latest statements for shares listed on an exchange|Letzte Auszüge zu börsennotierten Aktien|Останні виписки щодо акцій, які торгуються на біржі|Последние выписки по акциям, торгующимся на бирже
+Ostatnie wyciągi dotyczące lokat i funduszy|Latest statements for deposits and funds|Letzte Auszüge zu Einlagen und Fonds|Останні виписки щодо вкладів і фондів|Последние выписки по вкладам и фондам
+Ostatnie wyciągi dotyczące obligacji i skryptów dłużnych|Latest statements for bonds and debentures|Letzte Auszüge zu Anleihen und Schuldverschreibungen|Останні виписки щодо облігацій і боргових зобов’язань|Последние выписки по облигациям и долговым обязательствам
+Ostatnie wyciągi z rachunków bankowych|Latest bank account statements|Letzte Kontoauszüge|Останні виписки з банківських рахунків|Последние выписки по банковским счетам
+Ostatnie wyciągi zawierające szczegóły|Latest statements with details|Letzte Auszüge mit Einzelheiten|Останні виписки з подробицями|Последние выписки с подробностями
+Ostatnio ukończona szkoła lub ostatni zakończony rok nauki|Last school completed or last completed year of study|Zuletzt abgeschlossene Schule oder letztes abgeschlossenes Schuljahr|Остання закінчена школа або останній завершений рік навчання|Последняя оконченная школа или последний завершённый год учёбы
+Otrzymywany przez|Received by|Bezogen von|Отримує|Получает
+Oznaczenie produktu finansowego w Australii|Name of the financial product in Australia|Bezeichnung des Finanzprodukts in Australien|Позначення фінансового продукту в Австралії|Обозначение финансового продукта в Австралии
+ośrodek rehabilitacji, gabinet fizjoterapii|rehabilitation centre, physiotherapy practice|Rehazentrum, Physiotherapiepraxis|реабілітаційний центр, кабінет фізіотерапії|реабилитационный центр, кабинет физиотерапии
+Oświadczam, że podane informacje są prawdziwe|I declare that the information given is true|Ich erkläre, dass die Angaben wahr sind|Заявляю, що надана інформація правдива|Заявляю, что предоставленная информация достоверна
+Oświadczenia wnioskodawcy|Applicant's statements|Erklärungen des Antragstellers|Заяви заявника|Заявления заявителя
+Oświadczenie lekarza, nazwisko|Doctor's statement, surname|Erklärung des Arztes, Nachname|Заява лікаря, прізвище|Заявление врача, фамилия
+Oświadczenie lekarza, nazwisko, imię, numer uprawnień|Doctor's statement, surname, name, licence number|Erklärung des Arztes, Nachname, Vorname, Zulassungsnummer|Заява лікаря, прізвище, ім’я, номер ліцензії|Заявление врача, фамилия, имя, номер лицензии
+Oświadczenie wnioskodawcy|Applicant's statement|Erklärung des Antragstellers|Заява заявника|Заявление заявителя
+Oświadczenie wnioskodawcy zgodne z prawdą|Applicant's truthful statement|Wahrheitsgemäße Erklärung des Antragstellers|Правдива заява заявника|Достоверное заявление заявителя
+Pan|Mr|Herr|Пан|Господин
+Pan % Pani/Pana Udział|You % Your share|Sie % Ihr Anteil|Ви % Ваша частка|Вы % Ваша доля
+Pan Pani/Pana|You Your|Sie Ihr|Ви Ваш|Вы Ваш
+Pana(-i) data urodzenia Miasto Prowincja lub stan Państwo|Your date of birth Town Province or state Country|Ihr Geburtsdatum Stadt Provinz oder Bundesstaat Land|Ваша дата народження Місто Провінція або штат Держава|Ваша дата рождения Город Провинция или штат Государство
+Pana(-i) data urodzenia Pana(-i) numer ubezpieczenia społecznego w Kanadzie|Your date of birth Your social insurance number in Canada|Ihr Geburtsdatum Ihre Sozialversicherungsnummer in Kanada|Ваша дата народження Ваш номер соціального страхування в Канаді|Ваша дата рождения Ваш номер социального страхования в Канаде
+Pana(-i) imię|Your name|Ihr Vorname|Ваше ім’я|Ваше имя
+Pana(-i) nazwisko|Your surname|Ihr Nachname|Ваше прізвище|Ваша фамилия
+Pana(-i) numer ubezpieczenia społecznego w Kanadzie|Your social insurance number in Canada|Ihre Sozialversicherungsnummer in Kanada|Ваш номер соціального страхування в Канаді|Ваш номер социального страхования в Канаде
+Pani|Mrs/Ms|Frau|Пані|Госпожа
+Pani/Pan|You|Sie|Ви (Pani/Pan)|Вы
+Pani/Pana|Your|Ihr|Ваш|Ваш (Pani/Pana)
+Pani/Pana % Udział ORAZ|Your % Share AND|Ihr % Anteil UND|Ваша % Частка ТА|Ваша % Доля И
+Pani/Pana adres do korespondencji|Your correspondence address|Ihre Postanschrift|Ваша адреса для листування|Ваш адрес для переписки
+Pani/Pana numer|Your number|Ihre Nummer|Ваш номер|Ваш номер (Pani/Pana)
+Pani/Pana numer identyfikacyjny|Your identification number|Ihre Identifikationsnummer|Ваш ідентифікаційний номер|Ваш идентификационный номер
+Pani/Pana ORAZ|Your AND|Ihr UND|Ваш ТА|Ваш И
+Pani/Pana stały adres|Your permanent address|Ihre feste Adresse|Ваша постійна адреса|Ваш постоянный адрес
+Pani/Pana Udział|Your share|Ihr Anteil|Ваша Частка|Ваша Доля
+Panią/Pana|You|Sie|Вас|Вас (Panią/Pana)
+Partner w więzieniu|Partner in prison|Partner in Haft|Партнер у в’язниці|Партнёр в тюрьме
+Partnera/ki|Partner's|Des Partners/der Partnerin|Партнера/партнерки|Партнёра/партнёрши
+PESEL Numer PESEL|PESEL PESEL number|PESEL PESEL-Nummer|PESEL Номер PESEL|PESEL Номер PESEL
+Pełne nazwisko lekarza|Doctor's full surname|Vollständiger Name des Arztes|Повне прізвище лікаря|Полная фамилия врача
+Pełnomocnika|Representative|Des Bevollmächtigten|Представника|Представителя
+Pełny etat|Full-time|Vollzeit|Повна ставка|Полная ставка
+Pieczęć|Seal|Siegel|Печатка|Печать
+Pieczęć # Data|Seal # Date|Siegel # Datum|Печатка # Дата|Печать # Дата
+Pierwsze badanie lekarskie|First medical examination|Erste ärztliche Untersuchung|Перше медичне обстеження|Первое медицинское обследование
+Pierwsze dziecko|First child|Erstes Kind|Перша дитина|Первый ребёнок
+Po przyznaniu australijskiej emerytury trzeba otworzyć odpowiedni rachunek|After an Australian pension is granted, a suitable account must be opened|Nach Bewilligung der australischen Rente ist ein passendes Konto zu eröffnen|Після призначення австралійської пенсії треба відкрити відповідний рахунок|После назначения австралийской пенсии нужно открыть соответствующий счёт
+Po rozwiązaniu związku cywilnego|After the civil union was dissolved|Nach Auflösung der Lebenspartnerschaft|Після розірвання цивільного союзу|После расторжения гражданского союза
+Pobieram emeryturę|I receive a retirement pension|Ich beziehe Altersrente|Я отримую пенсію за віком|Я получаю пенсию по старости
+Pobieram emeryturę, rentę, świadczenie przedemerytalne lub rentę socjalną|I receive a pension, pre-retirement benefit or social pension|Ich beziehe eine Rente, Vorruhestandsleistung oder Sozialrente|Я отримую пенсію, передпенсійну виплату або соціальну пенсію|Я получаю пенсию, предпенсионную выплату или социальную пенсию
+Pobieram mołdawską emeryturę|I receive a Moldovan pension|Ich beziehe eine moldauische Altersrente|Я отримую молдовську пенсію|Я получаю молдавскую пенсию
+Pobieram mołdawską rentę z tytułu niezdolności do pracy|I receive a Moldovan incapacity pension|Ich beziehe eine moldauische Erwerbsminderungsrente|Я отримую молдовську пенсію за непрацездатністю|Я получаю молдавскую пенсию по нетрудоспособности
+Pobieranej emerytury lub renty|The pension received|Der bezogenen Rente|Отримуваної пенсії|Получаемой пенсии
+Pobieranie emerytury/renty w Polsce|Receiving a pension in Poland|Rentenbezug in Polen|Отримання пенсії в Польщі|Получение пенсии в Польше
+Pobyt w więzieniu|Time in prison|Haftaufenthalt|Перебування у в’язниці|Пребывание в тюрьме
+Pobyt za granicą|Stay abroad|Auslandsaufenthalt|Перебування за кордоном|Пребывание за границей
+Początek płatności|Start of the payments|Beginn der Zahlung|Початок виплати|Начало выплаты
+Początek wypłaty emerytury|Start of the pension payment|Beginn der Rentenzahlung|Початок виплати пенсії|Начало выплаты пенсии
+Pod-klasa wizy|Visa subclass|Visum-Unterklasse|Підклас візи|Подкласс визы
+Podaj charakter zawodu lub pracy|Give the nature of the occupation or work|Gib die Art des Berufs oder der Arbeit an|Укажіть характер професії або роботи|Укажите характер профессии или работы
+Podaj dane, nazwisko|Give the details, surname|Gib die Daten an, Nachname|Укажіть дані, прізвище|Укажите данные, фамилия
+Podaj datę, od której nastąpi rozwiązanie stosunku pracy|Give the date the employment will end|Gib das Datum des Endes des Arbeitsverhältnisses an|Укажіть дату, з якої буде розірвано трудові відносини|Укажите дату, с которой будут расторгнуты трудовые отношения
+Podaj dawkę i częstotliwość|Give the dose and frequency|Gib Dosis und Häufigkeit an|Укажіть дозу та частоту|Укажите дозу и частоту
+Podaj jaki|Say which|Gib an, welcher|Укажіть який|Укажите какой
+Podaj każdy przyjazd do Australii i wyjazd z niej|Give every arrival in and departure from Australia|Gib jede Einreise nach und Ausreise aus Australien an|Укажіть кожен приїзд до Австралії та виїзд з неї|Укажите каждый въезд в Австралию и выезд из неё
+Podaj kolejno|Give in turn|Gib nacheinander an|Укажіть по черзі|Укажите по очереди
+Podaj następujące dane osoby zmarłej|Give the following details of the deceased|Gib folgende Daten des Verstorbenen an|Укажіть такі дані померлої особи|Укажите следующие данные умершего
+Podaj pełny numer, razem z numerem kraju i kierunkowym|Give the full number with the country and area code|Gib die volle Nummer mit Landes- und Ortsvorwahl an|Укажіть повний номер разом із кодом країни та міста|Укажите полный номер вместе с кодом страны и города
+Podaj szczegóły|Give details|Gib Einzelheiten an|Укажіть подробиці|Укажите подробности
+Podaj szczegóły na następnej stronie|Give details on the next page|Gib Einzelheiten auf der nächsten Seite an|Укажіть подробиці на наступній сторінці|Укажите подробности на следующей странице
+podaj szczegóły poniżej|give details below|gib unten Einzelheiten an|укажіть подробиці нижче|укажите подробности ниже
+Podaj szczegóły wszystkich rachunków bankowych|Give details of all bank accounts|Gib Einzelheiten zu allen Bankkonten an|Укажіть подробиці всіх банківських рахунків|Укажите подробности всех банковских счетов
+Podaj, jeśli znasz, kto prowadzi sprawy tej osoby|Say who manages this person's affairs, if you know|Gib an, wer die Angelegenheiten dieser Person regelt, falls bekannt|Укажіть, якщо знаєте, хто веде справи цієї особи|Укажите, если знаете, кто ведёт дела этого лица
+Podawanie fałszywych informacji jest poważnym • wykroczeniem|Giving false information is a serious • offence|Falsche Angaben sind ein ernstes • Vergehen|Надання неправдивої інформації є серйозним • порушенням|Предоставление ложной информации является серьёзным • нарушением
+podać jakie|give which|angeben, welche|вказати які|указать какие
+Podać rodzaj i reakcję|Give the type and reaction|Art und Reaktion angeben|Укажіть вид і реакцію|Укажите вид и реакцию
+Podać szczegółowe dane poniżej|Give details below|Einzelheiten unten angeben|Укажіть докладні дані нижче|Укажите подробные данные ниже
+Podać szczegóły na następnej stronie|Give details on the next page|Einzelheiten auf der nächsten Seite angeben|Укажіть деталі на наступній сторінці|Укажите детали на следующей странице
+Podlega|Is subject to|Unterliegt|Підлягає|Подлежит
+Podlega ubezpieczeniu społecznemu rolników|Is subject to farmers' social insurance|Unterliegt der Sozialversicherung der Landwirte|Підлягає соціальному страхуванню фермерів|Подлежит социальному страхованию фермеров
+Podlegam|I am subject to|Ich unterliege|Я підлягаю|Я подлежу
+Podlegam/ nie podlegam* ubezpieczeniu|I am/ am not* subject to insurance|Ich bin/ bin nicht* versicherungspflichtig|Я підлягаю/ не підлягаю* страхуванню|Я подлежу/ не подлежу* страхованию
+Podlegała|Was subject to|Unterlag|Підлягала|Подлежала
+Podlegała/ nie podlegała* ubezpieczeniu|Was/ was not* subject to insurance|War/ war nicht* versicherungspflichtig|Підлягала/ не підлягала* страхуванню|Подлежала/ не подлежала* страхованию
+Podpis klienta|Customer's signature|Unterschrift des Kunden|Підпис клієнта|Подпись клиента
+Podpis lekarza, data|Doctor's signature, date|Unterschrift des Arztes, Datum|Підпис лікаря, дата|Подпись врача, дата
+Podpis osoby ubezpieczonej/składającej wniosek|Signature of the insured person/applicant|Unterschrift der versicherten Person/des Antragstellers|Підпис застрахованої особи/заявника|Подпись застрахованного лица/заявителя
+Podpis partnera|Partner's signature|Unterschrift des Partners|Підпис партнера|Подпись партнёра
+Podpis urzędnika Centrelink|Signature of the Centrelink officer|Unterschrift des Centrelink-Mitarbeiters|Підпис службовця Centrelink|Подпись служащего Centrelink
+Podpis X|Signature X|Unterschrift X|Підпис X|Подпись X
+Podstawa do|Base to|Grundlage bis|База до|База по
+Podstawa od|Base from|Grundlage ab|База від|База с
+Podstawa wymiaru składek według prawa polskiego|Contribution base under Polish law|Bemessungsgrundlage nach polnischem Recht|База нарахування внесків за польським правом|База начисления взносов по польскому праву
+Podstawa wymiaru składek z faktycznego okresu ubezpieczenia|Contribution base for the actual insurance period|Bemessungsgrundlage für die tatsächliche Versicherungszeit|База нарахування внесків за фактичний період страхування|База начисления взносов за фактический период страхования
+Podsumowanie|Summary|Zusammenfassung|Підсумок|Итог
+Polski numer identyfikacyjny|Polish identification number|Polnische Identifikationsnummer|Польський ідентифікаційний номер|Польский идентификационный номер
+Polski numer PESEL,|Polish PESEL number,|Polnische PESEL-Nummer,|Польський номер PESEL,|Польский номер PESEL,
+Pomocy przy wykonywaniu czynności osobistych|Help with personal activities|Hilfe bei persönlichen Verrichtungen|Допомоги в особистому догляді|Помощи в личном уходе
+Ponowne małżeństwo zawarto dnia|Remarried on|Wiederheirat am|Повторний шлюб укладено дня|Повторный брак заключён
+Poprzednie nazwiska|Previous surnames|Frühere Nachnamen|Попередні прізвища|Прежние фамилии
+Poruszania się w mieszkaniu|Moving around the flat|Fortbewegung in der Wohnung|Пересування по житлу|Передвижения по жилью
+Poruszanie się po powierzchniach płaskich # = , <|Moving on flat surfaces # = , <|Fortbewegung auf ebenen Flächen # = , <|Пересування рівною поверхнею # = , <|Передвижение по ровной поверхности # = , <
+Postawa|Posture|Körperhaltung|Постава|Осанка
+Potrzebuje pomocy, ale część czynności może wykonać bez pomocy|Needs help but can do some of it without help|Braucht Hilfe, kann aber einen Teil allein|Потребує допомоги, але частину може зробити сам|Нуждается в помощи, но часть может сделать сам
+powiat, kraj|county, country|Kreis, Land|повіт, країна|повят, страна
+Powiększone|Enlarged|Vergrößert|Збільшені|Увеличенные
+Powolne|Slow|Langsam|Повільні|Медленные
+Powód odejścia|Reason for leaving|Austrittsgrund|Причина звільнення|Причина ухода
+Powód/y przyjęcia|Reason(s) for admission|Grund/Gründe der Aufnahme|Причина (-и) госпіталізації|Причина (-ы) госпитализации
+Położonego w Polsce, w Kanadzie lub w innym państwie|Located in Poland, Canada or another country|In Polen, Kanada oder einem anderen Staat|Розташованого в Польщі, Канаді або іншій державі|Расположенного в Польше, Канаде или другом государстве
+Położonego w Polsce, w Mołdawii lub w innym państwie|Located in Poland, Moldova or another country|In Polen, Moldau oder einem anderen Staat|Розташованого в Польщі, Молдові або іншій державі|Расположенного в Польше, Молдове или другом государстве
+Praca na własny rachunek, służba wojskowa, okresy bez pracy, wychowywanie dzieci|Self-employment, military service, periods without work, raising children|Selbstständigkeit, Wehrdienst, Zeiten ohne Arbeit, Kindererziehung|Самозайнятість, військова служба, періоди без роботи, виховання дітей|Самозанятость, военная служба, периоды без работы, воспитание детей
+Prawa do emerytury–renty|Right to a pension|Rentenanspruch|Права на пенсію|Права на пенсию
+Prawidłowa|Normal|Normal|Нормальна|Нормальная
+Prawidłowe|Normal|Normal|Нормальні|Нормальные
+Prawidłowy|Normal|Normal|Нормальний|Нормальный
+prawidłowy, - nieprawidłowości|normal, - abnormalities|normal, - Auffälligkeiten|нормальний, - відхилення|нормальный, - отклонения
+Prawo do jednorazowego odszkodowania jest|The right to a one-off compensation is|Der Anspruch auf eine einmalige Entschädigung wird|Право на одноразове відшкодування|Право на единовременное возмещение
+Prosimy dołączyć najnowsze dokumenty z Wysokość świadczenia|Please attach the latest documents on the benefit amount|Bitte neueste Unterlagen zur Höhe der Leistung beifügen|Додайте найновіші документи про розмір виплати|Приложите новейшие документы о размере выплаты
+Prosimy podać dane swojego Nazwisko|Please give details of your Surname|Bitte Daten angeben zu Ihrem Nachname|Укажіть дані свого Прізвище|Укажите данные своего Фамилия
+Prosimy wymienić wszystkie ważne|Please list all important|Bitte alle wichtigen aufzählen|Перелічіть усі важливі|Перечислите все важные
+Proszę|Please|Bitte|Прошу|Прошу (Proszę)
+Proszę dołączyć ostatni(e) wyciąg(i) wyszczególniające Pani/Pana pakiet akcji|Please attach the latest statement(s) showing your share package|Bitte letzte(n) Auszug/Auszüge zu Ihrem Aktienpaket beifügen|Додайте останню (-і) виписку (-и) щодо вашого пакета акцій|Приложите последнюю (-ие) выписку (-и) по вашему пакету акций
+Proszę dołączyć wszystkie posiadane dokumenty!|Please attach all the documents you have!|Bitte alle vorhandenen Unterlagen beifügen!|Додайте всі наявні документи!|Приложите все имеющиеся документы!
+Proszę krótko opisać Pana(-i) pracę|Please describe your work briefly|Bitte Ihre Arbeit kurz beschreiben|Коротко опишіть вашу роботу|Кратко опишите вашу работу
+Proszę nie zapomnieć wypełnić i podpisać części #|Please remember to fill in and sign part #|Bitte Teil # ausfüllen und unterschreiben|Не забудьте заповнити та підписати частину #|Не забудьте заполнить и подписать часть #
+Proszę o obliczenie emerytury według nowych zasad|I ask to calculate the pension under the new rules|Ich beantrage die Berechnung der Rente nach neuen Regeln|Прошу обчислити пенсію за новими правилами|Прошу рассчитать пенсию по новым правилам
+Proszę o wypłacenie zasiłku pogrzebowego po zmarłym w dniu|Please pay the funeral grant for the person who died on|Ich beantrage Sterbegeld für den Verstorbenen, gestorben am|Прошу виплатити допомогу на поховання померлого дня|Прошу выплатить пособие на погребение умершего (дата)
+Proszę o wypłatę zasiłku pogrzebowego na rachunek bankowy o numerze|Please pay the funeral grant to the bank account number|Bitte das Sterbegeld auf das Bankkonto zahlen, Nummer|Прошу виплатити допомогу на поховання на банківський рахунок номер|Прошу выплатить пособие на погребение на банковский счёт номер
+proszę podkreślić imię używane|please underline the name you use|bitte Rufnamen unterstreichen|підкресліть ім’я, яким користуєтеся|подчеркните имя, которым пользуетесь
+Proszę wpisać numer kanadyjskiego ubezpieczenia społecznego osoby zmarłej|Please enter the deceased person's Canadian social insurance number|Bitte die kanadische Sozialversicherungsnummer des Verstorbenen eintragen|Впишіть канадський номер соціального страхування померлої особи|Впишите канадский номер социального страхования умершего
+Proszę wpisać numer sprawy|Please enter the case number|Bitte das Aktenzeichen eintragen|Впишіть номер справи|Впишите номер дела
+Proszę wpisać numer ubezpieczenia społecznego w|Please enter the social insurance number in|Bitte die Sozialversicherungsnummer eintragen in|Впишіть номер соціального страхування в|Впишите номер социального страхования в
+Proszę wpisać numer ubezpieczenia społecznego w Kanadzie|Please enter the social insurance number in Canada|Bitte die Sozialversicherungsnummer in Kanada eintragen|Впишіть номер соціального страхування в Канаді|Впишите номер социального страхования в Канаде
+Prowincja|Province|Provinz|Провінція|Провинция
+Prowincja lub stan|Province or state|Provinz oder Bundesstaat|Провінція або штат|Провинция или штат
+Prowincja lub terytorium|Province or territory|Provinz oder Territorium|Провінція або територія|Провинция или территория
+Prośba o informacje|Request for information|Bitte um Auskunft|Запит інформації|Запрос информации
+Przebyte zabiegi operacyjne|Past operations|Frühere Operationen|Перенесені операції|Перенесённые операции
+Przebywałem/am za granicą w podanych poniżej okresach|I stayed abroad in the periods below|Ich war in den unten genannten Zeiträumen im Ausland|Я перебував (-ла) за кордоном у вказані нижче періоди|Я находился (-ась) за границей в указанные ниже периоды
+Przeciętną podstawę wymiaru|Average base|Durchschnittliche Bemessungsgrundlage|Середню базу нарахування|Среднюю базу начисления
+Przeciętną podstawę wymiaru składki na ubezpieczenie|Average base for the insurance contribution|Durchschnittliche Bemessungsgrundlage des Versicherungsbeitrags|Середню базу нарахування внеску на страхування|Среднюю базу начисления взноса на страхование
+Przeciętną podstawę wymiaru składki na ubezpieczenie społeczne|Average base for the social insurance contribution|Durchschnittliche Bemessungsgrundlage des Sozialversicherungsbeitrags|Середню базу нарахування внеску на соціальне страхування|Среднюю базу начисления взноса на социальное страхование
+Przeczytaj to przed odpowiedzią na następne pytania|Read this before answering the next questions|Lies dies, bevor du die nächsten Fragen beantwortest|Прочитайте це, перш ніж відповідати на наступні питання|Прочитайте это, прежде чем отвечать на следующие вопросы
+Przeczytaj to przed odpowiedzią na pytanie|Read this before answering the question|Lies dies, bevor du die Frage beantwortest|Прочитайте це, перш ніж відповідати на питання|Прочитайте это, прежде чем отвечать на вопрос
+Przedmiot|Item|Gegenstand|Предмет|Предмет (Przedmiot)
+Przedstawiciela prawnego|Legal representative|Des Rechtsvertreters|Юридичного представника|Юридического представителя
+Przejdź do|Go to|Weiter zu|Перейдіть до|Перейдите к
+Przejdź do części|Go to part|Weiter zu Teil|Перейдіть до частини|Перейдите к части
+Przejdź do następnego pytania|Go to the next question|Weiter zur nächsten Frage|Перейдіть до наступного питання|Перейдите к следующему вопросу
+Przy urodzeniu, jeśli różne|At birth, if different|Bei der Geburt, falls anders|При народженні, якщо інше|При рождении, если отличается
+Przybliżona|Approximate|Ungefähr|Приблизна|Приблизительная
+Przybliżona data|Approximate date|Ungefähres Datum|Приблизна дата|Приблизительная дата
+Przybliżona data Powód|Approximate date Reason|Ungefähres Datum Grund|Приблизна дата Причина|Приблизительная дата Причина
+Przyjazd|Arrival|Ankunft|Приїзд|Приезд
+Przyjmowania pokarmów|Eating|Nahrungsaufnahme|Приймання їжі|Приёма пищи
+Przyjął mój wniosek|Accepted my application|Hat meinen Antrag angenommen|Прийняв мою заяву|Принял моё заявление
+Przyjęcia Rok Miesiąc Dzień|Admission Year Month Day|Aufnahme Jahr Monat Tag|Прийняття Рік Місяць День|Приёма Год Месяц День
+Przypuszczalna data zgonu|Presumed date of death|Vermutliches Todesdatum|Ймовірна дата смерті|Предполагаемая дата смерти
+Przypuszczalne miejsce|Presumed place|Vermutlicher Ort|Ймовірне місце|Предполагаемое место
+Przyznanie świadczeń emerytalnych|Granting of pension benefits|Bewilligung von Rentenleistungen|Призначення пенсійних виплат|Назначение пенсионных выплат
+Pytania, by upewnić się czy wymagane są dodatkowe|Questions to check whether additional ones are needed|Fragen, ob zusätzliche nötig sind|Питання, щоб перевірити, чи потрібні додаткові|Вопросы, чтобы проверить, нужны ли дополнительные
+Płatności dla wdowy po poległym żołnierzu • Odszkodowania wojenne|Payments for the widow of a fallen soldier • War compensation|Zahlungen für die Witwe eines gefallenen Soldaten • Kriegsentschädigungen|Виплати для вдови загиблого солдата • Воєнні відшкодування|Выплаты для вдовы погибшего солдата • Военные возмещения
+Płeć K/M|Sex F/M|Geschlecht W/M|Стать Ж/Ч|Пол Ж/М
+Płeć partnera/ki|Partner's sex|Geschlecht des Partners/der Partnerin|Стать партнера/партнерки|Пол партнёра/партнёрши
+Płeć, data urodzenia|Sex, date of birth|Geschlecht, Geburtsdatum|Стать, дата народження|Пол, дата рождения
+Płeć, nazwisko|Sex, surname|Geschlecht, Nachname|Стать, прізвище|Пол, фамилия
+Rachunek zysków i strat oraz zeznanie podatkowe|Profit and loss account and tax return|Gewinn- und Verlustrechnung und Steuererklärung|Звіт про прибутки та збитки і податкова декларація|Отчёт о прибылях и убытках и налоговая декларация
+Rachunki bankowe|Bank accounts|Bankkonten|Банківські рахунки|Банковские счета
+Raport medyczny|Medical report|Ärztlicher Bericht|Медичний звіт|Медицинский отчёт
+Refundacja ryczałtowa|Lump-sum refund|Pauschale Rückerstattung|Одноразове відшкодування (ryczałt)|Единовременное возмещение (ryczałt)
+Rent|Annuities|Renten|Рент|Рент (rent)
+Renta kapitałowa|Annuity|Kapitalrente|Капітальна рента|Капитальная рента
+Renta natychmiastowa z przeniesionych środków|Immediate annuity from transferred funds|Sofortrente aus übertragenen Mitteln|Негайна рента з переведених коштів|Немедленная рента из переведённых средств
+Renta rodzinna, podaj dane o zamieszkaniu zmarłego partnera w Australii|Survivor's pension, give the deceased partner's residence in Australia|Hinterbliebenenrente, Wohnsitz des verstorbenen Partners in Australien angeben|Пенсія у зв’язку з втратою годувальника, вкажіть дані про проживання померлого партнера в Австралії|Пенсия по потере кормильца, укажите данные о проживании умершего партнёра в Австралии
+Renta z tytułu niezdolności do pracy spowodowanej wypadkiem przy pracy lub chorobą zawodową|Incapacity pension caused by an accident at work or occupational disease|Erwerbsminderungsrente wegen Arbeitsunfall oder Berufskrankheit|Пенсія за непрацездатністю через нещасний випадок на роботі або професійне захворювання|Пенсия по нетрудоспособности из-за несчастного случая на работе или профзаболевания
+renta z tytułu niezdolności do pracy, renta inwalidzka, renta socjalna|incapacity pension, invalidity pension, social pension|Erwerbsminderungsrente, Invalidenrente, Sozialrente|пенсія за непрацездатністю, пенсія за інвалідністю, соціальна пенсія|пенсия по нетрудоспособности, пенсия по инвалидности, социальная пенсия
+Renty inwalidzkiej|Invalidity pension|Invalidenrente|Пенсії за інвалідністю|Пенсии по инвалидности
+Renty rolniczej z tytułu niezdolności do pracy|Farmer's incapacity pension|Landwirtschaftlichen Erwerbsminderungsrente|Сільськогосподарської пенсії за непрацездатністю|Сельскохозяйственной пенсии по нетрудоспособности
+Renty z tytułu niezdolności do pracy spowodowanej|Pension for incapacity for work caused by|Rente wegen Erwerbsminderung durch|Пенсії за непрацездатністю, спричиненою|Пенсии по нетрудоспособности, вызванной
+Rentę proszę przekazywać na rachunek bankowy o numerze|Please pay the disability pension to the bank account number|Bitte die Invalidenrente auf das Bankkonto überweisen, Nummer|Пенсію (rentę) прошу переказувати на банківський рахунок номер|Пенсию (rentę) прошу перечислять на банковский счёт номер
+rentę socjalną|social pension|Sozialrente|соціальну пенсію|социальную пенсию
+Rocznie|Yearly|Jährlich|Щорічно|Ежегодно
+Rodzaj działalności na własny rachunek|Type of self-employment|Art der Selbstständigkeit|Вид самостійної діяльності|Вид самостоятельной деятельности
+Rodzaj i liczba akcji|Type and number of shares|Art und Anzahl der Aktien|Вид і кількість акцій|Вид и количество акций
+Rodzaj jednorazowej płatności|Type of one-off payment|Art der Einmalzahlung|Вид одноразового платежу|Вид единовременного платежа
+Rodzaj konta|Account type|Kontoart|Вид рахунку|Вид счёта
+Rodzaj nazwiska|Type of surname|Art des Nachnamens|Вид прізвища|Вид фамилии
+Rodzaj pracy na własny rachunek|Type of self-employed work|Art der selbstständigen Arbeit|Вид роботи на себе|Вид работы на себя
+Rodzaj produktu/opcji|Type of product/option|Art des Produkts/der Option|Вид продукту/опції|Вид продукта/опции
+Rodzaj prześladowania|Type of persecution|Art der Verfolgung|Вид переслідування|Вид преследования
+Rodzaj przychodów|Type of income|Art der Einnahmen|Вид доходів|Вид доходов
+Rodzaj płatności|Type of payment|Zahlungsart|Вид платежу|Вид платежа
+Rodzaj udziału/inwestycji|Type of share/investment|Art des Anteils/der Anlage|Вид частки/інвестиції|Вид доли/инвестиции
+Rodzaj udziału/inwestycji (np. akcja zwyczajna, opcja) Kod ASX|Type of share/investment (e.g. ordinary share, option) ASX code|Art des Anteils/der Anlage (z. B. Stammaktie, Option) ASX-Code|Вид частки/інвестиції (напр. звичайна акція, опціон) Код ASX|Вид доли/инвестиции (напр. обыкновенная акция, опцион) Код ASX
+Rodzaj udziałów|Type of shares|Art der Anteile|Вид часток|Вид долей
+Rodzinnej|Family|Familien-|Сімейної|Семейной
+rok - miesiąc|year - month|Jahr - Monat|рік - місяць|год - месяц
+Rok miesiąc|Year month|Jahr Monat|Рік місяць|Год месяц
+Rok Miesiąc Dzień|Year Month Day|Jahr Monat Tag|Рік Місяць День|Год Месяц День
+Rok urodzenia|Year of birth|Geburtsjahr|Рік народження|Год рождения
+rok)|year)|Jahr)|рік)|год)
+rok), miejsce pobytu|year), place of stay|Jahr), Aufenthaltsort|рік), місце перебування|год), место пребывания
+rok), miejsce pracy, pracodawca|year), workplace, employer|Jahr), Arbeitsort, Arbeitgeber|рік), місце роботи, роботодавець|год), место работы, работодатель
+rok), miejsce urodzenia|year), place of birth|Jahr), Geburtsort|рік), місце народження|год), место рождения
+rok), rodzaj prześladowania|year), type of persecution|Jahr), Art der Verfolgung|рік), вид переслідування|год), вид преследования
+rok), w|year), in|Jahr), in|рік), в|год), в
+rok, miesiąc, dzień|year, month, day|Jahr, Monat, Tag|рік, місяць, день|год, месяц, день
+Rok/miesiąc/dzień rok/miesiąc/dzień|Year/month/day year/month/day|Jahr/Monat/Tag Jahr/Monat/Tag|Рік/місяць/день рік/місяць/день|Год/месяц/день год/месяц/день
+Rolniczą chorobą zawodową|Agricultural occupational disease|Landwirtschaftliche Berufskrankheit|Сільськогосподарським професійним захворюванням|Сельскохозяйственным профзаболеванием
+Rozpoznanie dodatkowo ICD|Diagnosis with ICD|Diagnose mit ICD|Діагноз додатково ICD|Диагноз дополнительно ICD
+Rozumiem, że|I understand that|Ich verstehe, dass|Я розумію, що|Я понимаю, что
+Rozwiedziony/a|Divorced|Geschieden|Розлучений/-а|Разведён (-а)
+Rozwinięta prawidłowo|Normally developed|Normal entwickelt|Розвинена нормально|Развита нормально
+rozwiązaniu związku cywilnego|dissolution of the civil union|Auflösung der Lebenspartnerschaft|розірванні цивільного союзу|расторжении гражданского союза
+Rozwodnik|Divorced man|Geschiedener Mann|Розлучений|Разведённый
+Rozwód lub rozwiązanie związku cywilnego, podaj datę|Divorce or dissolution of the civil union, give the date|Scheidung oder Auflösung der Lebenspartnerschaft, Datum angeben|Розлучення або розірвання цивільного союзу, вкажіть дату|Развод или расторжение гражданского союза, укажите дату
+Rubryka na stronie # z|Field on page # of|Feld auf Seite # von|Рубрика на сторінці # з|Графа на странице # из
+Rzeczy osobiste obejmują|Personal belongings include|Zu den persönlichen Sachen gehören|Особисті речі охоплюють|Личные вещи включают
+SAAQ, towarzystwo ubezpieczeniowe lub szpital, podaj nazwę|SAAQ, insurance company or hospital, give the name|SAAQ, Versicherung oder Krankenhaus, Namen angeben|SAAQ, страхова компанія або лікарня, вкажіть назву|SAAQ, страховая компания или больница, укажите название
+Saldo konta|Account balance|Kontostand|Залишок на рахунку|Остаток на счёте
+Schorzenia onkologiczne|Cancers|Krebserkrankungen|Онкологічні захворювання|Онкологические заболевания
+Serce|Heart|Herz|Серце|Сердце
+Sine|Blue (cyanotic)|Bläulich|Синюшні|Синюшные
+Sinica|Cyanosis|Zyanose|Ціаноз|Цианоз
+Skala depresji Becka|Beck Depression Inventory|Beck-Depressionsskala|Шкала депресії Бека|Шкала депрессии Бека
+Skóra|Skin|Haut|Шкіра|Кожа
+Skąpo|Poorly|Schwach|Скудно|Скудно (Skąpo)
+Składam wniosek o przekazanie środków z OFE przez ZUS na dochody budżetu państwa|I apply to transfer funds from OFE through ZUS to the state budget|Ich beantrage die Übertragung der OFE-Mittel über ZUS in den Staatshaushalt|Прошу переказати кошти з OFE через ZUS до доходів держбюджету|Прошу перевести средства из OFE через ZUS в доходы госбюджета
+Spadkobierca|Heir|Erbe|Спадкоємець|Наследник
+Specjalista|Specialist|Facharzt|Спеціаліст|Специалист
+Specjalizacja|Specialisation|Fachrichtung|Спеціалізація|Специализация
+Sprawny|Fit|Beweglich|Справний|Исправный
+Stan psychiczny|Mental state|Psychischer Zustand|Психічний стан|Психическое состояние
+Stan świadomości|State of consciousness|Bewusstseinslage|Стан свідомості|Состояние сознания
+Statek lub linia lotnicza|Ship or airline|Schiff oder Fluggesellschaft|Судно або авіалінія|Судно или авиалиния
+Stał(a) się Pan(i) niepełnosprawny(-a)?|Did you become disabled?|Sind Sie behindert geworden?|Чи отримали ви інвалідність?|Получили ли вы инвалидность?
+Stałe zamieszkanie|Permanent residence|Ständiger Wohnsitz|Постійне проживання|Постоянное проживание
+Stopień pokrewieństwa lub powinowactwa osoby zmarłej w stosunku do wnioskodawcy|The deceased person's kinship or affinity to the applicant|Verwandtschafts- oder Schwägerschaftsgrad des Verstorbenen zum Antragsteller|Ступінь спорідненості або свояцтва померлої особи із заявником|Степень родства или свойства умершего с заявителем
+Stopień pokrewieństwa z osobą ubezpieczoną|Degree of kinship with the insured person|Verwandtschaftsgrad zur versicherten Person|Ступінь спорідненості із застрахованою особою|Степень родства с застрахованным лицом
+Stopień pokrewieństwa ze zmarłym|Degree of kinship with the deceased|Verwandtschaftsgrad zum Verstorbenen|Ступінь спорідненості з померлим|Степень родства с умершим
+Stopień pokrewieństwa, data urodzenia, całkowita niezdolność do pracy|Degree of kinship, date of birth, total incapacity for work|Verwandtschaftsgrad, Geburtsdatum, volle Arbeitsunfähigkeit|Ступінь спорідненості, дата народження, повна непрацездатність|Степень родства, дата рождения, полная нетрудоспособность
+Stosunek pokrewieństwa|Kinship|Verwandtschaftsverhältnis|Споріднення|Родство
+Stosunek upoważnionej osoby do Pani/Pana|The authorised person's relationship to you|Verhältnis der bevollmächtigten Person zu Ihnen|Ким вам доводиться уповноважена особа|Кем вам приходится уполномоченное лицо
+Studia magisterskie|Master's degree|Masterstudium|Магістратура|Магистратура
+Suma otrzymana za dany przedmiot|Amount received for the item|Für den Gegenstand erhaltener Betrag|Сума, отримана за цей предмет|Сумма, полученная за этот предмет
+Suma otrzymana za dany przedmiot Waluta|Amount received for the item Currency|Für den Gegenstand erhaltener Betrag Währung|Сума, отримана за цей предмет Валюта|Сумма, полученная за этот предмет Валюта
+Suma pobierana za|Amount charged for|Betrag, der verlangt wird für|Сума, що стягується за|Сумма, взимаемая за
+Suma pobierana za wynajem lub wyżywienie|Amount charged for rent or board|Betrag für Miete oder Verpflegung|Сума, що стягується за найм або харчування|Сумма, взимаемая за наём или питание
+Swobodne|Free|Frei|Вільні|Свободные
+Swojego (i partnera/ki) majątku ruchomego i rzeczy osobistych?|Your (and your partner's) movables and personal belongings?|Ihrer (und des Partners) beweglichen Sachen und persönlichen Gegenstände?|Свого (і партнера) рухомого майна та особистих речей?|Своего (и партнёра) движимого имущества и личных вещей?
+Szacunkowa wartość rynkowa netto majątku|Estimated net market value of the assets|Geschätzter Nettomarktwert des Vermögens|Орієнтовна ринкова вартість майна нетто|Оценочная рыночная стоимость имущества нетто
+Szczegóły wpisać w następnej kolumnie|Enter details in the next column|Einzelheiten in die nächste Spalte eintragen|Подробиці впишіть у наступній колонці|Подробности впишите в следующей колонке
+Szmer oddechowy|Breath sounds|Atemgeräusch|Дихальний шум|Дыхательный шум
+Szyja|Neck|Hals|Шия|Шея
+Słabe|Weak|Schwach|Слабкі|Слабые
+Słuch|Hearing|Gehör|Слух|Слух (Słuch)
+Służba wojskowa, okresy bez pracy, wychowywanie dzieci|Military service, periods without work, raising children|Wehrdienst, Zeiten ohne Arbeit, Kindererziehung|Військова служба, періоди без роботи, виховання дітей|Военная служба, периоды без работы, воспитание детей
+Tak Jeżeli tak, proszę podać|Yes If yes, please give|Ja Falls ja, bitte angeben|Так Якщо так, вкажіть|Да Если да, укажите
+Tak Jeżeli tak, proszę podać jakie|Yes If yes, please say which|Ja Falls ja, bitte angeben, welche|Так Якщо так, вкажіть які|Да Если да, укажите какие
+Tak Jeżeli “Tak”, kwota zarobków|Yes If “Yes”, amount of earnings|Ja Falls „Ja“, Höhe des Verdiensts|Так Якщо «Так», сума заробітку|Да Если «Да», сумма заработка
+Tak Jeżeli “Tak”, należy podać kwotę otrzymanej rekompensaty odszkodowania|Yes If “Yes”, give the amount of compensation received|Ja Falls „Ja“, Höhe der erhaltenen Entschädigung angeben|Так Якщо «Так», вкажіть суму отриманого відшкодування|Да Если «Да», укажите сумму полученного возмещения
+Tak podać|Yes give|Ja angeben|Так вказати|Да указать
+Tak Podać szczegółowe dane poniżej|Yes Give details below|Ja Einzelheiten unten angeben|Так Укажіть докладні дані нижче|Да Укажите подробные данные ниже
+Tak podać, w jaki sposób|Yes say how|Ja angeben, wie|Так вказати, яким чином|Да указать, каким образом
+Tak Przejdź do następnego pytania|Yes Go to the next question|Ja Weiter zur nächsten Frage|Так Перейдіть до наступного питання|Да Перейдите к следующему вопросу
+Tak Szczegóły wpisać w następnej kolumnie|Yes Enter details in the next column|Ja Einzelheiten in die nächste Spalte eintragen|Так Подробиці впишіть у наступній колонці|Да Подробности впишите в следующей колонке
+Tak tak|Yes yes|Ja ja|Так так|Да да
+Tak w zakresie|Yes in the area of|Ja im Bereich|Так у сфері|Да в сфере
+Tak ze względu|Yes due to|Ja wegen|Так через|Да из-за
+Telefon domowy|Home phone|Telefon privat|Домашній телефон|Домашний телефон
+Telefon, numer wewnętrzny|Phone, extension|Telefon, Durchwahl|Телефон, внутрішній номер|Телефон, внутренний номер
+Ten formularz|This form|Dieses Formular|Цей бланк|Этот бланк
+Tkanka podskórna|Subcutaneous tissue|Unterhautgewebe|Підшкірна тканина|Подкожная ткань
+Towarzystwo ubezpieczeniowe, podaj nazwę|Insurance company, give the name|Versicherungsgesellschaft, Namen angeben|Страхова компанія, вкажіть назву|Страховая компания, укажите название
+Tożsamość ustalono na podstawie|Identity was established on the basis of|Identität festgestellt anhand|Особу встановлено на підставі|Личность установлена на основании
+Tożsamość ustalono na podstawie dowodu osobistego lub paszportu|Identity was established on the basis of an identity card or passport|Identität festgestellt anhand Personalausweis oder Reisepass|Особу встановлено на підставі посвідчення особи або паспорта|Личность установлена на основании удостоверения личности или паспорта
+Tożsamość ustalono na podstawie dowodu osobistego lub paszportu, numer|Identity was established on the basis of an identity card or passport, number|Identität festgestellt anhand Personalausweis oder Reisepass, Nummer|Особу встановлено на підставі посвідчення особи або паспорта, номер|Личность установлена на основании удостоверения личности или паспорта, номер
+Tożsamość ustalono na podstawie dowodu osobistego/paszportu seria|Identity was established on the basis of an identity card/passport series|Identität festgestellt anhand Personalausweis/Reisepass Serie|Особу встановлено на підставі посвідчення особи/паспорта серія|Личность установлена на основании удостоверения личности/паспорта серия
+Trzeba wypełnić i dołączyć formularz dotyczący funduszu powierniczego|Fill in and attach the trust form|Formular zum Treuhandfonds ausfüllen und beifügen|Треба заповнити та додати бланк щодо довірчого фонду|Нужно заполнить и приложить бланк о доверительном фонде
+Trzeba wypełnić i dołączyć formularz dotyczący nieruchomości|Fill in and attach the property form|Formular zur Immobilie ausfüllen und beifügen|Треба заповнити та додати бланк щодо нерухомості|Нужно заполнить и приложить бланк о недвижимости
+Trzeba wypełnić i dołączyć formularz dotyczący odszkodowań|Fill in and attach the compensation form|Formular zu Entschädigungen ausfüllen und beifügen|Треба заповнити та додати бланк щодо відшкодувань|Нужно заполнить и приложить бланк о возмещениях
+Trzeba wypełnić i dołączyć formularz dotyczący spółki prywatnej|Fill in and attach the private company form|Formular zur privaten Gesellschaft ausfüllen und beifügen|Треба заповнити та додати бланк щодо приватної компанії|Нужно заполнить и приложить бланк о частной компании
+Trzecie dziecko|Third child|Drittes Kind|Третя дитина|Третий ребёнок
+Twój|Your|Dein|Твій|Твой
+Twój wniosek o rentę rozpatrzy|Your pension application will be examined by|Deinen Rentenantrag prüft|Вашу заяву про пенсію розгляне|Ваше заявление о пенсии рассмотрит
+Twój wniosek w KRUS rozpatrzy|Your application at KRUS will be examined by|Deinen Antrag bei KRUS prüft|Вашу заяву в KRUS розгляне|Ваше заявление в KRUS рассмотрит
+Twój wniosek w ZUS rozpatrzy|Your application at ZUS will be examined by|Deinen Antrag bei ZUS prüft|Вашу заяву в ZUS розгляне|Ваше заявление в ZUS рассмотрит
+Tygodniowo|Weekly|Wöchentlich|Щотижня|Еженедельно
+tylko do banku koreańskiego|only to a Korean bank|nur an eine koreanische Bank|лише до корейського банку|только в корейский банк
+Tytuł Nazwisko i imię|Title Surname and name|Titel Nachname und Vorname|Титул Прізвище та ім’я|Титул Фамилия и имя
+Tytuł, imię i nazwisko|Title, name and surname|Titel, Vor- und Nachname|Титул, ім’я та прізвище|Титул, имя и фамилия
+Ubezwłasnowolnienie|Legal incapacitation|Entmündigung|Визнання недієздатним|Признание недееспособным
+Uczę się|I am in education|Ich gehe zur Schule|Я навчаюся|Я учусь
+Udział|Share|Anteil|Частка|Доля
+udział partnera/ki|partner's share|Anteil des Partners/der Partnerin|частка партнера/партнерки|доля партнёра/партнёрши
+Udział Twój i partnera|Your and your partner's share|Dein Anteil und der des Partners|Частка ваша та партнера|Доля ваша и партнёра
+Udzielona przez|Granted by|Gewährt von|Надана через|Предоставленная через
+Ulica/Numer|Street/Number|Straße/Nummer|Вулиця/Номер|Улица/Номер
+Upoważniam|I authorise|Ich bevollmächtige|Я уповноважую|Я уполномочиваю
+Upoważniam (imię i nazwisko lekarza|I authorise (doctor's name and surname|Ich bevollmächtige (Vor- und Nachname des Arztes|Я уповноважую (ім’я та прізвище лікаря|Я уполномочиваю (имя и фамилия врача
+Uraz|Injury|Verletzung|Травма|Травма (Uraz)
+Urodzone dnia|Born on|Geboren am|Народжені дня|Рождённые (дата)
+Urząd odszkodowawczy|Compensation office|Entschädigungsbehörde|Установа з відшкодувань|Учреждение по возмещениям
+Urząd odszkodowawczy, Jewish Claims Conference, ministerstwo|Compensation office, Jewish Claims Conference, ministry|Entschädigungsbehörde, Jewish Claims Conference, Ministerium|Установа з відшкодувань, Jewish Claims Conference, міністерство|Учреждение по возмещениям, Jewish Claims Conference, министерство
+Usługi|Services|Dienstleistungen|Послуги|Услуги
+Utrudniony|Difficult|Erschwert|Утруднена|Затруднённая
+Utrzymywania|Maintaining|Aufrechterhaltung|Утримування|Поддержания
+Utrzymywania higieny osobistej|Keeping personal hygiene|Körperpflege|Дотримання особистої гігієни|Соблюдения личной гигиены
+Uwaga|Note|Hinweis|Увага|Внимание
+Uwagi lub komentarze|Remarks or comments|Anmerkungen oder Kommentare|Зауваження або коментарі|Замечания или комментарии
+Uwzględnij dochód z napiwków|Include income from tips|Trinkgelder einbeziehen|Урахуйте дохід від чайових|Учтите доход от чаевых
+Uwzględnij świadczenia emerytalne|Include pension benefits|Rentenleistungen einbeziehen|Урахуйте пенсійні виплати|Учтите пенсионные выплаты
+Uznana|Recognised|Anerkannt|Визнана|Признанная
+Uzyskana suma|Amount received|Erhaltener Betrag|Отримана сума|Полученная сумма
+W części; pozostałe koszty zostały pokryte przez|In part; the other costs were covered by|Teilweise; die übrigen Kosten trug|Частково; інші витрати покрив|Частично; остальные расходы покрыл
+W dniu zgonu osoba ubezpieczona|On the day of death the insured person|Am Todestag war die versicherte Person|На день смерті застрахована особа|В день смерти застрахованное лицо
+W domu|At home|Zu Hause|Удома|Дома
+W granicach normy|Within normal limits|Im Normbereich|У межах норми|В пределах нормы
+W jakim kraju się Pani/Pan urodził(a)?|In what country were you born?|In welchem Land sind Sie geboren?|У якій країні ви народилися?|В какой стране вы родились?
+W których gettach osoba ubezpieczona przebywała przymusowo?|In which ghettos was the insured person held?|In welchen Ghettos hielt sich die versicherte Person zwangsweise auf?|У яких гетто застрахована особа перебувала примусово?|В каких гетто застрахованное лицо находилось принудительно?
+W Polsce, na Ukrainie lub w innym państwie|In Poland, Ukraine or another country|In Polen, der Ukraine oder einem anderen Staat|У Польщі, Україні або іншій державі|В Польше, Украине или другом государстве
+W Polsce, w Australii lub w innym państwie|In Poland, Australia or another country|In Polen, Australien oder einem anderen Staat|У Польщі, Австралії або іншій державі|В Польше, Австралии или другом государстве
+W Polsce, w Kanadzie lub w innym państwie|In Poland, Canada or another country|In Polen, Kanada oder einem anderen Staat|У Польщі, Канаді або іншій державі|В Польше, Канаде или другом государстве
+W Polsce, w Korei lub w innym państwie|In Poland, Korea or another country|In Polen, Korea oder einem anderen Staat|У Польщі, Кореї або іншій державі|В Польше, Корее или другом государстве
+W Polsce, w Mołdawii lub w innym państwie|In Poland, Moldova or another country|In Polen, Moldau oder einem anderen Staat|У Польщі, Молдові або іншій державі|В Польше, Молдове или другом государстве
+W Polsce, w Stanach Zjednoczonych lub w innym państwie|In Poland, the United States or another country|In Polen, den USA oder einem anderen Staat|У Польщі, Сполучених Штатах або іншій державі|В Польше, Соединённых Штатах или другом государстве
+W prawnej separacji|Legally separated|Gesetzlich getrennt|У юридичній сепарації|В юридическом разлучении
+W prawnej separacji W związku cywilnym Po rozwiązaniu związku cywilnego|Legally separated In a civil union After the civil union was dissolved|Gesetzlich getrennt In Lebenspartnerschaft Nach Auflösung der Lebenspartnerschaft|У юридичній сепарації У цивільному союзі Після розірвання цивільного союзу|В юридическом разлучении В гражданском союзе После расторжения гражданского союза
+W wysokim stopniu ograniczona zdolność do pracy|Highly limited ability to work|Stark eingeschränkte Arbeitsfähigkeit|Значною мірою обмежена працездатність|В высокой степени ограниченная трудоспособность
+W zaniku|Disappearing|Schwindend|Зникають|Исчезающие
+w załączeniu, napięcie mięśniowe, niezborność|attached, muscle tone, ataxia|beigefügt, Muskeltonus, Ataxie|у додатку, м’язовий тонус, атаксія|в приложении, мышечный тонус, атаксия
+W związku cywilnym|In a civil union|In eingetragener Lebenspartnerschaft|У цивільному союзі|В гражданском союзе
+Waga|Weight|Gewicht|Вага|Вес
+Waga Tętno|Weight Pulse|Gewicht Puls|Вага Пульс|Вес Пульс
+Waluta dla|Currency for|Währung für|Валюта для|Валюта для (Waluta)
+Waluta płatności|Payment currency|Zahlungswährung|Валюта платежу|Валюта платежа
+Waluta, własność|Currency, ownership|Währung, Eigentum|Валюта, власність|Валюта, собственность
+Wartość wykupu|Surrender value|Rückkaufswert|Викупна вартість|Выкупная стоимость
+Warunki|Conditions|Bedingungen|Умови|Условия
+Wchodzenie i schodzenie po schodach|Going up and down stairs|Treppensteigen|Підйом і спуск по сходах|Подъём и спуск по ступеням
+Większa pomoc (w jedną, dwie osoby, fizyczna), może siedzieć|More help (one, two people, physical), can sit|Mehr Hilfe (eine, zwei Personen, körperlich), kann sitzen|Більша допомога (одна, дві особи, фізична), може сидіти|Большая помощь (один, два человека, физическая), может сидеть
+Wniosek o polską emeryturę lub rentę z tytułu niezdolności do pracy|Application for a Polish retirement or incapacity pension|Antrag auf polnische Alters- oder Erwerbsminderungsrente|Заява про польську пенсію за віком або за непрацездатністю|Заявление о польской пенсии по старости или нетрудоспособности
+Wniosek o rentę dla pozostałego przy życiu małżonka|Application for a surviving spouse's pension|Antrag auf Rente für den überlebenden Ehepartner|Заява про пенсію для вдівця або вдови|Заявление о пенсии для пережившего супруга
+Wniosek o rentę sierocą|Application for an orphan's pension|Antrag auf Waisenrente|Заява про пенсію для сироти|Заявление о пенсии для сироты
+Wniosek o świadczenie z tytułu niezdolności do pracy|Application for an incapacity benefit|Antrag auf Leistung wegen Arbeitsunfähigkeit|Заява про виплату у зв’язку з непрацездатністю|Заявление о выплате по нетрудоспособности
+Wniosek o świadczenie z tytułu śmierci|Application for a death benefit|Antrag auf Leistung im Todesfall|Заява про виплату у зв’язку зі смертю|Заявление о выплате в связи со смертью
+Wniosek rozpatrzy|The application will be examined by|Den Antrag prüft|Заяву розгляне|Заявление рассмотрит
+Wniosek rozpatrzy jednostka ZUS|The application will be examined by a ZUS unit|Den Antrag prüft eine ZUS-Stelle|Заяву розгляне відділення ZUS|Заявление рассмотрит отделение ZUS
+Wniosek złożono dnia|The application was filed on|Der Antrag wurde gestellt am|Заяву подано дня|Заявление подано
+Wnioskodawcy|Applicant's|Des Antragstellers|Заявника|Заявителя
+Wnoszę o przekazanie środków zgromadzonych na rachunku w OFE|I apply to transfer the funds held in the OFE account|Ich beantrage die Übertragung der Mittel auf dem OFE-Konto|Прошу переказати кошти, накопичені на рахунку в OFE|Прошу перевести средства, накопленные на счёте в OFE
+Wolny/a|Single|Ledig|Неодружений/-а|Не в браке
+Wspólność małżeńska istniała do śmierci małżonka|The marriage lasted until the spouse's death|Die Ehegemeinschaft bestand bis zum Tod des Ehepartners|Подружжя жило разом до смерті чоловіка/дружини|Супружеская общность длилась до смерти супруга
+Współpraca osoby badanej przy badaniu|Cooperation of the person during the examination|Mitarbeit der untersuchten Person|Співпраця обстежуваної особи під час обстеження|Сотрудничество обследуемого при обследовании
+Wszelkie inne imiona i nazwiska|Any other names and surnames|Alle anderen Vor- und Nachnamen|Усі інші імена та прізвища|Все другие имена и фамилии
+Wszelkie inne imiona i nazwiska pod którymi Twój partner był znany|Any other names and surnames your partner was known by|Alle anderen Namen, unter denen dein Partner bekannt war|Усі інші імена та прізвища, під якими був відомий ваш партнер|Все другие имена и фамилии, под которыми был известен ваш партнёр
+Wszelkie inne imiona i nazwiska, pod którymi byłeś znany|Any other names and surnames you were known by|Alle anderen Namen, unter denen du bekannt warst|Усі інші імена та прізвища, під якими були відомі ви|Все другие имена и фамилии, под которыми были известны вы
+Wychowuję dziecko osoby zmarłej w wieku do # lat lub do # lat, jeśli się uczy|I am raising the deceased person's child under # or under # if in school|Ich erziehe ein Kind des Verstorbenen unter # Jahren oder unter # Jahren, falls es zur Schule geht|Я виховую дитину померлої особи віком до # років або до # років, якщо вона навчається|Я воспитываю ребёнка умершего в возрасте до # лет или до # лет, если он учится
+Wyciąg ze szczegółami pożyczek|Statement with loan details|Auszug mit Einzelheiten zu Darlehen|Виписка з подробицями позик|Выписка с подробностями займов
+Wykonawca testamentu|Executor of the will|Testamentsvollstrecker|Виконавець заповіту|Исполнитель завещания
+Wykonuje działalność zawodową|Is professionally active|Ist erwerbstätig|Веде професійну діяльність|Ведёт профессиональную деятельность
+Wykonywana praca|Work done|Ausgeübte Arbeit|Виконувана робота|Выполняемая работа
+Wykonywała|She did|Sie übte aus|Виконувала|Выполняла
+Wykształcenie, zawód wyuczony|Education, trained occupation|Bildung, erlernter Beruf|Освіта, здобута професія|Образование, полученная профессия
+Wymień dołączone dowody|List the enclosed evidence|Beigefügte Nachweise aufzählen|Перелічіть додані докази|Перечислите приложенные доказательства
+Wymień wszystkie inne kraje, których masz obywatelstwo|List all other countries whose citizenship you hold|Nenne alle anderen Länder, deren Staatsangehörigkeit du hast|Перелічіть усі інші країни, громадянство яких ви маєте|Перечислите все другие страны, гражданство которых у вас есть
+Wymień wszystkie ważne wydarzenia osobiste|List all important personal events|Nenne alle wichtigen persönlichen Ereignisse|Перелічіть усі важливі особисті події|Перечислите все важные личные события
+Wymień wszystkie ważne wydarzenia osobiste z czasu pobytu|List all important personal events during your stay|Nenne alle wichtigen persönlichen Ereignisse während des Aufenthalts|Перелічіть усі важливі особисті події за час перебування|Перечислите все важные личные события за время пребывания
+Wynagrodzenie|Pay|Lohn|Зарплата|Зарплата (Wynagrodzenie)
+Wynik kwalifikacji|Result of the qualification|Ergebnis der Einstufung|Результат кваліфікації|Результат квалификации
+Wyniki|Results|Ergebnisse|Результати|Результаты
+Wyniki badania przedmiotowego|Results of the physical examination|Befund der körperlichen Untersuchung|Результати об’єктивного обстеження|Результаты объективного обследования
+Wyniki badania, waga w kg, ciśnienie|Examination results, weight in kg, blood pressure|Untersuchungsergebnisse, Gewicht in kg, Blutdruck|Результати обстеження, вага в кг, тиск|Результаты обследования, вес в кг, давление
+Wyniki Wzrost|Results Height|Ergebnisse Größe|Результати Зріст|Результаты Рост
+Wypadki wraz z ich odległymi następstwami|Accidents and their long-term effects|Unfälle und ihre Spätfolgen|Нещасні випадки з віддаленими наслідками|Несчастные случаи с отдалёнными последствиями
+Wypadkiem przy pracy lub chorobą zawodową|Accident at work or occupational disease|Arbeitsunfall oder Berufskrankheit|Нещасним випадком на роботі або професійним захворюванням|Несчастным случаем на работе или профзаболеванием
+Wypadkiem przy pracy rolniczej w dniu|Accident during farm work on|Unfall bei der Landarbeit am|Нещасним випадком під час сільськогосподарської роботи дня|Несчастным случаем при сельскохозяйственной работе (дата)
+Wypadkiem w drodze do pracy lub z pracy|Accident on the way to or from work|Unfall auf dem Weg zur oder von der Arbeit|Нещасним випадком на шляху на роботу або з роботи|Несчастным случаем по пути на работу или с работы
+Wypadku w drodze do pracy|Accident on the way to work|Des Unfalls auf dem Weg zur Arbeit|Нещасного випадку на шляху на роботу|Несчастного случая по пути на работу
+wypełnić literami łacińskimi|fill in with Latin letters|in lateinischen Buchstaben ausfüllen|заповнити латинськими літерами|заполнить латинскими буквами
+Wyposażenie domu|Household contents|Hausrat|Обладнання будинку|Домашнее имущество
+Wypłata bezpośrednia|Direct payment|Direkte Auszahlung|Пряма виплата|Прямая выплата
+Wypłata za granicę|Payment abroad|Auszahlung ins Ausland|Виплата за кордон|Выплата за границу
+Wysokość aktualnej|Current amount|Aktuelle Höhe|Поточний розмір|Текущий размер
+Wysokość aktualnej inwestycji|Current amount of the investment|Aktuelle Höhe der Anlage|Поточний розмір інвестиції|Текущий размер инвестиции
+Wywiad rodzinny|Family history|Familienanamnese|Сімейний анамнез|Семейный анамнез
+Wywiad zawodowy|Work history|Berufsanamnese|Професійний анамнез|Профессиональный анамнез
+Wzrok|Sight|Sehvermögen|Зір|Зрение
+Wzrost .cm|Height .cm|Größe .cm|Зріст .см|Рост .см
+Wzrost .cm, Waga .kg, BMI|Height .cm, Weight .kg, BMI|Größe .cm, Gewicht .kg, BMI|Зріст .см, Вага .кг, BMI|Рост .см, Вес .кг, BMI
+Z Australii i spoza Australii|From Australia and outside Australia|Aus Australien und außerhalb Australiens|З Австралії та з-поза її меж|Из Австралии и из-за её пределов
+Z jakiego powodu był/a Pan/Pani prześladowany/a?|Why were you persecuted?|Aus welchem Grund wurden Sie verfolgt?|З якої причини вас переслідували?|По какой причине вас преследовали?
+Z jakiego powodu i na jak długo?|Why and for how long?|Aus welchem Grund und wie lange?|З якої причини та на скільки?|По какой причине и на сколько?
+Z jakiego powodu osoba ubezpieczona była prześladowana?|Why was the insured person persecuted?|Aus welchem Grund wurde die versicherte Person verfolgt?|З якої причини переслідували застраховану особу?|По какой причине преследовали застрахованное лицо?
+z pracy|from work|von der Arbeit|з роботи|с работы
+Z tytułu niepełnosprawności|On the grounds of disability|Wegen Behinderung|У зв’язку з інвалідністю|В связи с инвалидностью
+Za pomocą innego sprzętu|With other equipment|Mit anderem Hilfsmittel|За допомогою іншого обладнання|С помощью другого оборудования
+Za wychowanie dziecka|For raising a child|Für die Kindererziehung|За виховання дитини|За воспитание ребёнка
+zabarwienie, ukrwienie|colour, blood supply|Färbung, Durchblutung|забарвлення, кровопостачання|окраска, кровоснабжение
+Zabezpieczeniu społecznym|Social security|Der sozialen Sicherheit|Соціальному забезпеченню|Социальному обеспечению
+Zachowana zdolność do pracy|Ability to work preserved|Arbeitsfähigkeit erhalten|Працездатність збережена|Трудоспособность сохранена
+zachowanie|behaviour|Verhalten|поведінка|поведение
+Zaczerwienione|Reddened|Gerötet|Почервонілі|Покрасневшие
+Zadzwoń do Centrelink International Services|Call Centrelink International Services|Rufe Centrelink International Services an|Зателефонуйте до Centrelink International Services|Позвоните в Centrelink International Services
+Zakwaterowanie|Accommodation|Unterkunft|Житло (Zakwaterowanie)|Размещение
+Zaniki mięśniowe|Muscle wasting|Muskelschwund|М’язова атрофія|Мышечная атрофия
+Zarobki|Earnings|Verdienst|Заробіток|Заработок
+Zarobki, które pozwalają na ustalenie najkorzystniejszej kwoty emerytury|Earnings that give the best pension amount|Verdienst für die günstigste Altersrente|Заробіток, що дає змогу встановити найвигіднішу суму пенсії за віком|Заработок, позволяющий установить самую выгодную сумму пенсии по старости
+Zarobki, które pozwalają na ustalenie najkorzystniejszej kwoty renty|Earnings that give the best disability pension amount|Verdienst für die günstigste Invalidenrente|Заробіток, що дає змогу встановити найвигіднішу суму пенсії (renty)|Заработок, позволяющий установить самую выгодную сумму пенсии (renty)
+Zasiłek chorobowy z ubezpieczenia społecznego, wynagrodzenie|Sickness benefit from social insurance, pay|Krankengeld aus der Sozialversicherung, Lohn|Допомога у зв’язку з хворобою із соціального страхування, зарплата|Пособие по болезни из социального страхования, зарплата
+Zatrudnienie|Employment|Beschäftigung|Працевлаштування (Zatrudnienie)|Трудоустройство
+Zatrudnienie, dane szkół dzieci|Employment, details of children's schools|Beschäftigung, Angaben zu den Schulen der Kinder|Працевлаштування, дані шкіл дітей|Трудоустройство, данные школ детей
+Zaznaczać należy za pomocą fajki lub krzyżyka|Mark with a tick or a cross|Mit Häkchen oder Kreuz ankreuzen|Позначайте галочкою або хрестиком|Отмечайте галочкой или крестиком
+Załatwiania potrzeb|Toileting|Verrichtung der Notdurft|Справляння потреб|Отправления нужд
+Załatwiania potrzeb fizjologicznych|Using the toilet|Verrichtung der Notdurft (WC)|Справляння фізіологічних потреб|Отправления физиологических нужд
+Załatwiania potrzeb życiowych poza domem|Handling daily matters outside the home|Erledigungen außerhalb der Wohnung|Залагодження життєвих потреб поза домом|Решения жизненных вопросов вне дома
+Załączam do formularza|I attach to the form|Dem Formular füge ich bei|Додаю до бланка|Прилагаю к бланку
+Załączam do wniosku|I attach to the application|Dem Antrag füge ich bei|Додаю до заяви|Прилагаю к заявлению
+załączona dokumentacja medyczna|attached medical records|beigefügte medizinische Unterlagen|додана медична документація|приложенная медицинская документация
+Zdrowy|Healthy|Gesund|Здоровий|Здоровый
+Zgon osoby ubezpieczonej|Death of the insured person|Tod der versicherten Person|Смерть застрахованої особи|Смерть застрахованного лица
+Zgon osoby ubezpieczonej był następstwem|The insured person's death was the result of|Der Tod der versicherten Person war die Folge von|Смерть застрахованої особи була наслідком|Смерть застрахованного лица была следствием
+Zgłaszane obecnie dolegliwości|Current complaints|Aktuelle Beschwerden|Поточні скарги|Текущие жалобы
+Zgłaszałem w przeszłości wniosek o polską emeryturę–rentę|I applied for a Polish pension in the past|Ich habe früher eine polnische Rente beantragt|Я раніше подавав заяву про польську пенсію|Я раньше подавал заявление о польской пенсии
+Zgłaszałem wniosek o ustalenie kapitału początkowego|I applied to set the initial capital|Ich habe die Feststellung des Anfangskapitals beantragt|Я подавав заяву про встановлення початкового капіталу|Я подавал заявление об установлении начального капитала
+Zgłaszałem/am wcześniej w Polsce wniosek o emeryturę|I applied for a pension in Poland earlier|Ich habe früher in Polen eine Altersrente beantragt|Я раніше подавав (-ла) в Польщі заяву про пенсію|Я раньше подавал (-а) в Польше заявление о пенсии
+Zgłosiłem/am wniosek o rentę rolniczą z powodu wypadku przy pracy rolniczej|I applied for a farmer's pension due to a farm work accident|Ich habe wegen eines Unfalls bei der Landarbeit eine Landwirtsrente beantragt|Я подав (-ла) заяву про сільськогосподарську пенсію через нещасний випадок під час сільгоспробіт|Я подал (-а) заявление о сельскохозяйственной пенсии из-за несчастного случая при сельхозработах
+Zmarły partner lub partnerka|Deceased partner|Verstorbener Partner oder verstorbene Partnerin|Померлий партнер або партнерка|Умерший партнёр или партнёрша
+Zmieniona|Changed|Verändert|Змінена|Изменённая
+Znacznie ograniczona zdolność do pracy|Considerably limited ability to work|Erheblich eingeschränkte Arbeitsfähigkeit|Значно обмежена працездатність|Значительно ограниченная трудоспособность
+znajomy, kuzyn|friend, cousin|Bekannter, Cousin|знайомий, двоюрідний брат|знакомый, двоюродный брат
+Znakiem √ lub|With the mark √ or|Mit dem Zeichen √ oder|Знаком √ або|Знаком √ или
+Został wypłacony z innego tytułu|Was paid on another basis|Wurde aus anderem Grund gezahlt|Виплачено з іншої підстави|Выплачено по другому основанию
+Zrzeczenie się obywatelstwa koreańskiego|Giving up Korean citizenship|Verzicht auf die koreanische Staatsangehörigkeit|Відмова від корейського громадянства|Отказ от корейского гражданства
+Zwykła renta|Ordinary annuity|Gewöhnliche Rente|Звичайна рента|Обычная рента
+Złożono wniosek|Application filed|Antrag gestellt|Заяву подано|Заявление подано (Złożono)
+Śmierć była skutkiem wypadku przy pracy rolniczej lub rolniczej choroby zawodowej|The death was the result of a farm work accident or agricultural occupational disease|Der Tod war Folge eines Unfalls bei der Landarbeit oder einer landwirtschaftlichen Berufskrankheit|Смерть була наслідком нещасного випадку під час сільгоспробіт або сільськогосподарського профзахворювання|Смерть была следствием несчастного случая при сельхозработах или сельскохозяйственного профзаболевания
+Średnia podstawa wymiaru składek na ubezpieczenia społeczne|Average base for social insurance contributions|Durchschnittliche Bemessungsgrundlage der Sozialversicherungsbeiträge|Середня база нарахування внесків на соціальне страхування|Средняя база начисления взносов на социальное страхование
+Średnia podstawa wymiaru składek według prawa polskiego|Average contribution base under Polish law|Durchschnittliche Bemessungsgrundlage nach polnischem Recht|Середня база нарахування внесків за польським правом|Средняя база начисления взносов по польскому праву
+Świadczenia|Benefits|Leistungen|Виплати|Выплаты
+Świadczenia dla wdowy wojennej|War widow's benefits|Leistungen für Kriegswitwen|Виплати для вдови війни|Выплаты для вдовы войны
+Świadczenia emerytalne lub renty starcze|Retirement or old-age pension benefits|Alters- oder Ruhestandsleistungen|Пенсійні виплати або пенсії за старістю|Пенсионные выплаты или пенсии по старости
+Świadczenia na dzieci, wypłaty z funduszu emerytalnego|Child benefits, payments from a pension fund|Leistungen für Kinder, Zahlungen aus einem Pensionsfonds|Виплати на дітей, виплати з пенсійного фонду|Выплаты на детей, выплаты из пенсионного фонда
+świadczenie|benefit|Leistung|виплата|выплата
+Świadczenie na innych podstawach|Benefit on other grounds|Leistung aus anderen Gründen|Виплата з інших підстав|Выплата по другим основаниям
+Świadczenie ryczałtowe|Lump-sum benefit|Pauschalleistung|Одноразова виплата (ryczałt)|Единовременная выплата (ryczałt)
+Świadczenie za okres niezdolności do pracy, zasiłek chorobowy lub świadczenie rehabilitacyjne|Benefit for a period of incapacity, sickness or rehabilitation benefit|Leistung für Arbeitsunfähigkeit, Krankengeld oder Rehabilitationsleistung|Виплата за період непрацездатності, допомога у зв’язку з хворобою або реабілітаційна виплата|Выплата за период нетрудоспособности, пособие по болезни или реабилитационная выплата
+Świadectwo zgonu, seria nr|Death certificate, series No|Todesbescheinigung, Serie Nr|Свідоцтво про смерть, серія №|Свидетельство о смерти, серия №
+Żeńska Płeć|Female Sex|Weiblich Geschlecht|Жіноча Стать|Женский Пол
+Żona|Wife|Ehefrau|Дружина|Жена
+Żonaty|Married man|Verheiratet (Mann)|Одружений|Женат
+Żonaty/zamężna|Married|Verheiratet|Одружений/заміжня|Женат/замужем
+Życiu członków rodziny|Lives of family members|Dem Leben der Familienangehörigen|Життю членів сім’ї|Жизни членов семьи
+↓ nie|↓ no|↓ nein|↓ ні|↓ нет
+■ emerytura|■ retirement pension|■ Altersrente|■ пенсія за віком|■ пенсия по старости
+■ renta z tytułu niezdolności do pracy|■ incapacity pension|■ Erwerbsminderungsrente|■ пенсія за непрацездатністю|■ пенсия по нетрудоспособности
+■ ’ renta rodzinna|■ ’ survivor's pension|■ ’ Hinterbliebenenrente|■ ’ пенсія у зв’язку з втратою годувальника|■ ’ пенсия по потере кормильца
+□ nie|□ no|□ nein|□ ні|□ нет
+□ nie □ tak w zakresie|□ no □ yes in the area of|□ nein □ ja im Bereich|□ ні □ так у сфері|□ нет □ да в сфере
+□ nie □ tak ze względu|□ no □ yes due to|□ nein □ ja wegen|□ ні □ так через|□ нет □ да из-за
