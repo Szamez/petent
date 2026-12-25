@@ -18589,3 +18589,500 @@ Dane o działalności na własny rachunek prowadzonej w Polsce: R|Details of sel
 Dane o działalności na własny rachunek prowadzonej w Polsce: S|Details of self-employment in Poland: S|Angaben zur selbstständigen Tätigkeit in Polen: S|Дані про самостійну діяльність у Польщі: S|Данные о самостоятельной деятельности в Польше: S
 Dane o działalności na własny rachunek prowadzonej w Polsce: T|Details of self-employment in Poland: T|Angaben zur selbstständigen Tätigkeit in Polen: T|Дані про самостійну діяльність у Польщі: T|Данные о самостоятельной деятельности в Польше: T
 Dane o działalności na własny rachunek prowadzonej w Polsce: U|Details of self-employment in Poland: U|Angaben zur selbstständigen Tätigkeit in Polen: U|Дані про самостійну діяльність у Польщі: U|Данные о самостоятельной деятельности в Польше: U
+Dokument z dnia|Document of|Dokument vom|Документ від|Документ от
+Niezdatny od dnia|Unfit since|Untauglich ab|Непридатний від|Непригоден с
+Podstawa prawna złagodzenia obowiązku wpłaty|Legal basis for easing the payment duty|Rechtsgrundlage für die Minderung der Zahlungspflicht|Правова підстава пом’якшення обов’язку сплати|Правовое основание смягчения обязанности уплаты
+Ulica #|Street #|Straße #|Вулиця #|Улица #
+Aktualizacyjna z dnia|Updating, dated|Aktualisierung vom|Оновлювальна від|Обновляющая от
+Art. # ust. #a ustawy|Art. # sec. #a of the Act|Art. # Abs. #a des Gesetzes|Ст. # ч. #a закону|Ст. # ч. #a закона
+Data zawieszenia działalności|Date the activity was suspended|Datum des Ruhens der Tätigkeit|Дата призупинення діяльності|Дата приостановки деятельности
+Powierzchnia ogólna gospodarstwa|Total area of the farm|Gesamtfläche des Betriebs|Загальна площа господарства|Общая площадь хозяйства
+Powierzchnia ogólna gospodarstwa rolnego|Total area of the farm|Gesamtfläche des landwirtschaftlichen Betriebs|Загальна площа сільського господарства|Общая площадь сельского хозяйства
+Przewidywana liczba pracujących|Expected number of workers|Voraussichtliche Zahl der Beschäftigten|Очікувана кількість працівників|Предполагаемое число работников
+wynajem pokoi, mieszkania itp|renting out rooms, a flat etc|Vermietung von Zimmern, einer Wohnung usw|оренда кімнат, житла тощо|сдача комнат, жилья и т. п
+# miesięczne|# monthly|# monatlich|# щомісячні|# ежемесячные
+# nie|# no|# nein|# ні|# нет
+Allianz Polska OFE|Allianz Polska OFE|Allianz Polska OFE (offener Rentenfonds)|Allianz Polska OFE (відкритий пенсійний фонд)|Allianz Polska OFE (открытый пенсионный фонд)
+Art. # ust. # i #a ustawy|Art. # sec. # and #a of the Act|Art. # Abs. # und #a des Gesetzes|Ст. # ч. # і #a закону|Ст. # ч. # и #a закона
+Art. # ust. #e ustawy|Art. # sec. #e of the Act|Art. # Abs. #e des Gesetzes|Ст. # ч. #e закону|Ст. # ч. #e закона
+Bezpodstawnie pobranych świadczeń z likwidowanego funduszu alimentacyjnego|Benefits wrongly collected from the closed maintenance fund|Zu Unrecht bezogene Leistungen aus dem aufgelösten Unterhaltsfonds|Безпідставно отриманих виплат із ліквідованого аліментного фонду|Необоснованно полученных выплат из ликвидированного алиментного фонда
+Brak adresu miejsca wykonywania działalności|No address of the place of business|Adresse des Tätigkeitsorts fehlt|Немає адреси місця ведення діяльності|Нет адреса места ведения деятельности
+Brak kwoty|No amount|Betrag fehlt|Немає суми|Нет суммы
+Brak kwoty składek należnych na OFE|No amount of contributions due to OFE|Betrag der an den OFE fälligen Beiträge fehlt|Немає суми внесків, належних до OFE|Нет суммы взносов, причитающихся в OFE
+Brak kwoty składek odprowadzonych do OFE|No amount of contributions passed to OFE|Betrag der an den OFE abgeführten Beiträge fehlt|Немає суми внесків, переказаних до OFE|Нет суммы взносов, перечисленных в OFE
+Brak składki (w nominalnej) wysokości|No contribution at its (nominal) amount|Beitrag in (nomineller) Höhe fehlt|Немає внеску в (номінальному) розмірі|Нет взноса в (номинальном) размере
+Budowla urządzenie wodne inne|Structure water device other|Bauwerk Wasseranlage andere|Споруда водний пристрій інше|Сооружение водное устройство другое
+Całkowity brak zdolności do opanowania nowej umiejętności lub zachowania|Total lack of ability to learn a new skill or behaviour|Völlig fehlende Fähigkeit, Neues zu erlernen|Повна відсутність здатності опанувати нову навичку або поведінку|Полное отсутствие способности освоить новый навык или поведение
+Cel pozostaje w sferze zadań publicznych w zakresie|The purpose falls within public tasks in the field of|Der Zweck gehört zu den öffentlichen Aufgaben im Bereich|Мета належить до публічних завдань у сфері|Цель относится к публичным задачам в сфере
+Celna|Customs|Zoll|Митна|Таможенная
+Czekowe|By cheque|Per Scheck|Чеком|Чеком
+Czy muzeum korzysta z usług doradców; jeżeli tak, to proszę ich wymienić|Does the museum use advisers; if so, please list them|Nutzt das Museum Berater; falls ja, bitte aufzählen|Чи музей користується послугами радників; якщо так, перелічіть їх|Пользуется ли музей услугами консультантов; если да, перечислите их
+Czy teren objęty pismem obejmuje całość działki lub działek ewidencyjnych|Does the area in the letter cover the whole cadastral plot or plots|Umfasst das Gebiet das ganze Flurstück oder die ganzen Flurstücke|Чи територія в листі охоплює всю кадастрову ділянку або ділянки|Охватывает ли территория в письме весь кадастровый участок или участки
+Czy złożył/a Pan/i wniosek o zmianę obywatelstwa lub paszport|Have you applied for a change of citizenship or a passport|Haben Sie einen Wechsel der Staatsangehörigkeit oder einen Pass beantragt|Чи подавали ви заяву на зміну громадянства або паспорт|Подавали ли вы заявление на смену гражданства или паспорт
+Część ułamkowa nieruchomości #. udział składającego|Fractional part of the property #. filer's share|Bruchteil der Immobilie #. Anteil des Erklärenden|Дробова частина нерухомості #. частка того, хто подає|Дробная часть недвижимости #. доля подающего
+Członka spółdzielni otrzymującego oprocentowanie wkładów pieniężnych|A cooperative member receiving interest on cash deposits|Genossenschaftsmitglied, das Zinsen auf Geldeinlagen erhält|Члена кооперативу, який отримує відсотки на грошові вклади|Члена кооператива, получающего проценты на денежные вклады
+Członkiem rodziny niżej wymienionym|A family member listed below|Unten genannter Familienangehöriger|Членом сім’ї, вказаним нижче|Членом семьи, указанным ниже
+Dane dotyczące babki ze strony matki|Details of the mother's mother|Angaben zur Großmutter mütterlicherseits|Дані про бабусю з боку матері|Данные о бабушке со стороны матери
+Dane dotyczące babki ze strony ojca|Details of the father's mother|Angaben zur Großmutter väterlicherseits|Дані про бабусю з боку батька|Данные о бабушке со стороны отца
+Dane dotyczące dziadka ze strony matki|Details of the mother's father|Angaben zum Großvater mütterlicherseits|Дані про дідуся з боку матері|Данные о дедушке со стороны матери
+Dane dotyczące dziadka ze strony ojca|Details of the father's father|Angaben zum Großvater väterlicherseits|Дані про дідуся з боку батька|Данные о дедушке со стороны отца
+Dane dotyczące matki|Details of the mother|Angaben zur Mutter|Дані про матір|Данные о матери
+Dane dotyczące ojca|Details of the father|Angaben zum Vater|Дані про батька|Данные об отце
+Dane dotyczące organizatora|Details of the organiser|Angaben zum Veranstalter|Дані про організатора|Данные об организаторе
+Data i podpis osoby odbierającej zaświadczenie o zarejestrowaniu pobytu|Date and signature of the person collecting the certificate of residence registration|Datum und Unterschrift des Abholers der Bescheinigung über die Aufenthaltsregistrierung|Дата й підпис особи, яка отримує довідку про реєстрацію перебування|Дата и подпись получающего справку о регистрации пребывания
+Data początkowa długotrwałego zaprzestania wychowywania dzieci przez matkę|Date the mother stopped raising the children for a long time|Beginn der langfristigen Einstellung der Kindererziehung durch die Mutter|Дата початку тривалого припинення виховання дітей матір’ю|Дата начала длительного прекращения воспитания детей матерью
+Data rozpoczęcia zatrudnienia pracownika w przedsiębiorstwie społecznym|Date the employee started work at the social enterprise|Datum des Beschäftigungsbeginns im Sozialunternehmen|Дата початку роботи працівника в соціальному підприємстві|Дата начала работы работника в социальном предприятии
+Data urodzenia * #|Date of birth * #|Geburtsdatum * #|Дата народження * #|Дата рождения * #
+Data utraty statusu|Date of losing the status|Datum des Statusverlusts|Дата втрати статусу|Дата утраты статуса
+Data uzyskania statusu|Date of gaining the status|Datum des Statuserwerbs|Дата отримання статусу|Дата получения статуса
+Data wjazdu|Date of entry|Einreisedatum|Дата в’їзду|Дата въезда
+Data wpisu|Date of the entry|Datum der Eintragung|Дата запису|Дата записи
+Data wpisu do ewidencji zaproszeń|Date of entry in the register of invitations|Datum der Eintragung ins Einladungsverzeichnis|Дата внесення до обліку запрошень|Дата внесения в учёт приглашений
+Data wpisu do rejestru/ewidencji|Date of entry in the register/records|Datum der Eintragung ins Register/Verzeichnis|Дата внесення до реєстру/обліку|Дата внесения в реестр/учёт
+Data wpływu sprawozdania|Date the report was received|Eingangsdatum des Berichts|Дата надходження звіту|Дата поступления отчёта
+Data wpływu zgłoszenia|Date the notification was received|Eingangsdatum der Meldung|Дата надходження заяви|Дата поступления заявления
+Data wszczęcia|Date of opening|Datum der Einleitung|Дата відкриття|Дата возбуждения
+Data wydania decyzji przyznającej świadczenie|Date of the decision granting the benefit|Datum des Bewilligungsbescheids|Дата видачі рішення про призначення виплати|Дата решения о назначении выплаты
+Data wydania orzeczenia|Date the decision was issued|Datum der Entscheidung|Дата видачі висновку|Дата вынесения заключения
+Data wydania tytułu wykonawczego|Date the enforcement title was issued|Ausstellungsdatum des Vollstreckungstitels|Дата видачі виконавчого документа|Дата выдачи исполнительного документа
+Data wydania zezwolenia|Date the permit was issued|Ausstellungsdatum der Genehmigung|Дата видачі дозволу|Дата выдачи разрешения
+Data wydania zezwolenia lub decyzji o wsparciu|Date the permit or support decision was issued|Datum der Genehmigung oder Förderentscheidung|Дата видачі дозволу або рішення про підтримку|Дата выдачи разрешения или решения о поддержке
+Data wypadku|Date of the accident|Unfalldatum|Дата нещасного випадку|Дата несчастного случая
+Data wypełnienia informacji|Date the information was filled in|Datum des Ausfüllens der Information|Дата заповнення інформації|Дата заполнения сведений
+Data wypełnienia oświadczenia|Date the statement was filled in|Datum des Ausfüllens der Erklärung|Дата заповнення заяви|Дата заполнения заявления
+Data zakończenia budowy|Date the construction ended|Datum des Bauabschlusses|Дата завершення будівництва|Дата окончания строительства
+Data zakończenia likwidacji|Date the liquidation ended|Datum des Abschlusses der Liquidation|Дата завершення ліквідації|Дата окончания ликвидации
+Data zakończenia postępowania|Date the proceedings ended|Datum des Verfahrensabschlusses|Дата завершення провадження|Дата окончания производства
+Data zakończenia postępowania upadłościowego|Date the bankruptcy proceedings ended|Datum des Abschlusses des Insolvenzverfahrens|Дата завершення провадження у справі про банкрутство|Дата окончания производства о банкротстве
+Data zakończenia pracy|Date the work ended|Datum des Arbeitsendes|Дата завершення роботи|Дата окончания работы
+Data zaprzestania wykonywania czynności|Date the activities stopped|Datum der Einstellung der Tätigkeiten|Дата припинення виконання дій|Дата прекращения выполнения действий
+Data zarejestrowania pobytu|Date of residence registration|Datum der Aufenthaltsregistrierung|Дата реєстрації перебування|Дата регистрации пребывания
+Data zawarcia umowy o pracę|Date of the employment contract|Datum des Arbeitsvertrags|Дата укладення трудового договору|Дата заключения трудового договора
+Data zawarcia umowy z OFE|Date of the contract with OFE|Datum des Vertrags mit dem OFE|Дата укладення договору з OFE|Дата заключения договора с OFE
+Data zawarcia związku|Date of marriage|Datum der Eheschließung|Дата укладення союзу|Дата заключения союза
+Data zawarcia związku małżeńskiego|Date of marriage|Datum der Eheschließung|Дата укладення шлюбу|Дата заключения брака
+Data zawieszenia działalności #. (F, L) Data wznowienia działalności|Date the activity was suspended #. (F, L) Date the activity was resumed|Datum des Ruhens der Tätigkeit #. (F, L) Datum der Wiederaufnahme|Дата призупинення діяльності #. (F, L) Дата відновлення діяльності|Дата приостановки деятельности #. (F, L) Дата возобновления деятельности
+Data zawieszenia działalności #. (P, L) Data wznowienia działalności|Date the activity was suspended #. (P, L) Date the activity was resumed|Datum des Ruhens der Tätigkeit #. (P, L) Datum der Wiederaufnahme|Дата призупинення діяльності #. (P, L) Дата відновлення діяльності|Дата приостановки деятельности #. (P, L) Дата возобновления деятельности
+Data zbycia|Date of disposal|Veräußerungsdatum|Дата відчуження|Дата отчуждения
+Data zgonu małżonka albo data znalezienia jego zwłok|Date of the spouse's death or the date the body was found|Todesdatum des Ehepartners oder Datum des Auffindens der Leiche|Дата смерті чоловіка/дружини або дата знайдення тіла|Дата смерти супруга или дата обнаружения тела
+Data zgłoszenia do ubezpieczeń społecznych lub do ubezpieczenia zdrowotnego|Date of registration for social insurance or health insurance|Datum der Anmeldung zur Sozial- oder Krankenversicherung|Дата реєстрації в соціальному або медичному страхуванні|Дата регистрации в социальном или медицинском страховании
+Data zgłoszenia oraz imię i nazwisko osoby zgłaszającej wypadek|Date of the report and name and surname of the person reporting the accident|Datum der Meldung und Vor- und Nachname des Unfallmelders|Дата повідомлення та ім’я і прізвище особи, яка повідомляє про нещасний випадок|Дата сообщения и имя и фамилия лица, сообщающего о несчастном случае
+Data zgłoszenia pełnomocnictwa|Date the power of attorney was reported|Datum der Meldung der Vollmacht|Дата повідомлення про довіреність|Дата уведомления о доверенности
+Data zgłoszenia wniosku|Date the application was submitted|Datum der Antragstellung|Дата подання заяви|Дата подачи заявления
+Data zgłoszenia zawiadomienia|Date the notification was submitted|Datum der Mitteilung|Дата подання повідомлення|Дата подачи уведомления
+Data złożenia oświadczenia|Date the statement was made|Datum der Erklärung|Дата складання заяви|Дата подачи заявления
+Data złożenia oświadczenia przez mocodawcę|Date the principal made the statement|Datum der Erklärung des Vollmachtgebers|Дата складання заяви довірителем|Дата подачи заявления доверителем
+Data złożenia podpisu|Date of the signature|Datum der Unterschrift|Дата підписання|Дата подписания
+Data złożenia wniosku dzień miesiąc rok|Date the application was submitted day month year|Datum der Antragstellung Tag Monat Jahr|Дата подання заяви день місяць рік|Дата подачи заявления день месяц год
+Data złożenia wniosku przez podatnika|Date the taxpayer submitted the application|Datum der Antragstellung durch den Steuerpflichtigen|Дата подання заяви платником|Дата подачи заявления плательщиком
+Data złożenia zabezpieczenia akcyzowego|Date the excise security was lodged|Datum der Hinterlegung der Verbrauchsteuersicherheit|Дата внесення акцизного забезпечення|Дата внесения акцизного обеспечения
+Data złożenia zgłoszenia|Date the notification was filed|Datum der Meldung|Дата подання заяви|Дата подачи заявления
+Data ślubu zawartego z osobą zmarłą|Date of marriage to the deceased|Datum der Eheschließung mit dem Verstorbenen|Дата шлюбу з померлою особою|Дата брака с умершим
+Data, do jakiej osoba została zawieszona|Date until which the person was suspended|Datum, bis zu dem die Person suspendiert wurde|Дата, до якої особу відсторонено|Дата, до которой лицо отстранено
+Data, do kiedy otrzymujesz świadczenie okresowe|Date until which you receive the temporary benefit|Datum, bis zu dem du die befristete Leistung erhältst|Дата, до якої ви отримуєте тимчасову виплату|Дата, до которой вы получаете временную выплату
+Data, od której przysługuje świadczenie|Date from which the benefit is due|Datum, ab dem die Leistung zusteht|Дата, від якої належить виплата|Дата, с которой положена выплата
+Data, od której przysługuje świadczenie inne dodatkowe informacje|Date from which the benefit is due other additional information|Datum, ab dem die Leistung zusteht andere weitere Angaben|Дата, від якої належить виплата інше додаткова інформація|Дата, с которой положена выплата другое дополнительная информация
+Data, od której zaprzestano wypłacania wynagrodzeń|Date from which wages stopped being paid|Datum, ab dem keine Löhne mehr gezahlt wurden|Дата, від якої припинено виплату зарплат|Дата, с которой прекращена выплата зарплат
+Datę rozpoczęcia wypłaty świadczenia|Date the benefit payment starts|Datum des Beginns der Leistungszahlung|Дату початку виплати допомоги|Дату начала выплаты пособия
+Datę ustania prawa do świadczenia|Date the right to the benefit ended|Datum des Wegfalls des Leistungsanspruchs|Дату припинення права на виплату|Дату прекращения права на выплату
+Datę, od której ustalono prawo do świadczenia|Date from which the right to the benefit was established|Datum, ab dem der Leistungsanspruch festgestellt wurde|Дату, від якої встановлено право на виплату|Дату, с которой установлено право на выплату
+Decyzja o środowiskowych uwarunkowaniach|Decision on environmental conditions|Umweltbescheid|Рішення про екологічні умови|Решение об экологических условиях
+Decyzja państwowego inspektora sanitarnego o stwierdzeniu choroby zawodowej|Decision of the state sanitary inspector recognising an occupational disease|Bescheid des staatlichen Sanitätsinspektors über eine Berufskrankheit|Рішення державного санітарного інспектора про професійне захворювання|Решение государственного санитарного инспектора о профессиональном заболевании
+Decyzja zezwalająca na eksploatację urządzenia technicznego|Decision allowing the technical device to be used|Bescheid über die Betriebserlaubnis der technischen Anlage|Рішення, що дозволяє експлуатацію технічного пристрою|Решение, разрешающее эксплуатацию технического устройства
+Decyzję zobowiązującą do powrotu do kraju pochodzenia z terytorium|Decision obliging to return to the country of origin from the territory of|Bescheid über die Rückkehrpflicht ins Herkunftsland aus dem Gebiet|Рішення, що зобов’язує повернутися до країни походження з території|Решение, обязывающее вернуться в страну происхождения с территории
+Deputat węglowy|Coal allowance|Kohledeputat|Вугільна допомога|Угольное пособие
+Detention centre for foreigners|Detention centre for foreigners|Abschiebehaft für Ausländer|Арешт для іноземців|Арест для иностранцев
+Dla małoletniego wpisać dane małoletniego|For a minor, enter the minor's details|Bei Minderjährigen die Daten des Minderjährigen eintragen|Для неповнолітнього впишіть дані неповнолітнього|Для несовершеннолетнего впишите данные несовершеннолетнего
+Dla podatku akcyzowego|For excise duty|Für die Verbrauchsteuer|Для акцизного податку|Для акцизного налога
+Dla podatku dochodowego od osób fizycznych|For personal income tax|Für die Einkommensteuer natürlicher Personen|Для податку на доходи фізичних осіб|Для налога на доходы физических лиц
+Dla podatku dochodowego od osób prawnych|For corporate income tax|Für die Körperschaftsteuer|Для податку на прибуток юридичних осіб|Для налога на прибыль юридических лиц
+Dla podatku leśnego|For forest tax|Für die Forststeuer|Для лісового податку|Для лесного налога
+Dla podatku od czynności cywilnoprawnych|For tax on civil law transactions|Für die Steuer auf zivilrechtliche Geschäfte|Для податку на цивільно-правові дії|Для налога на гражданско-правовые сделки
+Dla podatku od gier|For gambling tax|Für die Glücksspielsteuer|Для податку на азартні ігри|Для налога на игры
+Dla podatku od nieruchomości|For property tax|Für die Grundsteuer|Для податку на нерухомість|Для налога на недвижимость
+Dla podatku od spadków i darowizn|For inheritance and gift tax|Für die Erbschaft- und Schenkungsteuer|Для податку на спадщину й дарування|Для налога на наследство и дарение
+Dla podatku od towarów i usług|For VAT|Für die Umsatzsteuer|Для податку на товари й послуги (VAT)|Для налога на товары и услуги (VAT)
+Dla podatku od środków transportowych|For vehicle tax|Für die Verkehrsmittelsteuer|Для податку на транспортні засоби|Для налога на транспортные средства
+Dla podatku rolnego|For agricultural tax|Für die Landwirtschaftssteuer|Для сільськогосподарського податку|Для сельскохозяйственного налога
+Dla wskazanej osoby ubezpieczonej|For the insured person named|Für die genannte versicherte Person|Для вказаної застрахованої особи|Для указанного застрахованного лица
+Dla zryczałtowanego podatku dochodowego od osób fizycznych|For flat-rate personal income tax|Für die pauschale Einkommensteuer natürlicher Personen|Для фіксованого податку на доходи фізичних осіб|Для фиксированного налога на доходы физических лиц
+Do Wojewody|To the Voivode|An den Woiwoden|До Воєводи|Воеводе
+Do niniejszej informacji dołączono informację PIT-R|The PIT-R information is attached to this information|Dieser Information ist die Information PIT-R beigefügt|До цієї інформації додано інформацію PIT-R|К этим сведениям приложены сведения PIT-R
+Do wniosku|To the application|Zum Antrag|До заяви|К заявлению
+Do wniosku dołączono załączniki|Attachments are enclosed with the application|Dem Antrag sind Anlagen beigefügt|До заяви додано додатки|К заявлению приложены приложения
+Do wniosku załącz umowę o świadczenie usług za granicą|Attach the contract for services abroad to the application|Füge dem Antrag den Vertrag über Dienstleistungen im Ausland bei|Додайте до заяви договір про надання послуг за кордоном|Приложите к заявлению договор об оказании услуг за границей
+Dobrego słuchu|Good hearing|Gutes Gehör|Доброго слуху|Хорошего слуха
+Dobrej ostrości wzroku|Good eyesight|Gute Sehschärfe|Доброї гостроти зору|Хорошей остроты зрения
+Dobrowolne wpłaty|Voluntary payments|Freiwillige Zahlungen|Добровільні внески|Добровольные платежи
+Dobry|Good|Gut|Добрий|Хороший
+Dobrze|Well|Gut|Добре|Хорошо
+Dochody po pomniejszeniach|Income after deductions|Einkünfte nach Abzügen|Доходи після відрахувань|Доходы после вычетов
+Dochody z kwalifikowanych praw|Income from qualifying rights|Einkünfte aus qualifizierten Rechten|Доходи від кваліфікованих прав|Доходы от квалифицированных прав
+Dochód objęty zwolnieniem|Exempt income|Steuerbefreites Einkommen|Дохід, охоплений звільненням|Доход, подпадающий под освобождение
+Dochód po doliczeniu Do kwoty z poz. # należy dodać kwotę z poz. #|Income after additions Add the amount from item # to the amount from item #|Einkommen nach Hinzurechnung Zum Betrag aus Pos. # den Betrag aus Pos. # addieren|Дохід після додавання До суми з поз. # слід додати суму з поз. #|Доход после прибавления К сумме из поз. # нужно прибавить сумму из поз. #
+Dochód podlegający doliczeniu|Income to be added|Hinzuzurechnendes Einkommen|Дохід, що підлягає додаванню|Доход, подлежащий прибавлению
+Dochód z działalności gospodarczej określonej w decyzjach o wsparciu|Income from the business activity specified in support decisions|Einkommen aus der in Förderentscheidungen genannten Tätigkeit|Дохід від діяльності, визначеної в рішеннях про підтримку|Доход от деятельности, определённой в решениях о поддержке
+Dochód z działalności gospodarczej określonej w zezwoleniach|Income from the business activity specified in permits|Einkommen aus der in Genehmigungen genannten Tätigkeit|Дохід від діяльності, визначеної в дозволах|Доход от деятельности, определённой в разрешениях
+Dochód z kwalifikowanych praw niepodlegający opodatkowaniu stawką #%|Income from qualifying rights not taxed at the #% rate|Nicht mit #% besteuertes Einkommen aus qualifizierten Rechten|Дохід від кваліфікованих прав, що не оподатковується за ставкою #%|Доход от квалифицированных прав, не облагаемый по ставке #%
+Dochód z odpłatnego zbycia udziału w zagranicznej jednostce kontrolowanej|Income from selling a share in a controlled foreign company|Einkommen aus dem Verkauf eines Anteils an einer kontrollierten ausländischen Gesellschaft|Дохід від платного відчуження частки в контрольованій іноземній компанії|Доход от возмездного отчуждения доли в контролируемой иностранной компании
+Dochód za ubiegły rok|Income for the previous year|Einkommen des Vorjahres|Дохід за минулий рік|Доход за прошлый год
+Dochód zagranicznej jednostki kontrolowanej|Income of the controlled foreign company|Einkommen der kontrollierten ausländischen Gesellschaft|Дохід контрольованої іноземної компанії|Доход контролируемой иностранной компании
+Dodatek kombatancki|Veteran's allowance|Veteranenzulage|Надбавка комбатанта|Надбавка комбатанта
+Dodatek za tajne nauczanie|Allowance for secret teaching|Zulage für geheimen Unterricht|Надбавка за таємне навчання|Надбавка за тайное обучение
+Dodatkowa lokalizacja w Twoim kraju|Another location in your country|Weiterer Standort in deinem Land|Додаткове розташування у вашій країні|Дополнительное местоположение в вашей стране
+Dodatkowa lokalizacja w Twoim mieście|Another location in your town|Weiterer Standort in deiner Stadt|Додаткове розташування у вашому місті|Дополнительное местоположение в вашем городе
+Dodatkowe informacje dotyczące dostępu do drogi publicznej|Additional information on access to a public road|Weitere Angaben zum Zugang zu einer öffentlichen Straße|Додаткова інформація про доступ до громадської дороги|Дополнительная информация о доступе к дороге общего пользования
+Dodatkowe informacje dotyczące terenu inwestycji|Additional information on the project site|Weitere Angaben zum Gelände der Investition|Додаткова інформація про територію інвестиції|Дополнительная информация о территории инвестиции
+Dodatkowe informacje o kosztach|Additional information on costs|Weitere Angaben zu den Kosten|Додаткова інформація про витрати|Дополнительная информация о расходах
+Dodatkowe informacje o rozdysponowaniu ofiar|Additional information on how donations were distributed|Weitere Angaben zur Verteilung der Spenden|Додаткова інформація про розподіл пожертв|Дополнительная информация о распределении пожертвований
+Dodatkowe informacje o zbiórce|Additional information on the collection|Weitere Angaben zur Sammlung|Додаткова інформація про збір|Дополнительная информация о сборе
+Dodatkowe informacje o zebranych ofiarach|Additional information on the donations collected|Weitere Angaben zu den gesammelten Spenden|Додаткова інформація про зібрані пожертви|Дополнительная информация о собранных пожертвованиях
+Dodatkowe wyjaśnienia|Additional explanations|Weitere Erläuterungen|Додаткові пояснення|Дополнительные пояснения
+Dokonany w roku podatkowym zwrot|Refund made in the tax year|Im Steuerjahr erfolgte Rückzahlung|Здійснене в податковому році повернення|Произведённый в налоговом году возврат
+Dokonuję wskazania osób uposażonych po raz pierwszy|I am naming the beneficiaries for the first time|Ich benenne die begünstigten Personen zum ersten Mal|Я вказую осіб-вигодонабувачів уперше|Я указываю выгодоприобретателей впервые
+Dokument podróży tożsamości cudzoziemca|Foreigner's travel or identity document|Reise- oder Ausweisdokument des Ausländers|Проїзний документ чи документ особи іноземця|Проездной документ или удостоверение личности иностранца
+Dokument potwierdzający prawo własności do lokalu|Document confirming ownership of the flat|Nachweis des Eigentums an der Wohnung|Документ, що підтверджує право власності на житло|Документ, подтверждающий право собственности на жильё
+Dokument potwierdzający tożsamość|Identity document|Identitätsnachweis|Документ, що підтверджує особу|Документ, подтверждающий личность
+Dokument uprawniający do przekroczenia granicy kraju pochodzenia|Document allowing you to cross the border of the country of origin|Dokument, das zum Grenzübertritt des Herkunftslands berechtigt|Документ, що дає право перетинати кордон країни походження|Документ, дающий право пересекать границу страны происхождения
+Dokument, który potwierdza zmianę danych osobowych|Document confirming the change of personal data|Dokument, das die Änderung der Personendaten bestätigt|Документ, який підтверджує зміну персональних даних|Документ, подтверждающий изменение персональных данных
+Dokumentację poniesionych dotychczas kosztów remontu w lokalu|Records of the renovation costs of the flat so far|Belege über die bisherigen Renovierungskosten der Wohnung|Документацію понесених досі витрат на ремонт житла|Документацию понесённых до сих пор расходов на ремонт жилья
+Dokumentację poniesionych kosztów remontu w lokalu|Records of the renovation costs of the flat|Belege über die Renovierungskosten der Wohnung|Документацію понесених витрат на ремонт житла|Документацию понесённых расходов на ремонт жилья
+Dopuszczalna masa całkowita pojazdu|Maximum permissible mass of the vehicle|Zulässige Gesamtmasse des Fahrzeugs|Допустима повна маса транспортного засобу|Допустимая полная масса транспортного средства
+Dopuszczalna masa całkowita zespołu pojazdów|Maximum permissible mass of the vehicle combination|Zulässige Gesamtmasse der Fahrzeugkombination|Допустима повна маса складу транспортних засобів|Допустимая полная масса состава транспортных средств
+Dorywczy|Casual|Gelegentlich|Випадковий|Случайный
+Dotychczasowy numer rejestracyjny/current registration number|Current registration number|Bisheriges Kennzeichen|Дотеперішній реєстраційний номер|Текущий регистрационный номер
+Dotyczy sprawozdań finansowych|Concerns financial statements|Betrifft Jahresabschlüsse|Стосується фінансових звітів|Касается финансовых отчётов
+Dotyczy sprawozdań finansowych składanych w ciągu ostatnich|Concerns financial statements filed in the last|Betrifft Jahresabschlüsse der letzten|Стосується фінансових звітів, поданих за останні|Касается финансовых отчётов, поданных за последние
+Dowód osobisty, wybierz #, jeśli paszport|Identity card, choose #, if a passport|Personalausweis, wähle #, falls Reisepass|Посвідчення особи, виберіть #, якщо паспорт|Удостоверение личности, выберите #, если паспорт
+Dowód uiszczenia opłaty|Proof of payment of the fee|Nachweis der Gebührenzahlung|Підтвердження сплати збору|Подтверждение уплаты сбора
+Dowód uiszczenia opłaty za wydanie karty parkingowej i opłaty ewidencyjnej|Proof of payment of the fee for the parking card and the registration fee|Nachweis der Gebühr für den Parkausweis und der Erfassungsgebühr|Підтвердження сплати збору за паркувальну картку та реєстраційного збору|Подтверждение уплаты сбора за парковочную карту и регистрационного сбора
+Dołączono załącznik ZIL-|Attachment ZIL- enclosed|Anlage ZIL- beigefügt|Додано додаток ZIL-|Приложено приложение ZIL-
+Dołączono załącznik ZIR-|Attachment ZIR- enclosed|Anlage ZIR- beigefügt|Додано додаток ZIR-|Приложено приложение ZIR-
+Dołączono załącznik ZRPU-|Attachment ZRPU- enclosed|Anlage ZRPU- beigefügt|Додано додаток ZRPU-|Приложено приложение ZRPU-
+Dwa lata temu|Two years ago|Vor zwei Jahren|Два роки тому|Два года назад
+Dwumiesięcznego|Two-month|Zweimonatigen|Двомісячного|Двухмесячного
+Dwumiesięcznego w kwocie|Two-month in the amount of|Zweimonatigen in Höhe von|Двомісячного в сумі|Двухмесячного в сумме
+Dwumiesięcznej|Two-month|Zweimonatigen|Двомісячної|Двухмесячной
+Dwumiesięcznej w kwocie|Two-month in the amount of|Zweimonatigen in Höhe von|Двомісячної в сумі|Двухмесячной в сумме
+Dwuspadowy|Gable|Satteldach|Двосхилий|Двускатная
+Dysponowanie|Having at disposal|Verfügung|Розпорядження|Распоряжение
+Dywidenda otrzymana od zagranicznej jednostki kontrolowanej|Dividend received from a controlled foreign company|Von einer kontrollierten ausländischen Gesellschaft erhaltene Dividende|Дивіденд, отриманий від контрольованої іноземної компанії|Дивиденд, полученный от контролируемой иностранной компании
+Dziadek|Grandfather|Großvater|Дідусь|Дедушка
+Działając jako|Acting as|Handelnd als|Діючи як|Действуя как
+Działalności charytatywnej|Charity|Wohltätigkeit|Благодійної діяльності|Благотворительной деятельности
+Działalności na rzecz kombatantów i osób represjonowanych|Activity for veterans and repressed persons|Tätigkeit für Veteranen und Verfolgte|Діяльності на користь комбатантів і репресованих осіб|Деятельности в пользу комбатантов и репрессированных лиц
+Działalności na rzecz osób niepełnosprawnych|Activity for people with disabilities|Tätigkeit für Menschen mit Behinderungen|Діяльності на користь осіб з інвалідністю|Деятельности в пользу людей с инвалидностью
+Działalności na rzecz osób w wieku emerytalnym|Activity for people of retirement age|Tätigkeit für Menschen im Rentenalter|Діяльності на користь осіб пенсійного віку|Деятельности в пользу лиц пенсионного возраста
+Działalności na rzecz równych praw kobiet i mężczyzn|Activity for equal rights of women and men|Tätigkeit für die Gleichberechtigung von Frauen und Männern|Діяльності на користь рівних прав жінок і чоловіків|Деятельности в пользу равных прав женщин и мужчин
+Działalności wspomagającej rozwój wspólnot i społeczności lokalnych|Activity supporting local communities|Förderung lokaler Gemeinschaften|Діяльності на підтримку розвитку місцевих спільнот|Деятельности в поддержку развития местных сообществ
+Działalność na własny rachunek na terytorium obu Stron|Self-employment on the territory of both Parties|Selbstständige Tätigkeit im Gebiet beider Vertragsparteien|Самостійна діяльність на території обох Сторін|Самостоятельная деятельность на территории обеих Сторон
+Działanie strony trzeciej|Act of a third party|Handlung eines Dritten|Дія третьої сторони|Действие третьей стороны
+Dzień płatności rat|Instalment payment day|Tag der Ratenzahlung|День сплати внесків|День уплаты рассрочки
+Dzień rozpoczęcia sprawowania osobistej opieki nad dzieckiem|Day personal care of the child began|Tag des Beginns der persönlichen Betreuung des Kindes|День початку особистого догляду за дитиною|День начала личного ухода за ребёнком
+Dzień zakończenia sprawowania osobistej opieki nad dzieckiem|Day personal care of the child ended|Tag des Endes der persönlichen Betreuung des Kindes|День завершення особистого догляду за дитиною|День окончания личного ухода за ребёнком
+Dłuższego stania|Long standing|Längeres Stehen|Тривалого стояння|Длительного стояния
+Dźwiganie ciężarów|Lifting heavy loads|Heben schwerer Lasten|Піднімання вантажів|Подъём тяжестей
+Egzemplarzy|Copies|Exemplare|Примірників|Экземпляров
+Ekologii i ochrony zwierząt oraz ochrony dziedzictwa przyrodniczego|Ecology, animal protection and protection of the natural heritage|Ökologie, Tierschutz und Schutz des Naturerbes|Екології та захисту тварин, а також охорони природної спадщини|Экологии и защиты животных, а также охраны природного наследия
+Ekspertyza rzeczoznawcy do spraw zabezpieczeń przeciwpożarowych|Opinion of a fire safety expert|Gutachten eines Brandschutzsachverständigen|Експертиза фахівця з протипожежної безпеки|Экспертиза специалиста по противопожарной безопасности
+Elektronicznej?|Electronic?|Elektronischen?|Електронної?|Электронной?
+Email|Email|E-Mail|E-mail|E-mail
+Emerytura przyznana przez inny niż jednostka ZUS organ rentowy|Pension granted by a body other than a ZUS unit|Altersrente von einer anderen Stelle als ZUS|Пенсія, призначена іншим пенсійним органом, ніж відділення ZUS|Пенсия, назначенная другим пенсионным органом, а не отделением ZUS
+Emerytura przyznana przez jednostkę ZUS|Pension granted by a ZUS unit|Altersrente von einer ZUS-Stelle|Пенсія, призначена відділенням ZUS|Пенсия, назначенная отделением ZUS
+Emerytury pomostowej|Bridging pension|Überbrückungsrente|Проміжної пенсії|Промежуточной пенсии
+Energetycznym|Energy|Energetischen|Енергетичним|Энергетическим
+Ewidencja przychodów ewidencja rachunków|Income records receipt records|Einnahmenverzeichnis Rechnungsverzeichnis|Облік доходів облік рахунків|Учёт доходов учёт счетов
+FP i FGŚP*, Fundusz Solidarnościowy|FP and FGŚP*, Solidarity Fund|FP und FGŚP*, Solidaritätsfonds|FP і FGŚP*, Фонд солідарності|FP и FGŚP*, Фонд солидарности
+Fakty uzasadniające udzielenie zabezpieczenia|Facts that justify granting security|Tatsachen, die die Sicherung begründen|Факти, що обґрунтовують надання забезпечення|Факты, обосновывающие предоставление обеспечения
+Faktycznie zapłacony podatek|Tax actually paid|Tatsächlich gezahlte Steuer|Фактично сплачений податок|Фактически уплаченный налог
+Firma i NIP|Company and NIP|Firma und NIP|Фірма та NIP|Фирма и NIP
+Firma ma wielu odbiorców, ale przez dostawy kilku dostawców są realizowane|The company has many customers but deliveries come from a few suppliers|Die Firma hat viele Abnehmer, aber nur wenige Lieferanten|Фірма має багато покупців, але постачання здійснюють кілька постачальників|У фирмы много покупателей, но поставки идут от нескольких поставщиков
+Firma otrzymuje granty lub dotacje|The company receives grants or subsidies|Die Firma erhält Zuschüsse oder Fördermittel|Фірма отримує гранти або дотації|Фирма получает гранты или дотации
+Firma przedsiębiorcy|Entrepreneur's business name|Firma des Unternehmers|Фірмова назва підприємця|Фирменное наименование предпринимателя
+Fizycznego|Physical|Körperlichen|Фізичного|Физического
+Forma prowadzonej ewidencji księgowej|Form of accounting records kept|Art der Buchführung|Форма бухгалтерського обліку|Форма бухгалтерского учёта
+Forma własności|Form of ownership|Eigentumsform|Форма власності|Форма собственности
+Formularz bezpłatny|The form is free|Kostenloses Formular|Бланк безоплатний|Бланк бесплатный
+Fotografia o wymiarach # mm x # mm|Photo measuring # mm x # mm|Foto im Format # mm x # mm|Фотографія розміром # мм x # мм|Фотография размером # мм x # мм
+Fundacja|Foundation|Stiftung|Фундація|Фонд
+Fundusz Emerytur Pomostowych|Bridging Pension Fund|Fonds für Überbrückungsrenten|Фонд проміжних пенсій|Фонд промежуточных пенсий
+Garaż|Garage|Garage (Garaż)|Гараж|Гараж (Garaż)
+Gimnazjum|Lower secondary school|Untere Sekundarschule|Гімназія|Гимназия
+Gmina położenia gruntów|Municipality where the land lies|Gemeinde der Lage der Grundstücke|Гміна розташування ділянок|Гмина расположения участков
+Gmina/ dzielnica|Municipality/ district|Gemeinde/ Stadtbezirk|Гміна/ район|Гмина/ район
+Gmina/miasto/ dzielnica|Municipality/town/ district|Gemeinde/Stadt/ Stadtbezirk|Гміна/місто/ район|Гмина/город/ район
+Gmina/miasto/dzielnica|Municipality/town/district|Gemeinde/Stadt/Stadtbezirk|Гміна/місто/район|Гмина/город/район
+Godzina wypadku|Time of the accident|Uhrzeit des Unfalls|Година нещасного випадку|Время несчастного случая
+Godziny otwarcia muzeum dla zwiedzających|Museum opening hours for visitors|Öffnungszeiten des Museums für Besucher|Години роботи музею для відвідувачів|Часы работы музея для посетителей
+Gorący|Hot|Heiß|Гарячий|Горячий
+Gospodarczą|Business|Gewerbliche|Господарську|Предпринимательскую
+Grudzień # r|December #|Dezember #|Грудень # р|Декабрь # г
+Główni wierzyciele uczestniczący w postępowaniu|Main creditors taking part in the proceedings|Hauptgläubiger im Verfahren|Головні кредитори, які беруть участь у провадженні|Главные кредиторы, участвующие в производстве
+Hałas|Noise|Lärm|Шум (Hałas)|Шум
+INF-# Składanie informacji jako sprzedający|INF-# Filing information as a seller|INF-# Information als Verkäufer|INF-# Подання інформації як продавець|INF-# Подача сведений в качестве продавца
+INF-# albo odrębnie|INF-# or separately|INF-# oder getrennt|INF-# або окремо|INF-# или отдельно
+Identyfikator banku BIC/ SWIFT|Bank code BIC/ SWIFT|Bankkennung BIC/ SWIFT|Ідентифікатор банку BIC/ SWIFT|Идентификатор банка BIC/ SWIFT
+Identyfikator działki lub działek|Plot identifier or identifiers|Kennung des Flurstücks oder der Flurstücke|Ідентифікатор ділянки або ділянок|Идентификатор участка или участков
+Identyfikator podatkowy NIP małżonka|Spouse's tax number NIP|Steuernummer NIP des Ehepartners|Податковий номер NIP чоловіка/дружини|Налоговый номер NIP супруга
+Identyfikator podatkowy NIP składającego|Filer's tax number NIP|Steuernummer NIP des Erklärenden|Податковий номер NIP того, хто подає|Налоговый номер NIP подающего
+Identyfikator podatkowy NIP spółki|Company's tax number NIP|Steuernummer NIP der Gesellschaft|Податковий номер NIP компанії|Налоговый номер NIP компании
+Identyfikator podatkowy NIP/numer PESEL płatnika|Payer's tax number NIP/PESEL number|Steuernummer NIP/PESEL-Nummer des Zahlers|Податковий номер NIP/номер PESEL платника|Налоговый номер NIP/номер PESEL плательщика
+Identyfikator raportu|Report identifier|Berichtskennung|Ідентифікатор звіту|Идентификатор отчёта
+Ile lat pobierał(a) Pan(i) naukę?|For how many years did you study?|Wie viele Jahre haben Sie gelernt?|Скільки років ви навчалися?|Сколько лет вы учились?
+Ilość dokumentów|Number of documents|Anzahl der Dokumente|Кількість документів|Количество документов
+Imię (imiona) i nazwisko posiadacza dokumentu|Name(s) and surname of the document holder|Vorname(n) und Nachname des Dokumentinhabers|Ім’я (імена) та прізвище власника документа|Имя (имена) и фамилия владельца документа
+Imię (imiona) i nazwisko w języku ojczystym|Name(s) and surname in the native language|Vorname(n) und Nachname in der Muttersprache|Ім’я (імена) та прізвище рідною мовою|Имя (имена) и фамилия на родном языке
+Imię (imiona) poprzednie|Previous name(s)|Frühere(r) Vorname(n)|Попереднє ім’я (імена)|Прежнее имя (имена)
+Imię i nazwisko (czytelne) osoby lub osób #|Name and surname (legible) of the person or persons #|Vor- und Nachname (leserlich) der Person oder Personen #|Ім’я та прізвище (розбірливо) особи або осіб #|Имя и фамилия (разборчиво) лица или лиц #
+Imię i nazwisko Data Podpis|Name and surname Date Signature|Vor- und Nachname Datum Unterschrift|Ім’я та прізвище Дата Підпис|Имя и фамилия Дата Подпись
+Imię i nazwisko Numer PESEL Status w gospodarstwie domowym|Name and surname PESEL number Status in the household|Vor- und Nachname PESEL-Nummer Stellung im Haushalt|Ім’я та прізвище Номер PESEL Статус у домогосподарстві|Имя и фамилия Номер PESEL Статус в домохозяйстве
+Imię i nazwisko funkcja|Name and surname function|Vor- und Nachname Funktion|Ім’я та прізвище посада|Имя и фамилия должность
+Imię i nazwisko funkcja imię i nazwisko funkcja|Name and surname function name and surname function|Vor- und Nachname Funktion Vor- und Nachname Funktion|Ім’я та прізвище посада ім’я та прізвище посада|Имя и фамилия должность имя и фамилия должность
+Imię i nazwisko ofiary czynu zabronionego|Name and surname of the victim of the offence|Vor- und Nachname des Opfers der Straftat|Ім’я та прізвище жертви злочину|Имя и фамилия жертвы преступления
+Imię i nazwisko oraz podpis osoby przyjmującej oświadczenie|Name, surname and signature of the person receiving the statement|Vor- und Nachname und Unterschrift der entgegennehmenden Person|Ім’я, прізвище та підпис особи, яка приймає заяву|Имя, фамилия и подпись лица, принимающего заявление
+Imię i nazwisko oraz podpis osoby reprezentującej składającego|Name, surname and signature of the filer's representative|Vor- und Nachname und Unterschrift des Vertreters des Erklärenden|Ім’я, прізвище та підпис особи, яка представляє того, хто подає|Имя, фамилия и подпись представителя подающего
+Imię i nazwisko oraz podpis pełnomocnika|Name, surname and signature of the representative|Vor- und Nachname und Unterschrift des Bevollmächtigten|Ім’я, прізвище та підпис представника|Имя, фамилия и подпись представителя
+Imię i nazwisko osoby upoważnionej|Name and surname of the authorised person|Vor- und Nachname der bevollmächtigten Person|Ім’я та прізвище уповноваженої особи|Имя и фамилия уполномоченного лица
+Imię i nazwisko poszkodowanego|Name and surname of the injured person|Vor- und Nachname des Geschädigten|Ім’я та прізвище потерпілого|Имя и фамилия потерпевшего
+Imię i nazwisko pracownika|Name and surname of the employee|Vor- und Nachname des Arbeitnehmers|Ім’я та прізвище працівника|Имя и фамилия работника
+Imię i nazwisko przedstawiciela ustawowego|Name and surname of the legal representative|Vor- und Nachname des gesetzlichen Vertreters|Ім’я та прізвище законного представника|Имя и фамилия законного представителя
+Imię i nazwisko rodowe matki|Mother's name and maiden name|Vor- und Geburtsname der Mutter|Ім’я та дівоче прізвище матері|Имя и девичья фамилия матери
+Imię i nazwisko wnioskodawcy|Name and surname of the applicant|Vor- und Nachname des Antragstellers|Ім’я та прізвище заявника|Имя и фамилия заявителя
+Imię i nazwisko wnioskodawcy dnia|Name and surname of the applicant on|Vor- und Nachname des Antragstellers am|Ім’я та прізвище заявника дня|Имя и фамилия заявителя дата
+Imię i nazwisko wnioskodawcy lub osoby upoważnionej|Name and surname of the applicant or authorised person|Vor- und Nachname des Antragstellers oder Bevollmächtigten|Ім’я та прізвище заявника або уповноваженої особи|Имя и фамилия заявителя или уполномоченного лица
+Imię i nazwisko zainteresowanego lub osoby upoważnionej|Name and surname of the person concerned or authorised person|Vor- und Nachname des Betroffenen oder Bevollmächtigten|Ім’я та прізвище зацікавленої або уповноваженої особи|Имя и фамилия заинтересованного или уполномоченного лица
+Imię i nazwisko*/Nazwa|Name and surname*/Name of the entity|Vor- und Nachname*/Bezeichnung|Ім’я та прізвище*/Назва|Имя и фамилия*/Название
+Imię i nazwisko/nazwa|Name and surname/name of the entity|Vor- und Nachname/Bezeichnung|Ім’я та прізвище/назва|Имя и фамилия/название
+Imię imiona poprzednie|Previous name(s)|Frühere Vornamen|Попереднє ім’я (імена)|Прежнее имя (имена)
+Imię matki dzieci|Name of the children's mother|Vorname der Mutter der Kinder|Ім’я матері дітей|Имя матери детей
+Imię małżonka|Spouse's name|Vorname des Ehepartners|Ім’я чоловіка/дружини|Имя супруга
+Imię pracownika|Employee's name|Vorname des Arbeitnehmers|Ім’я працівника|Имя работника
+Imię przedstawiciela ustawowego|Legal representative's name|Vorname des gesetzlichen Vertreters|Ім’я законного представника|Имя законного представителя
+Imię właściciela rachunku|Account holder's name|Vorname des Kontoinhabers|Ім’я власника рахунку|Имя владельца счёта
+Imię, nazwisko i data urodzenia dziecka|Child's name, surname and date of birth|Vorname, Nachname und Geburtsdatum des Kindes|Ім’я, прізвище та дата народження дитини|Имя, фамилия и дата рождения ребёнка
+Imię, nazwisko lub nazwa podmiotu wskazanego jako przedstawiciel podatkowy|Name, surname or name of the entity given as the tax representative|Vorname, Nachname oder Bezeichnung des genannten Steuervertreters|Ім’я, прізвище або назва суб’єкта, вказаного як податковий представник|Имя, фамилия или название организации, указанной как налоговый представитель
+Indywidualna oczyszczalnia ścieków inne|Individual sewage treatment plant other|Kleinkläranlage andere|Індивідуальна очисна установка інше|Индивидуальная очистная установка другое
+Informacja o korzystaniu z usług innych zakładów i przedsiębiorstw|Information on using the services of other plants and companies|Angaben zur Nutzung von Leistungen anderer Betriebe und Unternehmen|Інформація про користування послугами інших закладів і підприємств|Информация о пользовании услугами других заведений и предприятий
+Informacja o opłacie skarbowej|Information on stamp duty|Angaben zur Stempelgebühr|Інформація про гербовий збір|Информация о гербовом сборе
+Informacja o ostatnim okresie ubezpieczenia|Information on the last insurance period|Angaben zum letzten Versicherungszeitraum|Інформація про останній період страхування|Информация о последнем периоде страхования
+Informacja o podstawie wymiaru składek na ubezpieczenia społeczne|Information on the basis for social insurance contributions|Angaben zur Bemessungsgrundlage der Sozialversicherungsbeiträge|Інформація про базу нарахування внесків на соціальне страхування|Информация о базе начисления взносов на социальное страхование
+Informacja o poniesionych kosztach badań|Information on the costs of examinations|Angaben zu den Untersuchungskosten|Інформація про понесені витрати на обстеження|Информация о понесённых расходах на обследования
+Informacja o przerwach w opłacaniu składek z przyczyną przerw|Information on breaks in paying contributions with the reason|Angaben zu Unterbrechungen der Beitragszahlung mit Grund|Інформація про перерви у сплаті внесків із причиною перерв|Информация о перерывах в уплате взносов с причиной перерывов
+Informacja oraz data zgonu osoby, której dotyczy wniosek|Information and date of death of the person the application concerns|Angaben und Todesdatum der betroffenen Person|Інформація та дата смерті особи, якої стосується заява|Информация и дата смерти лица, которого касается заявление
+Informacje dotyczące gospodarstwa rolnego|Information about the farm|Angaben zum landwirtschaftlichen Betrieb|Інформація щодо сільського господарства|Информация о сельском хозяйстве
+Informacje o przerwach w opłacaniu składek|Information on breaks in paying contributions|Angaben zu Unterbrechungen der Beitragszahlung|Інформація про перерви у сплаті внесків|Информация о перерывах в уплате взносов
+Informacje o robotach budowlanych pozostałych do wykonania|Information on construction work still to be done|Angaben zu noch ausstehenden Bauarbeiten|Інформація про будівельні роботи, які залишилося виконати|Информация об оставшихся строительных работах
+Informacje uzupełniające o płatnikach składek podmiotu|Additional information on the entity's contribution payers|Ergänzende Angaben zu den Beitragszahlern der Einrichtung|Додаткова інформація про платників внесків суб’єкта|Дополнительная информация о плательщиках взносов организации
+Informacji o przedmiocie działalności gospodarczej|Information on the type of business activity|Angaben zum Gegenstand der Geschäftstätigkeit|Інформації про предмет господарської діяльності|Информации о предмете предпринимательской деятельности
+Inna osoba prawna będąca organizacją pożytku publicznego|Another legal person that is a public benefit organisation|Andere juristische Person, die gemeinnützig ist|Інша юридична особа, яка є організацією суспільної користі|Другое юридическое лицо, являющееся организацией общественной пользы
+Inna przyczyna|Another reason|Anderer Grund|Інша причина|Другая причина
+Inne (np. prawa autorskie, licencje, koncesje, patenty) kwota|Other (e.g. copyright, licences, concessions, patents) amount|Andere (z. B. Urheberrechte, Lizenzen, Konzessionen, Patente) Betrag|Інше (напр. авторські права, ліцензії, концесії, патенти) сума|Другое (напр. авторские права, лицензии, концессии, патенты) сумма
+Inne Nazwa organu, który wydał orzeczenie|Other Name of the body that issued the decision|Andere Name der Stelle, die die Entscheidung erlassen hat|Інше Назва органу, який видав висновок|Другое Название органа, вынесшего заключение
+Inne dane, które wnioskodawca uważa za istotne|Other details the applicant considers important|Andere vom Antragsteller für wichtig gehaltene Angaben|Інші дані, які заявник вважає важливими|Другие данные, которые заявитель считает важными
+Inne dodatkowe informacje|Other additional information|Andere weitere Angaben|Інша додаткова інформація|Другая дополнительная информация
+Inne dokumenty potwierdzające informacje zawarte we wniosku|Other documents confirming the information in the application|Andere Nachweise zu den Angaben im Antrag|Інші документи, що підтверджують інформацію в заяві|Другие документы, подтверждающие сведения в заявлении
+Inne dokumenty potwierdzające okoliczności wymienione we wniosku|Other documents confirming the circumstances listed in the application|Andere Nachweise zu den im Antrag genannten Umständen|Інші документи, що підтверджують обставини, вказані в заяві|Другие документы, подтверждающие обстоятельства, указанные в заявлении
+Inne formy pomocy|Other forms of help|Andere Formen der Hilfe|Інші форми допомоги|Другие формы помощи
+Inne informacje|Other information|Andere Angaben|Інша інформація|Другая информация
+Inne informacje o świadczeniu|Other information about the benefit|Andere Angaben zur Leistung|Інша інформація про виплату|Другая информация о выплате
+Inne informacje oraz wyjaśnienia w ocenie wnioskodawcy istotne dla sprawy|Other information and explanations the applicant considers important|Andere Angaben und Erläuterungen, die der Antragsteller für wichtig hält|Інша інформація та пояснення, важливі для справи на думку заявника|Другая информация и пояснения, важные для дела по мнению заявителя
+Inne miejsce pobytu|Another place of stay|Anderer Aufenthaltsort|Інше місце перебування|Другое место пребывания
+Inne miejsce zakwaterowania|Another place of accommodation|Andere Unterkunft|Інше місце проживання|Другое место размещения
+Inne podaj jakie|Other, say which|Andere, bitte angeben|Інші, вкажіть які|Другие, укажите какие
+Inne używane imiona i nazwiska|Other names and surnames used|Andere verwendete Vor- und Nachnamen|Інші вживані імена та прізвища|Другие используемые имена и фамилии
+Inne używane poprzednio nazwiska|Other surnames used before|Andere früher verwendete Nachnamen|Інші вживані раніше прізвища|Другие ранее использовавшиеся фамилии
+Inne wnioski|Other applications|Andere Anträge|Інші заяви|Другие заявления
+Inne wpływy środowiska|Other environmental influences|Andere Umwelteinflüsse|Інші впливи середовища|Другие воздействия среды
+Innego przedsięwzięcia naukowego lub edukacyjnego|Another scientific or educational project|Eines anderen wissenschaftlichen oder Bildungsvorhabens|Іншого наукового або освітнього заходу|Другого научного или образовательного мероприятия
+Innego świadczenia|Another benefit|Einer anderen Leistung|Іншої виплати|Другой выплаты
+Innej niż wymienionej wyżej|Other than listed above|Anderer als oben genannt|Іншої, ніж указана вище|Другой, кроме указанной выше
+Innej pracy zarobkowej|Other paid work|Einer anderen Erwerbstätigkeit|Іншої оплачуваної роботи|Другой оплачиваемой работы
+Innej pracy zarobkowej podlegającej obowiązkowi ubezpieczeń społecznych|Other paid work subject to compulsory social insurance|Einer anderen sozialversicherungspflichtigen Erwerbstätigkeit|Іншої оплачуваної роботи, що підлягає обов’язковому соціальному страхуванню|Другой оплачиваемой работы, подлежащей обязательному социальному страхованию
+Innej pracy zarobkowej, podlegającej obowiązkowi ubezpieczeń społecznych|Other paid work, subject to compulsory social insurance|Einer anderen sozialversicherungspflichtigen Erwerbstätigkeit|Іншої оплачуваної роботи, що підлягає обов’язковому соціальному страхуванню|Другой оплачиваемой работы, подлежащей обязательному социальному страхованию
+Inni odbiorcy świadczeń|Other benefit recipients|Andere Leistungsempfänger|Інші отримувачі виплат|Другие получатели выплат
+Inny dokument tożsamości|Another identity document|Anderes Ausweisdokument|Інший документ, що посвідчує особу|Другой документ, удостоверяющий личность
+Inny sposób uregulowania stosunków majątkowych|Another way of settling property relations|Andere Regelung der Vermögensverhältnisse|Інший спосіб врегулювання майнових відносин|Другой способ урегулирования имущественных отношений
+Inny tytoń do palenia|Other smoking tobacco|Anderer Rauchtabak|Інший тютюн для куріння|Другой курительный табак
+Inny ważny dokument potwierdzający przyznanie uprawnień kombatanckich|Another valid document confirming veteran's rights|Anderer gültiger Nachweis der Veteranenrechte|Інший чинний документ про надання прав комбатанта|Другой действующий документ о предоставлении прав комбатанта
+Innym przedsiębiorcą|Another entrepreneur|Anderer Unternehmer|Іншим підприємцем|Другим предпринимателем
+Innymi okolicznościami|Other circumstances|Andere Umstände|Іншими обставинами|Другими обстоятельствами
+Inną osobą niż wymieniony niżej członek rodziny|A person other than the family member named below|Eine andere Person als der unten genannte Angehörige|Іншою особою, ніж указаний нижче член сім’ї|Другим лицом, кроме указанного ниже члена семьи
+Instalacja|Installation|Anlage|Установка|Установка (Instalacja)
+Instalacja pozyskująca energię cieplną ze źródeł odnawialnych inne|Installation producing heat from renewable sources other|Anlage zur Wärmegewinnung aus erneuerbaren Quellen andere|Установка, що отримує тепло з відновлюваних джерел інше|Установка, получающая тепло из возобновляемых источников другое
+Instalacja pozyskująca energię elektryczną ze źródeł odnawialnych inne|Installation producing electricity from renewable sources other|Anlage zur Stromgewinnung aus erneuerbaren Quellen andere|Установка, що отримує електроенергію з відновлюваних джерел інше|Установка, получающая электроэнергию из возобновляемых источников другое
+Instytucja bankowa|Bank|Bankinstitut|Банківська установа|Банковское учреждение
+Instytucja rozpatrująca|Examining institution|Prüfende Stelle|Установа, що розглядає|Рассматривающее учреждение
+Instytucja wypłacająca|Paying institution|Auszahlende Stelle|Установа, що виплачує|Выплачивающее учреждение
+Instytucja, która wypłaca świadczenie|Institution that pays the benefit|Stelle, die die Leistung zahlt|Установа, яка виплачує допомогу|Учреждение, которое выплачивает пособие
+Instytucja, w której jestem ubezpieczony/ubezpieczona|Institution where I am insured|Stelle, bei der ich versichert bin|Установа, у якій я застрахований/застрахована|Учреждение, в котором я застрахован/застрахована
+Instytucja, w której osoba zmarła była ubezpieczona|Institution where the deceased was insured|Stelle, bei der der Verstorbene versichert war|Установа, у якій була застрахована померла особа|Учреждение, в котором был застрахован умерший
+Inwalida-żołnierz przymusowo zatrudniony|Disabled soldier forced to work|Invalide – zwangsbeschäftigter Soldat|Інвалід-солдат, примусово працевлаштований|Инвалид-солдат, принудительно трудоустроенный
+Inwestor|Investor|Bauherr|Інвестор|Инвестор
+Ja, niżej podpisany(-na)|I, the undersigned|Ich, der/die Unterzeichnete|Я, що нижче підписався (-лася)|Я, нижеподписавшийся (-аяся)
+Jednomiesięcznego|One-month|Einmonatigen|Одномісячного|Одномесячного
+Jednomiesięcznego w kwocie|One-month in the amount of|Einmonatigen in Höhe von|Одномісячного в сумі|Одномесячного в сумме
+Jednomiesięcznej|One-month|Einmonatigen|Одномісячної|Одномесячной
+Jednomiesięcznej w kwocie|One-month in the amount of|Einmonatigen in Höhe von|Одномісячної в сумі|Одномесячной в сумме
+Jednospadowy|Single-pitch|Pultdach|Односхилий|Односкатная
+Jednostek samorządu terytorialnego lub samorządowych osób prawnych|Local government units or local government legal persons|Kommunalen Gebietskörperschaften oder kommunalen juristischen Personen|Одиниць територіального самоврядування або самоврядних юридичних осіб|Единиц территориального самоуправления или самоуправленческих юридических лиц
+Jest|Is|Ist|Є|Есть
+Jest następstwem wypadku|Is the result of an accident|Ist die Folge eines Unfalls|Є наслідком нещасного випадку|Является следствием несчастного случая
+Jest zatrudniona przez wyżej wymienionego pracodawcę|Is employed by the employer named above|Ist beim oben genannten Arbeitgeber beschäftigt|Працює у вищевказаного роботодавця|Работает у вышеуказанного работодателя
+Jest/ był zatrudniony|Is/ was employed|Ist/ war beschäftigt|Є/ був працевлаштований|Трудоустроен/ был трудоустроен
+Jest/był członkiem|Is/was a member|Ist/war Mitglied|Є/був членом|Является/был членом
+Jestem osobą ubezpieczoną|I am an insured person|Ich bin versichert|Я є застрахованою особою|Я являюсь застрахованным лицом
+Jeśli|If|Falls|Якщо|Если
+Jeśli NIE podaj przyczynę zaprzestania pracy zarobkowej|If NO, give the reason for stopping paid work|Falls NEIN, gib den Grund für das Ende der Erwerbstätigkeit an|Якщо НІ, вкажіть причину припинення оплачуваної роботи|Если НЕТ, укажите причину прекращения оплачиваемой работы
+Jeśli NIE, proszę wyjaśnić|If NO, please explain|Falls NEIN, bitte erklären|Якщо НІ, поясніть|Если НЕТ, поясните
+Jeśli TAK, podaj dotychczasowe okresy|If YES, give the periods so far|Falls JA, gib die bisherigen Zeiträume an|Якщо ТАК, вкажіть попередні періоди|Если ДА, укажите предыдущие периоды
+Jeśli TAK, podaj jaka instytucja Ci je wypłaca|If YES, say which institution pays them to you|Falls JA, gib an, welche Stelle sie dir zahlt|Якщо ТАК, вкажіть, яка установа їх вам виплачує|Если ДА, укажите, какое учреждение вам их выплачивает
+Jeśli jesteś w ciąży, podaj przewidywany termin porodu|If you are pregnant, give the due date|Falls du schwanger bist, gib den voraussichtlichen Geburtstermin an|Якщо ви вагітні, вкажіть очікувану дату пологів|Если вы беременны, укажите предполагаемую дату родов
+Jeśli jesteś w ponownym związku małżeńskim, podaj datę ślubu|If you have remarried, give the date of the wedding|Falls du wieder verheiratet bist, gib das Hochzeitsdatum an|Якщо ви в повторному шлюбі, вкажіть дату шлюбу|Если вы в повторном браке, укажите дату свадьбы
+Jeśli masz je w dowodzie|If you have them on your ID card|Falls sie in deinem Ausweis stehen|Якщо вони є у вашому посвідченні|Если они есть в вашем удостоверении
+Jeśli okresów jest więcej podaj je w polu poniżej|If there are more periods, give them in the field below|Falls es mehr Zeiträume gibt, gib sie im Feld unten an|Якщо періодів більше, вкажіть їх у полі нижче|Если периодов больше, укажите их в поле ниже
+Jeśli podaj przyczynę zaprzestania pracy|If so, give the reason for stopping work|Falls ja, gib den Grund für das Arbeitsende an|Якщо так, вкажіть причину припинення роботи|Если да, укажите причину прекращения работы
+Jeśli podaj przyczynę zaprzestania pracy zarobkowej|If so, give the reason for stopping paid work|Falls ja, gib den Grund für das Ende der Erwerbstätigkeit an|Якщо так, вкажіть причину припинення оплачуваної роботи|Если да, укажите причину прекращения оплачиваемой работы
+Jeśli w polu # podałeś kod|If you gave a code in field #|Falls du in Feld # einen Code angegeben hast|Якщо в полі # ви вказали код|Если в поле # вы указали код
+Jeżeli NIE, podaj obywatelstwo|If NO, give the citizenship|Falls NEIN, gib die Staatsangehörigkeit an|Якщо НІ, вкажіть громадянство|Если НЕТ, укажите гражданство
+Jeżeli TAK, podaj okres delegowania od zastępowanego pracownika|If YES, give the posting period of the replaced employee from|Falls JA, gib den Entsendezeitraum des ersetzten Arbeitnehmers an ab|Якщо ТАК, вкажіть період відрядження заміненого працівника від|Если ДА, укажите период командирования заменяемого работника с
+Jeżeli tak, proszę podać kiedy|If yes, please say when|Falls ja, bitte angeben, wann|Якщо так, вкажіть, коли|Если да, укажите, когда
+Jeżeli tak, to należy wskazać|If yes, indicate|Falls ja, ist anzugeben|Якщо так, слід указати|Если да, нужно указать
+Język przedsięwzięcia|Language of the project|Sprache des Vorhabens|Мова заходу|Язык мероприятия
+KRS lub numer innej ewidencji lub innego rejestru|KRS or number in another record or register|KRS oder Nummer eines anderen Verzeichnisses oder Registers|KRS або номер іншого обліку чи реєстру|KRS или номер другого учёта или реестра
+KRS-WA Oddziały, terenowe jednostki organizacyjne|KRS-WA Branches, local organisational units|KRS-WA Zweigstellen, örtliche Organisationseinheiten|KRS-WA Філії, місцеві організаційні одиниці|KRS-WA Филиалы, местные организационные единицы
+KRS-WF Założyciele|KRS-WF Founders|KRS-WF Gründer|KRS-WF Засновники|KRS-WF Учредители
+KRS-WH Sposób powstania podmiotu|KRS-WH How the entity was created|KRS-WH Art der Entstehung|KRS-WH Спосіб створення суб’єкта|KRS-WH Способ создания организации
+KRS-ZA Zmiana|KRS-ZA Change|KRS-ZA Änderung|KRS-ZA Зміна|KRS-ZA Изменение
+KRS-ZP Wierzyciele|KRS-ZP Creditors|KRS-ZP Gläubiger|KRS-ZP Кредитори|KRS-ZP Кредиторы
+KRS-ZR Likwidator, zarządca|KRS-ZR Liquidator, administrator|KRS-ZR Liquidator, Verwalter|KRS-ZR Ліквідатор, управитель|KRS-ZR Ликвидатор, управляющий
+KW-OZN Oznaczenie działki ewidencyjnej|KW-OZN Description of the cadastral plot|KW-OZN Bezeichnung des Flurstücks|KW-OZN Позначення кадастрової ділянки|KW-OZN Обозначение кадастрового участка
+KW-PP Pełnomocnik/przedstawiciel ustawowy|KW-PP Representative/legal representative|KW-PP Bevollmächtigter/gesetzlicher Vertreter|KW-PP Представник/законний представник|KW-PP Представитель/законный представитель
+KW-WU Wnioskodawca/uczestnik postępowania|KW-WU Applicant/participant in the proceedings|KW-WU Antragsteller/Verfahrensbeteiligter|KW-WU Заявник/учасник провадження|KW-WU Заявитель/участник производства
+KW-ZAD Żądanie wpisu w księdze wieczystej|KW-ZAD Request for an entry in the land register|KW-ZAD Antrag auf Eintragung im Grundbuch|KW-ZAD Вимога запису в земельній книзі|KW-ZAD Требование записи в земельной книге
+Kanadyjski numer ubezpieczenia społecznego (SIN), o ile został uzyskany|Canadian Social Insurance Number (SIN), if you have one|Kanadische Sozialversicherungsnummer (SIN), falls vorhanden|Канадський номер соціального страхування (SIN), якщо отримано|Канадский номер социального страхования (SIN), если получен
+Karta wypadku|Accident record|Unfallkarte|Картка нещасного випадку|Карта несчастного случая
+Karty Nauczyciela|Teacher's Charter|Lehrercharta|Карти вчителя|Карты учителя
+Kartę parkingową numer|Parking card number|Parkausweis Nummer|Паркувальну картку номер|Парковочную карту номер
+Kartę wypadku sporządzono w dniu|The accident record was drawn up on|Die Unfallkarte wurde erstellt am|Картку нещасного випадку складено дня|Карта несчастного случая составлена
+Kasa Rolniczego Ubezpieczenia Społecznego|Agricultural Social Insurance Fund (KRUS)|Landwirtschaftliche Sozialversicherungskasse (KRUS)|Каса сільськогосподарського соціального страхування (KRUS)|Касса сельскохозяйственного социального страхования (KRUS)
+Kategorie i ilość albo wartość|Categories and quantity or value|Kategorien und Menge oder Wert|Категорії та кількість або вартість|Категории и количество или стоимость
+Kawaler/panna|Single|Ledig|Неодружений/незаміжня|Холост/не замужем
+Kiedy osoba ta zgłosiła gotowość przystąpienia do pracy?|When did this person report ready to start work?|Wann hat die Person ihre Arbeitsbereitschaft gemeldet?|Коли ця особа повідомила про готовність стати до роботи?|Когда это лицо сообщило о готовности приступить к работе?
+Klasa budynku|Building class|Gebäudeklasse|Клас будівлі|Класс здания
+Kod CN|CN code|CN-Code|Код CN|Код CN
+Kod NFZ|NFZ code|NFZ-Code|Код NFZ|Код NFZ
+Kod SWIFT do przelewów zagranicznych|SWIFT code for foreign transfers|SWIFT-Code für Auslandsüberweisungen|Код SWIFT для закордонних переказів|Код SWIFT для зарубежных переводов
+Kod banku BIC|Bank code BIC|Bankcode BIC|Код банку BIC|Код банка BIC
+Kod i nazwa tytułu ubezpieczenia|Code and name of the insurance title|Code und Bezeichnung des Versicherungsgrunds|Код і назва підстави страхування|Код и название основания страхования
+Kod kraju wydania numeru identyfikacyjnego|Code of the country that issued the identification number|Code des Ausstellungsstaats der Identifikationsnummer|Код країни видачі ідентифікаційного номера|Код страны выдачи идентификационного номера
+Kod kraju, w którym określona została wartość rynkowa składnika majątku|Code of the country where the market value of the asset was set|Code des Staats, in dem der Marktwert des Vermögenswerts bestimmt wurde|Код країни, у якій визначено ринкову вартість активу|Код страны, в которой определена рыночная стоимость актива
+Kod państwa członkowskiego identyfikacji|Code of the Member State of identification|Code des Mitgliedstaats der Identifizierung|Код держави-члена ідентифікації|Код государства-члена идентификации
+Kod podatkowy (IDNO) w Mołdawii|Tax code (IDNO) in Moldova|Steuercode (IDNO) in Moldau|Податковий код (IDNO) у Молдові|Налоговый код (IDNO) в Молдове
+Kod pracy w szczególnych warunkach|Code of work in special conditions|Code der Arbeit unter besonderen Bedingungen|Код роботи в особливих умовах|Код работы в особых условиях
+Kod pracy w szczególnych warunkach/ o szczególnym charakterze|Code of work in special conditions/ of a special nature|Code der Arbeit unter besonderen Bedingungen/ besonderer Art|Код роботи в особливих умовах/ особливого характеру|Код работы в особых условиях/ особого характера
+Kod pracy w szczególnym charakterze|Code of work of a special nature|Code der Arbeit besonderer Art|Код роботи особливого характеру|Код работы особого характера
+Kod terminu|Deadline code|Code der Frist|Код строку|Код срока
+Kolejny wniosek|Another application|Weiterer Antrag|Наступна заява|Следующее заявление
+Kombatant|Veteran|Veteran (Kombattant)|Комбатант|Комбатант
+Komendant Wojewódzki/Stołeczny* Policji|Voivodeship/Warsaw* Police Commander|Polizeikommandant der Woiwodschaft/Hauptstadt*|Воєводський/Столичний* комендант поліції|Воеводский/Столичный* комендант полиции
+Komisja lekarska służb mundurowych|Medical board of the uniformed services|Ärztliche Kommission der uniformierten Dienste|Лікарська комісія силових служб|Врачебная комиссия силовых служб
+Komisji lekarskiej ZUS z dnia|ZUS medical board of|Ärztliche Kommission des ZUS vom|Лікарської комісії ZUS від|Врачебной комиссии ZUS от
+Komitet prowadzi zbiórkę publiczną, której celem jest|The committee is running a public collection whose purpose is|Das Komitee führt eine öffentliche Sammlung mit dem Zweck|Комітет проводить публічний збір, метою якого є|Комитет проводит публичный сбор, целью которого является
+Kondygnacja|Storey|Geschoss|Поверх|Этаж
+Konferencji|Conference|Konferenz|Конференції|Конференции
+Kongresu|Congress|Kongress|Конгресу|Конгресса
+Konkubiny/ konkubenta|Cohabiting partner|Lebensgefährtin/ Lebensgefährte|Співмешканки/ співмешканця|Сожительницы/ сожителя
+Kontynuacja w kolejnym dokumencie RG-RD wykreślenie|Continued in the next RG-RD document deletion|Fortsetzung im nächsten Dokument RG-RD Löschung|Продовження в наступному документі RG-RD вилучення|Продолжение в следующем документе RG-RD исключение
+Kopia posiadanego orzeczenia|Copy of the decision you have|Kopie des vorhandenen Bescheids|Копія наявного висновку|Копия имеющегося заключения
+Korekta wyrejestrowania|Correction of the deregistration|Korrektur der Abmeldung|Виправлення зняття з обліку|Исправление снятия с учёта
+Korespondencję należy kierować na adres|Send correspondence to the address|Post bitte an die Adresse|Листування слід надсилати на адресу|Корреспонденцию направлять по адресу
+Korygująca z dnia|Correcting, dated|Korrektur vom|Виправна від|Исправляющая от
+Koszty administracyjne|Administrative costs|Verwaltungskosten|Адміністративні витрати|Административные расходы
+Koszty kampanii informacyjnej lub reklamowej dotyczącej zbiórki|Costs of the information or advertising campaign for the collection|Kosten der Informations- oder Werbekampagne zur Sammlung|Витрати на інформаційну або рекламну кампанію щодо збору|Расходы на информационную или рекламную кампанию по сбору
+Koszty kwalifikowane|Eligible costs|Förderfähige Kosten|Кваліфіковані витрати|Квалифицированные расходы
+Koszty kwalifikowane dotyczące m.in. ekspertyz, opinii, usług doradczych|Eligible costs of e.g. expert reports, opinions, advisory services|Förderfähige Kosten u. a. für Gutachten, Stellungnahmen, Beratung|Кваліфіковані витрати, зокрема на експертизи, висновки, консультації|Квалифицированные расходы, в т. ч. на экспертизы, заключения, консультации
+Koszty kwalifikowane dotyczące opłat|Eligible costs of fees|Förderfähige Kosten für Gebühren|Кваліфіковані витрати на збори|Квалифицированные расходы на сборы
+Koszty poniesione na finansowanie klubu sportowego|Costs of financing a sports club|Kosten der Finanzierung eines Sportvereins|Витрати на фінансування спортивного клубу|Расходы на финансирование спортивного клуба
+Koszty poniesione na finansowanie stypendium sportowego|Costs of financing a sports scholarship|Kosten der Finanzierung eines Sportstipendiums|Витрати на фінансування спортивної стипендії|Расходы на финансирование спортивной стипендии
+Koszty poniesione na sfinansowanie studiów dualnych|Costs of financing dual studies|Kosten der Finanzierung dualer Studien|Витрати на фінансування дуального навчання|Расходы на финансирование дуального обучения
+Koszty poniesione na stypendia|Costs of scholarships|Kosten für Stipendien|Витрати на стипендії|Расходы на стипендии
+Koszty uzyskania przychodu związane z kwalifikowanymi prawami|Tax-deductible costs related to qualifying rights|Werbungskosten zu qualifizierten Rechten|Витрати на отримання доходу, пов’язані з кваліфікованими правами|Расходы на получение дохода, связанные с квалифицированными правами
+Koszty uzyskania przychodów zagranicznej jednostki kontrolowanej|Tax-deductible costs of the controlled foreign company|Betriebsausgaben der kontrollierten ausländischen Gesellschaft|Витрати на отримання доходів контрольованої іноземної компанії|Расходы на получение доходов контролируемой иностранной компании
+Koszty związane z organizacją rozdysponowania ofiar|Costs of organising the distribution of donations|Kosten der Verteilung der Spenden|Витрати на організацію розподілу пожертв|Расходы на организацию распределения пожертвований
+Kosztów nabycia lokalu mieszkalnego lub budynku mieszkalnego|Cost of buying a flat or residential building|Kosten für den Kauf einer Wohnung oder eines Wohngebäudes|Витрат на придбання житла або житлової будівлі|Расходов на приобретение жилья или жилого здания
+Kościelna osoba prawna będąca organizacją pożytku publicznego|A church legal person that is a public benefit organisation|Kirchliche juristische Person, die gemeinnützig ist|Церковна юридична особа, яка є організацією суспільної користі|Церковное юридическое лицо, являющееся организацией общественной пользы
+Kraj #|Country #|Land #|Країна #|Страна #
+Kraj urodzenia nazwa państwa|Country of birth name of the country|Geburtsland Name des Staats|Країна народження назва держави|Страна рождения название государства
+Kraj, na terytorium którego przeniesiony został składnik majątku|Country the asset was moved to|Land, in das der Vermögenswert verbracht wurde|Країна, на територію якої перенесено актив|Страна, на территорию которой перенесён актив
+Kraj, w którym prowadzony jest rachunek bankowy|Country where the bank account is held|Land, in dem das Bankkonto geführt wird|Країна, у якій ведеться банківський рахунок|Страна, в которой ведётся банковский счёт
+Książka przychodów i rozchodów|Revenue and expense ledger|Einnahmen- und Ausgabenbuch|Книга доходів і витрат|Книга доходов и расходов
+Książki inwalidy wojennego/wojskowego|War/military invalid's booklet|Ausweis des Kriegs-/Militärinvaliden|Книжки інваліда війни/військової служби|Книжки инвалида войны/военной службы
+Kultury, sztuki, ochrony dóbr kultury i dziedzictwa narodowego|Culture, art, protection of cultural goods and national heritage|Kultur, Kunst, Schutz von Kulturgütern und nationalem Erbe|Культури, мистецтва, охорони культурних цінностей і національної спадщини|Культуры, искусства, охраны культурных ценностей и национального наследия
+Kurator|Guardian ad litem|Pfleger|Куратор|Куратор
+Kwalifikacje i umiejętności|Qualifications and skills|Qualifikationen und Fähigkeiten|Кваліфікація та вміння|Квалификация и умения
+Kwalifikacje kierownika samodzielnego publicznego zakładu opieki zdrowotnej|Qualifications of the head of the independent public healthcare facility|Qualifikation des Leiters der selbstständigen öffentlichen Gesundheitseinrichtung|Кваліфікація керівника самостійного публічного закладу охорони здоров’я|Квалификация руководителя самостоятельного публичного учреждения здравоохранения
+Kwalifikowany dochód z kwalifikowanego prawa własności intelektualnej|Qualifying income from a qualifying intellectual property right|Qualifiziertes Einkommen aus einem qualifizierten geistigen Eigentumsrecht|Кваліфікований дохід від кваліфікованого права інтелектуальної власності|Квалифицированный доход от квалифицированного права интеллектуальной собственности
+Kwiecień # r|April #|April (Kwiecień) #|Квітень # р|Апрель # г
+Kwota II raty podatku do zapłaty|Amount of the second tax instalment to be paid|Betrag der II. Steuerrate|Сума II частини податку до сплати|Сумма II части налога к уплате
+Kwota VI raty|Amount of instalment VI|Betrag der Rate VI|Сума частини VI|Сумма части VI
+Kwota VIII raty|Amount of instalment VIII|Betrag der Rate VIII|Сума частини VIII|Сумма части VIII
+Kwota XII raty|Amount of instalment XII|Betrag der Rate XII|Сума частини XII|Сумма части XII
+Kwota będąca przedmiotem wniosku o dofinansowanie przez ZUS w zł|Amount of co-financing requested from ZUS in PLN|Beim ZUS beantragter Zuschussbetrag in zł|Сума, на яку просять дофінансування ZUS, у зл|Сумма, на которую запрошено софинансирование ZUS, в зл
+Kwota do zwrotu przez ZUS|Amount to be refunded by ZUS|Vom ZUS zu erstattender Betrag|Сума до повернення ZUS|Сумма к возврату ZUS
+Kwota dofinansowania zostanie przekazana na rachunek bankowy|The co-financing will be paid to the bank account|Der Zuschuss wird auf das Bankkonto überwiesen|Дофінансування буде переказано на банківський рахунок|Софинансирование будет перечислено на банковский счёт
+Kwota miesięcznej raty|Amount of the monthly instalment|Betrag der Monatsrate|Сума щомісячного внеску|Сумма ежемесячного платежа
+Kwota miesięcznej raty zł albo liczba rat|Monthly instalment in PLN or number of instalments|Monatsrate in zł oder Anzahl der Raten|Сума щомісячного внеску в зл або кількість внесків|Сумма ежемесячного платежа в зл или количество платежей
+Kwota należnego podatku za rok, za który dokonywane jest roczne rozliczenie|Tax due for the year of the annual settlement|Steuerbetrag für das Jahr der Jahresabrechnung|Сума належного податку за рік, за який здійснюється річний розрахунок|Сумма причитающегося налога за год, за который делается годовой расчёт
+Kwota należnej składki finansowana przez Fundusz Kościelny|Contribution due financed by the Church Fund|Fälliger Beitrag, finanziert vom Kirchenfonds|Сума належного внеску, який фінансує Церковний фонд|Сумма причитающегося взноса, финансируемая Церковным фондом
+Kwota należnej składki finansowana przez ubezpieczonego|Contribution due financed by the insured person|Fälliger Beitrag, finanziert vom Versicherten|Сума належного внеску, який фінансує застрахований|Сумма причитающегося взноса, финансируемая застрахованным
+Kwota należnej składki finansowanej przez Fundusz Kościelny|Contribution due financed by the Church Fund|Fälliger Beitrag, finanziert vom Kirchenfonds|Сума належного внеску, який фінансує Церковний фонд|Сумма причитающегося взноса, финансируемого Церковным фондом
+Kwota należnej składki finansowanej przez płatnika składek|Contribution due financed by the contribution payer|Fälliger Beitrag, finanziert vom Beitragszahler|Сума належного внеску, який фінансує платник внесків|Сумма причитающегося взноса, финансируемого плательщиком взносов
+Kwota należnej składki finansowanej przez ubezpieczonego|Contribution due financed by the insured person|Fälliger Beitrag, finanziert vom Versicherten|Сума належного внеску, який фінансує застрахований|Сумма причитающегося взноса, финансируемого застрахованным
+Kwota należnej składki finansowanej z budżetu państwa bezpośrednio do ZUS|Contribution due financed from the state budget directly to ZUS|Fälliger Beitrag, aus dem Staatshaushalt direkt an ZUS finanziert|Сума належного внеску, який фінансується з держбюджету безпосередньо до ZUS|Сумма причитающегося взноса, финансируемого из госбюджета напрямую в ZUS
+Kwota należnych składek finansowana przez Fundusz Kościelny|Contributions due financed by the Church Fund|Fällige Beiträge, finanziert vom Kirchenfonds|Сума належних внесків, які фінансує Церковний фонд|Сумма причитающихся взносов, финансируемая Церковным фондом
+Kwota należnych składek finansowana przez płatnika składek|Contributions due financed by the contribution payer|Fällige Beiträge, finanziert vom Beitragszahler|Сума належних внесків, які фінансує платник внесків|Сумма причитающихся взносов, финансируемая плательщиком взносов
+Kwota należnych składek finansowana przez ubezpieczonych|Contributions due financed by the insured persons|Fällige Beiträge, finanziert von den Versicherten|Сума належних внесків, які фінансують застраховані|Сумма причитающихся взносов, финансируемая застрахованными
+Kwota należnych składek finansowana z budżetu państwa bezpośrednio do ZUS|Contributions due financed from the state budget directly to ZUS|Fällige Beiträge, aus dem Staatshaushalt direkt an ZUS finanziert|Сума належних внесків, які фінансуються з держбюджету безпосередньо до ZUS|Сумма причитающихся взносов, финансируемая из госбюджета напрямую в ZUS
+Kwota należnych składek na Fundusz Gwarantowanych Świadczeń Pracowniczych|Contributions due to the Guaranteed Employee Benefits Fund|Fällige Beiträge zum Fonds für garantierte Arbeitnehmerleistungen|Сума належних внесків до Фонду гарантованих виплат працівникам|Сумма причитающихся взносов в Фонд гарантированных выплат работникам
+Kwota należnych składek na Fundusz Pracy i Fundusz Solidarnościowy|Contributions due to the Labour Fund and the Solidarity Fund|Fällige Beiträge zum Arbeitsfonds und Solidaritätsfonds|Сума належних внесків до Фонду праці та Фонду солідарності|Сумма причитающихся взносов в Фонд труда и Фонд солидарности
+Kwota odpowiadająca dochodowi zagranicznej jednostki kontrolowanej|Amount equal to the income of the controlled foreign company|Betrag in Höhe des Einkommens der kontrollierten ausländischen Gesellschaft|Сума, що відповідає доходу контрольованої іноземної компанії|Сумма, соответствующая доходу контролируемой иностранной компании
+Kwota opłaconych składek|Amount of contributions paid|Betrag der gezahlten Beiträge|Сума сплачених внесків|Сумма уплаченных взносов
+Kwota podatku podlegająca wpłacie do urzędu skarbowego|Tax to be paid to the tax office|An das Finanzamt zu zahlender Steuerbetrag|Сума податку, що підлягає сплаті до податкової|Сумма налога, подлежащая уплате в налоговую
+Kwota podatku zapłaconego|Amount of tax paid|Betrag der gezahlten Steuer|Сума сплаченого податку|Сумма уплаченного налога
+Kwota podatku, za okres którego dotyczy deklaracja|Tax for the period the return covers|Steuerbetrag für den Zeitraum der Erklärung|Сума податку за період, якого стосується декларація|Сумма налога за период, которого касается декларация
+Kwota podlegająca doliczeniu do podstawy obliczenia podatku|Amount to be added to the tax base|Zur Steuerbemessungsgrundlage hinzuzurechnender Betrag|Сума, що додається до бази обчислення податку|Сумма, прибавляемая к базе исчисления налога
+Kwota przysługująca podatnikowi na podstawie art. #ea ust. # i # ustawy|Amount due to the taxpayer under Art. #ea sec. # and # of the Act|Dem Steuerpflichtigen zustehender Betrag nach Art. #ea Abs. # und # des Gesetzes|Сума, що належить платнику за ст. #ea ч. # і # закону|Сумма, причитающаяся плательщику по ст. #ea ч. # и # закона
+Kwota składek podlegająca zwrotowi|Contributions to be refunded|Zu erstattender Beitragsbetrag|Сума внесків, що підлягає поверненню|Сумма взносов, подлежащая возврату
+Kwota składki na ubezpieczenie zdrowotne|Health insurance contribution|Betrag des Krankenversicherungsbeitrags|Сума внеску на медичне страхування|Сумма взноса на медицинское страхование
+Kwota wypłaconych świadczeń finansowanych z FUS|Benefits paid from FUS|Betrag der aus dem FUS gezahlten Leistungen|Сума виплат, профінансованих із FUS|Сумма выплат, профинансированных из FUS
+Kwota wypłaconych świadczeń z ubezpieczenia chorobowego|Benefits paid from sickness insurance|Betrag der Leistungen aus der Krankengeldversicherung|Сума виплат зі страхування на випадок хвороби|Сумма выплат по страхованию на случай болезни
+Kwota wypłaconych świadczeń z ubezpieczenia wypadkowego|Benefits paid from accident insurance|Betrag der Leistungen aus der Unfallversicherung|Сума виплат зі страхування від нещасних випадків|Сумма выплат по страхованию от несчастных случаев
+Kwota zabezpieczenia akcyzowego w zł słownie|Amount of the excise security in PLN in words|Betrag der Verbrauchsteuersicherheit in zł in Worten|Сума акцизного забезпечення в зл словами|Сумма акцизного обеспечения в зл прописью
+Kwota zabezpieczenia akcyzowego w zł,|Amount of the excise security in PLN,|Betrag der Verbrauchsteuersicherheit in zł,|Сума акцизного забезпечення в зл,|Сумма акцизного обеспечения в зл,
+Kwota świadczenia|Amount of the benefit|Betrag der Leistung|Сума виплати|Сумма выплаты
+Kwotę potrąceń dokonywanych ze świadczenia|Amount deducted from the benefit|Betrag der Abzüge von der Leistung|Суму відрахувань із виплати|Сумму удержаний из выплаты
+Kwotę zaliczki brutto|Gross advance amount|Bruttobetrag des Vorschusses|Суму авансу брутто|Сумму аванса брутто
+Kwotę zwrotu proszę przekazać na rachunek|Please pay the refund to the account|Erstattungsbetrag bitte auf das Konto überweisen|Суму повернення прошу переказати на рахунок|Сумму возврата прошу перечислить на счёт
+Legitymacji cywilnej niewidomej ofiary działań wojennych|ID card of a blind civilian war victim|Ausweis des blinden zivilen Kriegsopfers|Посвідчення цивільної незрячої жертви воєнних дій|Удостоверения гражданской незрячей жертвы военных действий
+Legitymacji osoby represjonowanej|ID card of a repressed person|Ausweis der verfolgten Person|Посвідчення репресованої особи|Удостоверения репрессированного лица
+Lekarza orzecznika|Certifying doctor|Gutachterarztes|Лікаря-експерта|Врача-эксперта
+Lekka|Light|Leicht|Легка|Лёгкая
+Liczba dni Rok Liczba dni Rok|Number of days Year Number of days Year|Anzahl der Tage Jahr Anzahl der Tage Jahr|Кількість днів Рік Кількість днів Рік|Количество дней Год Количество дней Год
+Liczba dni, za które wypłacono ten ekwiwalent pieniężny|Number of days for which this cash equivalent was paid|Anzahl der Tage, für die dieser Geldausgleich gezahlt wurde|Кількість днів, за які виплачено цей грошовий еквівалент|Количество дней, за которые выплачен этот денежный эквивалент
+Liczba dołączonych załączników PCC-#/B|Number of PCC-#/B attachments|Anzahl der beigefügten Anlagen PCC-#/B|Кількість доданих додатків PCC-#/B|Количество приложенных приложений PCC-#/B
+Liczba dołączonych załączników ZIMU|Number of ZIMU attachments|Anzahl der beigefügten Anlagen ZIMU|Кількість доданих додатків ZIMU|Количество приложенных приложений ZIMU
+Liczba egzemplarzy załącznika|Number of copies of the attachment|Anzahl der Exemplare der Anlage|Кількість примірників додатка|Количество экземпляров приложения
+Liczba godzin przeznaczona miesięcznie na udzielanie lekcji|Hours per month spent on giving lessons|Stunden pro Monat für Unterricht|Кількість годин на місяць, призначених на уроки|Количество часов в месяц, отведённых на уроки
+Liczba godzin przeznaczona miesięcznie na wykonywanie usług|Hours per month spent on providing services|Stunden pro Monat für Dienstleistungen|Кількість годин на місяць, призначених на послуги|Количество часов в месяц, отведённых на услуги
+Liczba godzin przeznaczonych miesięcznie na wykonywanie wolnego zawodu|Hours per month spent on a liberal profession|Stunden pro Monat für den freien Beruf|Кількість годин на місяць, призначених на вільну професію|Количество часов в месяц, отведённых на свободную профессию
+Liczba hektarów fizycznych|Number of physical hectares|Anzahl der physischen Hektar|Кількість фізичних гектарів|Количество физических гектаров
+Liczba hektarów fizycznych ha liczba hektarów przeliczeniowych|Number of physical hectares ha number of conversion hectares|Anzahl der physischen Hektar ha Anzahl der Umrechnungshektar|Кількість фізичних гектарів га кількість умовних гектарів|Количество физических гектаров га количество условных гектаров
+Liczba innych osób wpisanych do dokumentu|Number of other persons entered in the document|Anzahl der weiteren im Dokument eingetragenen Personen|Кількість інших осіб, вписаних до документа|Количество других лиц, вписанных в документ
+Liczba innych osób wpisanych do dokumentu podróży|Number of other persons entered in the travel document|Anzahl der weiteren im Reisedokument eingetragenen Personen|Кількість інших осіб, вписаних до проїзного документа|Количество других лиц, вписанных в проездной документ
+Liczba kondygnacji|Number of storeys|Anzahl der Geschosse|Кількість поверхів|Количество этажей
+Liczba miejsc do siedzenia|Number of seats|Anzahl der Sitzplätze|Кількість місць для сидіння|Количество мест для сидения
+Liczba miesięcy kalendarzowych zatrudnienia w roku podatkowym|Number of calendar months of employment in the tax year|Anzahl der Beschäftigungsmonate im Steuerjahr|Кількість календарних місяців роботи в податковому році|Количество календарных месяцев работы в налоговом году
+Liczba osi pojazdu|Number of vehicle axles|Anzahl der Fahrzeugachsen|Кількість осей транспортного засобу|Количество осей транспортного средства
+Liczba osób pozostających na utrzymaniu|Number of dependants|Anzahl der unterhaltenen Personen|Кількість осіб на утриманні|Количество лиц на иждивении
+Liczba osób wpisanych do dokumentu podróży|Number of persons entered in the travel document|Anzahl der im Reisedokument eingetragenen Personen|Кількість осіб, вписаних до проїзного документа|Количество лиц, вписанных в проездной документ
+Liczba osób zameldowanych w lokalu zajmowanym przez zapraszającego|Number of persons registered in the inviting person's flat|Anzahl der in der Wohnung des Einladenden gemeldeten Personen|Кількість осіб, зареєстрованих у житлі того, хто запрошує|Количество лиц, зарегистрированных в жилье приглашающего
