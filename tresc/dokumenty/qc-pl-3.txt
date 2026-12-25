@@ -1,0 +1,14 @@
+nazwa: QC-PL 3
+krotko: Polska renta rodzinna dla mieszkańca Quebecu
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w Quebecu, a zmarły pracował w Polsce.
+gdzie: Instytucja ubezpieczeniowa w kraju, w którym mieszkasz. Ona wyśle wniosek do ZUS.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/quebec/-/asset_publisher/ofpVM2EYnYZL/content/wniosek-qc-pl-3
+link: Pobierz plik\s*"\s*Wniosek\ QC\-PL\ 3
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: akt zgonu; dokument pokrewieństwa
+==

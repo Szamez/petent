@@ -1,0 +1,17 @@
+nazwa: PB-10
+krotko: Przeniesienie decyzji o wznowieniu robót
+kategoria: Dom i budowa
+dzial: Prawo budowlane
+wersja: Dz.U. 2026 poz. 248
+kiedy: Gdy przejmujesz budowę, na której nadzór pozwolił wznowić roboty.
+gdzie: Powiatowy inspektor nadzoru budowlanego, który wydał decyzję
+strona: https://eli.gov.pl/eli/DU/2026/248/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/248/text.pdf#4-5
+akt: wniosków o przeniesienie decyzji o pozwoleniu na budowę
+kotwica: (PB-10)
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: zgoda dotychczasowego inwestora; oświadczenie PB-5; numer decyzji
+razem: pb-5
+==

@@ -1,0 +1,17 @@
+nazwa: Dane osoby z rejestru PESEL
+krotko: Wniosek o adres lub inne dane konkretnej osoby
+kategoria: Meldunek i dowód
+dzial: Dane z rejestrów
+wersja: Dz.U. 2026 poz. 1381
+kiedy: Gdy potrzebujesz adresu dłużnika, spadkobiercy albo osoby, którą pozywasz.
+gdzie: Urząd gminy
+strona: https://eli.gov.pl/eli/DU/2026/1381/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1381/text.pdf#3-5
+akt: wzorów wniosków o udostępnienie danych z rejestru mieszkańców i rejestru PESEL
+kotwica: EL/WUDJ/1
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Napisz, do czego potrzebujesz danych. Powołujesz się na prawo? Podaj przepis i dołącz dokumenty.
+przygotuj: znane dane tej osoby; dokument potwierdzający interes, np. pismo z sądu; dowód opłaty
+==

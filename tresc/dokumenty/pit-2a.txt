@@ -1,0 +1,14 @@
+nazwa: PIT-2A
+krotko: Oświadczenia do zaliczek od stypendium, zasiłku lub zagranicznej emerytury
+kategoria: Podatki
+dzial: PIT: dla płatnika i pracodawcy
+wersja: PIT-2A(8)
+kiedy: Gdy dostajesz emeryturę lub rentę z zagranicy, stypendium, zasiłek dla bezrobotnych albo inne świadczenie z listy na druku.
+gdzie: U płatnika, który wypłaca Ci pieniądze, nie w urzędzie
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit-2a[-_]
+sposob: num
+zsieci: 1
+uwaga: Pracujesz na etacie? Weź PIT-2.
+przygotuj: PESEL; nazwa płatnika
+==

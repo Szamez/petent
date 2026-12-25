@@ -1,0 +1,15 @@
+nazwa: WZ0-PL-1
+krotko: Formularz do amerykańskiej emerytury lub renty
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w Polsce i pracowałeś w USA.
+gdzie: Dowolna placówka ZUS albo poczta.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/usa/-/asset_publisher/giFsrUqGUP9D/content/formularz-pomocniczy-do-podania-o-swiadczenia-z-amerykanskiego-systemu-ubezpieczen-spolecznych
+link: Pobierz plik\s*"\s*Formularz\ pomocniczy\ WZ0\-PL\-01
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Właściwy wniosek przygotowuje potem Ambasada USA.
+przygotuj: numer SSN; daty pracy w USA
+==

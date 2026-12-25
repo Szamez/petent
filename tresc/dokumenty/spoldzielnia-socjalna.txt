@@ -1,0 +1,16 @@
+nazwa: Zwrot składek spółdzielni socjalnej
+krotko: Wniosek do starosty
+kategoria: Firma
+dzial: Składki za spółdzielnię
+wersja: Dz.U. 2024 poz. 305
+kiedy: Gdy masz umowę ze starostą o zwrot składek członków i pracowników.
+gdzie: Starosta lub prezydent miasta na prawach powiatu
+strona: https://eli.gov.pl/eli/DU/2024/305/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/305/text.pdf#3-5
+akt: wzoru wniosku spółdzielni socjalnej o zwrot opłaconych składek
+kotwica: Wniosek o zwrot opłaconych składek
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: umowa; kwoty opłaconych składek; numer konta
+==

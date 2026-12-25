@@ -1,0 +1,17 @@
+nazwa: Oświadczenie o prawie do leczenia za inną osobę
+krotko: Składa rodzic lub opiekun za dziecko albo podopiecznego
+kategoria: Zdrowie i ubezpieczenie
+dzial: Prawo do leczenia
+wersja: Dz.U. 2023 poz. 1043
+kiedy: Gdy system eWUŚ nie potwierdza ubezpieczenia dziecka lub podopiecznego.
+gdzie: Przychodnia, szpital lub apteka, na miejscu
+strona: https://eli.gov.pl/eli/DU/2023/1043/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/1043/text.pdf#6-9
+akt: wzorów oświadczeń o przysługującym świadczeniobiorcy prawie do świadczeń opieki zdrowotnej
+kotwica: składane przez przedstawiciela ustawowego
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: Twój dowód; PESEL dziecka lub podopiecznego
+razem: prawo-do-leczenia
+==

@@ -1,0 +1,13 @@
+nazwa: PIT/CSR
+krotko: Ulga na sport, kulturę i naukę
+kategoria: Podatki
+dzial: PIT: załączniki
+wersja: PIT/CSR(1)
+kiedy: Razem z PIT, gdy firma sponsorowała sport, kulturę lub naukę.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-firmowe/pit/formularze-pit/
+link: media/[^ ]*pit-csr[-_]
+sposob: num
+zsieci: 1
+przygotuj: umowy sponsorskie; dowody wpłat
+==

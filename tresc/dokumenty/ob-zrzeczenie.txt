@@ -1,0 +1,17 @@
+nazwa: Zrzeczenie się obywatelstwa
+krotko: Prośba do Prezydenta o zgodę na zrzeczenie się obywatelstwa
+kategoria: Meldunek i dowód
+dzial: Obywatelstwo polskie
+wersja: Dz.U. 2012 poz. 928
+kiedy: Gdy chcesz przestać być obywatelem Polski, np. bo wymaga tego inny kraj.
+gdzie: Urząd wojewódzki, a za granicą konsul. Wniosek trafia do Prezydenta
+strona: https://eli.gov.pl/eli/DU/2012/928/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2012/928/text.pdf#3-11
+akt: wniosku o wyrażenie zgody na zrzeczenie się obywatelstwa polskiego
+kotwica: Miejsce na wklejenie fotografii
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Obywatelstwo tracisz 30 dni po wydaniu zgody, chyba że Prezydent skróci ten czas.
+przygotuj: polski dokument tożsamości; akty stanu cywilnego; dokument o obcym obywatelstwie lub przyrzeczenie jego nadania; zdjęcie
+==

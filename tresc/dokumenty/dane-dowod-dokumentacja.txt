@@ -1,0 +1,16 @@
+nazwa: Dokumentacja dowodu osobistego
+krotko: Wniosek o wgląd w teczkę dowodu, np. po krewnym
+kategoria: Meldunek i dowód
+dzial: Dane z rejestrów
+wersja: Dz.U. 2015 poz. 1604
+kiedy: Gdy szukasz starego wniosku o dowód lub zdjęcia z niego, np. do sprawy spadkowej albo obywatelstwa.
+gdzie: Urząd gminy, który wydał dowód
+strona: https://eli.gov.pl/eli/DU/2015/1604/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2015/1604/text.pdf#6
+akt: wzorów wniosków o udostępnienie danych z Rejestru Dowodów Osobistych
+kotwica: DOKUMENTACJI ZWIĄZANEJ Z DOWODEM OSOBISTYM
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dane osoby; numer dowodu, jeśli go znasz; dowód opłaty
+==

@@ -1,0 +1,17 @@
+nazwa: Dopłata do czynszu: dochody
+krotko: Oświadczenie o wysokości dochodów (załącznik nr 3)
+kategoria: Dom i budowa
+dzial: Dopłaty do mieszkania
+wersja: Dz.U. 2018 poz. 2521
+kiedy: Razem z wnioskiem o dopłaty do czynszu.
+gdzie: Urząd gminy
+strona: https://eli.gov.pl/eli/DU/2018/2521/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2018/2521/text.pdf#9-14
+akt: wzoru wniosku o dopłaty do czynszu
+kotwica: załączniknr3wzórimię
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: PIT lub zaświadczenia o dochodach
+razem: doplata-czynsz
+==

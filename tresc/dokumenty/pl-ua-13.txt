@@ -1,0 +1,14 @@
+nazwa: PL-UA 13
+krotko: Dane do wypłaty ukraińskiego świadczenia w Polsce
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy ukraińska emerytura ma przychodzić na polskie konto.
+gdzie: Dowolna placówka ZUS albo poczta.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/ukraina/-/asset_publisher/E9OmX36Mnwqn/content/wniosek-pl-ua-13
+link: Pobierz plik\s*"\s*Wniosek\ PL\-UA\ 13
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: numer konta z IBAN i SWIFT; numer świadczenia
+==

@@ -1,0 +1,17 @@
+nazwa: INF-2
+krotko: Roczna informacja o zatrudnieniu osób z niepełnosprawnością
+kategoria: Firma
+dzial: PFRON
+wersja: Dz.U. 2023 poz. 827
+kiedy: Do 20 stycznia za poprzedni rok.
+gdzie: PFRON, przez jego system internetowy
+strona: https://eli.gov.pl/eli/DU/2023/827/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/827/text.pdf#10-11
+akt: miesięcznych i rocznych informacji o zatrudnieniu, kształceniu lub o działalności
+kotwica: Informacja roczna o zatrudnieniu
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: informacje INF-1 z całego roku
+razem: inf-1
+==

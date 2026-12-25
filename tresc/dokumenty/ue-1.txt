@@ -1,0 +1,13 @@
+nazwa: UE-1
+krotko: Składki za opiekę nad dzieckiem opłaca budżet (emerytalna i rentowa)
+kategoria: ZUS i świadczenia
+dzial: Konto i pełnomocnictwa
+wersja: wzór z zus.pl
+kiedy: Gdy zajmujesz się dzieckiem i nie pracujesz, a państwo ma opłacać za Ciebie składki.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/oswiadczenie-ue-1
+link: Pobierz plik\s*"\s*Oświadczenie\ UE\-1
+sposob: zw
+zsieci: 1
+przygotuj: akt urodzenia dziecka; historia ubezpieczenia
+==

@@ -1,0 +1,13 @@
+nazwa: DKW
+krotko: Wypłata dodatku kombatanckiego za granicę
+kategoria: ZUS i świadczenia
+dzial: Dodatki i legitymacje
+wersja: wzór z zus.pl
+kiedy: Gdy masz dodatek kombatancki i chcesz go dostawać w kraju, w którym mieszkasz.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-rz-wdk-01
+link: Pobierz plik\s*"\s*Wniosek\ DKW
+sposob: zw
+zsieci: 1
+przygotuj: numer świadczenia; dane zagranicznego banku
+==

@@ -1,0 +1,17 @@
+nazwa: Pismo w sprawie planu miejscowego lub ogólnego
+krotko: Wniosek lub uwaga do planu gminy
+kategoria: Dom i budowa
+dzial: Plan miejscowy i warunki zabudowy
+wersja: Dz.U. 2023 poz. 2509
+kiedy: Gdy gmina tworzy plan i chcesz coś w nim zmienić albo chcesz, by gmina zmieniła obowiązujący plan.
+gdzie: Urząd gminy lub miasta
+strona: https://eli.gov.pl/eli/DU/2023/2509/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/2509/text.pdf#2-4
+akt: wzoru formularza pisma dotyczącego aktu planowania przestrzennego
+kotwica: Pismo dotyczące aktu planowania przestrzennego
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Uwagi złóż w terminie z ogłoszenia gminy. Spóźnione zostaną bez rozpatrzenia.
+przygotuj: numery działek; Twoja propozycja
+==

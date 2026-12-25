@@ -1,0 +1,179 @@
+nazwa: RZ-2
+krotko: Zmiana wpisu w rejestrze zastawów
+kategoria: Sąd i zaświadczenia
+dzial: Rejestr zastawów
+wersja: Dz.U. 2008 poz. 1532
+kiedy: Gdy zmieniły się dane stron, kwota lub przedmiot zastawu.
+gdzie: Sąd rejonowy, wydział gospodarczy rejestru zastawów
+strona: https://eli.gov.pl/eli/DU/2008/1532/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2008/1532/text.pdf#6-9
+akt: wzorów urzędowych formularzy wniosków o wpis do rejestru zastawów
+kotwica: Załącznik nr 2
+sposob: zw
+zsieci: 1
+linie: zus
+ostrzegaj: 1
+przygotuj: numer pozycji rejestru; dokument o zmianie; dowód opłaty
+razem: rz-z; rz-w
+==
++ 1 11.29 15.16 57.58 5.10 tekst | Sąd, do którego składasz wniosek | Sąd rejonowy prowadzący rejestr zastawów dla miejsca zamieszkania lub siedziby zastawcy, z nazwą wydziału, np. SĄD REJONOWY DLA KRAKOWA-ŚRÓDMIEŚCIA, WYDZIAŁ REJESTRU ZASTAWÓW. | | tekst
++ 1 69.40 15.16 19.19 8.38 urzad | Data wpływu | Wypełnia sąd. Nic tu nie wpisuj. | | urzad
++ 1 11.29 20.55 31.65 2.99 urzad | Sygnatura akt | Wypełnia sąd. Nic tu nie wpisuj. | | urzad
++ 1 43.47 20.55 25.40 2.99 liczba | Numer pozycji rejestru | Numer, pod którym zastaw jest wpisany. Znajdziesz go w postanowieniu sądu albo na odpisie z rejestru. | | liczba
++ 1 69.31 24.34 19.40 1.48 liczba | Liczba podmiotów – wnioskodawca | Ile osób lub firm występuje po tej stronie. Zwykle 1. | | liczba
++ 1 11.29 26.42 77.34 2.31 tekst | Nazwa firmy albo nazwisko i imię – wnioskodawca | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 1 11.29 30.01 31.69 1.94 tekst | Kraj – wnioskodawca | Państwo, np. POLSKA. | | tekst
++ 1 43.39 30.01 45.24 1.94 tekst | Miejscowość – wnioskodawca | Nazwa miejscowości. | | tekst
++ 1 11.29 32.15 53.39 1.94 tekst | Ulica – wnioskodawca | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 65.12 32.15 11.01 1.94 tekst | Numer domu – wnioskodawca | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.53 32.15 12.10 1.94 tekst | Numer lokalu – wnioskodawca | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 27.82 34.28 60.81 2.28 tekst | Poczta – wnioskodawca | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 13.20 34.90 12.55 1.66 k=6 kod | Kod pocztowy – wnioskodawca | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 11.29 38.33 77.34 2.22 tekst | Pełnomocnik albo adres dla doręczeń – pełnomocnik, wnioskodawca | Imię i nazwisko pełnomocnika. Jeśli go nie masz, a listy mają iść pod inny adres, wpisz tylko ten adres niżej. | | tekst
++ 1 11.29 40.75 53.47 1.91 tekst | Ulica – pełnomocnik, wnioskodawca | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 65.16 40.75 11.01 1.91 tekst | Numer domu – pełnomocnik, wnioskodawca | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.61 40.75 12.02 1.91 tekst | Numer lokalu – pełnomocnik, wnioskodawca | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 11.29 42.89 30.28 2.25 tekst | Miejscowość – pełnomocnik, wnioskodawca | Nazwa miejscowości. | | tekst
++ 1 58.51 42.89 30.12 2.25 tekst | Poczta – pełnomocnik, wnioskodawca | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 43.84 43.80 12.55 1.31 k=6 kod | Kod pocztowy – pełnomocnik, wnioskodawca | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 50.04 53.06 1.49 1.03 ptak | Zmiana dotyczy: rubryka „Zastawnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 66.61 53.06 1.49 1.03 ptak | Zmiana dotyczy: rubryka „Zastawca” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 86.33 53.06 1.49 1.03 ptak | Zmiana dotyczy: rubryka „Dłużnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 50.04 55.29 1.49 1.03 ptak | Rodzaj zmiany: wykreślenie podmiotu | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 66.61 55.29 1.49 1.03 ptak | Rodzaj zmiany: wpis nowego podmiotu | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 86.37 55.29 1.49 1.03 ptak | Rodzaj zmiany: zmiana danych podmiotu | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 11.29 60.56 27.50 1.42 liczba | Numer podmiotu w rubryce – obecny wpis | Pierwsza osoba lub firma ma numer 1, następne 2, 3 i tak dalej. | | liczba
++ 1 60.04 60.64 1.61 1.11 ptak | Skarb Państwa – obecny wpis | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 85.08 60.64 1.57 1.11 ptak | Inny podmiot – obecny wpis | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 11.29 62.33 36.41 2.02 tekst | Nazwa firmy albo nazwisko – obecny wpis | Firma wpisuje pełną nazwę. Osoba wpisuje nazwisko, a przy nazwisku dwuczłonowym tylko pierwszy człon. | | tekst
++ 1 47.70 62.33 40.89 2.02 tekst | Drugi człon nazwiska – obecny wpis | Tylko przy nazwisku dwuczłonowym. W innym przypadku przekreśl to miejsce. | | tekst
++ 1 11.29 64.43 36.41 1.42 tekst | Pierwsze imię – obecny wpis | Tylko osoba, firma przekreśla to miejsce. Wpisz nad napisem. | | tekst
++ 1 47.70 64.43 40.89 1.42 tekst | Drugie imię – obecny wpis | Jeśli nie masz drugiego imienia, przekreśl to miejsce. Wpisz nad napisem. | | tekst
++ 1 32.82 67.11 25.46 1.48 k=14 regon | REGON – obecny wpis | Numer REGON firmy, 9 cyfr (jednostki lokalne 14). Osoba przekreśla to miejsce. | numer REGON | regon
++ 1 68.23 67.11 20.73 1.48 k=11 pesel | PESEL – obecny wpis | Jedenaście cyfr numeru PESEL, po jednej w kratce. Firma przekreśla to miejsce. | numer PESEL | pesel
++ 1 11.29 70.25 30.60 1.91 tekst | Kraj – obecny wpis | Państwo, np. POLSKA. | | tekst
++ 1 42.34 70.25 46.29 1.91 tekst | Miejscowość – obecny wpis | Nazwa miejscowości. | | tekst
++ 1 11.29 72.36 38.35 1.94 tekst | Gmina – obecny wpis | Gmina lub dzielnica. W mieście zwykle nazwa miasta. | | tekst
++ 1 50.08 72.36 38.55 1.94 tekst | Województwo – obecny wpis | Województwo, np. MAŁOPOLSKIE. | | tekst
++ 1 11.29 74.49 53.35 1.94 tekst | Ulica – obecny wpis | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 65.08 74.49 11.01 1.94 tekst | Numer domu – obecny wpis | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.49 74.49 12.14 1.94 tekst | Numer lokalu – obecny wpis | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 27.82 76.63 60.81 2.28 tekst | Poczta – obecny wpis | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 13.55 77.54 12.55 1.34 k=6 kod | Kod pocztowy – obecny wpis | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 11.25 82.33 27.58 1.40 liczba | Numer podmiotu w rubryce – nowy wpis | Pierwsza osoba lub firma ma numer 1, następne 2, 3 i tak dalej. | | liczba
++ 1 60.08 82.39 1.61 1.14 ptak | Skarb Państwa – nowy wpis | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 85.12 82.39 1.57 1.14 ptak | Inny podmiot – nowy wpis | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 11.25 84.07 36.45 1.77 tekst | Nazwa firmy albo nazwisko – nowy wpis | Firma wpisuje pełną nazwę. Osoba wpisuje nazwisko, a przy nazwisku dwuczłonowym tylko pierwszy człon. | | tekst
++ 1 47.70 84.07 40.89 1.77 tekst | Drugi człon nazwiska – nowy wpis | Tylko przy nazwisku dwuczłonowym. W innym przypadku przekreśl to miejsce. | | tekst
++ 1 11.25 85.92 36.49 1.13 tekst | Pierwsze imię – nowy wpis | Tylko osoba, firma przekreśla to miejsce. Wpisz nad napisem. | | tekst
++ 1 47.74 85.92 40.85 1.13 tekst | Drugie imię – nowy wpis | Jeśli nie masz drugiego imienia, przekreśl to miejsce. Wpisz nad napisem. | | tekst
++ 1 32.78 88.29 25.46 1.48 k=14 regon | REGON – nowy wpis | Numer REGON firmy, 9 cyfr (jednostki lokalne 14). Osoba przekreśla to miejsce. | numer REGON | regon
++ 1 68.23 88.29 20.71 1.48 k=11 pesel | PESEL – nowy wpis | Jedenaście cyfr numeru PESEL, po jednej w kratce. Firma przekreśla to miejsce. | numer PESEL | pesel
++ 2 11.57 11.20 30.65 1.91 tekst | Kraj – nowy wpis | Państwo, np. POLSKA. | | tekst
++ 2 42.62 11.20 46.29 1.91 tekst | Miejscowość – nowy wpis | Nazwa miejscowości. | | tekst
++ 2 11.57 13.31 38.35 1.91 tekst | Gmina – nowy wpis | Gmina lub dzielnica. W mieście zwykle nazwa miasta. | | tekst
++ 2 50.36 13.31 38.55 1.91 tekst | Województwo – nowy wpis | Województwo, np. MAŁOPOLSKIE. | | tekst
++ 2 11.57 15.45 53.39 1.91 tekst | Ulica – nowy wpis | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 2 65.36 15.45 11.05 1.91 tekst | Numer domu – nowy wpis | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 2 76.77 15.45 12.14 1.91 tekst | Numer lokalu – nowy wpis | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 2 28.15 17.58 60.77 2.25 tekst | Poczta – nowy wpis | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 13.52 18.20 12.55 1.63 k=6 kod | Kod pocztowy – nowy wpis | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 11.57 21.63 77.34 2.08 tekst | Pełnomocnik albo adres dla doręczeń – pełnomocnik, nowy wpis | Imię i nazwisko pełnomocnika. Jeśli go nie masz, a listy mają iść pod inny adres, wpisz tylko ten adres niżej. | | tekst
++ 2 11.57 24.00 53.43 2.17 tekst | Ulica – pełnomocnik, nowy wpis | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 2 65.40 24.00 11.01 2.17 tekst | Numer domu – pełnomocnik, nowy wpis | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 2 76.81 24.00 12.10 2.17 tekst | Numer lokalu – pełnomocnik, nowy wpis | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 2 11.57 26.39 30.24 2.25 tekst | Miejscowość – pełnomocnik, nowy wpis | Nazwa miejscowości. | | tekst
++ 2 44.17 27.01 12.55 1.63 k=6 kod | Kod pocztowy – pełnomocnik, nowy wpis | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 58.75 26.39 30.16 2.25 tekst | Poczta – pełnomocnik, nowy wpis | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 24.44 35.22 26.17 3.31 tekst | Nazwa przedmiotu zastawu – obecny wpis | Nazwa z katalogu opisu przedmiotów zastawu, np. SAMOCHÓD OSOBOWY. | odpis z rejestru zastawów | tekst
++ 2 50.97 35.22 37.94 3.31 tekst | Nazwa przedmiotu zastawu – nowy wpis | Nazwa z katalogu opisu przedmiotów zastawu, np. SAMOCHÓD OSOBOWY. | odpis z rejestru zastawów | tekst
++ 2 24.44 38.73 26.17 2.42 tekst | Numer pozycji Katalogu – obecny wpis | Dział i numer z katalogu opisu przedmiotów zastawu, np. A 1. | | tekst
++ 2 50.97 38.73 37.94 2.42 tekst | Numer pozycji Katalogu – nowy wpis | Dział i numer z katalogu opisu przedmiotów zastawu, np. A 1. | | tekst
++ 2 24.44 41.41 26.17 2.11 tekst | Cecha A: nazwa z katalogu – obecny wpis | Nazwa cechy z katalogu, np. MARKA. | odpis z rejestru zastawów | tekst
++ 2 50.97 41.41 37.94 1.88 tekst | Cecha A: nazwa z katalogu – nowy wpis | Nazwa cechy z katalogu, np. MARKA. | odpis z rejestru zastawów | tekst
++ 2 24.44 43.63 26.17 4.36 tekst | Cecha A: wartość – obecny wpis | Cecha Twojej rzeczy, np. TOYOTA. Gdy nic się nie zmienia, przekreśl to miejsce. | odpis z rejestru zastawów | tekst
++ 2 50.97 43.40 37.94 4.59 tekst | Cecha A: wartość – nowy wpis | Cecha Twojej rzeczy, np. TOYOTA. Gdy nic się nie zmienia, przekreśl to miejsce. | odpis z rejestru zastawów | tekst
++ 2 24.44 48.25 26.17 1.76 tekst | Cecha B: nazwa z katalogu – obecny wpis | Nazwa cechy z katalogu, np. MARKA. | odpis z rejestru zastawów | tekst
++ 2 50.97 48.25 37.94 1.76 tekst | Cecha B: nazwa z katalogu – nowy wpis | Nazwa cechy z katalogu, np. MARKA. | odpis z rejestru zastawów | tekst
++ 2 24.44 50.12 26.17 4.71 tekst | Cecha B: wartość – obecny wpis | Cecha Twojej rzeczy, np. TOYOTA. Gdy nic się nie zmienia, przekreśl to miejsce. | odpis z rejestru zastawów | tekst
++ 2 50.97 50.12 37.94 4.71 tekst | Cecha B: wartość – nowy wpis | Cecha Twojej rzeczy, np. TOYOTA. Gdy nic się nie zmienia, przekreśl to miejsce. | odpis z rejestru zastawów | tekst
++ 2 24.44 55.06 26.17 2.11 tekst | Cecha C: nazwa z katalogu – obecny wpis | Nazwa cechy z katalogu, np. MARKA. | odpis z rejestru zastawów | tekst
++ 2 50.97 55.06 37.94 1.79 tekst | Cecha C: nazwa z katalogu – nowy wpis | Nazwa cechy z katalogu, np. MARKA. | odpis z rejestru zastawów | tekst
++ 2 50.97 56.96 37.94 4.68 tekst | Cecha C: wartość – nowy wpis | Cecha Twojej rzeczy, np. TOYOTA. Gdy nic się nie zmienia, przekreśl to miejsce. | odpis z rejestru zastawów | tekst
++ 2 24.44 57.28 26.17 4.36 tekst | Cecha C: wartość – obecny wpis | Cecha Twojej rzeczy, np. TOYOTA. Gdy nic się nie zmienia, przekreśl to miejsce. | odpis z rejestru zastawów | tekst
++ 2 24.44 61.90 26.17 2.11 tekst | Cecha D: nazwa z katalogu – obecny wpis | Nazwa cechy z katalogu, np. MARKA. | odpis z rejestru zastawów | tekst
++ 2 50.97 61.90 37.94 1.88 tekst | Cecha D: nazwa z katalogu – nowy wpis | Nazwa cechy z katalogu, np. MARKA. | odpis z rejestru zastawów | tekst
++ 2 24.44 64.12 26.17 4.33 tekst | Cecha D: wartość – obecny wpis | Cecha Twojej rzeczy, np. TOYOTA. Gdy nic się nie zmienia, przekreśl to miejsce. | odpis z rejestru zastawów | tekst
++ 2 50.97 63.89 37.94 4.56 tekst | Cecha D: wartość – nowy wpis | Cecha Twojej rzeczy, np. TOYOTA. Gdy nic się nie zmienia, przekreśl to miejsce. | odpis z rejestru zastawów | tekst
++ 2 24.44 68.71 26.17 1.79 tekst | Cecha E: nazwa z katalogu – obecny wpis | Nazwa cechy z katalogu, np. MARKA. | odpis z rejestru zastawów | tekst
++ 2 50.97 68.71 37.94 1.79 tekst | Cecha E: nazwa z katalogu – nowy wpis | Nazwa cechy z katalogu, np. MARKA. | odpis z rejestru zastawów | tekst
++ 2 24.44 70.61 26.17 4.71 tekst | Cecha E: wartość – obecny wpis | Cecha Twojej rzeczy, np. TOYOTA. Gdy nic się nie zmienia, przekreśl to miejsce. | odpis z rejestru zastawów | tekst
++ 2 50.97 70.61 37.94 4.71 tekst | Cecha E: wartość – nowy wpis | Cecha Twojej rzeczy, np. TOYOTA. Gdy nic się nie zmienia, przekreśl to miejsce. | odpis z rejestru zastawów | tekst
++ 2 24.44 75.55 26.17 2.11 tekst | Cecha F: nazwa z katalogu – obecny wpis | Nazwa cechy z katalogu, np. MARKA. | odpis z rejestru zastawów | tekst
++ 2 50.97 75.55 37.94 1.88 tekst | Cecha F: nazwa z katalogu – nowy wpis | Nazwa cechy z katalogu, np. MARKA. | odpis z rejestru zastawów | tekst
++ 2 24.44 77.77 26.17 4.36 tekst | Cecha F: wartość – obecny wpis | Cecha Twojej rzeczy, np. TOYOTA. Gdy nic się nie zmienia, przekreśl to miejsce. | odpis z rejestru zastawów | tekst
++ 2 50.97 77.54 37.94 4.59 tekst | Cecha F: wartość – nowy wpis | Cecha Twojej rzeczy, np. TOYOTA. Gdy nic się nie zmienia, przekreśl to miejsce. | odpis z rejestru zastawów | tekst
++ 2 24.44 82.39 26.17 6.27 tekst | Sposób oznakowania przedmiotu zastawu – obecny wpis | Wpisz tylko wtedy, gdy umowa mówi, jak oznaczono rzecz, np. tabliczka na maszynie. W innym przypadku przekreśl. | umowa zastawnicza | tekst
++ 2 50.97 82.39 37.94 6.27 tekst | Sposób oznakowania przedmiotu zastawu – nowy wpis | Wpisz tylko wtedy, gdy umowa mówi, jak oznaczono rzecz, np. tabliczka na maszynie. W innym przypadku przekreśl. | umowa zastawnicza | tekst
++ 3 61.33 14.42 1.61 1.14 ptak | Kwota wierzytelności zabezpieczona zastawem | zastawem – obecny wpis | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 3 86.25 14.42 1.57 1.14 ptak | Najwyższa suma zabezpieczenia | suma zabezpieczenia – obecny wpis | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 3 29.80 16.64 45.28 1.94 kwota | Kwota zabezpieczenia – obecny wpis | Najwyższa suma zabezpieczenia z umowy zastawniczej, cyframi. | umowa zastawnicza | kwota
++ 3 76.85 18.75 8.19 1.40 k=3 tekst | Waluta – obecny wpis | Trzyliterowy skrót waluty, np. PLN. | | tekst
++ 3 11.21 18.81 63.87 2.82 tekst | Kwota słownie – obecny wpis | Ta sama kwota słowami. | umowa zastawnicza | tekst
++ 3 38.06 24.02 1.77 1.28 ptak | Zaspokojenie zgodne z art. 22 ustawy: tak – obecny wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 44.31 24.02 1.73 1.28 ptak | Zaspokojenie zgodne z art. 22 ustawy: nie – obecny wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 76.17 24.02 1.69 1.28 ptak | Zaspokojenie zgodne z art. 28 ustawy: tak – obecny wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 82.38 24.02 1.73 1.28 ptak | Zaspokojenie zgodne z art. 28 ustawy: nie – obecny wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 38.06 25.53 1.77 1.37 ptak | Zaspokojenie zgodne z art. 24 ustawy: tak – obecny wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 44.31 25.53 1.73 1.37 ptak | Zaspokojenie zgodne z art. 24 ustawy: nie – obecny wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 38.06 27.13 1.77 1.40 ptak | Zaspokojenie zgodne z art. 27 ust. 1 ustawy: tak – obecny wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 44.31 27.13 1.73 1.40 ptak | Zaspokojenie zgodne z art. 27 ust. 1 ustawy: nie – obecny wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 76.17 27.13 1.69 1.40 ptak | Zastrzeżenie co do zbycia przedmiotu zastawu: tak – obecny wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 82.38 27.13 1.73 1.40 ptak | Zastrzeżenie co do zbycia przedmiotu zastawu: nie – obecny wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 38.06 28.70 1.77 2.15 ptak | Zaspokojenie zgodne z art. 27 ust. 3 ustawy: tak – obecny wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 44.31 28.70 1.73 2.15 ptak | Zaspokojenie zgodne z art. 27 ust. 3 ustawy: nie – obecny wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 76.17 28.73 1.69 2.11 ptak | Zastrzeżenie co do obciążenia przedmiotu zastawu: tak – obecny wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 82.38 28.73 1.73 2.11 ptak | Zastrzeżenie co do obciążenia przedmiotu zastawu: nie – obecny wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 47.34 33.03 1.57 1.14 ptak | Najwyższa suma zabezpieczenia – nowy wpis | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 3 29.80 35.02 45.28 1.94 kwota | Kwota zabezpieczenia – nowy wpis | Najwyższa suma zabezpieczenia z umowy zastawniczej, cyframi. | umowa zastawnicza | kwota
++ 3 11.21 37.19 63.87 2.82 tekst | Kwota słownie – nowy wpis | Ta sama kwota słowami. | umowa zastawnicza | tekst
++ 3 76.85 37.13 8.19 1.40 k=3 tekst | Waluta – nowy wpis | Trzyliterowy skrót waluty, np. PLN. | | tekst
++ 3 38.06 42.41 1.77 1.45 ptak | Zaspokojenie zgodne z art. 22 ustawy: tak – nowy wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 44.31 42.41 1.73 1.45 ptak | Zaspokojenie zgodne z art. 22 ustawy: nie – nowy wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 86.01 42.49 1.61 1.11 ptak | Wniosek o wykreślenie wpisu w Rubryce 6 pole 8 – nowy wpis | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 3 38.06 44.09 1.77 1.34 ptak | Zaspokojenie zgodne z art. 24 ustawy: tak – nowy wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 44.31 44.09 1.73 1.34 ptak | Zaspokojenie zgodne z art. 24 ustawy: nie – nowy wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 38.06 45.65 1.77 1.40 ptak | Zaspokojenie zgodne z art. 27 ust. 1 ustawy: tak – nowy wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 44.31 45.65 1.73 1.40 ptak | Zaspokojenie zgodne z art. 27 ust. 1 ustawy: nie – nowy wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 76.49 45.65 1.69 1.40 ptak | Zastrzeżenie co do zbycia przedmiotu zastawu: tak – nowy wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 82.70 45.65 1.69 1.40 ptak | Zastrzeżenie co do zbycia przedmiotu zastawu: nie – nowy wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 38.06 47.28 1.77 1.37 ptak | Zaspokojenie zgodne z art. 27 ust. 3 ustawy: tak – nowy wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 44.31 47.28 1.73 1.37 ptak | Zaspokojenie zgodne z art. 27 ust. 3 ustawy: nie – nowy wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 76.49 47.28 1.69 1.37 ptak | Zastrzeżenie co do obciążenia przedmiotu zastawu: tak – nowy wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 82.70 47.28 1.69 1.37 ptak | Zastrzeżenie co do obciążenia przedmiotu zastawu: nie – nowy wpis | Postaw znak X przy odpowiedzi zgodnej z umową zastawniczą. | | ptak
++ 3 67.18 54.66 5.77 2.14 liczba | Liczba egzemplarzy: urzędowy załącznik 1 | Ile sztuk dołączasz. | | liczba
++ 3 73.43 54.69 6.85 2.08 ptak | Wersja papierowa: urzędowy załącznik 1 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 3 80.60 54.69 7.90 2.08 ptak | Wersja elektroniczna: urzędowy załącznik 1 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 3 67.18 57.02 5.77 2.14 liczba | Liczba egzemplarzy: urzędowy załącznik 2 | Ile sztuk dołączasz. | | liczba
++ 3 73.43 57.05 6.85 2.08 ptak | Wersja papierowa: urzędowy załącznik 2 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 3 80.60 57.05 7.90 2.08 ptak | Wersja elektroniczna: urzędowy załącznik 2 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 3 67.18 59.39 5.77 3.16 liczba | Liczba egzemplarzy: urzędowy załącznik 3 | Ile sztuk dołączasz. | | liczba
++ 3 73.43 59.42 6.85 3.11 ptak | Wersja papierowa: urzędowy załącznik 3 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 3 80.60 59.42 7.90 3.11 ptak | Wersja elektroniczna: urzędowy załącznik 3 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 3 14.23 64.15 52.46 1.94 tekst | Nazwa: inny załącznik 1 | Co dołączasz, np. PEŁNOMOCNICTWO albo DOWÓD OPŁATY. | | tekst
++ 3 67.18 64.15 5.77 1.94 liczba | Liczba egzemplarzy: inny załącznik 1 | Ile sztuk dołączasz. | | liczba
++ 3 73.43 64.15 6.85 1.94 ptak | Wersja papierowa: inny załącznik 1 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 3 80.60 64.15 7.90 1.94 ptak | Wersja elektroniczna: inny załącznik 1 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 3 14.23 66.32 52.46 1.88 tekst | Nazwa: inny załącznik 2 | Co dołączasz, np. PEŁNOMOCNICTWO albo DOWÓD OPŁATY. | | tekst
++ 3 67.18 66.32 5.77 1.88 liczba | Liczba egzemplarzy: inny załącznik 2 | Ile sztuk dołączasz. | | liczba
++ 3 73.43 66.32 6.85 1.88 ptak | Wersja papierowa: inny załącznik 2 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 3 80.60 66.32 7.90 1.88 ptak | Wersja elektroniczna: inny załącznik 2 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 3 14.23 68.45 52.46 1.91 tekst | Nazwa: inny załącznik 3 | Co dołączasz, np. PEŁNOMOCNICTWO albo DOWÓD OPŁATY. | | tekst
++ 3 67.18 68.45 5.77 1.91 liczba | Liczba egzemplarzy: inny załącznik 3 | Ile sztuk dołączasz. | | liczba
++ 3 73.43 68.45 6.85 1.91 ptak | Wersja papierowa: inny załącznik 3 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 3 80.60 68.45 7.90 1.91 ptak | Wersja elektroniczna: inny załącznik 3 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 3 14.23 70.62 52.46 1.88 tekst | Nazwa: inny załącznik 4 | Co dołączasz, np. PEŁNOMOCNICTWO albo DOWÓD OPŁATY. | | tekst
++ 3 67.18 70.62 5.77 1.88 liczba | Liczba egzemplarzy: inny załącznik 4 | Ile sztuk dołączasz. | | liczba
++ 3 73.43 70.62 6.85 1.88 ptak | Wersja papierowa: inny załącznik 4 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 3 80.60 70.62 7.90 1.88 ptak | Wersja elektroniczna: inny załącznik 4 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 3 11.94 75.35 75.85 5.41 podpis | Podpis wnioskodawcy | Podpisują się wszyscy wnioskodawcy, długopisem, na wydruku. | | podpis

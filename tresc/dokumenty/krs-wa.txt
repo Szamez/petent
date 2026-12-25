@@ -1,0 +1,17 @@
+nazwa: KRS-WA
+krotko: Załącznik: oddziały
+kategoria: Firma
+dzial: KRS: stowarzyszenia i fundacje
+wersja: Dz.U. 2021 poz. 1173
+kiedy: Gdy rejestrowana organizacja ma oddziały.
+gdzie: Razem z wnioskiem o rejestrację
+strona: https://eli.gov.pl/eli/DU/2021/1173/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2021/1173/text.pdf#47-48
+akt: wniosków o wpis do Krajowego Rejestru Sądowego oraz sposobu i miejsca ich udostępniania
+kotwica: nr11wzórkrswaoddziały
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: nazwy i adresy oddziałów
+razem: krs-w20
+==

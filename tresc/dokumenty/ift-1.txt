@@ -1,0 +1,13 @@
+nazwa: IFT-1/IFT-1R
+krotko: Informacja o wypłatach dla osoby z zagranicy
+kategoria: Podatki
+dzial: PIT: dla płatnika i pracodawcy
+wersja: IFT-1(18)
+kiedy: Do końca lutego za poprzedni rok albo w 14 dni od prośby osoby mieszkającej za granicą.
+gdzie: Do urzędu skarbowego tylko przez internet na podatki.gov.pl. Papier dajesz osobie, której dotyczy
+strona: https://www.podatki.gov.pl/podatki-firmowe/pit/formularze-pit/
+link: media/[^ ]*ift-1[-_]
+sposob: num
+zsieci: 1
+przygotuj: certyfikat rezydencji; kwoty wypłat
+==

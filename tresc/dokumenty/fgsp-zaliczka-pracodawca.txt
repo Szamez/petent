@@ -1,0 +1,16 @@
+nazwa: Zaliczka na pensje: wniosek pracodawcy
+krotko: Pieniądze dla załogi, gdy firma czeka na upadłość
+kategoria: Praca
+dzial: Zaległa pensja z funduszu
+wersja: Dz.U. 2017 poz. 2027
+kiedy: Po złożeniu wniosku o ogłoszenie upadłości, gdy brakuje na pensje.
+gdzie: Marszałek województwa przez wojewódzki urząd pracy
+strona: https://eli.gov.pl/eli/DU/2017/2027/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2017/2027/text.pdf#7
+akt: wniosków o wypłatę zaliczki z Funduszu Gwarantowanych Świadczeń Pracowniczych
+kotwica: zaliczeknapoczetniezaspokojonychroszczeńpracowniczychnap
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: wniosek o upadłość; lista pracowników i kwot
+==

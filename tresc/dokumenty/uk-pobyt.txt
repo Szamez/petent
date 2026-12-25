@@ -1,0 +1,18 @@
+nazwa: Rejestracja pobytu obywatela UK
+krotko: Dla Brytyjczyka, który mieszkał w Polsce przed końcem 2020 roku
+kategoria: Meldunek i dowód
+dzial: Obywatele Wielkiej Brytanii i ich rodziny
+wersja: Dz.U. 2020 poz. 2450
+kiedy: Gdy zamieszkałeś w Polsce przed 1 stycznia 2021 i dalej tu mieszkasz.
+gdzie: Urząd wojewódzki właściwy dla miejsca zamieszkania, osobiście
+strona: https://eli.gov.pl/eli/DU/2020/2450/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2020/2450/text.pdf#5-12
+akt: dotyczących prawa pobytu na terytorium Rzeczypospolitej Polskiej obywateli Zjednoczonego Królestwa
+kotwica: wzórformularzawnioskuozarejestrowaniepobytuob
+sposob: zw
+zsieci: 1
+linie: etykiety
+daty: rmd
+uwaga: Dotyczy tylko osób objętych umową o wystąpieniu z Unii.
+przygotuj: paszport; dowód zamieszkania w Polsce przed końcem 2020 roku; zdjęcie
+==

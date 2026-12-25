@@ -1,0 +1,13 @@
+nazwa: PIT-16A
+krotko: Składka zdrowotna przy karcie podatkowej
+kategoria: Podatki
+dzial: PIT: inne zeznania i wnioski
+wersja: PIT-16A(13)
+kiedy: Do końca lutego za poprzedni rok.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-firmowe/pit/formularze-pit/
+link: media/[^ ]*pit-16a[-_]
+sposob: num
+zsieci: 1
+przygotuj: dowody wpłat składki zdrowotnej
+==

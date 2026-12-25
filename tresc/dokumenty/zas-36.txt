@@ -1,0 +1,13 @@
+nazwa: ZAS-36
+krotko: Opieka nad dzieckiem do 8 lat, gdy zamknięto placówkę
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Gdy żłobek, przedszkole lub szkoła zamknęły się nagle albo zachorowała niania.
+gdzie: Pracodawca albo placówka ZUS, zależnie od tego, kto wypłaca zasiłek.
+strona: https://www.zus.pl/-/oswiadczenie-zas-3
+link: Pobierz plik\s*"\s*Oświadczenie\ ZAS\-36
+sposob: zw
+zsieci: 1
+przygotuj: dane dziecka; daty opieki
+==

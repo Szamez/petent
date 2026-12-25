@@ -1,0 +1,39 @@
+nazwa: ZUS ZIPA
+krotko: Zmiana NIP, REGON, nazwy lub nazwiska płatnika
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: załącznik do Dz.U. 2026 poz. 518
+kiedy: Gdy zmieniły się dane, po których ZUS rozpoznaje płatnika.
+gdzie: ZUS, najłatwiej przez konto eZUS. Papier tylko do 5 osób
+strona: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000518
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/518/text.pdf#16-16
+akt: określenia wzorów zgłoszeń do ubezpieczeń społecznych
+kotwica: ZUS ZIPA wzór
+ostrzegaj: 1
+sposob: zw
+linie: zus
+zsieci: 1
+uwaga: Zmiany z CEIDG przekazuje do ZUS sam CEIDG.
+przygotuj: stare i nowe dane
+==
++ 1 14.24 16.37 2.06 1.59 tekst | Zmiana lub poprawka | Wpisz 1, jeśli dane się zmieniły, albo 2, jeśli poprawiasz błąd. | | tekst
++ 1 14.24 22.55 20.47 1.59 k=10 nip | Poprzednio: NIP | Dane, które ZUS ma teraz. Tylko jeśli płatnik ma NIP. | | nip
++ 1 49.07 22.55 28.64 1.59 k=14 regon | Poprzednio: REGON | Dane, które ZUS ma teraz. Tylko dla firmy. | | regon
++ 1 14.24 24.99 22.53 1.59 k=11 pesel | Poprzednio: PESEL | Dane, które ZUS ma teraz. | | pesel
++ 1 55.23 24.99 2.02 1.59 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
++ 1 59.3 24.99 18.46 1.59 k=9 tekst | Poprzednio: seria i numer dokumentu | Tylko jeśli płatnik nie ma numeru PESEL. | | tekst
++ 1 14.24 27.45 63.52 1.59 k=31 tekst | Poprzednio: nazwa skrócona | Tylko dla firmy: nazwa skrócona z CEIDG lub KRS. | | tekst
++ 1 14.24 29.89 63.52 1.59 k=31 tekst | Poprzednio: nazwisko | Tylko osoba fizyczna. | | tekst
++ 1 14.24 32.35 45.06 1.59 k=22 tekst | Poprzednio: imię pierwsze | Tylko osoba fizyczna. | | tekst
++ 1 61.36 32.35 16.4 1.59 k=8 data | Poprzednio: data urodzenia | Dzień, miesiąc, rok. | | data
++ 1 14.24 36.03 20.47 1.59 k=10 nip | Teraz: NIP | Dane po zmianie. Tylko jeśli płatnik ma NIP. | | nip
++ 1 49.09 36.03 28.66 1.59 k=14 regon | Teraz: REGON | Dane po zmianie. Tylko dla firmy. | | regon
++ 1 14.24 38.47 22.57 1.59 k=11 pesel | Teraz: PESEL | Dane po zmianie. | | pesel
++ 1 55.23 38.47 2.02 1.59 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
++ 1 59.3 38.47 18.46 1.59 k=9 tekst | Teraz: seria i numer dokumentu | Tylko jeśli płatnik nie ma numeru PESEL. | | tekst
++ 1 14.24 40.93 63.52 1.59 k=31 tekst | Teraz: nazwa skrócona | Tylko dla firmy: nazwa skrócona z CEIDG lub KRS. | | tekst
++ 1 14.24 43.37 63.52 1.59 k=31 tekst | Teraz: nazwisko | Tylko osoba fizyczna. | | tekst
++ 1 14.24 45.83 45.11 1.59 k=22 tekst | Teraz: imię pierwsze | Tylko osoba fizyczna. | | tekst
++ 1 61.36 45.83 16.4 1.59 k=8 data | Teraz: data urodzenia | Dzień, miesiąc, rok. | | data
++ 1 14.24 49.48 16.4 1.59 k=8 data | Data wypełnienia | Dzień, w którym podpisujesz dokument. | | data
++ 1 15.47 61.42 34 5.5 podpis | Podpis płatnika | Podpisz długopisem po wydrukowaniu. | długopis | podpis

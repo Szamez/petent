@@ -1,0 +1,17 @@
+nazwa: KRS-Z61
+krotko: Likwidacja lub rozwiązanie organizacji
+kategoria: Firma
+dzial: KRS: stowarzyszenia i fundacje
+wersja: Dz.U. 2021 poz. 1173
+kiedy: Gdy organizacja podjęła uchwałę o rozwiązaniu lub zrobił to sąd.
+gdzie: Sąd rejonowy, wydział gospodarczy Krajowego Rejestru Sądowego, na papierze lub przez Portal Rejestrów Sądowych
+strona: https://eli.gov.pl/eli/DU/2021/1173/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2021/1173/text.pdf#34-38
+akt: wniosków o wpis do Krajowego Rejestru Sądowego oraz sposobu i miejsca ich udostępniania
+kotwica: iosekozmianęwpisuwkrajowymrejestrzesądowymlik
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: uchwała o likwidacji; dane likwidatora; dowód opłaty
+razem: krs-zr
+==

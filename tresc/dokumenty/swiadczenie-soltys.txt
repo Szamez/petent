@@ -1,0 +1,17 @@
+nazwa: Świadczenie dla sołtysa
+krotko: Dodatek dla byłego sołtysa w wieku emerytalnym
+kategoria: ZUS i świadczenia
+dzial: Pomoc państwa
+wersja: Dz.U. 2023 poz. 1238
+kiedy: Gdy byłeś sołtysem przez wymagany czas i masz wiek emerytalny.
+gdzie: KRUS: oddział regionalny lub placówka terenowa
+strona: https://eli.gov.pl/eli/DU/2023/1238/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/1238/text.pdf#2-3
+akt: świadczenia pieniężnego z tytułu pełnienia funkcji sołtysa
+kotwica: ztytułupełnieniafunkcjisołtysaaadnotac
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Gmina odmówiła zaświadczenia? Wystarczą oświadczenia 5 mieszkańców sołectwa.
+przygotuj: zaświadczenie z gminy o pełnieniu funkcji; oświadczenie o niekaralności; numer konta
+==

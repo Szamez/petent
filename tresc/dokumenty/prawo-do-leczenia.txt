@@ -1,0 +1,18 @@
+nazwa: Oświadczenie o prawie do leczenia
+krotko: Gdy przychodnia nie widzi Twojego ubezpieczenia
+kategoria: Zdrowie i ubezpieczenie
+dzial: Prawo do leczenia
+wersja: Dz.U. 2023 poz. 1043
+kiedy: Gdy system eWUŚ pokazuje na czerwono, że nie masz ubezpieczenia, a Ty je masz.
+gdzie: Przychodnia, szpital lub apteka, na miejscu
+strona: https://eli.gov.pl/eli/DU/2023/1043/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/1043/text.pdf#3-5
+akt: wzorów oświadczeń o przysługującym świadczeniobiorcy prawie do świadczeń opieki zdrowotnej
+kotwica: Składający oświadczenie
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Jeśli prawa do leczenia nie masz, NFZ może kazać Ci zapłacić za wizytę.
+przygotuj: dowód osobisty; PESEL; podstawa ubezpieczenia
+razem: prawo-do-leczenia-dziecko
+==

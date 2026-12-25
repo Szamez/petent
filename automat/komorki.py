@@ -41,11 +41,17 @@ def podkreslenia(a,words,zajete):
 def strona(pg,pl,linie=""):
     im=pg.render(scale=S,may_draw_forms=True).to_pil().convert("L"); a=np.array(im); H,W=a.shape
     ciemne=(a<150).astype(np.uint8)*255
-    h=cv2.morphologyEx(ciemne,cv2.MORPH_OPEN,np.ones((1,16 if linie in ("tak","kwadraty") else 28),np.uint8)); v=cv2.morphologyEx(ciemne,cv2.MORPH_OPEN,np.ones((14,1),np.uint8))
+    h=cv2.morphologyEx(ciemne,cv2.MORPH_OPEN,np.ones((1,16 if linie=="kwadraty" or "tak" in linie else 28),np.uint8)); v=cv2.morphologyEx(ciemne,cv2.MORPH_OPEN,np.ones((14,1),np.uint8))
     lin=cv2.dilate(cv2.bitwise_or(h,v),np.ones((3,3),np.uint8))
     n,lab,st,_=cv2.connectedComponentsWithStats(255-lin,connectivity=4)
     words=pl.extract_words(keep_blank_chars=False,extra_attrs=["size"]) if pl.chars else []
+    i=0
+    while i+1<len(words):                          # litera z innej czcionki („Nale ż ności”) to nadal ten sam wyraz
+        p,q=words[i],words[i+1]
+        if -1<q["x0"]-p["x1"]<(1.3 if re.fullmatch("[ąćęłńóśźż]+",p["text"][-1:]+q["text"][:1]) or p["text"][-1:] in "ąćęłńóśźż" or q["text"][:1] in "ąćęłńóśźż" else .7) and abs(q["bottom"]-p["bottom"])<2.5 and (re.match("[ąćęłńóśźżĄĆĘŁŃÓŚŹŻ]",q["text"]) and re.search("[a-zA-Z]$",p["text"]) or re.search("(^|[a-ząćęłńóśźż])[ąćęłńóśźżĄĆĘŁŃÓŚŹŻ]$",p["text"]) and re.match("[a-ząćęłńóśźżA-Z]",q["text"])): words[i:i+2]=[dict(p,text=p["text"]+q["text"],x1=q["x1"],top=min(p["top"],q["top"]),bottom=max(p["bottom"],q["bottom"]))]
+        else: i+=1
     znaki=[(c["x0"]*S,c["top"]*S,(c["x1"]-c["x0"])*S,(c["bottom"]-c["top"])*S) for c in pl.chars if c["text"] in PTAK or (c["text"]=="(cid:1)" and "ding" in c["fontname"]) or c["text"]=="\uf0ff"]
+    if not znaki and any("kwadrat" in q["text"] for q in words): znaki=[(o["x0"]*S,o["top"]*S,(o["x1"]-o["x0"])*S,(o["bottom"]-o["top"])*S) for o in pl.rects+pl.curves if 5<o["x1"]-o["x0"]<12 and abs(o["x1"]-o["x0"]-o["bottom"]+o["top"])<1.2]
     def opcje(x,y,w,hh):
         P_=sorted([z for z in znaki if x<=z[0]+z[2]/2<=x+w and y<=z[1]+z[3]/2<=y+hh],key=lambda z:(round((z[1]+z[3]/2)/9),z[0])); o=[]
         P_=[z for i,z in enumerate(P_) if not any(abs(z[0]-q[0])<6 and abs(z[1]-q[1])<6 for q in P_[:i])]   # druki z Dziennika Ustaw bywają nałożone na siebie dwa razy
@@ -77,7 +83,7 @@ def strona(pg,pl,linie=""):
     # kropki / podkreślenia
     for q in words:
         if re.fullmatch(r"[.…_ ]{6,}|…{2,}[.…]*",q["text"]) : out.append(dict(x=q["x0"]*S/W,y=(q["bottom"]-11)*S/H,w=(q["x1"]-q["x0"])*S/W,h=11*S/H,px=(0,0),tlo=255,t="",kropki=1))
-    if linie=="tak": out+=podkreslenia(a,words,out)
+    if "tak" in linie: out+=podkreslenia(a,words,out)
     # łączenie kratek w rzędy
     out.sort(key=lambda c:(round(c["y"]*H/4),c["x"])); mal=[c for c in out if c["px"][0] and c["px"][0]<=44 and c["px"][1]<=62 and not c["t"]]; inne=[c for c in out if c not in mal]; rz=[]
     for c in sorted(mal,key=lambda c:(c["y"],c["x"])):
@@ -94,9 +100,21 @@ def strona(pg,pl,linie=""):
     for c in inne:
         for k in "xywh": c[k]=round(c[k],4)
     return im,inne
+CID={121:"ó",177:"–",224:"Ł",225:"ł",251:"Ć",252:"ć",260:"Ą",261:"ą",265:"Ę",266:"ę",275:"Ń",276:"ń",285:"Ś",286:"ś",295:"Ź",296:"ź",297:"Ż",298:"ż",561:"і",562:"ї"}
+def odkoduj(o):
+    """Druki bez tabeli znaków: Arial i Times z Windows mają stałe numery kształtów liter."""
+    m=re.fullmatch(r"\(cid:(\d+)\)",o.get("text","")) if re.search("Arial|TimesNewRoman",o.get("fontname","")) else None
+    if m: n=int(m[1]); o["text"]=CID.get(n) or (chr(n+29) if 3<=n<=97 else chr(n+502) if 538<=n<=601 else o["text"])
+    if o.get("text")=="(cid:837)" or (o.get("text") in ("(cid:1)","\uf06f","\uf0a8","\uf0a3","\uf071") and "ding" in o.get("fontname","")): o["text"]="☐"
+    return o
+def _strony(pdf):
+    L=pdfplumber.open(pdf).pages
+    for p in L:
+        for c in p.chars: odkoduj(c)
+    return L
 def otworz(pdf,marg=0):
     """Strony bez znaków leżących poza kartką (zostają po rozcięciu arkusza)."""
-    return [p.dedupe_chars().filter(lambda o,W=p.width,H=p.height:o["x0"]>=marg-.5 and o["x1"]<=W-marg+.5 and -1<=o["top"]<=H) for p in pdfplumber.open(pdf).pages]
+    return [p.dedupe_chars().filter(lambda o,W=p.width,H=p.height:o["x0"]>=marg-.5 and o["x1"]<=W-marg+.5 and -1<=o["top"]<=H) for p in _strony(pdf)]
 def wszystko(pdf,linie="",marg=0):
     d=P.PdfDocument(pdf); d.init_forms(); pl=otworz(pdf,marg); return [strona(d[i],pl[i],linie) for i in range(len(d))]
 if __name__=="__main__":

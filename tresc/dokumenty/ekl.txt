@@ -1,0 +1,14 @@
+nazwa: EKL
+krotko: Nowa książka inwalidy wojennego lub legitymacja represjonowanego
+kategoria: ZUS i świadczenia
+dzial: Dodatki i legitymacje
+wersja: wzór z zus.pl
+kiedy: Gdy dokument zniszczył się albo go zgubiłeś.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-er-1
+link: Pobierz plik\s*"\s*Wniosek\ EKL
+sposob: zw
+zsieci: 1
+uwaga: Jeśli zgubiony dokument się znajdzie, oddaj go do ZUS.
+przygotuj: aktualne zdjęcie; zniszczony dokument do zwrotu
+==

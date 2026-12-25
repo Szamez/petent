@@ -1,0 +1,14 @@
+nazwa: PL-MD 5
+krotko: Mołdawska renta rodzinna dla mieszkańca Polski
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w Polsce, a zmarły pracował w Mołdawii.
+gdzie: Dowolna placówka ZUS albo poczta.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/moldawia/-/asset_publisher/dGfFMbV2qSxS/content/wniosek-pl-md-5
+link: Pobierz plik\s*"\s*Wniosek\ PL\-MD\ 5
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: akt zgonu; dokument pokrewieństwa
+==

@@ -1,0 +1,17 @@
+nazwa: Karta wypadku w drodze do pracy
+krotko: Wypadek między domem a pracą
+kategoria: Praca
+dzial: Wypadki
+wersja: Dz.U. 2013 poz. 924
+kiedy: Gdy coś Ci się stało w drodze do pracy lub z pracy. Karta ma powstać w 14 dni od zgłoszenia.
+gdzie: Pracodawca, zleceniodawca lub ZUS, gdy masz firmę
+strona: https://eli.gov.pl/eli/DU/2013/924/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2013/924/text.pdf#3-5
+akt: wzoru karty wypadku w drodze do pracy lub z pracy
+kotwica: wdrodzedopracylubzpracyidaneide
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Dzięki karcie za czas zwolnienia dostaniesz 100% podstawy.
+przygotuj: opis zdarzenia; godziny pracy; świadkowie; dokumentacja lekarska
+==

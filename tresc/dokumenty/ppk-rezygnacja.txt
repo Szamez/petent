@@ -1,0 +1,17 @@
+nazwa: Rezygnacja z PPK
+krotko: Oświadczenie dla pracodawcy
+kategoria: Praca
+dzial: PPK i emerytura
+wersja: Dz.U. 2023 poz. 2148
+kiedy: Gdy nie chcesz wpłacać do pracowniczego planu kapitałowego.
+gdzie: Pracodawca
+strona: https://eli.gov.pl/eli/DU/2023/2148/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/2148/text.pdf#3-4
+akt: deklaracji o rezygnacji z dokonywania wpłat do pracowniczych planów kapitałowych
+kotwica: deklaracjaorezygnacjizdokonywaniawpłatdopracow
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Tracisz wtedy dopłaty pracodawcy i państwa. Co 4 lata pracodawca wznawia wpłaty i rezygnację trzeba złożyć znowu. Wrócić możesz zawsze.
+przygotuj: PESEL; dane pracodawcy
+==

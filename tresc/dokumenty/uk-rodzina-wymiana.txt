@@ -1,0 +1,17 @@
+nazwa: Rodzina obywatela UK: wymiana karty pobytowej
+krotko: Nowa karta po zmianie danych lub utracie
+kategoria: Meldunek i dowód
+dzial: Obywatele Wielkiej Brytanii i ich rodziny
+wersja: Dz.U. 2020 poz. 2450
+kiedy: Gdy zmieniły się dane, minął termin ważności albo karta zginęła lub jest zniszczona.
+gdzie: Urząd wojewódzki właściwy dla miejsca zamieszkania
+strona: https://eli.gov.pl/eli/DU/2020/2450/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2020/2450/text.pdf#27-34
+akt: dotyczących prawa pobytu na terytorium Rzeczypospolitej Polskiej obywateli Zjednoczonego Królestwa
+kotwica: wzórformularzawnioskuowymianęwydanienowejkart
+sposob: zw
+zsieci: 1
+linie: etykiety
+daty: rmd
+przygotuj: paszport; dotychczasowa karta; zdjęcie
+==

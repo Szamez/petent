@@ -1,0 +1,13 @@
+nazwa: PIT/Z
+krotko: Kredyt podatkowy dla nowych firm
+kategoria: Podatki
+dzial: PIT: załączniki
+wersja: PIT/Z(11)
+kiedy: Razem z PIT, gdy korzystałeś ze zwolnienia dla zaczynających działalność.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit_z[-_]
+sposob: num
+zsieci: 1
+przygotuj: księga przychodów i rozchodów
+==

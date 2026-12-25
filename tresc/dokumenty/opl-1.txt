@@ -1,0 +1,14 @@
+nazwa: OPL-1
+krotko: Odwołanie pełnomocnictwa do e-deklaracji
+kategoria: Podatki
+dzial: Pełnomocnictwa
+wersja: OPL-1(5)
+kiedy: Gdy ktoś nie ma już podpisywać za Ciebie elektronicznych deklaracji.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/pelnomocnictwa/formularze
+link: media/[^ ]*opl-1[-_]
+sposob: num
+zsieci: 1
+uwaga: Odwołuje pełnomocnictwo z druku UPL-1.
+przygotuj: dane pełnomocnika; data odwołania
+==

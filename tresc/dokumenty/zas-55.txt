@@ -1,0 +1,13 @@
+nazwa: ZAS-55
+krotko: Zasiłek w wysokości macierzyńskiego i zasiłek wyrównawczy
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Gdy w ciąży straciłaś pracę przez upadłość, likwidację lub śmierć pracodawcy albo w czasie rehabilitacji zawodowej zarabiasz mniej.
+gdzie: Pracodawca albo placówka ZUS, zależnie od tego, kto wypłaca zasiłek.
+strona: https://www.zus.pl/-/wnioski-zas-55
+link: Pobierz plik\s*"\s*Wnioski\ ZAS\-55
+sposob: zw
+zsieci: 1
+przygotuj: świadectwo pracy; zaświadczenie o ciąży; dokument o rehabilitacji zawodowej
+==

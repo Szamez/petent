@@ -1,0 +1,17 @@
+nazwa: RFR-Z61
+krotko: Likwidacja fundacji rodzinnej
+kategoria: Firma
+dzial: Fundacja rodzinna
+wersja: Dz.U. 2023 poz. 974
+kiedy: Gdy fundacja się rozwiązuje.
+gdzie: Sąd Okręgowy w Piotrkowie Trybunalskim, który prowadzi rejestr fundacji rodzinnych
+strona: https://eli.gov.pl/eli/DU/2023/974/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/974/text.pdf#14-17
+akt: wniosków o wpis do rejestru fundacji rodzinnych
+kotwica: innychlikwidacjarozwiązanieunieważnienieformu
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: uchwała lub orzeczenie; dane likwidatora; dowód opłaty
+razem: rfr-zr
+==

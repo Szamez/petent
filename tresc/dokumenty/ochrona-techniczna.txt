@@ -1,0 +1,16 @@
+nazwa: Kwalifikowany pracownik zabezpieczenia technicznego
+krotko: Wpis na listę, np. do montażu alarmów i sejfów
+kategoria: Firma
+dzial: Zezwolenia i wpisy
+wersja: Dz.U. 2013 poz. 1628
+kiedy: Gdy chcesz montować lub projektować zabezpieczenia wymagające uprawnień.
+gdzie: Komenda wojewódzka Policji, w Warszawie Komenda Stołeczna
+strona: https://eli.gov.pl/eli/DU/2013/1628/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2013/1628/text.pdf#4-5
+akt: wzoru wniosku o wpis na listę kwalifikowanych pracowników ochrony fizycznej
+kotwica: pracownikówzabezpieczeniatechnicznegomiejscow
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dokument tożsamości; dyplom techniczny; dowód opłaty
+==

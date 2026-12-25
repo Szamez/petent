@@ -1,0 +1,17 @@
+nazwa: Karta pobytowa członka rodziny obywatela UK
+krotko: Dla bliskich Brytyjczyka objętego umową o wyjściu z Unii
+kategoria: Meldunek i dowód
+dzial: Obywatele Wielkiej Brytanii i ich rodziny
+wersja: Dz.U. 2020 poz. 2450
+kiedy: Gdy jesteś mężem, żoną, dzieckiem lub rodzicem takiego Brytyjczyka i mieszkasz z nim w Polsce.
+gdzie: Urząd wojewódzki właściwy dla miejsca zamieszkania, osobiście
+strona: https://eli.gov.pl/eli/DU/2020/2450/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2020/2450/text.pdf#13-20
+akt: dotyczących prawa pobytu na terytorium Rzeczypospolitej Polskiej obywateli Zjednoczonego Królestwa
+kotwica: wzórformularzawnioskuowydaniekartypobytowejcz
+sposob: zw
+zsieci: 1
+linie: etykiety
+daty: rmd
+przygotuj: paszport; akt małżeństwa lub urodzenia; dokument Brytyjczyka; zdjęcie
+==

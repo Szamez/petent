@@ -1,0 +1,14 @@
+nazwa: DT-1
+krotko: Podatek od ciężarówek, ciągników i autobusów
+kategoria: Podatki
+dzial: Gmina: pojazdy i opłaty
+wersja: DT-1(6)
+kiedy: Do 15 lutego każdego roku i w 14 dni od kupna lub sprzedaży pojazdu.
+gdzie: Urząd gminy lub miasta właściwy dla Twojego miejsca zamieszkania albo siedziby
+strona: https://www.podatki.gov.pl/podatki-lokalne/formularze
+link: media/[^ ]*dt-1[-_]
+sposob: num
+zsieci: 1
+uwaga: Zwykły samochód osobowy nie podlega temu podatkowi.
+przygotuj: dowody rejestracyjne; masa całkowita; liczba osi
+==

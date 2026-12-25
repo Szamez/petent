@@ -1,0 +1,79 @@
+nazwa: ZUS ZFA
+krotko: Zgłoszenie osoby fizycznej jako płatnika składek
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: załącznik do Dz.U. 2026 poz. 518
+kiedy: W ciągu 7 dni od dnia, od którego trzeba opłacać składki, np. gdy zatrudniasz nianię.
+gdzie: ZUS, najłatwiej przez konto eZUS. Papier tylko do 5 osób
+strona: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000518
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/518/text.pdf#14-15
+akt: określenia wzorów zgłoszeń do ubezpieczeń społecznych
+kotwica: ZUS ZFA wzór
+ostrzegaj: 1
+sposob: zw
+linie: zus
+zsieci: 1
+uwaga: Firmę z CEIDG zgłasza do ZUS sam CEIDG, bez tego druku.
+przygotuj: PESEL; adres; numer konta
+==
++ 1 14.55 15.86 2.04 1.58 ptak | Zgłoszenie płatnika | Wpisz X, jeśli zgłaszasz się pierwszy raz. | | ptak
++ 1 41.12 15.86 2.1 1.58 tekst | Zmiana lub poprawka danych | Wpisz 1, jeśli dane się zmieniły, albo 2, jeśli poprawiasz błąd. | | tekst
++ 1 14.55 21.97 20.45 1.58 k=10 nip | NIP | Dane osoby lub firmy, która opłaca składki. Tylko jeśli płatnik ma NIP. | | nip
++ 1 49.33 21.97 28.6 1.58 k=14 regon | REGON | Dane osoby lub firmy, która opłaca składki. Tylko dla firmy. | | regon
++ 1 14.55 24.44 22.53 1.58 k=11 pesel | PESEL | Dane osoby lub firmy, która opłaca składki. | | pesel
++ 1 55.46 24.44 2.02 1.58 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
++ 1 59.55 24.44 18.39 1.58 k=9 tekst | Seria i numer dokumentu | Tylko jeśli płatnik nie ma numeru PESEL. | | tekst
++ 1 14.55 26.9 63.39 1.58 k=31 tekst | Nazwa skrócona | Tylko dla firmy: nazwa skrócona z CEIDG lub KRS. | | tekst
++ 1 14.55 29.34 63.39 1.58 k=31 tekst | Nazwisko | Tylko osoba fizyczna. | | tekst
++ 1 14.55 31.8 45.0 1.58 k=22 tekst | Imię pierwsze | Tylko osoba fizyczna. | | tekst
++ 1 61.61 31.8 16.34 1.58 k=8 data | Data urodzenia | Dzień, miesiąc, rok. | | data
++ 1 14.55 35.42 45.0 1.58 k=22 tekst | Imię drugie | Jeśli masz je w dowodzie. | | tekst
++ 1 14.55 37.89 53.19 1.58 k=26 tekst | Miejsce urodzenia | Miejscowość z aktu urodzenia. | | tekst
++ 1 14.55 40.35 45.0 1.58 k=22 tekst | Obywatelstwo | Np. polskie. | | tekst
++ 1 14.53 44.01 4.07 1.58 k=2 tekst | Kod rodzaju uprawnienia | Dwie cyfry z tabeli ZUS. Większość firm zostawia puste. | | tekst
++ 1 37.04 44.01 30.72 1.58 k=15 tekst | Numer uprawnienia | Tylko przy zawodach i działalności, które wymagają uprawnienia. | | tekst
++ 1 14.55 46.47 73.6 1.58 k=36 tekst | Organ, który je wydał | Tylko jeśli masz uprawnienie. | | tekst
++ 1 14.55 48.91 73.6 1.58 k=36 tekst | Organ, dalszy ciąg | Tylko jeśli nazwa nie zmieściła się wyżej. | | tekst
++ 1 28.52 51.37 16.34 1.58 k=8 data | Data wydania uprawnienia | Dzień, miesiąc, rok. | | data
++ 1 71.79 51.37 16.38 1.58 k=8 data | Od kiedy składki | Dzień, od którego trzeba opłacać składki. | | data
++ 1 14.55 55.05 73.64 1.58 k=36 konto | Numer konta firmy | Dwadzieścia sześć cyfr numeru konta. Przepisz je z aplikacji banku. | | konto
++ 1 14.55 57.46 2.04 1.58 ptak | Inne konta firmy | Wpisz X, jeśli firma ma więcej kont. Wtedy dołącz druk ZUS ZBA. | | ptak
++ 1 14.55 61.2 4.14 1.58 k=2 tekst | Kod pocztowy: dwie cyfry | Pierwsze dwie cyfry kodu. | | tekst
++ 1 20.7 61.2 6.13 1.58 k=3 tekst | Kod pocztowy: trzy cyfry | Ostatnie trzy cyfry kodu. | | tekst
++ 1 28.87 61.2 53.15 1.58 k=26 tekst | Miejscowość | Nazwa miejscowości. | | tekst
++ 1 14.55 63.61 53.19 1.58 k=26 tekst | Gmina lub dzielnica | W mieście zwykle nazwa miasta. | | tekst
++ 1 14.55 66.07 61.36 1.58 k=30 tekst | Ulica | Nazwa ulicy bez skrótu „ul.”. | | tekst
++ 1 14.55 68.51 14.32 1.58 k=7 tekst | Numer domu | Numer budynku, z literą jeśli jest. | | tekst
++ 1 30.91 68.51 14.32 1.58 k=7 tekst | Numer lokalu | W domu jednorodzinnym zostaw puste. | | tekst
++ 1 14.55 70.97 24.55 1.58 k=12 tel | Numer telefonu | Ułatwia kontakt w sprawie dokumentu. | | tel
++ 1 41.12 70.97 4.12 1.58 k=2 tekst | Symbol państwa | Tylko dla adresu za granicą, np. DE. | | tekst
++ 1 47.29 70.97 18.44 1.58 k=9 tekst | Zagraniczny kod pocztowy | Tylko dla adresu za granicą. | | tekst
++ 1 14.55 73.4 61.36 1.58 k=30 email | Adres e-mail | Ułatwia kontakt w sprawie dokumentu. | | email
++ 1 14.55 75.69 2.04 1.58 ptak | Inny adres prowadzenia firmy | Wpisz X, jeśli firma działa pod innym adresem. Wtedy dołącz druk ZUS ZAA. | | ptak
++ 2 14.15 15.07 4.16 1.59 k=2 tekst | Zamieszkanie: kod pocztowy: dwie cyfry | Adres zamieszkania. Wypełnij tylko, jeśli jest inny niż adres siedziby. | | tekst
++ 2 20.33 15.07 6.22 1.59 k=3 tekst | Kod pocztowy: trzy cyfry | Ostatnie trzy cyfry kodu. | | tekst
++ 2 28.6 15.07 53.69 1.59 k=26 tekst | Miejscowość | Nazwa miejscowości. | | tekst
++ 2 14.15 17.53 53.67 1.59 k=26 tekst | Gmina lub dzielnica | W mieście zwykle nazwa miasta. | | tekst
++ 2 14.15 20.03 61.95 1.59 k=30 tekst | Ulica | Nazwa ulicy bez skrótu „ul.”. | | tekst
++ 2 14.15 22.49 14.45 1.59 k=7 tekst | Numer domu | Numer budynku, z literą jeśli jest. | | tekst
++ 2 30.66 22.49 14.47 1.59 k=7 tekst | Numer lokalu | W domu jednorodzinnym zostaw puste. | | tekst
++ 2 14.15 24.96 24.76 1.59 k=12 tel | Numer telefonu | Ułatwia kontakt w sprawie dokumentu. | | tel
++ 2 40.97 24.96 4.16 1.59 k=2 tekst | Symbol państwa | Tylko dla adresu za granicą, np. DE. | | tekst
++ 2 47.18 24.96 18.63 1.59 k=9 tekst | Zagraniczny kod pocztowy | Tylko dla adresu za granicą. | | tekst
++ 2 14.15 28.67 4.16 1.59 k=2 tekst | Kod pocztowy: dwie cyfry | Adres do listów. Wypełnij tylko, jeśli jest inny niż adres siedziby. | | tekst
++ 2 20.33 28.67 6.22 1.59 k=3 tekst | Kod pocztowy: trzy cyfry | Ostatnie trzy cyfry kodu. | | tekst
++ 2 28.6 28.67 53.69 1.59 k=26 tekst | Miejscowość | Nazwa miejscowości. | | tekst
++ 2 14.15 31.13 61.95 1.59 k=30 tekst | Ulica | Nazwa ulicy bez skrótu „ul.”. | | tekst
++ 2 14.15 33.63 14.45 1.59 k=7 tekst | Numer domu | Numer budynku, z literą jeśli jest. | | tekst
++ 2 30.66 33.63 14.47 1.59 k=7 tekst | Numer lokalu | W domu jednorodzinnym zostaw puste. | | tekst
++ 2 57.54 33.63 24.76 1.59 k=12 tel | Telefon do teletransmisji | Rubryka z dawnych lat. Możesz zostawić puste. | | tel
++ 2 14.15 36.09 10.29 1.59 k=5 tekst | Skrytka pocztowa | Tylko jeśli odbierasz pocztę w skrytce. | | tekst
++ 2 30.66 36.09 24.78 1.59 k=12 tel | Numer telefonu | Ułatwia kontakt w sprawie dokumentu. | | tel
++ 2 57.56 36.09 4.14 1.59 k=2 tekst | Symbol państwa | Tylko dla adresu za granicą, np. DE. | | tekst
++ 2 63.75 36.09 18.6 1.59 k=9 tekst | Zagraniczny kod pocztowy | Tylko dla adresu za granicą. | | tekst
++ 2 14.15 38.56 61.95 1.59 k=30 email | Adres e-mail | Ułatwia kontakt w sprawie dokumentu. | | email
++ 2 14.15 42.27 20.64 1.59 k=10 nip | NIP biura rachunkowego | Tylko jeśli dokumenty prowadzi biuro rachunkowe. | | nip
++ 2 49.24 42.27 28.92 1.59 k=14 regon | REGON biura rachunkowego | Tylko jeśli dokumenty prowadzi biuro rachunkowe. | | regon
++ 2 14.15 44.79 64.0 1.59 k=31 tekst | Nazwa skrócona biura | Tylko jeśli dokumenty prowadzi biuro rachunkowe. | | tekst
++ 2 14.15 49.1 16.5 1.59 k=8 data | Data wypełnienia | Dzień, w którym podpisujesz dokument. | | data
++ 2 14.59 58.13 34 5.5 podpis | Podpis płatnika | Podpisz długopisem po wydrukowaniu. | długopis | podpis

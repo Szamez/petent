@@ -1,0 +1,17 @@
+nazwa: DEK-1-u
+krotko: Obniżenie wpłaty na PFRON
+kategoria: Firma
+dzial: PFRON
+wersja: Dz.U. 2023 poz. 995
+kiedy: Do 20. dnia miesiąca, gdy kupiłeś towar lub usługę od firmy, która daje ulgę we wpłatach.
+gdzie: PFRON, przez jego system internetowy
+strona: https://eli.gov.pl/eli/DU/2023/995/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/995/text.pdf#12-14
+akt: deklaracji składanych Zarządowi Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych
+kotwica: korzystaniezobniżeniawpłatdek1ustr
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: informacja o kwocie obniżenia od sprzedawcy; dowód zapłaty
+razem: dek-1-0
+==

@@ -1,0 +1,18 @@
+nazwa: Ochrona międzynarodowa
+krotko: Wniosek o status uchodźcy lub ochronę uzupełniającą
+kategoria: Meldunek i dowód
+dzial: Cudzoziemcy
+wersja: Dz.U. 2026 poz. 489
+kiedy: Gdy w Twoim kraju grozi Ci prześladowanie lub poważna krzywda.
+gdzie: Straż Graniczna, osobiście, na granicy lub w placówce w kraju
+strona: https://eli.gov.pl/eli/DU/2026/489/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/489/text.pdf#2-26
+akt: wzoru formularza wniosku o udzielenie ochrony międzynarodowej
+kotwica: rdzupozwzórformularzawnioskuoudzielenieochron
+sposob: zw
+zsieci: 1
+linie: etykiety
+daty: rmd
+uwaga: Wniosek jest bezpłatny. Możesz poprosić o tłumacza. Brak dokumentów nie zamyka drogi do złożenia wniosku.
+przygotuj: paszport lub inny dokument; dokumenty o zagrożeniu, jeśli je masz; dane bliskich
+==

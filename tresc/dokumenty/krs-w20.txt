@@ -1,0 +1,18 @@
+nazwa: KRS-W20
+krotko: Rejestracja stowarzyszenia, związku lub izby
+kategoria: Firma
+dzial: KRS: stowarzyszenia i fundacje
+wersja: Dz.U. 2022 poz. 1122
+kiedy: Gdy zakładasz stowarzyszenie, związek zawodowy, klub lub inną organizację bez działalności gospodarczej.
+gdzie: Sąd rejonowy, wydział gospodarczy Krajowego Rejestru Sądowego, na papierze lub przez Portal Rejestrów Sądowych
+strona: https://eli.gov.pl/eli/DU/2022/1122/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2022/1122/text.pdf#2-6
+akt: wniosków o wpis do Krajowego Rejestru Sądowego oraz sposobu i miejsca ich udostępniania
+kotwica: sygnaturaaktwypełniasądkrajowyrejestrsądowywn
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Organizacja, która prowadzi też działalność gospodarczą, składa wnioski tylko przez Portal Rejestrów Sądowych.
+przygotuj: statut; lista założycieli; uchwały o wyborze władz; dowód opłaty
+razem: krs-wk; krs-wf; krs-wa
+==

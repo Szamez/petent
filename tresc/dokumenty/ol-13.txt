@@ -1,0 +1,13 @@
+nazwa: OL-13
+krotko: Orzeczenie o chorobie przewlekłej na czas epidemii
+kategoria: ZUS i świadczenia
+dzial: Orzeczenia i wypadki
+wersja: wzór z zus.pl
+kiedy: Gdy trzeba ocenić, jak choroba przewlekła wpływa na ryzyko choroby zakaźnej.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-ol-13
+link: Pobierz plik\s*"\s*Wniosek\ OL\-13
+sposob: zw
+zsieci: 1
+przygotuj: dokumentacja medyczna
+==

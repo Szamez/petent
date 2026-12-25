@@ -1,0 +1,13 @@
+nazwa: US-57
+krotko: Oświadczenie pracownika uczelni o rodzaju pracy
+kategoria: ZUS i świadczenia
+dzial: Praca za granicą
+wersja: wzór z zus.pl
+kiedy: Gdy pracujesz na uczelni i za granicą, a ZUS ma ustalić, gdzie płacisz składki.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/o%C5%9Bwiadczenie-o-rodzaju-wykonywanej-pracy-do-cel%C3%B3w-ustalenia-ustawodawstwa-w%C5%82a%C5%9Bciwego-dla-pracownik%C3%B3w-uczelni
+link: Pobierz plik\s*"\s*Oświadczenie\ US\-57
+sposob: zw
+zsieci: 1
+przygotuj: zakres obowiązków; umowa
+==

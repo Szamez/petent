@@ -1,0 +1,14 @@
+nazwa: EROP
+krotko: Zgłoszenie, że dorabiasz do emerytury lub renty
+kategoria: ZUS i świadczenia
+dzial: Wypłata i zmiana danych
+wersja: wzór z zus.pl
+kiedy: Gdy masz wcześniejszą, pomostową albo nauczycielską emeryturę lub rentę i podejmujesz pracę albo firmę.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/oswiadczenie-zus-rw-73
+link: Pobierz plik\s*"\s*Oświadczenie\ EROP
+sposob: zw
+zsieci: 1
+uwaga: Za wysokie zarobki zmniejszają lub zawieszają wypłatę.
+przygotuj: umowa; przewidywane zarobki; dane pracodawcy
+==

@@ -1,0 +1,119 @@
+nazwa: RZ-Z
+krotko: Załącznik: zmiana danych kolejnych stron
+kategoria: Sąd i zaświadczenia
+dzial: Rejestr zastawów
+wersja: Dz.U. 2008 poz. 1532
+kiedy: Gdy zmiana dotyczy więcej niż jednej osoby.
+gdzie: Razem z RZ-2
+strona: https://eli.gov.pl/eli/DU/2008/1532/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2008/1532/text.pdf#14-15
+akt: wzorów urzędowych formularzy wniosków o wpis do rejestru zastawów
+kotwica: Załącznik nr 5
+sposob: zw
+zsieci: 1
+linie: zus
+ostrzegaj: 1
+przygotuj: dane tych osób
+razem: rz-2
+==
++ 1 11.57 16.93 34.72 3.22 urzad | Sygnatura akt | Wypełnia sąd. Nic tu nie wpisuj. | | urzad
++ 1 46.81 16.93 42.02 3.22 liczba | Numer pozycji rejestru | Numer, pod którym zastaw jest wpisany. Znajdziesz go w postanowieniu sądu albo na odpisie z rejestru. | | liczba
++ 1 50.32 24.08 1.45 1.03 ptak | Zmiana dotyczy: rubryka „Zastawnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 66.85 24.08 1.49 1.03 ptak | Zmiana dotyczy: rubryka „Zastawca” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 86.61 24.08 1.49 1.03 ptak | Zmiana dotyczy: rubryka „Dłużnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 50.32 26.33 1.45 1.03 ptak | Rodzaj zmiany: wykreślenie podmiotu | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 66.90 26.33 1.49 1.03 ptak | Rodzaj zmiany: wpis nowego podmiotu | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 86.61 26.33 1.49 1.03 ptak | Rodzaj zmiany: zmiana danych podmiotu | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 11.57 31.69 27.50 1.45 liczba | Numer podmiotu w rubryce – obecny wpis | Pierwsza osoba lub firma ma numer 1, następne 2, 3 i tak dalej. | | liczba
++ 1 60.93 31.78 1.61 1.14 ptak | Skarb Państwa – obecny wpis | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 85.93 31.78 1.61 1.14 ptak | Inny podmiot – obecny wpis | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 11.57 33.46 36.41 2.54 tekst | Nazwa firmy albo nazwisko – obecny wpis | Firma wpisuje pełną nazwę. Osoba wpisuje nazwisko, a przy nazwisku dwuczłonowym tylko pierwszy człon. | | tekst
++ 1 47.98 33.46 40.85 2.54 tekst | Drugi człon nazwiska – obecny wpis | Tylko przy nazwisku dwuczłonowym. W innym przypadku przekreśl to miejsce. | | tekst
++ 1 11.57 36.08 36.45 1.90 tekst | Pierwsze imię – obecny wpis | Tylko osoba, firma przekreśla to miejsce. Wpisz nad napisem. | | tekst
++ 1 48.02 36.08 40.81 1.90 tekst | Drugie imię – obecny wpis | Jeśli nie masz drugiego imienia, przekreśl to miejsce. Wpisz nad napisem. | | tekst
++ 1 33.06 39.24 25.46 1.48 k=14 regon | REGON – obecny wpis | Numer REGON firmy, 9 cyfr (jednostki lokalne 14). Osoba przekreśla to miejsce. | numer REGON | regon
++ 1 68.47 39.24 20.71 1.48 k=11 pesel | PESEL – obecny wpis | Jedenaście cyfr numeru PESEL, po jednej w kratce. Firma przekreśla to miejsce. | numer PESEL | pesel
++ 1 11.57 42.38 30.60 1.91 tekst | Kraj – obecny wpis | Państwo, np. POLSKA. | | tekst
++ 1 42.62 42.38 46.21 1.91 tekst | Miejscowość – obecny wpis | Nazwa miejscowości. | | tekst
++ 1 11.57 44.51 38.35 1.91 tekst | Gmina – obecny wpis | Gmina lub dzielnica. W mieście zwykle nazwa miasta. | | tekst
++ 1 50.32 44.51 38.51 1.91 tekst | Województwo – obecny wpis | Województwo, np. MAŁOPOLSKIE. | | tekst
++ 1 11.57 46.62 53.35 1.94 tekst | Ulica – obecny wpis | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 65.36 46.62 10.97 1.94 tekst | Numer domu – obecny wpis | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.73 46.62 12.10 1.94 tekst | Numer lokalu – obecny wpis | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 13.48 49.38 12.55 1.63 k=6 kod | Kod pocztowy – obecny wpis | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 28.10 48.76 60.73 2.25 tekst | Poczta – obecny wpis | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 11.57 54.55 27.50 1.45 liczba | Numer podmiotu w rubryce – nowy wpis | Pierwsza osoba lub firma ma numer 1, następne 2, 3 i tak dalej. | | liczba
++ 1 60.93 54.66 1.61 1.11 ptak | Skarb Państwa – nowy wpis | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 85.93 54.66 1.61 1.11 ptak | Inny podmiot – nowy wpis | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 11.57 56.31 36.41 2.56 tekst | Nazwa firmy albo nazwisko – nowy wpis | Firma wpisuje pełną nazwę. Osoba wpisuje nazwisko, a przy nazwisku dwuczłonowym tylko pierwszy człon. | | tekst
++ 1 47.98 56.31 40.85 2.56 tekst | Drugi człon nazwiska – nowy wpis | Tylko przy nazwisku dwuczłonowym. W innym przypadku przekreśl to miejsce. | | tekst
++ 1 11.57 58.96 36.45 1.90 tekst | Pierwsze imię – nowy wpis | Tylko osoba, firma przekreśla to miejsce. Wpisz nad napisem. | | tekst
++ 1 48.02 58.96 40.81 1.90 tekst | Drugie imię – nowy wpis | Jeśli nie masz drugiego imienia, przekreśl to miejsce. Wpisz nad napisem. | | tekst
++ 1 33.06 62.10 25.46 1.48 k=14 regon | REGON – nowy wpis | Numer REGON firmy, 9 cyfr (jednostki lokalne 14). Osoba przekreśla to miejsce. | numer REGON | regon
++ 1 68.47 62.10 20.71 1.48 k=11 pesel | PESEL – nowy wpis | Jedenaście cyfr numeru PESEL, po jednej w kratce. Firma przekreśla to miejsce. | numer PESEL | pesel
++ 1 11.57 65.23 30.60 1.91 tekst | Kraj – nowy wpis | Państwo, np. POLSKA. | | tekst
++ 1 42.62 65.23 46.21 1.91 tekst | Miejscowość – nowy wpis | Nazwa miejscowości. | | tekst
++ 1 11.57 67.34 38.39 1.94 tekst | Gmina – nowy wpis | Gmina lub dzielnica. W mieście zwykle nazwa miasta. | | tekst
++ 1 50.36 67.34 38.47 1.94 tekst | Województwo – nowy wpis | Województwo, np. MAŁOPOLSKIE. | | tekst
++ 1 11.57 69.48 53.35 1.91 tekst | Ulica – nowy wpis | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 65.36 69.48 11.01 1.91 tekst | Numer domu – nowy wpis | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.77 69.48 12.06 1.91 tekst | Numer lokalu – nowy wpis | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 28.10 71.62 60.73 2.28 tekst | Poczta – nowy wpis | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 13.48 72.23 12.55 1.66 k=6 kod | Kod pocztowy – nowy wpis | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 11.57 75.66 77.26 2.08 tekst | Pełnomocnik albo adres dla doręczeń – pełnomocnik, nowy wpis | Imię i nazwisko pełnomocnika. Jeśli go nie masz, a listy mają iść pod inny adres, wpisz tylko ten adres niżej. | | tekst
++ 1 11.57 78.06 53.43 2.17 tekst | Ulica – pełnomocnik, nowy wpis | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 65.44 78.06 10.93 2.17 tekst | Numer domu – pełnomocnik, nowy wpis | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.81 78.06 12.02 2.17 tekst | Numer lokalu – pełnomocnik, nowy wpis | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 11.57 80.42 30.24 2.28 tekst | Miejscowość – pełnomocnik, nowy wpis | Nazwa miejscowości. | | tekst
++ 1 44.17 81.04 12.55 1.66 k=6 kod | Kod pocztowy – pełnomocnik, nowy wpis | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 58.71 80.42 30.12 2.28 tekst | Poczta – pełnomocnik, nowy wpis | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 50.20 12.40 1.49 1.03 ptak | Zmiana dotyczy: rubryka „Zastawnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 66.81 12.40 1.49 1.03 ptak | Zmiana dotyczy: rubryka „Zastawca” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 86.49 12.40 1.49 1.03 ptak | Zmiana dotyczy: rubryka „Dłużnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 50.24 14.62 1.49 1.03 ptak | Rodzaj zmiany: wykreślenie podmiotu | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 66.81 14.62 1.49 1.03 ptak | Rodzaj zmiany: wpis nowego podmiotu | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 86.49 14.62 1.49 1.03 ptak | Rodzaj zmiany: zmiana danych podmiotu | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 11.53 19.98 27.46 1.45 liczba | Numer podmiotu w rubryce – obecny wpis | Pierwsza osoba lub firma ma numer 1, następne 2, 3 i tak dalej. | | liczba
++ 2 60.89 20.09 1.57 1.11 ptak | Skarb Państwa – obecny wpis | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 85.85 20.09 1.57 1.11 ptak | Inny podmiot – obecny wpis | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 11.53 21.74 36.37 2.56 tekst | Nazwa firmy albo nazwisko – obecny wpis | Firma wpisuje pełną nazwę. Osoba wpisuje nazwisko, a przy nazwisku dwuczłonowym tylko pierwszy człon. | | tekst
++ 2 47.90 21.74 40.85 2.56 tekst | Drugi człon nazwiska – obecny wpis | Tylko przy nazwisku dwuczłonowym. W innym przypadku przekreśl to miejsce. | | tekst
++ 2 11.53 24.39 36.41 1.90 tekst | Pierwsze imię – obecny wpis | Tylko osoba, firma przekreśla to miejsce. Wpisz nad napisem. | | tekst
++ 2 47.94 24.39 40.81 1.90 tekst | Drugie imię – obecny wpis | Jeśli nie masz drugiego imienia, przekreśl to miejsce. Wpisz nad napisem. | | tekst
++ 2 33.02 27.53 25.46 1.48 k=14 regon | REGON – obecny wpis | Numer REGON firmy, 9 cyfr (jednostki lokalne 14). Osoba przekreśla to miejsce. | numer REGON | regon
++ 2 68.35 27.53 20.76 1.48 k=11 pesel | PESEL – obecny wpis | Jedenaście cyfr numeru PESEL, po jednej w kratce. Firma przekreśla to miejsce. | numer PESEL | pesel
++ 2 11.53 30.66 30.60 1.91 tekst | Kraj – obecny wpis | Państwo, np. POLSKA. | | tekst
++ 2 42.54 30.66 46.21 1.91 tekst | Miejscowość – obecny wpis | Nazwa miejscowości. | | tekst
++ 2 11.53 32.77 38.31 1.94 tekst | Gmina – obecny wpis | Gmina lub dzielnica. W mieście zwykle nazwa miasta. | | tekst
++ 2 50.28 32.77 38.47 1.94 tekst | Województwo – obecny wpis | Województwo, np. MAŁOPOLSKIE. | | tekst
++ 2 11.53 34.91 53.31 1.91 tekst | Ulica – obecny wpis | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 2 65.24 34.91 11.05 1.91 tekst | Numer domu – obecny wpis | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 2 76.65 34.91 12.10 1.91 tekst | Numer lokalu – obecny wpis | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 2 28.06 37.05 60.69 2.25 tekst | Poczta – obecny wpis | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 13.44 37.67 12.55 1.63 k=6 kod | Kod pocztowy – obecny wpis | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 11.53 42.83 27.46 1.42 liczba | Numer podmiotu w rubryce – nowy wpis | Pierwsza osoba lub firma ma numer 1, następne 2, 3 i tak dalej. | | liczba
++ 2 60.89 42.92 1.57 1.14 ptak | Skarb Państwa – nowy wpis | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 85.89 42.92 1.57 1.14 ptak | Inny podmiot – nowy wpis | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 11.53 44.60 36.37 2.54 tekst | Nazwa firmy albo nazwisko – nowy wpis | Firma wpisuje pełną nazwę. Osoba wpisuje nazwisko, a przy nazwisku dwuczłonowym tylko pierwszy człon. | | tekst
++ 2 47.90 44.60 40.85 2.54 tekst | Drugi człon nazwiska – nowy wpis | Tylko przy nazwisku dwuczłonowym. W innym przypadku przekreśl to miejsce. | | tekst
++ 2 11.53 47.22 36.41 1.90 tekst | Pierwsze imię – nowy wpis | Tylko osoba, firma przekreśla to miejsce. Wpisz nad napisem. | | tekst
++ 2 47.94 47.22 40.81 1.90 tekst | Drugie imię – nowy wpis | Jeśli nie masz drugiego imienia, przekreśl to miejsce. Wpisz nad napisem. | | tekst
++ 2 33.02 50.38 25.46 1.48 k=14 regon | REGON – nowy wpis | Numer REGON firmy, 9 cyfr (jednostki lokalne 14). Osoba przekreśla to miejsce. | numer REGON | regon
++ 2 68.35 50.38 20.76 1.48 k=11 pesel | PESEL – nowy wpis | Jedenaście cyfr numeru PESEL, po jednej w kratce. Firma przekreśla to miejsce. | numer PESEL | pesel
++ 2 11.53 53.52 30.60 1.88 tekst | Kraj – nowy wpis | Państwo, np. POLSKA. | | tekst
++ 2 42.54 53.52 46.21 1.88 tekst | Miejscowość – nowy wpis | Nazwa miejscowości. | | tekst
++ 2 11.53 55.63 38.31 1.91 tekst | Gmina – nowy wpis | Gmina lub dzielnica. W mieście zwykle nazwa miasta. | | tekst
++ 2 50.28 55.63 38.47 1.91 tekst | Województwo – nowy wpis | Województwo, np. MAŁOPOLSKIE. | | tekst
++ 2 11.53 57.77 53.35 1.91 tekst | Ulica – nowy wpis | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 2 65.28 57.77 11.01 1.91 tekst | Numer domu – nowy wpis | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 2 76.65 57.77 12.10 1.91 tekst | Numer lokalu – nowy wpis | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 2 28.06 59.90 60.69 2.25 tekst | Poczta – nowy wpis | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 13.44 60.49 12.55 1.66 k=6 kod | Kod pocztowy – nowy wpis | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 11.53 63.92 77.22 2.11 tekst | Pełnomocnik albo adres dla doręczeń – pełnomocnik, nowy wpis | Imię i nazwisko pełnomocnika. Jeśli go nie masz, a listy mają iść pod inny adres, wpisz tylko ten adres niżej. | | tekst
++ 2 11.53 66.32 53.39 2.17 tekst | Ulica – pełnomocnik, nowy wpis | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 2 65.32 66.32 10.97 2.17 tekst | Numer domu – pełnomocnik, nowy wpis | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 2 76.73 66.32 12.02 2.17 tekst | Numer lokalu – pełnomocnik, nowy wpis | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 2 11.53 68.71 30.20 2.25 tekst | Miejscowość – pełnomocnik, nowy wpis | Nazwa miejscowości. | | tekst
++ 2 58.67 68.71 30.08 2.25 tekst | Poczta – pełnomocnik, nowy wpis | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 44.09 69.33 12.55 1.63 k=6 kod | Kod pocztowy – pełnomocnik, nowy wpis | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 12.26 76.55 75.85 5.41 podpis | Podpis wnioskodawcy | Podpisują się wszyscy wnioskodawcy, długopisem, na wydruku. | | podpis

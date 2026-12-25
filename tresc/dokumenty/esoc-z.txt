@@ -1,0 +1,13 @@
+nazwa: ESOC-Z
+krotko: Zgoda na orzeczenie przy okazji renty socjalnej
+kategoria: ZUS i świadczenia
+dzial: Renty
+wersja: wzór z zus.pl
+kiedy: Razem z wnioskiem o rentę socjalną, żeby lekarz od razu ocenił też prawo do świadczenia uzupełniającego.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/esoc-z
+link: Pobierz plik\s*"\s*Zgoda\ ESOC\-Z
+sposob: zw
+zsieci: 1
+uwaga: Dzięki tej zgodzie wystarczy jedno badanie.
+==

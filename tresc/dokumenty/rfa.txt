@@ -1,0 +1,14 @@
+nazwa: RFA
+krotko: Ulga w spłacie dawnego funduszu alimentacyjnego
+kategoria: ZUS i świadczenia
+dzial: Długi wobec ZUS
+wersja: wzór z zus.pl
+kiedy: Gdy masz dług wobec zlikwidowanego funduszu alimentacyjnego.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zus-rfa
+link: Pobierz plik\s*"\s*Wniosek\ RFA
+sposob: zw
+zsieci: 1
+uwaga: Zastąpił dawne wnioski RAB i RAW.
+przygotuj: decyzja lub wezwanie z ZUS; dowody trudnej sytuacji
+==

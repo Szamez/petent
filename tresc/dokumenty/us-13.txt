@@ -1,0 +1,14 @@
+nazwa: US-13
+krotko: Zmiana danych, gdy nie masz pracodawcy
+kategoria: ZUS i świadczenia
+dzial: Konto i pełnomocnictwa
+wersja: wzór z zus.pl
+kiedy: Gdy zmieniłeś nazwisko, adres lub dokument, a nie ma pracodawcy, który to zgłosi.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-us-13
+link: Pobierz plik\s*"\s*Wniosek\ US\-13
+sposob: zw
+zsieci: 1
+uwaga: Pracujesz? Powiedz o zmianie w kadrach, to oni zgłoszą ją do ZUS.
+przygotuj: dokument z nowymi danymi
+==

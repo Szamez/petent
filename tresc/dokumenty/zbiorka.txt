@@ -1,0 +1,18 @@
+nazwa: Zgłoszenie zbiórki publicznej
+krotko: Zbieranie pieniędzy lub darów w miejscu publicznym
+kategoria: Urząd
+dzial: Zbiórki publiczne
+wersja: Dz.U. 2014 poz. 833
+kiedy: Zanim zaczniesz zbierać gotówkę lub dary, np. do puszek na ulicy.
+gdzie: Ministerstwo właściwe do spraw administracji, najłatwiej przez zbiorki.gov.pl
+strona: https://eli.gov.pl/eli/DU/2014/833/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2014/833/text.pdf#4-9
+akt: wzorów dokumentów dotyczących zbiórek publicznych
+kotwica: Zgłoszenie zbiórki publicznej
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Zbiórka w internecie z wpłatą na konto nie wymaga zgłoszenia. Zacząć możesz po wpisie na portalu zbiórek.
+przygotuj: dane organizatora; cel; termin; miejsce; planowane koszty
+razem: zbiorka-komitet; zbiorka-sprawozdanie
+==

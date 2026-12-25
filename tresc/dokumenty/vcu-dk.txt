@@ -1,0 +1,13 @@
+nazwa: VCU-DK
+krotko: Korekta VAT w procedurze unijnej (OSS)
+kategoria: Podatki
+dzial: VAT i akcyza
+wersja: VCU-DK(1)
+kiedy: Gdy minęły 3 lata od terminu deklaracji i nie poprawisz jej już przez internet.
+gdzie: Drugi Urząd Skarbowy Warszawa-Śródmieście
+strona: https://www.podatki.gov.pl/podatki-firmowe/vat/formularze-vat
+link: media/[^ ]*formularz-deklaracji-vcu-dk
+sposob: num
+zsieci: 1
+przygotuj: poprzednie deklaracje; numer VAT
+==

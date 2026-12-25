@@ -1,0 +1,13 @@
+nazwa: PIT/WOT
+krotko: Ulga za zatrudnianie żołnierzy WOT i rezerwy
+kategoria: Podatki
+dzial: PIT: załączniki
+wersja: PIT/WOT(1)
+kiedy: Razem z PIT, gdy jako pracodawca zatrudniasz żołnierza terytorialnej służby lub aktywnej rezerwy.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-firmowe/pit/formularze-pit/
+link: media/[^ ]*pit_wot[-_]
+sposob: num
+zsieci: 1
+przygotuj: umowy o pracę; zaświadczenia o służbie
+==

@@ -1,0 +1,14 @@
+nazwa: EPOZ
+krotko: Emerytura pomostowa, gdy pracowałeś też za granicą
+kategoria: ZUS i świadczenia
+dzial: Emerytury
+wersja: wzór z zus.pl
+kiedy: Gdy starasz się o emeryturę pomostową i miałeś ubezpieczenie lub mieszkałeś w Unii, EFTA, Wielkiej Brytanii albo w kraju z umową.
+gdzie: Dowolna placówka ZUS albo poczta.
+strona: https://www.zus.pl/wzory-formularzy/emerytury-renty/emerytura-pomostowa/-/asset_publisher/A8tCYfGs2fFl/content/wniosek-epoz
+link: Pobierz plik\s*"\s*Wniosek\ EPOZ
+sposob: zw
+zsieci: 1
+uwaga: Pracowałeś tylko w Polsce? Weź druk EPOM.
+przygotuj: świadectwa pracy; numery ubezpieczenia za granicą; informacja ERP-6
+==

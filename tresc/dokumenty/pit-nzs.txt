@@ -1,0 +1,13 @@
+nazwa: PIT-NZS
+krotko: Podatek od niezrealizowanych zysków, firma w spadku
+kategoria: Podatki
+dzial: PIT: załączniki
+wersja: PIT-NZS(2)
+kiedy: Do 7. dnia miesiąca po miesiącu, w którym wartość majątku przenoszonego przez firmę w spadku przekroczyła 4 000 000 zł.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-firmowe/pit/formularze-pit/
+link: media/[^ ]*pit-nzs[-_]
+sposob: num
+zsieci: 1
+przygotuj: wycena majątku; dane zarządcy
+==

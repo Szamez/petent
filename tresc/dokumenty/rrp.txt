@@ -1,0 +1,14 @@
+nazwa: RRP
+krotko: Sprawdzenie, czy przekroczyłeś roczny limit składek
+kategoria: ZUS i świadczenia
+dzial: Konto i pełnomocnictwa
+wersja: wzór z zus.pl
+kiedy: Gdy zarabiasz dużo albo w kilku miejscach i chcesz wiedzieć, czy składki nie są za wysokie.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-epw-u
+link: Pobierz plik\s*"\s*Wniosek\ RRP
+sposob: zw
+zsieci: 1
+uwaga: Limit to trzydziestokrotność prognozowanego przeciętnego wynagrodzenia.
+przygotuj: dane pracodawców; rok
+==

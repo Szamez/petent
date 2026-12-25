@@ -1,0 +1,17 @@
+nazwa: Zgoda na przyjmowanie do służby zastępczej
+krotko: Wniosek instytucji, w której ktoś odbędzie służbę zastępczą
+kategoria: Urząd
+dzial: Służba i świadczenia od państwa
+wersja: Dz.U. 2023 poz. 336
+kiedy: Gdy szpital, dom pomocy lub organizacja chce przyjmować osoby skierowane do służby zastępczej.
+gdzie: Marszałek województwa
+strona: https://eli.gov.pl/eli/DU/2023/336/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/336/text.pdf#2
+akt: wzoru wniosku o wyrażenie zgody na odbywanie służby zastępczej
+kotwica: odbywaniesłużbyzastępczejnazwapod
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: To druk dla instytucji. Osoba, która chce służby zastępczej, pisze własny wniosek do wojska.
+przygotuj: statut lub akt założycielski; KRS i REGON; lista stanowisk z kodami zawodów
+==

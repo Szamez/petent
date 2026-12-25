@@ -1,0 +1,17 @@
+nazwa: KW-OZN
+krotko: Załącznik: dane działek
+kategoria: Dom i budowa
+dzial: Księgi wieczyste
+wersja: Dz.U. 2023 poz. 2179
+kiedy: Gdy zakładasz księgę dla nieruchomości z kilku działek.
+gdzie: Razem z KW-ZAL
+strona: https://eli.gov.pl/eli/DU/2023/2179/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/2179/text.pdf#16-17
+akt: urzędowych formularzy pism procesowych w postępowaniu cywilnym
+kotwica: oznaczeniedziałkiewidencyjnejadnotacj
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: wypis z ewidencji gruntów
+razem: kw-zal
+==

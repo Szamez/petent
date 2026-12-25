@@ -1,0 +1,17 @@
+nazwa: Zwolnienie z abonamentu RTV
+krotko: Oświadczenie o prawie do niepłacenia
+kategoria: Dom i budowa
+dzial: Abonament RTV
+wersja: Dz.U. 2026 poz. 1201
+kiedy: Gdy masz np. znaczny stopień niepełnosprawności, rentę socjalną, status bezrobotnego lub skończone 75 lat.
+gdzie: Poczta Polska, dowolna placówka, osobiście
+strona: https://eli.gov.pl/eli/DU/2026/1201/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1201/text.pdf#4-5
+akt: wzoru oświadczenia potwierdzających uprawnienia do zwolnień od opłat abonamentowych
+kotwica: korzystaniazezwolnieńodopłatabonamentowychczęśćiwy
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: O zmianach, które odbierają zwolnienie, powiadom pocztę w 14 dni.
+przygotuj: dowód osobisty; dokument o uprawnieniu; indywidualny numer użytkownika
+==

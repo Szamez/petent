@@ -1,0 +1,14 @@
+nazwa: ERP-8
+krotko: Zeznanie świadka o czyjejś pracy
+kategoria: ZUS i świadczenia
+dzial: Emerytury
+wersja: wzór z zus.pl
+kiedy: Gdy ktoś stara się o emeryturę lub rentę i prosi, żebyś potwierdził jego pracę albo pracę w gospodarstwie.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zeznanie-zus-rp-8
+link: Pobierz plik\s*"\s*Zeznanie\ świadka\ ERP\-8
+sposob: zw
+zsieci: 1
+uwaga: Świadek odpowiada karnie za fałszywe zeznania. Pisz tylko to, co pamiętasz.
+przygotuj: swój dowód osobisty; daty i miejsce wspólnej pracy
+==

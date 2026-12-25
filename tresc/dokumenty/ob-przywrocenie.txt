@@ -1,0 +1,17 @@
+nazwa: Przywrócenie obywatelstwa polskiego
+krotko: Dla osób, które straciły polskie obywatelstwo przed 1999 rokiem
+kategoria: Meldunek i dowód
+dzial: Obywatelstwo polskie
+wersja: Dz.U. 2012 poz. 501
+kiedy: Gdy straciłeś obywatelstwo polskie przed 1 stycznia 1999.
+gdzie: Minister Spraw Wewnętrznych i Administracji, a z zagranicy przez konsula
+strona: https://eli.gov.pl/eli/DU/2012/501/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2012/501/text.pdf#2-6
+akt: wzoru formularza wniosku o przywrócenie obywatelstwa polskiego
+kotwica: oprzywrócenieobywatelstwapolskiegoadaneoso
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Obywatelstwo odzyskujesz z dniem, w którym decyzja stanie się ostateczna.
+przygotuj: dokument tożsamości; akty stanu cywilnego; dokumenty o utracie obywatelstwa; życiorys; zdjęcie
+==

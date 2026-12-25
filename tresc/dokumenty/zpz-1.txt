@@ -1,0 +1,13 @@
+nazwa: ZPZ-1
+krotko: Zaliczka na podatek od zasiłku z kwotą zmniejszającą
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Gdy zasiłek wypłaca ZUS i chcesz, żeby odliczał ulgę (1/12, 1/24 lub 1/36).
+gdzie: Pracodawca albo placówka ZUS, zależnie od tego, kto wypłaca zasiłek.
+strona: https://www.zus.pl/-/o%C5%9Bwiadczenie-zpz-1
+link: Pobierz plik\s*"\s*Oświadczenie\ ZPZ\-1
+sposob: zw
+zsieci: 1
+przygotuj: numer PESEL
+==

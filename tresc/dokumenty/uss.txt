@@ -1,0 +1,13 @@
+nazwa: USS
+krotko: Wypłata lub podział środków z subkonta
+kategoria: ZUS i świadczenia
+dzial: Konto i pełnomocnictwa
+wersja: wzór z zus.pl
+kiedy: Gdy należą Ci się pieniądze z subkonta po zmarłym albo po rozwodzie.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/wzory-formularzy/pracujacy/subkonto/-/asset_publisher/6C42aVxx0vwb/content/wniosek-o-wyplate-srodkow-z-subkonta-ubezpieczonego-na-rzecz-osoby-maloletniej
+link: Pobierz plik\s*"\s*Wniosek\ USS
+sposob: zw
+zsieci: 1
+przygotuj: akt zgonu lub wyrok rozwodowy; numer konta
+==

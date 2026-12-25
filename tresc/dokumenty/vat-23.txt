@@ -1,0 +1,17 @@
+nazwa: VAT-23
+krotko: Informacja o zakupie auta w Unii
+kategoria: Podatki
+dzial: VAT i akcyza
+wersja: Dz.U. 2019 poz. 1007
+kiedy: Gdy jako podatnik VAT kupujesz w Unii auto do rejestracji w Polsce. Masz 14 dni od powstania obowiązku podatkowego.
+gdzie: Urząd skarbowy lub e-formularze
+strona: https://eli.gov.pl/eli/DU/2019/1007/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2019/1007/text.pdf#2
+akt: wzoru informacji o wewnątrzwspólnotowym nabyciu środka transportu
+kotwica: tkigovplvat23
+sposob: num
+zsieci: 1
+uwaga: Kupiłeś jako osoba prywatna nowe auto? Weź VAT-10.
+przygotuj: faktura zakupu; numer VIN; dowód wpłaty podatku
+razem: vat-10
+==

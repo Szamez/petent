@@ -1,0 +1,13 @@
+nazwa: ZAS-39
+krotko: Opieka nad noworodkiem, gdy matka nie może się nim zająć
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Gdy starasz się o zasiłek opiekuńczy w pierwszych 8 tygodniach życia dziecka, bo matka jest w szpitalu, ciężko chora albo porzuciła dziecko.
+gdzie: Pracodawca albo placówka ZUS, zależnie od tego, kto wypłaca zasiłek.
+strona: https://www.zus.pl/-/oswiadczenie-zas-39
+link: Pobierz plik\s*"\s*Oświadczenie\ ZAS\-39
+sposob: zw
+zsieci: 1
+przygotuj: dane matki dziecka; daty opieki
+==

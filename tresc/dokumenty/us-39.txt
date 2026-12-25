@@ -1,0 +1,14 @@
+nazwa: US-39
+krotko: Zaświadczenie E 101 dla samozatrudnionego
+kategoria: ZUS i świadczenia
+dzial: Praca za granicą
+wersja: wzór z zus.pl
+kiedy: Gdy czasowo przenosisz firmę do innego kraju Unii i kraj ten stosuje jeszcze starsze przepisy.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/informacja-us-39
+link: Pobierz plik\s*"\s*Wniosek\ US\-39
+sposob: zw
+zsieci: 1
+uwaga: W większości przypadków potrzebujesz A1. Wniosek o A1 składa się tylko przez eZUS.
+przygotuj: NIP; daty i miejsce pracy
+==

@@ -1,0 +1,17 @@
+nazwa: RFR-ZB
+krotko: Załącznik: zmiana beneficjentów
+kategoria: Firma
+dzial: Fundacja rodzinna
+wersja: Dz.U. 2023 poz. 974
+kiedy: Gdy zmienia się skład zgromadzenia beneficjentów.
+gdzie: Razem z RFR-Z
+strona: https://eli.gov.pl/eli/DU/2023/974/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/974/text.pdf#44-45
+akt: wniosków o wpis do rejestru fundacji rodzinnych
+kotwica: rfrzb12załącz
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dane beneficjentów
+razem: rfr-z
+==

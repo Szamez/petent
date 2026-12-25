@@ -1,0 +1,17 @@
+nazwa: PB-17
+krotko: Pozwolenie na użytkowanie
+kategoria: Dom i budowa
+dzial: Prawo budowlane
+wersja: Dz.U. 2026 poz. 272
+kiedy: Gdy pozwolenie na budowę wymaga decyzji o użytkowaniu, np. przy bloku lub sklepie.
+gdzie: Powiatowy inspektor nadzoru budowlanego. Także na e-budownictwo.gunb.gov.pl
+strona: https://eli.gov.pl/eli/DU/2026/272/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/272/text.pdf#8-10
+akt: zawiadomienia o zakończeniu budowy oraz wniosku o pozwolenie na użytkowanie
+kotwica: (PB-17)
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Inspektor przyjdzie na obowiązkową kontrolę.
+przygotuj: dziennik budowy; oświadczenie kierownika; mapa powykonawcza; protokoły badań
+==

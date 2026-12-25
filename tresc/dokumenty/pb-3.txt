@@ -1,0 +1,17 @@
+nazwa: PB-3
+krotko: Wniosek o pozwolenie na rozbiórkę
+kategoria: Dom i budowa
+dzial: Prawo budowlane
+wersja: Dz.U. 2026 poz. 256
+kiedy: Gdy chcesz zburzyć budynek, a zgłoszenie nie wystarczy, np. przy zabytku lub budynku wyższym niż 8 metrów.
+gdzie: Starostwo lub urząd miasta na prawach powiatu. Także na e-budownictwo.gunb.gov.pl
+strona: https://eli.gov.pl/eli/DU/2026/256/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/256/text.pdf#2-4
+akt: wzoru formularza wniosku o pozwolenie na rozbiórkę
+kotwica: (PB-3)
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Rozbiórkę możesz zacząć dopiero, gdy decyzja jest ostateczna.
+przygotuj: zgoda właściciela; szkic budynku na działce; opis prac i zabezpieczeń
+==

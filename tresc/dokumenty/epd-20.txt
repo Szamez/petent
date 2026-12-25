@@ -1,0 +1,13 @@
+nazwa: EPD-20
+krotko: Podział kwoty zmniejszającej podatek
+kategoria: ZUS i świadczenia
+dzial: Podatek od świadczeń
+wersja: wzór z zus.pl
+kiedy: Gdy dochód masz z dwóch lub trzech miejsc i każde ma odliczać część ulgi (1/24 albo 1/36).
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/o%C5%9Bwiadczenie-epd-20
+link: Pobierz plik\s*"\s*Oświadczenie\ EPD\-20
+sposob: zw
+zsieci: 1
+przygotuj: numer świadczenia
+==

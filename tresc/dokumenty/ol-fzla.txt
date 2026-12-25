@@ -1,0 +1,13 @@
+nazwa: OL-FZLA
+krotko: Upoważnienie lekarza do wystawiania zwolnień
+kategoria: ZUS i świadczenia
+dzial: Orzeczenia i wypadki
+wersja: wzór z zus.pl
+kiedy: Gdy jesteś lekarzem i chcesz wystawiać zwolnienia albo zmienić swoje dane w ZUS.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/wzory-formularzy/wnioski-i-zaswiadczenia-lekarskie/wnioski1/-/asset_publisher/IJeKlUa7ZIG2/content/wniosek-zus-fzla
+link: Pobierz plik\s*"\s*Wniosek\ OL\-FZLA
+sposob: zw
+zsieci: 1
+przygotuj: numer prawa wykonywania zawodu; adresy miejsc pracy
+==

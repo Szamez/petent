@@ -1,0 +1,14 @@
+nazwa: PPO-1
+krotko: Pełnomocnictwo ogólne we wszystkich sprawach podatkowych
+kategoria: Podatki
+dzial: Pełnomocnictwa
+wersja: PPO-1(4)
+kiedy: Gdy jedna osoba ma załatwiać za Ciebie wszystkie sprawy podatkowe.
+gdzie: e-Urząd Skarbowy na podatki.gov.pl
+strona: https://www.podatki.gov.pl/pelnomocnictwa/formularze
+link: media/[^ ]*ppo-1[-_]
+sposob: num
+zsieci: 1
+uwaga: Składa się je przez internet w e-Urzędzie Skarbowym. Papier tylko przy problemach technicznych.
+przygotuj: dane pełnomocnika
+==

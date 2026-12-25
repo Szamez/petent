@@ -1,0 +1,17 @@
+nazwa: INF-1
+krotko: Miesięczna informacja o zatrudnieniu osób z niepełnosprawnością
+kategoria: Firma
+dzial: PFRON
+wersja: Dz.U. 2023 poz. 827
+kiedy: Do 20. dnia miesiąca, gdy masz co najmniej 25 etatów i osiągasz wskaźnik, który zwalnia z wpłat.
+gdzie: PFRON, przez jego system internetowy
+strona: https://eli.gov.pl/eli/DU/2023/827/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/827/text.pdf#7-9
+akt: miesięcznych i rocznych informacji o zatrudnieniu, kształceniu lub o działalności
+kotwica: Informacja miesięczna o zatrudnieniu
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: liczba etatów; liczba osób z orzeczeniem
+razem: inf-z
+==

@@ -1,0 +1,14 @@
+nazwa: ERSU
+krotko: Rodzicielskie świadczenie uzupełniające, czyli Mama 4+
+kategoria: ZUS i świadczenia
+dzial: Emerytury
+wersja: wzór z zus.pl
+kiedy: Gdy wychowałeś co najmniej czworo dzieci i masz wiek emerytalny, a nie masz dochodu na utrzymanie.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-ersu
+link: Pobierz plik\s*"\s*Wniosek\ ERSU
+sposob: zw
+zsieci: 1
+uwaga: Dołącz oświadczenie ERU o swojej sytuacji.
+przygotuj: akty urodzenia dzieci; dokumenty o dochodach i majątku; oświadczenie ERU
+==

@@ -1,0 +1,17 @@
+nazwa: KRS-W21
+krotko: Rejestracja samodzielnego zakładu opieki zdrowotnej
+kategoria: Firma
+dzial: KRS: stowarzyszenia i fundacje
+wersja: Dz.U. 2021 poz. 1173
+kiedy: Gdy podmiot leczniczy powstaje jako samodzielny publiczny zakład opieki zdrowotnej.
+gdzie: Sąd rejonowy, wydział gospodarczy Krajowego Rejestru Sądowego, na papierze lub przez Portal Rejestrów Sądowych
+strona: https://eli.gov.pl/eli/DU/2021/1173/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2021/1173/text.pdf#67-71
+akt: wniosków o wpis do Krajowego Rejestru Sądowego oraz sposobu i miejsca ich udostępniania
+kotwica: izdrowotnejorganizacjapożytkupublicznegownios
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: statut; akt utworzenia; dowód opłaty
+razem: krs-wk
+==

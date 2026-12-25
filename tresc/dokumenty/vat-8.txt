@@ -1,0 +1,18 @@
+nazwa: VAT-8
+krotko: Zakupy z Unii bez rejestracji jako czynny podatnik
+kategoria: Podatki
+dzial: VAT i akcyza
+wersja: Dz.U. 2026 poz. 1636
+kiedy: Do 25. dnia miesiąca po miesiącu, w którym kupiłeś towary z Unii.
+gdzie: Urząd skarbowy, tylko przez internet
+strona: https://eli.gov.pl/eli/DU/2026/1636/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1636/text.pdf#2
+akt: wzorów deklaracji o podatku od towarów i usług od podmiotów innych niż zarejestrowane
+kotwica: tkigovplvat8
+sposob: num
+zsieci: 1
+tryb: online
+tryb_opis: Tę deklarację wysyłasz tylko przez internet. Wzór pomaga przygotować liczby.
+przygotuj: faktury z Unii; kurs waluty
+razem: vat-r
+==

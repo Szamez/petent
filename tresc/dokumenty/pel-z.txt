@@ -1,0 +1,14 @@
+nazwa: PEL-Z
+krotko: Załącznik do pełnomocnictwa dla spółek
+kategoria: ZUS i świadczenia
+dzial: Konto i pełnomocnictwa
+wersja: wzór z zus.pl
+kiedy: Razem z PEL lub PEL-O, gdy spółkę reprezentuje kilka osób naraz.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/pel-z-zalacznik-do-pelnomocnictwa
+link: Pobierz plik\s*"\s*PEL\-Z\ Załącznik\ do\ pełnomocnictwa
+sposob: zw
+zsieci: 1
+uwaga: Muszą go podpisać wszyscy wymienieni.
+przygotuj: dane wszystkich osób, które reprezentują spółkę
+==

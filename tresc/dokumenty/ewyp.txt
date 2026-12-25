@@ -1,0 +1,14 @@
+nazwa: EWYP
+krotko: Zgłoszenie wypadku przedsiębiorcy lub niani
+kategoria: ZUS i świadczenia
+dzial: Orzeczenia i wypadki
+wersja: wzór z zus.pl
+kiedy: Gdy wypadek przy pracy lub w drodze do niej miała osoba prowadząca firmę, osoba współpracująca, niania z umową uaktywniającą albo marynarz.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zawiadomienie-zus-er-zow-01
+link: Pobierz plik\s*"\s*Zawiadomienie\ EWYP
+sposob: zw
+zsieci: 1
+uwaga: Pracownik na etacie zgłasza wypadek pracodawcy.
+przygotuj: data, miejsce i opis wypadku; dane świadków; dokumentacja medyczna
+==

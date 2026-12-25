@@ -1,0 +1,13 @@
+nazwa: PCC-4/A
+krotko: Pozostali podatnicy do PCC-4
+kategoria: Podatki
+dzial: Umowy, spadki i darowizny
+wersja: PCC-4/A(1)
+kiedy: Razem z PCC-4, gdy umowę zawierało kilka osób po tej samej stronie.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pcc/formularze-pcc/
+link: media/[^ ]*pcc-4a[-_]
+sposob: num
+zsieci: 1
+przygotuj: dane pozostałych osób
+==

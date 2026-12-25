@@ -1,0 +1,17 @@
+nazwa: Zbiórka: akt założycielski komitetu
+krotko: Powołanie komitetu społecznego do zbiórki
+kategoria: Urząd
+dzial: Zbiórki publiczne
+wersja: Dz.U. 2014 poz. 833
+kiedy: Gdy zbiórkę chce zorganizować grupa co najmniej 3 osób, a nie fundacja lub stowarzyszenie.
+gdzie: Dołączasz do zgłoszenia zbiórki
+strona: https://eli.gov.pl/eli/DU/2014/833/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2014/833/text.pdf#2-3
+akt: wzorów dokumentów dotyczących zbiórek publicznych
+kotwica: AKT ZAŁOŻYCIELSKI
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dane i PESEL członków; cel zbiórki; adres komitetu
+razem: zbiorka
+==

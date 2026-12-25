@@ -1,0 +1,14 @@
+nazwa: ZZD
+krotko: Zmiana danych osoby na zasiłku
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Gdy dostajesz z ZUS zasiłek i zmieniasz adres, konto lub nazwisko.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-o-zmian%C4%99-danych-osoby-pobieraj%C4%85cej-%C5%9Bwiadczenie-kr%C3%B3tkoterminowe
+link: Pobierz plik\s*"\s*Wniosek\ ZZD
+sposob: zw
+zsieci: 1
+uwaga: Masz emeryturę lub rentę? Weź druk EZP.
+przygotuj: nowy adres lub numer konta
+==

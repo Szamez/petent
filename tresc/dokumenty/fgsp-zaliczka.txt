@@ -1,0 +1,16 @@
+nazwa: Zaliczka na zaległą pensję
+krotko: Wniosek pracownika, zanim sąd ogłosi upadłość
+kategoria: Praca
+dzial: Zaległa pensja z funduszu
+wersja: Dz.U. 2017 poz. 2027
+kiedy: Gdy do sądu trafił wniosek o upadłość firmy, a Ty dalej tam pracujesz bez pensji.
+gdzie: Wojewódzki urząd pracy
+strona: https://eli.gov.pl/eli/DU/2017/2027/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2017/2027/text.pdf#3-4
+akt: wniosków o wypłatę zaliczki z Funduszu Gwarantowanych Świadczeń Pracowniczych
+kotwica: wzórmiejscowośćdatanazwiskoimiępierwszeidrugi
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: umowa o pracę; kwoty zaległości; dowód osobisty
+==

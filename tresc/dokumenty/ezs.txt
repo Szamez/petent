@@ -1,0 +1,14 @@
+nazwa: EZS
+krotko: Wznowienie wypłaty zawieszonego świadczenia
+kategoria: ZUS i świadczenia
+dzial: Wypłata i zmiana danych
+wersja: wzór z zus.pl
+kiedy: Gdy ZUS zawiesił Ci wypłatę, a powód już minął.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-ezs
+link: Pobierz plik\s*"\s*Wniosek\ EZS
+sposob: zw
+zsieci: 1
+uwaga: Adres i konto podane we wniosku ZUS uzna za nowe, więc wpisz aktualne.
+przygotuj: numer świadczenia; dokument, że powód zawieszenia ustał
+==

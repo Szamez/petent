@@ -1,0 +1,43 @@
+nazwa: ZUS ZIUA
+krotko: Zmiana nazwiska lub numeru PESEL pracownika w ZUS
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: załącznik do Dz.U. 2026 poz. 518
+kiedy: Gdy pracownik zmienił nazwisko, dokument lub numer PESEL albo podałeś złe dane.
+gdzie: ZUS, najłatwiej przez konto eZUS. Papier tylko do 5 osób
+strona: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000518
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/518/text.pdf#10-10
+akt: określenia wzorów zgłoszeń do ubezpieczeń społecznych
+kotwica: ZUS ZIUA wzór
+ostrzegaj: 1
+sposob: zw
+linie: zus
+zsieci: 1
+uwaga: Zmianę adresu zgłaszasz na ZUS ZUA lub ZUS ZZA.
+przygotuj: stare i nowe dane pracownika; NIP firmy
+==
++ 1 15.01 17.01 1.99 1.58 tekst | Zmiana lub poprawka | Wpisz 1, jeśli dane się zmieniły, albo 2, jeśli poprawiasz błąd. | | tekst
++ 1 14.97 23.1 20.45 1.58 k=10 nip | NIP | Dane osoby lub firmy, która opłaca składki. Tylko jeśli płatnik ma NIP. | | nip
++ 1 49.72 23.1 28.52 1.58 k=14 regon | REGON | Dane osoby lub firmy, która opłaca składki. Tylko dla firmy. | | regon
++ 1 14.97 25.57 22.49 1.58 k=11 pesel | PESEL | Dane osoby lub firmy, która opłaca składki. | | pesel
++ 1 55.81 25.57 2.04 1.58 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
++ 1 59.89 25.57 18.42 1.58 k=9 tekst | Seria i numer dokumentu | Tylko jeśli płatnik nie ma numeru PESEL. | | tekst
++ 1 14.97 28.03 63.33 1.58 k=31 tekst | Nazwa skrócona | Tylko dla firmy: nazwa skrócona z CEIDG lub KRS. | | tekst
++ 1 14.97 30.44 63.33 1.58 k=31 tekst | Nazwisko | Tylko osoba fizyczna. | | tekst
++ 1 14.97 32.96 44.96 1.58 k=22 tekst | Imię pierwsze | Tylko osoba fizyczna. | | tekst
++ 1 61.93 32.96 16.34 1.58 k=8 data | Data urodzenia | Dzień, miesiąc, rok. | | data
++ 1 14.97 37.77 22.47 1.58 k=11 pesel | Poprzednio: PESEL | Jedenaście cyfr numeru PESEL. | | pesel
++ 1 66.06 37.77 2.04 1.58 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
++ 1 70.14 37.77 18.35 1.58 k=9 tekst | Poprzednio: seria i numer dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. | | tekst
++ 1 14.97 40.24 63.33 1.58 k=31 tekst | Poprzednio: nazwisko | Nazwisko dokładnie tak jak w dokumencie. | | tekst
++ 1 14.97 42.67 44.92 1.58 k=22 tekst | Poprzednio: imię pierwsze | Tylko pierwsze imię. | | tekst
++ 1 61.93 42.67 16.34 1.58 k=8 data | Poprzednio: data urodzenia | Dzień, miesiąc, rok. | | data
++ 1 14.97 47.54 22.47 1.58 k=11 pesel | Teraz: PESEL | Jedenaście cyfr numeru PESEL. | | pesel
++ 1 66.06 47.54 2.04 1.58 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
++ 1 70.14 47.54 18.39 1.58 k=9 tekst | Teraz: seria i numer dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. | | tekst
++ 1 15.01 50.0 63.29 1.58 k=31 tekst | Teraz: nazwisko | Nazwisko dokładnie tak jak w dokumencie. | | tekst
++ 1 15.01 52.47 44.92 1.58 k=22 tekst | Teraz: imię pierwsze | Tylko pierwsze imię. | | tekst
++ 1 61.93 52.47 16.34 1.58 k=8 data | Teraz: data urodzenia | Dzień, miesiąc, rok. | | data
++ 1 14.97 56.09 16.34 1.58 k=8 data | Data wypełnienia | Dzień, w którym podpisujesz dokument. | | data
++ 1 54.28 71.28 34 5.5 podpis | Podpis ubezpieczonego | Podpisz długopisem po wydrukowaniu. | długopis | podpis
++ 1 15.6 71.49 34 5.5 podpis | Podpis płatnika | Podpisz długopisem po wydrukowaniu. | długopis | podpis

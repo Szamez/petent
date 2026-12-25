@@ -1,0 +1,14 @@
+nazwa: ZAS-9
+krotko: Zaświadczenie dla dawcy komórek, tkanek lub narządów
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Gdy niezdolność do pracy wynika z badań kandydata na dawcę albo z pobrania.
+gdzie: Oddajesz pracodawcy albo w placówce ZUS, zależnie od tego, kto wypłaca zasiłek.
+strona: https://www.zus.pl/-/zaswiadczenie-zas-9
+link: Pobierz plik\s*"\s*Zaświadczenie\ ZAS\-9
+sposob: zw
+zsieci: 1
+uwaga: Wystawia je lekarz.
+przygotuj: dokumentacja medyczna
+==

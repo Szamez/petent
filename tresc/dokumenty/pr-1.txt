@@ -1,0 +1,14 @@
+nazwa: PR-1
+krotko: Zwrot kosztów dentysty i szczepień po wypadku przy pracy
+kategoria: ZUS i świadczenia
+dzial: Rehabilitacja
+wersja: wzór z zus.pl
+kiedy: Gdy jesteś po wypadku przy pracy lub masz chorobę zawodową.
+gdzie: Dołączasz do wniosku, który składasz w ZUS.
+strona: https://www.zus.pl/-/wniosek-zus-pr-1
+link: Pobierz plik\s*"\s*Wniosek\ PR\-1
+sposob: zw
+zsieci: 1
+uwaga: Wypełnia go Twój lekarz, zanim zacznie się leczenie.
+przygotuj: protokół powypadkowy lub karta wypadku; decyzja sanepidu przy chorobie zawodowej
+==

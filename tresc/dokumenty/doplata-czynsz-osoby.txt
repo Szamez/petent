@@ -1,0 +1,17 @@
+nazwa: Dopłata do czynszu: osoby w gospodarstwie
+krotko: Oświadczenie najemcy (załącznik nr 2)
+kategoria: Dom i budowa
+dzial: Dopłaty do mieszkania
+wersja: Dz.U. 2018 poz. 2521
+kiedy: Razem z wnioskiem o dopłaty do czynszu.
+gdzie: Urząd gminy
+strona: https://eli.gov.pl/eli/DU/2018/2521/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2018/2521/text.pdf#7-8
+akt: wzoru wniosku o dopłaty do czynszu
+kotwica: załączniknr2wzórimię
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dane i PESEL mieszkańców
+razem: doplata-czynsz
+==

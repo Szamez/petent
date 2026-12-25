@@ -1,0 +1,17 @@
+nazwa: KRS-Z21
+krotko: Zmiana danych samodzielnego zakładu opieki zdrowotnej
+kategoria: Firma
+dzial: KRS: stowarzyszenia i fundacje
+wersja: Dz.U. 2021 poz. 1173
+kiedy: W ciągu 7 dni od zmiany danych.
+gdzie: Sąd rejonowy, wydział gospodarczy Krajowego Rejestru Sądowego, na papierze lub przez Portal Rejestrów Sądowych
+strona: https://eli.gov.pl/eli/DU/2021/1173/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2021/1173/text.pdf#72-75
+akt: wniosków o wpis do Krajowego Rejestru Sądowego oraz sposobu i miejsca ich udostępniania
+kotwica: krsz21sygnatur
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dokument o zmianie; dowód opłaty
+razem: krs-zk
+==

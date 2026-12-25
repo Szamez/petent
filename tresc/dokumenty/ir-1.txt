@@ -1,0 +1,13 @@
+nazwa: IR-1
+krotko: Informacja o gruntach rolnych osoby prywatnej
+kategoria: Podatki
+dzial: Gmina: nieruchomości, grunty i lasy
+wersja: IR-1(1)
+kiedy: W 14 dni od kupna, sprzedaży lub innej zmiany gruntu rolnego.
+gdzie: Urząd gminy lub miasta, w którym leży nieruchomość
+strona: https://www.podatki.gov.pl/podatki-lokalne/formularze
+link: media/[^ ]*ir1[-_]
+sposob: num
+zsieci: 1
+przygotuj: wypis z ewidencji gruntów; numer księgi wieczystej
+==

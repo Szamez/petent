@@ -1,0 +1,30 @@
+nazwa: Kantor: wpis do rejestru
+krotko: Wniosek o wpis działalności kantorowej
+kategoria: Firma
+dzial: Zezwolenia i wpisy
+wersja: Dz.U. 2004 poz. 1934
+kiedy: Zanim otworzysz kantor wymiany walut.
+gdzie: Narodowy Bank Polski, oddział okręgowy
+strona: https://eli.gov.pl/eli/DU/2004/1934/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2004/1934/text.pdf#2
+akt: wzoru wniosku o dokonanie wpisu w rejestrze działalności kantorowej
+kotwica: Załącznik
+sposob: zw
+zsieci: 1
+linie: zus
+ostrzegaj: 1
+przygotuj: dane firmy; adres kantoru; zaświadczenie o niekaralności; dowód fachowego przygotowania; dowód opłaty
+==
++ 1 10.43 18.99 29.14 4.65 tekst | Firma i NIP | Pełna nazwa firmy i jej NIP. | NIP | tekst
++ 1 10.43 26.87 29.14 1.11 tekst | Numer KRS lub CEIDG | Spółka wpisuje numer KRS. Osoba z CEIDG może wpisać „CEIDG”. |  | tekst
++ 1 10.43 32.02 29.14 3.13 tekst | Siedziba i adres | Adres siedziby firmy albo adres zamieszkania przedsiębiorcy. |  | tekst
++ 1 58.14 19.09 24.57 1.11 tekst | Miejsce i data | Miejscowość i dzień złożenia wniosku. |  | tekst
++ 1 13.57 49.60 72.86 1.11 tekst | Kantor 1: adres | Adres kantoru. Masz tylko jeden? Pozostałe zostaw puste. |  | tekst
++ 1 25.00 53.03 61.14 1.11 tekst | Kantor 1: zakres | Wpisz „pełnym”, jeśli chcesz kupować, sprzedawać i pośredniczyć. Jeśli nie, wymień, co będziesz robić. |  | tekst
++ 1 13.57 55.15 72.86 1.11 tekst | Kantor 2: adres | Adres kantoru. Masz tylko jeden? Pozostałe zostaw puste. |  | tekst
++ 1 23.86 57.27 61.14 1.11 tekst | Kantor 2: zakres | Wpisz „pełnym”, jeśli chcesz kupować, sprzedawać i pośredniczyć. Jeśli nie, wymień, co będziesz robić. |  | tekst
++ 1 13.57 59.39 72.86 1.11 tekst | Kantor 3: adres | Adres kantoru. Masz tylko jeden? Pozostałe zostaw puste. |  | tekst
++ 1 23.86 61.52 61.14 1.11 tekst | Kantor 3: zakres | Wpisz „pełnym”, jeśli chcesz kupować, sprzedawać i pośredniczyć. Jeśli nie, wymień, co będziesz robić. |  | tekst
++ 1 13.57 63.74 72.86 1.11 tekst | Kantor 4: adres | Adres kantoru. Masz tylko jeden? Pozostałe zostaw puste. |  | tekst
++ 1 23.86 65.86 61.14 1.11 tekst | Kantor 4: zakres | Wpisz „pełnym”, jeśli chcesz kupować, sprzedawać i pośredniczyć. Jeśli nie, wymień, co będziesz robić. |  | tekst
++ 1 70.71 79.29 18.00 2.42 podpis | Podpis przedsiębiorcy | Podpisz długopisem po wydrukowaniu. | długopis | podpis

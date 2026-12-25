@@ -1,0 +1,14 @@
+nazwa: ZPW
+krotko: Zaświadczenie o wypłaconych zasiłkach
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Gdy potrzebujesz potwierdzenia, za jaki okres i ile zasiłku dostałeś.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-eprz
+link: Pobierz plik\s*"\s*Wniosek\ ZPW
+sposob: zw
+zsieci: 1
+uwaga: To zaświadczenie pobierzesz też z konta eZUS.
+przygotuj: okres, którego ma dotyczyć zaświadczenie
+==

@@ -1,0 +1,16 @@
+nazwa: Karta kombatanta
+krotko: Wniosek członka Korpusu Weteranów Walk o Niepodległość
+kategoria: ZUS i świadczenia
+dzial: Pomoc państwa
+wersja: Dz.U. 2019 poz. 1391
+kiedy: Gdy należysz do Korpusu Weteranów i chcesz dostać kartę.
+gdzie: Urząd do Spraw Kombatantów i Osób Represjonowanych, pocztą, przez internet lub osobiście
+strona: https://eli.gov.pl/eli/DU/2019/1391/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2019/1391/text.pdf#3
+akt: wzoru karty kombatanta i wniosku o jej wydanie
+kotwica: Wniosek o wydanie karty kombatanta
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: PESEL lub dokument tożsamości; adres do wysyłki
+==

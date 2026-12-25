@@ -1,0 +1,14 @@
+nazwa: KR-PL 7
+krotko: Polski zasiłek pogrzebowy dla mieszkańca Korei
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w Korei Południowej i zapłaciłeś za pogrzeb osoby ubezpieczonej w Polsce.
+gdzie: Instytucja ubezpieczeniowa w kraju, w którym mieszkasz. Ona wyśle wniosek do ZUS.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/korea-poludniowa/-/asset_publisher/ivGYhbcfhA2O/content/wniosek-kr-pl-7
+link: Pobierz plik\s*"\s*Wniosek\ KR\-PL\ 7
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: akt zgonu; rachunki za pogrzeb
+==

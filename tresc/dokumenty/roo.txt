@@ -1,0 +1,14 @@
+nazwa: ROO
+krotko: Sytuacja majątkowa spółki lub organizacji
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: wzór z zus.pl
+kiedy: Gdy o ulgę prosi spółka, fundacja lub stowarzyszenie.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zus-roo
+link: Pobierz plik\s*"\s*Oświadczenie\ ROO
+sposob: zw
+zsieci: 1
+uwaga: Zastąpiło oświadczenie ROP.
+przygotuj: bilans; rachunek zysków i strat; lista długów
+==

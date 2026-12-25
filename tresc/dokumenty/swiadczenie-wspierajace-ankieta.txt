@@ -1,0 +1,18 @@
+nazwa: Kwestionariusz samooceny (PPW-K)
+krotko: Jak radzisz sobie na co dzień
+kategoria: ZUS i świadczenia
+dzial: Pomoc państwa
+wersja: Dz.U. 2023 poz. 2732
+kiedy: Razem z wnioskiem PPW o ustalenie poziomu potrzeby wsparcia.
+gdzie: Wojewódzki zespół do spraw orzekania o niepełnosprawności
+strona: https://eli.gov.pl/eli/DU/2023/2732/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/2732/text.pdf#6-16
+akt: wzoru wniosku o wydanie decyzji ustalającej poziom potrzeby wsparcia
+kotwica: Instrukcja wypełniania
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Przy każdym pytaniu zaznacz jedną odpowiedź. Opisuj zwykły lub gorszy dzień, a nie najlepszy.
+przygotuj: wniosek PPW; czas na spokojne odpowiedzi
+razem: swiadczenie-wspierajace
+==

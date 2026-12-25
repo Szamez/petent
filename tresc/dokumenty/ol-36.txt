@@ -1,0 +1,14 @@
+nazwa: OL-36
+krotko: Kwestionariusz oceny stanu zdrowia
+kategoria: ZUS i świadczenia
+dzial: Renty
+wersja: wzór z zus.pl
+kiedy: Gdy chcesz sam opisać, jak choroba utrudnia Ci życie i pracę.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/kwestionariusz-n-36
+link: Pobierz plik\s*"\s*Kwestionariusz\ OL\-36
+sposob: zw
+zsieci: 1
+uwaga: Wypełnienie jest dobrowolne, ale pomaga lekarzowi orzecznikowi.
+przygotuj: lista chorób i leków
+==

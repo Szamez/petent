@@ -1,0 +1,13 @@
+nazwa: ZIR-3
+krotko: Współwłaściciele gruntu do IR-1
+kategoria: Podatki
+dzial: Gmina: nieruchomości, grunty i lasy
+wersja: ZIR-3(1)
+kiedy: Razem z IR-1, gdy grunt ma kilku właścicieli.
+gdzie: Urząd gminy lub miasta, w którym leży nieruchomość
+strona: https://www.podatki.gov.pl/podatki-lokalne/formularze
+link: media/[^ ]*zir3[-_]
+sposob: num
+zsieci: 1
+przygotuj: dane współwłaścicieli
+==

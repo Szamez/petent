@@ -1,0 +1,13 @@
+nazwa: ZAS-15
+krotko: Zaświadczenie do zasiłku macierzyńskiego
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: wzór z zus.pl
+kiedy: Gdy zasiłek macierzyński, rodzicielski lub ojcowski pracownika wypłaca ZUS, a podstawa się nie zmieniła.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zaswiadczenie-zas-2
+link: Pobierz plik\s*"\s*Zaświadczenie\ ZAS\-15
+sposob: zw
+zsieci: 1
+przygotuj: daty urlopów; dane dziecka
+==

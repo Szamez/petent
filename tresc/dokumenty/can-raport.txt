@@ -1,0 +1,15 @@
+nazwa: Raport Kanada
+krotko: Raport lekarski do kanadyjskiej renty (angielski)
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w Polsce i starasz się o rentę z Kanady.
+gdzie: Dołączasz do wniosku, który składasz w ZUS.
+strona: https://www.zus.pl/-/raport-lekarski-medical-report-ang-
+link: Pobierz plik\s*"\s*Raport\ Lekarski\ \(Medical\ Report\)\ \(ang\)
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Wypełnia go lekarz.
+przygotuj: dokumentacja medyczna
+==

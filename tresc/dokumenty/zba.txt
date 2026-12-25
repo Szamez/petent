@@ -1,0 +1,41 @@
+nazwa: ZUS ZBA
+krotko: Lista kont bankowych płatnika składek
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: załącznik do Dz.U. 2026 poz. 518
+kiedy: Gdy firma ma więcej niż jedno konto albo konto zamyka.
+gdzie: ZUS, najłatwiej przez konto eZUS. Papier tylko do 5 osób
+strona: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000518
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/518/text.pdf#18-18
+akt: określenia wzorów zgłoszeń do ubezpieczeń społecznych
+kotwica: ZUS ZBA wzór
+ostrzegaj: 1
+sposob: zw
+linie: zus
+zsieci: 1
+uwaga: Dołącz go do ZUS ZPA lub ZUS ZFA.
+przygotuj: numery kont
+==
++ 1 14.26 21.63 20.49 1.59 k=10 nip | NIP | Dane osoby lub firmy, która opłaca składki. Tylko jeśli płatnik ma NIP. | | nip
++ 1 49.09 21.63 28.62 1.59 k=14 regon | REGON | Dane osoby lub firmy, która opłaca składki. Tylko dla firmy. | | regon
++ 1 14.26 24.09 22.55 1.59 k=11 pesel | PESEL | Dane osoby lub firmy, która opłaca składki. | | pesel
++ 1 55.23 24.09 2.06 1.59 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
++ 1 59.34 24.09 18.46 1.59 k=9 tekst | Seria i numer dokumentu | Tylko jeśli płatnik nie ma numeru PESEL. | | tekst
++ 1 14.26 26.53 63.54 1.59 k=31 tekst | Nazwa skrócona | Tylko dla firmy: nazwa skrócona z CEIDG lub KRS. | | tekst
++ 1 14.26 28.99 63.54 1.59 k=31 tekst | Nazwisko | Tylko osoba fizyczna. | | tekst
++ 1 14.26 31.43 45.08 1.59 k=22 tekst | Imię pierwsze | Tylko osoba fizyczna. | | tekst
++ 1 61.4 31.43 16.4 1.59 k=8 data | Data urodzenia | Dzień, miesiąc, rok. | | data
++ 1 14.26 35.11 2.06 1.59 tekst | Konto 1: nowe lub zamknięte | Wpisz 1, jeśli zgłaszasz nowe konto, albo 2, jeśli je zamykasz. | | tekst
++ 1 14.28 37.58 73.75 1.59 k=36 konto | Konto 1: numer | Dwadzieścia sześć cyfr numeru konta. | | konto
++ 1 14.26 41.23 2.06 1.59 tekst | Konto 2: nowe lub zamknięte | Wpisz 1, jeśli zgłaszasz nowe konto, albo 2, jeśli je zamykasz. | | tekst
++ 1 14.26 43.69 73.77 1.59 k=36 konto | Konto 2: numer | Dwadzieścia sześć cyfr numeru konta. | | konto
++ 1 14.26 47.38 2.06 1.59 tekst | Konto 3: nowe lub zamknięte | Wpisz 1, jeśli zgłaszasz nowe konto, albo 2, jeśli je zamykasz. | | tekst
++ 1 14.26 49.81 73.77 1.59 k=36 konto | Konto 3: numer | Dwadzieścia sześć cyfr numeru konta. | | konto
++ 1 14.22 53.52 2.06 1.59 tekst | Konto 4: nowe lub zamknięte | Wpisz 1, jeśli zgłaszasz nowe konto, albo 2, jeśli je zamykasz. | | tekst
++ 1 14.26 55.93 73.77 1.59 k=36 konto | Konto 4: numer | Dwadzieścia sześć cyfr numeru konta. | | konto
++ 1 14.26 59.61 2.06 1.59 tekst | Konto 5: nowe lub zamknięte | Wpisz 1, jeśli zgłaszasz nowe konto, albo 2, jeśli je zamykasz. | | tekst
++ 1 14.22 62.07 73.77 1.59 k=36 konto | Konto 5: numer | Dwadzieścia sześć cyfr numeru konta. | | konto
++ 1 14.26 65.79 2.06 1.59 tekst | Konto 6: nowe lub zamknięte | Wpisz 1, jeśli zgłaszasz nowe konto, albo 2, jeśli je zamykasz. | | tekst
++ 1 14.26 68.22 73.77 1.59 k=36 konto | Konto 6: numer | Dwadzieścia sześć cyfr numeru konta. | | konto
++ 1 14.28 71.9 16.4 1.59 k=8 data | Data wypełnienia | Dzień, w którym podpisujesz dokument. | | data
++ 1 14.92 82.39 34 5.5 podpis | Podpis płatnika | Podpisz długopisem po wydrukowaniu. | długopis | podpis

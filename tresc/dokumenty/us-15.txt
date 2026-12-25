@@ -1,0 +1,13 @@
+nazwa: US-15
+krotko: Wyjaśnienie, dlaczego składki nie trafiły do OFE
+kategoria: ZUS i świadczenia
+dzial: Konto i pełnomocnictwa
+wersja: wzór z zus.pl
+kiedy: Gdy jesteś członkiem OFE i na koncie w funduszu brakuje składek.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-us-15
+link: Pobierz plik\s*"\s*Wniosek\ US\-15
+sposob: zw
+zsieci: 1
+przygotuj: wyciąg z OFE; okres, którego brakuje
+==

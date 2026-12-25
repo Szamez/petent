@@ -1,0 +1,17 @@
+nazwa: Wtórnik dowodu lub tablic
+krotko: Zgubiony lub zniszczony dowód rejestracyjny albo tablica
+kategoria: Auto
+dzial: Rejestracja i licznik
+wersja: Dz.U. 2024 poz. 1709
+kiedy: Gdy dowód lub tablica zginęły, zostały skradzione albo są zniszczone, lub gdy zabrakło miejsca na wpisy.
+gdzie: Wydział komunikacji: starostwo, miasto na prawach powiatu, w Warszawie urząd dzielnicy
+strona: https://eli.gov.pl/eli/DU/2024/1709/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/1709/text.pdf#33
+akt: rejestracji i oznaczania pojazdów, wymagań dla tablic rejestracyjnych
+kotwica: rwnioskuowydaniewtórnikadowodurejestracyjnego
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Skradzione tablice zgłoś też policji. Dostaniesz wtedy nowy numer.
+przygotuj: dokument tożsamości; karta pojazdu, jeśli była; ważne badanie techniczne; OC; dowód opłaty
+==

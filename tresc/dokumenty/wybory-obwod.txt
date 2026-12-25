@@ -1,0 +1,18 @@
+nazwa: Wpis do stałego obwodu głosowania
+krotko: Głosowanie tam, gdzie mieszkasz bez meldunku
+kategoria: Urząd
+dzial: Wybory
+wersja: Dz.U. 2023 poz. 1495
+kiedy: Gdy mieszkasz na stałe w innym miejscu niż meldunek albo jesteś obywatelem Unii i chcesz głosować w Polsce.
+gdzie: Urząd gminy, na terenie której mieszkasz, albo przez internet na gov.pl
+strona: https://eli.gov.pl/eli/DU/2023/1495/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/1495/text.pdf#4-6
+akt: wzorów wniosków o ujęcie w obwodzie głosowania
+kotwica: danedownioskuoujęciewstałymobwodziegłosowania
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Wpis działa na wszystkie kolejne wybory. Jednorazową zmianę załatwisz innym wnioskiem.
+przygotuj: dokument tożsamości; PESEL; adres zamieszkania
+razem: wybory-miejsce
+==

@@ -1,0 +1,14 @@
+nazwa: RKE
+krotko: Raty lub umorzenie kosztów egzekucyjnych
+kategoria: ZUS i świadczenia
+dzial: Długi wobec ZUS
+wersja: wzór z zus.pl
+kiedy: Gdy do długu wobec ZUS doszły koszty egzekucji.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-rke
+link: Pobierz plik\s*"\s*Wniosek\ RKE
+sposob: zw
+zsieci: 1
+uwaga: Zastąpił dawne wnioski RKR i RKU.
+przygotuj: postanowienie o kosztach; oświadczenie o sytuacji materialnej
+==

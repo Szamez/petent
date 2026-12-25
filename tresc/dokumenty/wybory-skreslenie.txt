@@ -1,0 +1,16 @@
+nazwa: Skreślenie z rejestru wyborców
+krotko: Rezygnacja obywatela Unii z głosowania w Polsce
+kategoria: Urząd
+dzial: Wybory
+wersja: Dz.U. 2023 poz. 1495
+kiedy: Gdy jako obywatel innego państwa nie chcesz już głosować w Polsce.
+gdzie: Urząd gminy, na terenie której mieszkasz
+strona: https://eli.gov.pl/eli/DU/2023/1495/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/1495/text.pdf#7
+akt: wzorów wniosków o ujęcie w obwodzie głosowania
+kotwica: Wniosek o skreślenie wyborcy
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dokument tożsamości; PESEL
+==

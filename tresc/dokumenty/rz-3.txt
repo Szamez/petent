@@ -1,0 +1,71 @@
+nazwa: RZ-3
+krotko: Wykreślenie zastawu
+kategoria: Sąd i zaświadczenia
+dzial: Rejestr zastawów
+wersja: Dz.U. 2008 poz. 1532
+kiedy: Gdy dług jest spłacony i zastaw ma zniknąć z rejestru.
+gdzie: Sąd rejonowy, wydział gospodarczy rejestru zastawów
+strona: https://eli.gov.pl/eli/DU/2008/1532/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2008/1532/text.pdf#10-11
+akt: wzorów urzędowych formularzy wniosków o wpis do rejestru zastawów
+kotwica: Załącznik nr 3
+sposob: zw
+zsieci: 1
+linie: zus
+ostrzegaj: 1
+przygotuj: numer pozycji rejestru; oświadczenie wierzyciela o spłacie; dowód opłaty
+razem: rz-w
+==
++ 1 11.98 15.30 56.33 5.07 tekst | Sąd, do którego składasz wniosek | Sąd rejonowy prowadzący rejestr zastawów dla miejsca zamieszkania lub siedziby zastawcy, z nazwą wydziału, np. SĄD REJONOWY DLA KRAKOWA-ŚRÓDMIEŚCIA, WYDZIAŁ REJESTRU ZASTAWÓW. | | tekst
++ 1 68.83 15.30 20.16 8.38 urzad | Data wpływu | Wypełnia sąd. Nic tu nie wpisuj. | | urzad
++ 1 11.98 20.66 30.52 3.02 urzad | Sygnatura akt | Wypełnia sąd. Nic tu nie wpisuj. | | urzad
++ 1 43.02 20.66 25.28 3.02 liczba | Numer pozycji rejestru | Numer, pod którym zastaw jest wpisany. Znajdziesz go w postanowieniu sądu albo na odpisie z rejestru. | | liczba
++ 1 68.79 24.79 20.36 1.45 liczba | Liczba podmiotów – wnioskodawca | Ile osób lub firm występuje po tej stronie. Zwykle 1. | | liczba
++ 1 11.98 26.87 77.10 3.08 tekst | Nazwa firmy albo nazwisko i imię – wnioskodawca | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 1 11.98 31.29 30.56 1.88 tekst | Kraj – wnioskodawca | Państwo, np. POLSKA. | | tekst
++ 1 42.94 31.29 46.13 1.88 tekst | Miejscowość – wnioskodawca | Nazwa miejscowości. | | tekst
++ 1 11.98 33.40 53.23 1.91 tekst | Ulica – wnioskodawca | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 65.65 33.40 10.93 1.91 tekst | Numer domu – wnioskodawca | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.98 33.40 12.10 1.91 tekst | Numer lokalu – wnioskodawca | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 13.92 36.13 12.55 1.63 k=6 kod | Kod pocztowy – wnioskodawca | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 28.51 35.51 60.56 2.25 tekst | Poczta – wnioskodawca | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 11.98 39.56 77.10 2.19 tekst | Pełnomocnik albo adres dla doręczeń – pełnomocnik, wnioskodawca | Imię i nazwisko pełnomocnika. Jeśli go nie masz, a listy mają iść pod inny adres, wpisz tylko ten adres niżej. | | tekst
++ 1 11.98 41.95 53.31 1.91 tekst | Ulica – pełnomocnik, wnioskodawca | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 65.69 41.95 10.93 1.91 tekst | Numer domu – pełnomocnik, wnioskodawca | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 77.06 41.95 12.02 1.91 tekst | Numer lokalu – pełnomocnik, wnioskodawca | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 11.98 44.06 30.16 2.28 tekst | Miejscowość – pełnomocnik, wnioskodawca | Nazwa miejscowości. | | tekst
++ 1 59.03 44.06 30.04 2.28 tekst | Poczta – pełnomocnik, wnioskodawca | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 44.57 44.68 12.55 1.66 k=6 kod | Kod pocztowy – pełnomocnik, wnioskodawca | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 11.75 53.95 25.7 1.5 k=14 cyfry | REGON albo PESEL – zastawnik | Firma wpisuje REGON, osoba numer PESEL. | numer PESEL albo REGON | cyfry
++ 1 37.6 53.95 25.7 1.5 k=14 cyfry | REGON albo PESEL – zastawca | Firma wpisuje REGON, osoba numer PESEL. | numer PESEL albo REGON | cyfry
++ 1 63.45 53.95 25.7 1.5 k=14 cyfry | REGON albo PESEL – dłużnik | Firma wpisuje REGON, osoba numer PESEL. | numer PESEL albo REGON | cyfry
++ 1 11.98 55.51 25.28 19.46 tekst | Nazwa firmy albo nazwisko i imię – zastawnik | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 1 37.82 55.51 25.32 19.46 tekst | Nazwa firmy albo nazwisko i imię – zastawca | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 1 63.67 55.51 25.32 19.46 tekst | Nazwa firmy albo nazwisko i imię – dłużnik | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 1 11.98 76.60 20.85 12.05 tekst | Nazwa przedmiotu zastawu | Tak jak w rejestrze, np. SAMOCHÓD OSOBOWY. | | tekst
++ 1 32.82 76.60 15.85 3.9 tekst | Numer pozycji Katalogu | Dział i numer z katalogu opisu przedmiotów zastawu, np. A 1. | | tekst
++ 1 65.12 77.83 1.57 1.11 ptak | Kwota wierzytelności zabezpieczona zastawem | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 86.81 77.83 1.57 1.11 ptak | Najwyższa suma zabezpieczenia | zabezpieczenia/najwyższa suma zabezpieczenia | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 49.4 80.6 24.3 3.0 kwota | Kwota zabezpieczenia | Tak jak w rejestrze, cyframi. | odpis z rejestru zastawów | kwota
++ 1 74.15 80.68 14.84 3.0 tekst | Waluta | Trzyliterowy skrót waluty, np. PLN. | | tekst
++ 1 49.4 83.9 39.8 4.8 tekst | Kwota słownie | Ta sama kwota słowami. | odpis z rejestru zastawów | tekst
++ 2 67.26 14.68 5.77 2.08 liczba | Liczba egzemplarzy: urzędowy załącznik 1 | Ile sztuk tego załącznika dołączasz. | | liczba
++ 2 73.47 14.68 6.90 2.08 ptak | Wersja papierowa: urzędowy załącznik 1 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 2 80.69 14.68 7.90 2.08 ptak | Wersja elektroniczna: urzędowy załącznik 1 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 2 14.31 18.38 52.50 1.91 tekst | Nazwa: inny załącznik 1 | Co dołączasz, np. PEŁNOMOCNICTWO albo DOWÓD OPŁATY. | | tekst
++ 2 67.26 18.38 5.77 1.91 liczba | Liczba egzemplarzy: inny załącznik 1 | Ile sztuk dołączasz. | | liczba
++ 2 73.47 18.38 6.90 1.91 ptak | Wersja papierowa: inny załącznik 1 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 2 80.73 18.38 7.86 1.91 ptak | Wersja elektroniczna: inny załącznik 1 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 2 14.31 20.52 52.50 1.94 tekst | Nazwa: inny załącznik 2 | Co dołączasz, np. PEŁNOMOCNICTWO albo DOWÓD OPŁATY. | | tekst
++ 2 67.26 20.52 5.77 1.94 liczba | Liczba egzemplarzy: inny załącznik 2 | Ile sztuk dołączasz. | | liczba
++ 2 73.47 20.52 6.90 1.94 ptak | Wersja papierowa: inny załącznik 2 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 2 80.73 20.52 7.86 1.94 ptak | Wersja elektroniczna: inny załącznik 2 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 2 14.31 22.68 52.50 1.88 tekst | Nazwa: inny załącznik 3 | Co dołączasz, np. PEŁNOMOCNICTWO albo DOWÓD OPŁATY. | | tekst
++ 2 67.26 22.68 5.77 1.88 liczba | Liczba egzemplarzy: inny załącznik 3 | Ile sztuk dołączasz. | | liczba
++ 2 73.47 22.68 6.90 1.88 ptak | Wersja papierowa: inny załącznik 3 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 2 80.73 22.68 7.86 1.88 ptak | Wersja elektroniczna: inny załącznik 3 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 2 14.31 24.82 52.50 1.91 tekst | Nazwa: inny załącznik 4 | Co dołączasz, np. PEŁNOMOCNICTWO albo DOWÓD OPŁATY. | | tekst
++ 2 67.26 24.82 5.77 1.91 liczba | Liczba egzemplarzy: inny załącznik 4 | Ile sztuk dołączasz. | | liczba
++ 2 73.47 24.82 6.90 1.91 ptak | Wersja papierowa: inny załącznik 4 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 2 80.73 24.82 7.86 1.91 ptak | Wersja elektroniczna: inny załącznik 4 | Postaw znak X, jeśli dołączasz załącznik w tej formie. | | ptak
++ 2 12.02 29.10 75.85 5.41 podpis | Podpis wnioskodawcy | Podpisują się wszyscy wnioskodawcy, długopisem, na wydruku. | | podpis

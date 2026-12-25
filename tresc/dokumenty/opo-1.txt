@@ -1,0 +1,13 @@
+nazwa: OPO-1
+krotko: Odwołanie pełnomocnictwa ogólnego
+kategoria: Podatki
+dzial: Pełnomocnictwa
+wersja: OPO-1(3)
+kiedy: Gdy odwołujesz, zmieniasz lub wypowiadasz pełnomocnictwo z druku PPO-1.
+gdzie: e-Urząd Skarbowy na podatki.gov.pl
+strona: https://www.podatki.gov.pl/pelnomocnictwa/formularze
+link: media/[^ ]*opo-1[-_]
+sposob: num
+zsieci: 1
+przygotuj: dane pełnomocnika
+==

@@ -1,0 +1,18 @@
+nazwa: Warunki zabudowy
+krotko: Wniosek dla działki bez planu miejscowego
+kategoria: Dom i budowa
+dzial: Plan miejscowy i warunki zabudowy
+wersja: Dz.U. 2026 poz. 1758
+kiedy: Gdy chcesz budować, a gmina nie ma planu miejscowego dla Twojej działki.
+gdzie: Urząd gminy lub miasta
+strona: https://eli.gov.pl/eli/DU/2026/1758/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1758/text.pdf#2-11
+akt: wniosku o ustalenie lokalizacji inwestycji celu publicznego albo warunków zabudowy
+kotwica: ustalenielokalizacjiinwestycjicelupublicznegoalbowarunkówzabudowypodstawa
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Do warunków zabudowy dołącz oświadczenie o prawie do działki.
+przygotuj: mapa zasadnicza; numer działki; opis budynku; dostęp do mediów i drogi
+razem: warunki-zabudowy-oswiadczenie
+==

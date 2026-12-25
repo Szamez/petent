@@ -1,0 +1,13 @@
+nazwa: PIT-3
+krotko: Oświadczenia do zaliczek od emerytury, renty i zasiłków z ZUS
+kategoria: Podatki
+dzial: PIT: dla płatnika i pracodawcy
+wersja: PIT-3(8)
+kiedy: Gdy ZUS, KRUS lub inny organ rentowy wypłaca Ci emeryturę, rentę albo zasiłek.
+gdzie: U płatnika, który wypłaca Ci pieniądze, nie w urzędzie
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit-3[-_]
+sposob: num
+zsieci: 1
+przygotuj: PESEL; numer świadczenia
+==

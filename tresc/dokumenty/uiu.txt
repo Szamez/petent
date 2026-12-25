@@ -1,0 +1,13 @@
+nazwa: UIU
+krotko: Zaświadczenie z ZUS do świadczeń rodzinnych lub urzędu pracy
+kategoria: ZUS i świadczenia
+dzial: Konto i pełnomocnictwa
+wersja: wzór z zus.pl
+kiedy: Gdy inna instytucja chce potwierdzenia Twoich składek, zasiłków, emerytury lub renty.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-us-uiu-01
+link: Pobierz plik\s*"\s*Wniosek\ UIU
+sposob: zw
+zsieci: 1
+przygotuj: PESEL; okres; nazwa instytucji, która chce zaświadczenia
+==

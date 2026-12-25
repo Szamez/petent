@@ -1,0 +1,14 @@
+nazwa: ERR-KN
+krotko: Przedłużenie renty rodzinnej, bo dalej się uczysz
+kategoria: ZUS i świadczenia
+dzial: Renty
+wersja: wzór z zus.pl
+kiedy: Gdy uczysz się dalej po 16. lub 18. urodzinach. Za dziecko w wieku 16-18 lat składa opiekun.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-err-kn-1
+link: Pobierz plik\s*"\s*Wniosek\ ERR\-KN
+sposob: zw
+zsieci: 1
+uwaga: Złóż wniosek, zanim skończy się poprzedni okres, żeby nie było przerwy w wypłacie.
+przygotuj: zaświadczenie ze szkoły lub uczelni; numer świadczenia
+==

@@ -1,0 +1,14 @@
+nazwa: OL-4
+krotko: Sprzeciw od orzeczenia lekarza ZUS
+kategoria: ZUS i świadczenia
+dzial: Orzeczenia i wypadki
+wersja: wzór z zus.pl
+kiedy: Gdy nie zgadzasz się z orzeczeniem w swojej sprawie. Rozpatrzy go komisja lekarska.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/wzory-formularzy/wnioski-i-zaswiadczenia-lekarskie/wnioski1/-/asset_publisher/IJeKlUa7ZIG2/content/sprzeciw-ol-4
+link: Pobierz plik\s*"\s*Sprzeciw\ OL\-4
+sposob: zw
+zsieci: 1
+uwaga: Masz 14 dni od doręczenia orzeczenia. Bez sprzeciwu trudno potem wygrać w sądzie.
+przygotuj: orzeczenie i data, kiedy je dostałeś; nowe wyniki badań
+==

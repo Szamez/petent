@@ -1,0 +1,16 @@
+nazwa: Skarga na komornika
+krotko: Gdy komornik złamał przepisy lub nic nie robi
+kategoria: Sąd i zaświadczenia
+dzial: Długi i komornik
+wersja: Dz.U. 2018 poz. 2296
+kiedy: W ciągu 7 dni od czynności komornika albo od dnia, w którym się o niej dowiedziałeś.
+gdzie: Komornik, którego skarżysz. On przekaże skargę do sądu
+strona: https://eli.gov.pl/eli/DU/2018/2296/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2018/2296/text.pdf#2-5
+akt: urzędowego formularza skargi na czynności komornika
+kotwica: SKARGA NA CZYN
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: sygnatura sprawy; data i opis czynności; dowód opłaty; odpisy dla uczestników
+==

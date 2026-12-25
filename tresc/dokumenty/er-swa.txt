@@ -1,0 +1,13 @@
+nazwa: ER-SWA
+krotko: Świadczenie wyrównawcze dla działacza opozycji
+kategoria: ZUS i świadczenia
+dzial: Dodatki i legitymacje
+wersja: wzór z zus.pl
+kiedy: Gdy masz status działacza opozycji antykomunistycznej lub osoby represjonowanej i dostajesz emeryturę albo rentę.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-er-swa
+link: Pobierz plik\s*"\s*Wniosek\ ER\-SWA
+sposob: zw
+zsieci: 1
+przygotuj: decyzja o potwierdzeniu statusu; numer świadczenia
+==

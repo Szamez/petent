@@ -1,0 +1,14 @@
+nazwa: AU-PL 3
+krotko: Australijska emerytura dla mieszkańca Polski
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w Polsce, a wcześniej mieszkałeś w Australii.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-au-pl-3
+link: Pobierz plik\s*"\s*Wniosek\ AU\-PL\ 3
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: daty pobytu w Australii; dokument tożsamości; dane o majątku
+==

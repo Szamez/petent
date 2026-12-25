@@ -1,0 +1,16 @@
+nazwa: ORD-WS
+krotko: Wspólne pytanie kilku osób lub firm
+kategoria: Podatki
+dzial: Interpretacje i oświadczenia
+wersja: Dz.U. 2026 poz. 1054
+kiedy: Gdy ta sama transakcja dotyczy kilku stron i każda chce tej samej odpowiedzi.
+gdzie: Dyrektor Krajowej Informacji Skarbowej
+strona: https://eli.gov.pl/eli/DU/2026/1054/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1054/text.pdf#2-8
+akt: wzoru wniosku wspólnego o wydanie interpretacji indywidualnej
+kotwica: ORD-WS
+sposob: num
+zsieci: 1
+przygotuj: dane wszystkich stron; opis transakcji; wspólne stanowisko; dowód opłaty
+razem: ord-ws-a
+==

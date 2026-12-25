@@ -1,0 +1,13 @@
+nazwa: PIT-DZ
+krotko: Dane dzieci do ulgi dla rodzin 4+
+kategoria: Podatki
+dzial: PIT: inne zeznania i wnioski
+wersja: PIT-DZ(2)
+kiedy: Od 15 lutego do 30 kwietnia, gdy korzystasz z ulgi dla rodzin 4+, a urząd nie ma danych dzieci z Twojego PIT.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit-dz[-_]
+sposob: num
+zsieci: 1
+przygotuj: PESEL dzieci; akty urodzenia
+==

@@ -1,0 +1,14 @@
+nazwa: Zahlungserklärung
+krotko: Konto do wypłaty niemieckiej emerytury
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy niemiecka emerytura ma przychodzić na polskie konto.
+gdzie: Instytucja niemiecka, która wypłaca świadczenie.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/niemcy-swiadczenia-dla-osob-ktore-pracowaly-w-gettach/-/asset_publisher/XTdSs48f62JE/content/formularz-oswiadczenie-o-platnosci-zahlungserklarung-
+link: Pobierz plik\s*"\s*Formularz\ Oświadczenie\ o\ płatności\ \(Zahlungserklärung\)
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: numer konta z IBAN i BIC; niemiecki numer ubezpieczenia
+==

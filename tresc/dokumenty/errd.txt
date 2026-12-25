@@ -1,0 +1,13 @@
+nazwa: ERRD
+krotko: Dodatek dla sieroty zupełnej
+kategoria: ZUS i świadczenia
+dzial: Renty
+wersja: wzór z zus.pl
+kiedy: Gdy dziecko ma rentę rodzinną, a nie żyją oboje rodzice albo ojciec jest nieznany.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-errd
+link: Pobierz plik\s*"\s*Wniosek\ ERRD
+sposob: zw
+zsieci: 1
+przygotuj: akt zgonu drugiego rodzica; numer renty rodzinnej
+==

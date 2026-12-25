@@ -1,0 +1,13 @@
+nazwa: EDD-SOC
+krotko: Dodatek dopełniający do renty socjalnej
+kategoria: ZUS i świadczenia
+dzial: Renty
+wersja: wzór z zus.pl
+kiedy: Gdy masz rentę socjalną albo właśnie o nią wnioskujesz i nie radzisz sobie samodzielnie.
+gdzie: Dowolna placówka ZUS albo poczta.
+strona: https://www.zus.pl/wzory-formularzy/emerytury-renty/renta-socjalna/-/asset_publisher/OJs9lLVO4fgb/content/wniosek-edd-soc
+link: Pobierz plik\s*"\s*Wniosek\ EDD\-SOC
+sposob: zw
+zsieci: 1
+przygotuj: zaświadczenie OL-9 sprzed najwyżej miesiąca; dokumentacja medyczna
+==

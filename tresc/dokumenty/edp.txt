@@ -1,0 +1,14 @@
+nazwa: EDP
+krotko: Dodatek pielęgnacyjny
+kategoria: ZUS i świadczenia
+dzial: Dodatki i legitymacje
+wersja: wzór z zus.pl
+kiedy: Gdy masz emeryturę lub rentę i nie radzisz sobie samodzielnie w codziennym życiu.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-o-dodatek-pielegnacyjny
+link: Pobierz plik\s*"\s*Wniosek\ EDP
+sposob: zw
+zsieci: 1
+uwaga: Po 75. urodzinach ZUS przyznaje ten dodatek sam, bez wniosku.
+przygotuj: zaświadczenie OL-9; numer świadczenia
+==

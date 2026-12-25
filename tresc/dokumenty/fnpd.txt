@@ -1,0 +1,13 @@
+nazwa: FNPD
+krotko: Oświadczenie o pomocy de minimis do długu z sądu
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: wzór z zus.pl
+kiedy: Gdy prosisz ZUS o ulgę jako przedsiębiorca.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/o%C5%9Bwiadczenie-fnpd
+link: Pobierz plik\s*"\s*Oświadczenie\ FNPD
+sposob: zw
+zsieci: 1
+przygotuj: zaświadczenia o pomocy de minimis z 3 lat
+==

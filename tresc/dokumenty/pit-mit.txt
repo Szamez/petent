@@ -1,0 +1,13 @@
+nazwa: PIT/MIT
+krotko: Podatek od budynków oddanych w najem
+kategoria: Podatki
+dzial: PIT: załączniki
+wersja: PIT/MIT(2)
+kiedy: Razem z PIT, gdy wynajmujesz budynki o dużej wartości i płacisz podatek od przychodów z budynków.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit_mit[-_]
+sposob: num
+zsieci: 1
+przygotuj: ewidencja środków trwałych; umowy najmu
+==

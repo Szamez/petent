@@ -1,0 +1,17 @@
+nazwa: Karta Polaka
+krotko: Wniosek o Kartę Polaka, jej przedłużenie lub duplikat
+kategoria: Meldunek i dowód
+dzial: Karta Polaka i repatriacja
+wersja: Dz.U. 2016 poz. 1382
+kiedy: Gdy masz polskie korzenie i nie masz polskiego obywatelstwa ani pobytu stałego. Przedłuż kartę, zanim straci ważność.
+gdzie: Konsul Rzeczypospolitej Polskiej w kraju, w którym mieszkasz
+strona: https://eli.gov.pl/eli/DU/2016/1382/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2016/1382/text.pdf#2-4
+akt: wzoru wniosku o przyznanie lub przedłużenie ważności Karty Polaka
+kotwica: knr1wzórwnioskuoprzyznanielubprzedłużenieważności
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Konsul sprawdza też, czy znasz język polski i polskie zwyczaje. Karta nie zastępuje paszportu ani wizy.
+przygotuj: paszport; dokumenty o polskim pochodzeniu; zdjęcie 35 × 45 mm
+==

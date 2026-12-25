@@ -1,0 +1,13 @@
+nazwa: FNOP
+krotko: Sytuacja firmy z uproszczoną księgowością do długu z sądu
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: wzór z zus.pl
+kiedy: Razem z FNW, gdy prowadzisz firmę na ryczałcie lub księdze przychodów.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/o%C5%9Bwiadczenie-fnop
+link: Pobierz plik\s*"\s*Oświadczenie\ FNOP
+sposob: zw
+zsieci: 1
+przygotuj: PIT; dochody i wydatki; majątek
+==

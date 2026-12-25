@@ -1,0 +1,16 @@
+nazwa: Obywatel UK: utrata dokumentu pobytowego
+krotko: Zgłoszenie zgubienia lub zniszczenia zaświadczenia albo karty pobytowej
+kategoria: Meldunek i dowód
+dzial: Obywatele Wielkiej Brytanii i ich rodziny
+wersja: Dz.U. 2020 poz. 2450
+kiedy: Gdy dokument zginął, został skradziony lub zniszczony.
+gdzie: Urząd wojewódzki, który wydał dokument
+strona: https://eli.gov.pl/eli/DU/2020/2450/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2020/2450/text.pdf#35-36
+akt: dotyczących prawa pobytu na terytorium Rzeczypospolitej Polskiej obywateli Zjednoczonego Królestwa
+kotwica: zkodzeniazaświadczeniaozarejestrowaniupobytuo
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: paszport; okoliczności utraty
+==

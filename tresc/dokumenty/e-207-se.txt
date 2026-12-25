@@ -1,0 +1,23 @@
+nazwa: E 207 SE
+krotko: Dodatkowa strona E 207 dla Szwecji
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Razem z E 207, gdy pracowałeś w Szwecji.
+gdzie: Dowolna placówka ZUS albo poczta.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/kraje-ue/-/asset_publisher/lIHkdKJztwz8/content/e-207-strona-dodatkowa-nr-1-se
+link: Pobierz plik\s*"\s*E\ 207\ strona\ dodatkowa\ nr\ 1\ SE
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: daty i miejsca pracy w Szwecji; szwedzki numer osobowy
+==
+- 1:0-1:11
+@ 1 7 24.8 9.5 63 | Zamieszkanie w Szwecji od | Pierwszy dzień pobytu między 16. a 65. rokiem życia. | | tekst
+@ 1 16.6 24.8 9.5 63 | Zamieszkanie w Szwecji do | Ostatni dzień pobytu. | | tekst
+@ 1 26 24.8 9.5 63 | Praca w Szwecji od | Pierwszy dzień ubezpieczenia pracowniczego. | | tekst
+@ 1 35.6 24.8 9.4 63 | Praca w Szwecji do | Ostatni dzień ubezpieczenia pracowniczego. | | tekst
+@ 1 45.1 24.8 7 63 | Liczba lat | Ile pełnych lat obejmuje ten wiersz. | | tekst
+@ 1 52.1 24.8 5.6 63 | Liczba miesięcy | Ile miesięcy ponad pełne lata. | | tekst
+@ 1 57.8 24.8 5.6 63 | Liczba dni | Ile dni ponad pełne miesiące. | | tekst
+@ 1 63.5 24.8 31 63 | Adres w Szwecji | Ulica, numer, kod i miejscowość w Szwecji. | | tekst

@@ -1,0 +1,13 @@
+nazwa: Z-10
+krotko: Zasiłek chorobowy po utracie pracy lub końcu ubezpieczenia
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Gdy chorujesz już po końcu umowy i starasz się o zasiłek chorobowy lub świadczenie rehabilitacyjne.
+gdzie: Pracodawca albo placówka ZUS, zależnie od tego, kto wypłaca zasiłek.
+strona: https://www.zus.pl/-/oswiadczenie-zus-z-10
+link: Pobierz plik\s*"\s*Oświadczenie\ Z\-10
+sposob: zw
+zsieci: 1
+przygotuj: świadectwo pracy; daty zwolnienia; numer konta
+==

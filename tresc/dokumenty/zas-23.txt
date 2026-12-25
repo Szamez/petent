@@ -1,0 +1,13 @@
+nazwa: ZAS-23
+krotko: Skrócenie lub wstrzymanie zasiłku macierzyńskiego
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Gdy wracasz do pracy po co najmniej 14 tygodniach zasiłku albo Ty lub dziecko jesteście w szpitalu.
+gdzie: Pracodawca albo placówka ZUS, zależnie od tego, kto wypłaca zasiłek.
+strona: https://www.zus.pl/wzory-formularzy/zasilki/zasilek-macierzynski/-/asset_publisher/m5Npg4icZlfP/content/wniosek-zas-4
+link: Pobierz plik\s*"\s*Wniosek\ ZAS\-23
+sposob: zw
+zsieci: 1
+przygotuj: daty zasiłku; dokument ze szpitala
+==

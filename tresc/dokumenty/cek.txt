@@ -1,0 +1,61 @@
+nazwa: Dane kierowcy z CEK
+krotko: Wniosek o dane o uprawnieniach i punktach
+kategoria: Auto
+dzial: Dane z rejestrów
+wersja: Dz.U. 2017 poz. 2133
+kiedy: Gdy potrzebujesz pisemnych danych o swoim prawie jazdy albo masz interes prawny w danych innej osoby.
+gdzie: Ministerstwo Cyfryzacji
+strona: https://eli.gov.pl/eli/DU/2017/2133/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2017/2133/text.pdf#2-3
+akt: udostępnienie albo przekazanie danych z centralnej ewidencji kierowców
+kotwica: WZÓR
+sposob: zw
+zsieci: 1
+linie: zus
+ostrzegaj: 1
+uwaga: Swoje punkty karne sprawdzisz od razu w mObywatelu.
+przygotuj: PESEL lub numer prawa jazdy; powód; dowód opłaty
+razem: cep
+==
++ 1 35.71 36.26 50.71 2.02 tekst | Imię i nazwisko | Twoje pełne imię i nazwisko. |  | tekst
++ 1 35.71 38.69 50.71 2.02 tekst | Firma, instytucja lub organ | Zostaw puste, jeśli składasz jako osoba prywatna. |  | tekst
++ 1 35.71 42.53 34.29 2.02 k=16 tekst | Numer identyfikacyjny | PESEL albo REGON. Jeśli ich nie masz, seria i numer paszportu. | PESEL | tekst
++ 1 35.71 46.57 34.29 2.02 k=16 tel | Numer telefonu | Nieobowiązkowy, ale ułatwia kontakt. |  | tel
++ 1 35.71 50.61 50.71 2.02 tekst | Pełnomocnik | Tylko jeśli wniosek składa ktoś w Twoim imieniu. |  | tekst
++ 1 35.71 56.26 50.71 2.02 tekst | Ulica | Nazwa ulicy bez skrótu „ul.”. |  | tekst
++ 1 35.71 58.89 19.29 2.02 k=9 tekst | Numer domu | Numer budynku, z literą jeśli jest. |  | tekst
++ 1 68.86 58.89 15.00 2.02 k=7 tekst | Numer lokalu | W domu jednorodzinnym zostaw puste. |  | tekst
++ 1 35.71 61.41 4.29 2.02 k=2 tekst | Kod pocztowy: dwie cyfry | Pierwsze dwie cyfry kodu. |  | tekst
++ 1 42.14 61.41 6.29 2.02 k=3 tekst | Kod pocztowy: trzy cyfry | Ostatnie trzy cyfry kodu. |  | tekst
++ 1 61.14 61.41 25.29 2.02 tekst | Miejscowość | Nazwa miejscowości. |  | tekst
++ 1 35.71 64.04 50.71 2.02 tekst | Państwo | Np. POLSKA. |  | tekst
++ 1 32.43 68.59 1.71 1.21 ptak | Wnioskuję o własne dane | Zaznacz, jeśli chcesz danych o sobie. Części 3 wtedy nie wypełniasz. |  | ptak
++ 1 32.43 71.11 1.71 1.21 ptak | Wnioskuję w imieniu organu lub instytucji | Zaznacz, jeśli to dotyczy Ciebie. Jeśli nie, zostaw puste. |  | ptak
++ 1 51.14 72.53 34.29 2.02 tekst | Sygnatura postępowania | Numer sprawy, jeśli wnioskuje organ lub instytucja. |  | tekst
++ 1 32.43 74.95 1.71 1.21 ptak | Mam udokumentowany interes prawny | Zaznacz, jeśli masz np. wyrok. Dołącz ten dokument. |  | ptak
++ 1 32.43 76.57 1.71 1.21 ptak | Dane do celów komercyjnych lub statystycznych | Zaznacz, jeśli to dotyczy Ciebie. Jeśli nie, zostaw puste. |  | ptak
++ 1 17.14 83.74 69.57 4.24 tekst | Cel udostępnienia danych | Napisz, do czego potrzebujesz danych. |  | tekst
++ 2 14.14 14.95 71.14 6.57 tekst | Kogo lub czego szukasz | O kierowcę: imię, nazwisko, adres i PESEL. O dokument: jego rodzaj, seria i numer. | dane kierowcy lub dokumentu | tekst
++ 2 13.86 26.97 1.71 1.21 ptak | Numer PESEL | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 13.86 28.59 1.71 1.21 ptak | Imię i nazwisko | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 13.86 30.30 1.71 1.21 ptak | Data i miejsce urodzenia | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 13.86 31.92 1.71 1.21 ptak | Adres zamieszkania | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 13.86 33.74 1.71 1.21 ptak | Rodzaj i zakres uprawnienia | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 13.86 36.57 1.71 1.21 ptak | Data uzyskania i ważności uprawnienia | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 13.86 39.49 1.71 1.21 ptak | Numer dokumentu i kto go wydał | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 13.86 43.54 1.71 1.21 ptak | Zatrzymanie, zwrot lub cofnięcie uprawnienia | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 51.43 27.58 1.71 1.21 ptak | Utrata i odnalezienie dokumentu | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 51.43 30.51 1.71 1.21 ptak | Zakaz prowadzenia pojazdów | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 51.43 33.33 1.71 1.21 ptak | Wykroczenia i punkty karne | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 51.43 37.47 1.71 1.21 ptak | Zaświadczenie ADR | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 51.43 41.62 1.71 1.21 ptak | Świadectwo kwalifikacji zawodowej | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 13.86 51.52 1.71 1.21 ptak | Inne dane | Zaznacz i wpisz obok, czego szukasz. |  | ptak
++ 2 17.00 51.52 68.29 6.46 tekst | Inne dane: jakie | Wpisz, jakich jeszcze danych potrzebujesz. |  | tekst
++ 2 32.57 62.32 1.71 1.21 ptak | Dowód opłaty | Zaznacz, jeśli dołączasz potwierdzenie przelewu. |  | ptak
++ 2 32.57 63.84 1.71 1.21 ptak | Dokumenty o interesie prawnym | Zaznacz, jeśli dołączasz np. pismo z sądu. |  | ptak
++ 2 32.57 65.45 1.71 1.21 ptak | Inne dokumenty | Zaznacz i wpisz niżej, jakie. |  | ptak
++ 2 35.43 66.97 49.57 2.02 tekst | Inne dokumenty: jakie | Wypisz dodatkowe załączniki. |  | tekst
++ 2 32.86 75.25 4.43 2.22 k=2 tekst | Data: dzień | Dwie cyfry dnia. |  | tekst
++ 2 39.43 75.25 4.29 2.22 k=2 tekst | Data: miesiąc | Dwie cyfry miesiąca. |  | tekst
++ 2 45.86 75.25 8.86 2.22 k=4 rok | Data: rok | Cztery cyfry roku. |  | rok
++ 2 32.86 78.79 35.71 2.42 podpis | Podpis wnioskodawcy | Podpisz długopisem po wydrukowaniu. | długopis | podpis

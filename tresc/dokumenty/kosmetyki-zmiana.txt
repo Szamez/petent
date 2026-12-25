@@ -1,0 +1,16 @@
+nazwa: Zakład kosmetyczny: zmiana danych
+krotko: Zgłoszenie zmian do sanepidu
+kategoria: Firma
+dzial: Zezwolenia i wpisy
+wersja: Dz.U. 2019 poz. 435
+kiedy: Gdy zmienia się adres, nazwa lub zakres produkcji.
+gdzie: Powiatowa stacja sanitarno-epidemiologiczna
+strona: https://eli.gov.pl/eli/DU/2019/435/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2019/435/text.pdf#3
+akt: zaświadczenia związanych z wykazem zakładów wytwarzających produkty kosmetyczne
+kotwica: Wniosek o dokonanie zmian w wykazie
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dane przed zmianą i po zmianie
+==

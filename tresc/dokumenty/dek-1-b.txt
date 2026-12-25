@@ -1,0 +1,17 @@
+nazwa: DEK-1-b
+krotko: Wpłata na PFRON: szkoły i placówki
+kategoria: Firma
+dzial: PFRON
+wersja: Dz.U. 2023 poz. 995
+kiedy: Do 20. dnia miesiąca, dla pracodawców z art. 21 ust. 2b, np. uczelni, szkół i żłobków.
+gdzie: PFRON, przez jego system internetowy
+strona: https://eli.gov.pl/eli/DU/2023/995/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/995/text.pdf#9-11
+akt: deklaracji składanych Zarządowi Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych
+kotwica: w art. 21 ust. 2b i 2g ustawy
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: liczba etatów; liczba osób z orzeczeniem i uczniów z niepełnosprawnością
+razem: dek-z
+==

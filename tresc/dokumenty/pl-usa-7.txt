@@ -1,0 +1,15 @@
+nazwa: PL-USA 7
+krotko: Opinia lekarska do polskiej renty z USA
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w USA i starasz się o polską rentę.
+gdzie: Instytucja ubezpieczeniowa w kraju, w którym mieszkasz. Ona wyśle wniosek do ZUS.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/usa/-/asset_publisher/giFsrUqGUP9D/content/pl-usa-7-opinia-lekarska-medical-evaluation
+link: Pobierz plik\s*"\s*Formularz\ PL/USA\ 7\ Opinia\ lekarska\ /\ Medical\ evaluation
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Wypełnia ją lekarz.
+przygotuj: dokumentacja medyczna
+==

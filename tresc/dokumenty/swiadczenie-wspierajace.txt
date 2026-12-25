@@ -1,0 +1,18 @@
+nazwa: Poziom potrzeby wsparcia (PPW)
+krotko: Pierwszy krok po świadczenie wspierające
+kategoria: ZUS i świadczenia
+dzial: Pomoc państwa
+wersja: Dz.U. 2023 poz. 2732
+kiedy: Gdy masz orzeczenie o niepełnosprawności, skończone 18 lat i chcesz dostawać świadczenie wspierające.
+gdzie: Wojewódzki zespół do spraw orzekania o niepełnosprawności
+strona: https://eli.gov.pl/eli/DU/2023/2732/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/2732/text.pdf#2-5
+akt: wzoru wniosku o wydanie decyzji ustalającej poziom potrzeby wsparcia
+kotwica: ywniosekowydaniedecyzjiustalającej
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Dołącz kwestionariusz samooceny PPW-K. Z decyzją wystąp potem do ZUS o pieniądze.
+przygotuj: orzeczenie o niepełnosprawności; PESEL; dane pełnomocnika
+razem: swiadczenie-wspierajace-ankieta
+==

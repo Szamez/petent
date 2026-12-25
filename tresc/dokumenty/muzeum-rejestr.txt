@@ -1,0 +1,16 @@
+nazwa: Wpis do Państwowego Rejestru Muzeów
+krotko: Wniosek muzeum
+kategoria: Firma
+dzial: Zezwolenia i wpisy
+wersja: Dz.U. 2008 poz. 567
+kiedy: Gdy muzeum chce trafić do państwowego rejestru.
+gdzie: Ministerstwo Kultury i Dziedzictwa Narodowego
+strona: https://eli.gov.pl/eli/DU/2008/567/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2008/567/text.pdf#2-5
+akt: sposobu prowadzenia Państwowego Rejestru Muzeów
+kotwica: WNIOSEK O WPIS DO
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: statut; opis zbiorów; dane pracowników i budynków
+==

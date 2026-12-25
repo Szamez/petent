@@ -1,7 +1,10 @@
 # Karty spraw. Format: "@ id | nazwa | kategoria | popularna(1/0) | rodzaj urzędu", dalej "klucz: wartość"; listy rozdziela ";". Źródło = strona monitorowana.
 @ dowod | Nowy dowód osobisty | Dokumenty i meldunek | 1 | gmina
 kto: Każdy obywatel, który ukończył 18 lat i nie ma dowodu albo go wymienia, np. po zmianie danych lub gdy kończy się ważność.
+przed: Sprawdź datę ważności obecnego dowodu. O nowy możesz poprosić w każdej chwili, najlepiej kilka tygodni przed końcem ważności.; Jeśli zmieniło się nazwisko, sprawdź, czy urząd ma już nowy akt stanu cywilnego. Dowód powstaje z danych w rejestrach.
 kroki: Zrób aktualne zdjęcie do dowodu.; Złóż wniosek przez internet, w mObywatelu albo w dowolnym urzędzie gminy.; Po wniosku online przyjdź w 30 dni do urzędu na odciski palców i podpis.; Sprawdź w internecie, czy dowód jest gotowy, i odbierz go w tym samym urzędzie.
+po: Przy odbiorze oddaj stary dowód. Urzędnik unieważni go na miejscu.; Ustaw kody PIN do podpisu i profilu osobistego, jeśli chcesz używać dowodu w internecie.; Podaj nowy numer dowodu bankowi, pracodawcy i firmom, w których go wymagano.
+problem: @kpa; Zdjęcie odrzucone? Zrób nowe. Najczęściej winne są cień, okulary albo zła wielkość pliku.
 przygotuj: aktualne kolorowe zdjęcie 35 x 45 mm (przez internet plik do 2,5 MB, co najmniej 492 x 633 piksele); ważny dowód lub paszport do okazania w urzędzie
 dokumenty: dowod
 koszt: Bezpłatnie
@@ -13,7 +16,10 @@ mobywatel: Załatw sprawę > Dowód osobisty | Złożysz tu wniosek dla siebie a
 zrodlo: uzyskaj-dowod-osobisty
 @ dowod-utrata | Zgubiony lub zniszczony dowód | Dokumenty i meldunek | 1 | gmina
 kto: Każdy, kto zgubił dowód albo komu dowód się uszkodził. Kradzież wystarczy zgłosić policji.
+przed: Przypomnij sobie, gdzie i kiedy ostatnio miałeś dowód. Zapytaj w tych miejscach.; Dowód skradziono? Zgłoś to policji. Unieważni go wtedy policja i nie musisz iść do urzędu.
 kroki: Zgłoś utratę od razu, najszybciej przez internet lub mObywatela.; Zastrzeż też numer PESEL, żeby nikt nie wziął na Ciebie kredytu.; Złóż wniosek o nowy dowód.
+po: Zachowaj potwierdzenie unieważnienia. Przyda się, gdyby ktoś użył Twojego dowodu.; Zgłoś w banku zastrzeżenie dokumentu. Bank przekaże to innym bankom.; Dowód się odnalazł po unieważnieniu? Oddaj go w urzędzie gminy, bo nie wolno go już używać.
+problem: @czynnosc; Ktoś wziął kredyt na Twój dowód? Zawiadom policję i bank, a potem pokaż im potwierdzenie z datą unieważnienia.
 przygotuj: uszkodzony dowód, jeśli zgłaszasz uszkodzenie
 dokumenty: utrata-dowodu
 koszt: Bezpłatnie
@@ -25,7 +31,11 @@ mobywatel: Załatw sprawę > Dowód osobisty > Unieważnij swój dowód | Możes
 zrodlo: zglos-utrate-lub-uszkodzenie-swojego-dowodu-osobistego-uniewaznij-dowod
 @ kradziez-tozsamosci | Ktoś użył moich danych (kradzież tożsamości) | Dokumenty i meldunek | 0 | gmina
 kto: Każdy, kto podejrzewa, że ktoś wykorzystał jego dane, i potrafi to uprawdopodobnić.
+przed: Zbierz dowody: podejrzane wezwania do zapłaty, maile, wyciągi z konta.; Sprawdź w Biurze Informacji Kredytowej, czy ktoś nie wziął kredytu na Twoje dane.
 kroki: Zastrzeż numer PESEL w mObywatelu.; Unieważnij dowód z powodu kradzieży tożsamości.; Zgłoś sprawę policji i zachowaj potwierdzenie.; Zawiadom swój bank i firmy, w których ktoś użył Twoich danych.; Złóż wniosek o nowy dowód.
+po: Do każdej firmy, która żąda pieniędzy za cudzy dług, wyślij pismo z kopią zgłoszenia na policję.; Odbierz nowy dowód i zmień hasła w banku i poczcie.; Przez kilka miesięcy sprawdzaj skrzynkę i konto. Pisma z sądu odbieraj od razu.
+problem: Dostałeś nakaz zapłaty za cudzy dług? Złóż sprzeciw w 2 tygodnie, inaczej dług stanie się Twój.; Policja nie chce przyjąć zgłoszenia? Masz prawo je złożyć. Możesz też wysłać je na piśmie do prokuratury.
+dokumenty: sprzeciw-nakaz
 przygotuj: dokument, który to uprawdopodobni, np. pismo lub e-mail z firmy o wycieku danych
 koszt: Bezpłatnie
 czas: Urzędnik unieważnia dowód od razu.
@@ -36,7 +46,10 @@ mobywatel: Załatw sprawę > Dowód osobisty > Unieważnij swój dowód | Jako p
 zrodlo: zglos-nieuprawnione-wykorzystanie-swoich-danych-osobowych-kradziez-tozsamosci--uniewaznij-dowod
 @ paszport | Paszport dla dorosłego | Dokumenty i meldunek | 1 | paszporty
 kto: Osoba, która chce dostać paszport. Wniosek składasz osobiście.
+przed: Sprawdź, ile miesięcy ważności paszportu wymaga kraj, do którego jedziesz. Wiele państw chce co najmniej 6 miesięcy.; Sprawdź, czy należy Ci się niższa opłata. Weź dokument, który to potwierdza.
 kroki: Zrób zdjęcie i wpłać opłatę na konto wybranego punktu paszportowego.; Umów wizytę, jeśli punkt tego wymaga.; Przyjdź osobiście z dowodem. Wniosek wypełni urzędnik.; Odbierz paszport osobiście w tym samym punkcie.
+po: Sprawdzaj w internecie, czy paszport jest gotowy.; Przy odbiorze oddaj stary paszport do unieważnienia. Jeśli masz w nim ważną wizę, powiedz o tym.; Podpisz paszport i sprawdź, czy wszystkie dane są poprawne.
+problem: @kpa; Potrzebujesz dokumentu szybciej? Zapytaj o paszport tymczasowy.
 przygotuj: jedno aktualne kolorowe zdjęcie, zrobione nie wcześniej niż 6 miesięcy temu; dowód opłaty; ważny paszport albo ważny dowód osobisty; dokument do zniżki, np. ważna legitymacja studencka
 koszt: 140 zł, a ze zniżką 50% (m.in. uczniowie i studenci) 70 zł
 czas: Około miesiąca.
@@ -47,7 +60,10 @@ uwaga: Numer konta do opłaty podaje strona punktu, w którym składasz wniosek.
 zrodlo: uzyskaj-paszport-usluga-dla-osoby-doroslej
 @ paszport-dziecko | Paszport dla dziecka | Dokumenty i meldunek | 1 | paszporty
 kto: Matka, ojciec, opiekun prawny lub kurator. Dziecko nie musi być obecne ani przy wniosku, ani przy odbiorze.
+przed: Sprawdź, czy dziecku wystarczy dowód osobisty. W Unii wystarczy.; Upewnij się, że oboje rodzice mogą podpisać zgodę. Drugi rodzic może ją dać też osobno, w innym urzędzie lub przez internet.
 kroki: Ustal z drugim rodzicem zgodę na paszport.; Zrób zdjęcie dziecka i wpłać opłatę.; Złóż wniosek w punkcie paszportowym, a dla dziecka do 12 lat także przez internet.; Odbierz paszport w wybranym punkcie.
+po: Śledź w internecie, czy paszport jest gotowy.; Odbierz go z własnym dowodem. Podpis dziecka jest potrzebny, gdy skończyło 12 lat.; Sprawdź imię, nazwisko i numer PESEL w paszporcie.
+problem: Drugi rodzic się nie zgadza? O zgodę zastępczą prosisz sąd rodzinny. Dołącz do wniosku odpis aktu urodzenia dziecka.; @kpa
 przygotuj: aktualne kolorowe zdjęcie dziecka; dowód opłaty; ważny paszport albo dowód dziecka, jeśli ma; Karta Dużej Rodziny, jeśli macie; zgoda drugiego rodzica
 koszt: 30 zł, a z Kartą Dużej Rodziny 15 zł
 czas: Około miesiąca.
@@ -59,7 +75,10 @@ mobywatel: Załatw sprawę > Paszport | Tylko dla dziecka do 12 lat, paszport zw
 zrodlo: uzyskaj-paszport-dla-dziecka
 @ paszport-tymczasowy | Paszport tymczasowy w pilnej sprawie | Dokumenty i meldunek | 0 | paszporty
 kto: Osoba w nagłej sytuacji, która nie może czekać na zwykły paszport.
+przed: Zadzwoń do punktu paszportowego i zapytaj, jaki dowód pilnej potrzeby uzna.; Sprawdź, czy kraj, do którego jedziesz, wpuszcza z paszportem tymczasowym. Niektóre go nie uznają.
 kroki: Przygotuj zdjęcie, opłatę i dowód pilnej potrzeby, np. bilet lub zaświadczenie lekarskie.; Idź do punktu paszportowego i powiedz, że sprawa jest pilna.; Zapytaj na miejscu, kiedy odbierzesz paszport.
+po: Sprawdź dane i datę ważności przy odbiorze.; Zwróć go po podróży, jeśli punkt tak każe, i złóż wniosek o zwykły paszport.
+problem: @kpa; Jesteś już za granicą? Pomoże Ci najbliższy konsulat.
 przygotuj: aktualne kolorowe zdjęcie; dowód opłaty; ważny dowód osobisty; dokument potwierdzający pilną potrzebę, bo urząd może o niego poprosić
 koszt: 30 zł w Polsce, za granicą według cennika konsulatu
 czas: Tak szybko, jak to możliwe.
@@ -68,7 +87,10 @@ online: nie
 zrodlo: uzyskaj-paszport-tymczasowy
 @ zameldowanie | Zameldowanie na pobyt stały lub czasowy | Dokumenty i meldunek | 1 | gmina
 kto: Każdy, kto zamieszkał pod nowym adresem na stałe albo czasowo na ponad 3 miesiące. Można działać przez pełnomocnika.
+przed: Ustal, czy będziesz mieszkać na stałe, czy czasowo. Od tego zależy druk.; Przygotuj dokument do mieszkania: umowę najmu, akt własności albo zgodę właściciela.
 kroki: Wypełnij zgłoszenie pobytu stałego albo czasowego.; Mieszkanie nie jest Twoje? Weź na druku podpis właściciela albo pokaż umowę najmu.; Złóż zgłoszenie przez internet albo w urzędzie gminy.; Przy okazji wymelduj się ze starego adresu tym samym drukiem.
+po: Odbierz zaświadczenie. Przy pobycie stałym dostajesz je od razu i za darmo.; Zgłoś nowy adres w banku, pracy, ZUS i u lekarza rodzinnego.; Podpisz nową deklarację śmieciową, jeśli jesteś właścicielem mieszkania.
+problem: Właściciel nie chce podpisać zgody? Pokaż umowę najmu. Sam meldunek nie daje nikomu prawa do mieszkania i warto mu to powiedzieć.; @kpa
 przygotuj: dokument tożsamości; tytuł prawny do lokalu, np. numer księgi wieczystej, umowa najmu, odpis z księgi; oświadczenie właściciela, jeśli lokal nie jest Twój
 dokumenty: pobyt-staly; pobyt-czasowy
 koszt: Zameldowanie bezpłatne. Zaświadczenie o pobycie stałym bezpłatne, o czasowym 17 zł.
@@ -81,7 +103,10 @@ uwaga: Razem z zameldowaniem możesz od razu wymeldować się ze starego adresu.
 zrodlo: zamelduj-sie-na-pobyt-staly-lub-czasowy-dluzszy-niz-3-miesiace
 @ wymeldowanie-stale | Wymeldowanie z pobytu stałego | Dokumenty i meldunek | 1 | gmina
 kto: Każdy, kto wyprowadza się na stałe. Czasowy wyjazd, np. na studia, nie wymaga wymeldowania.
+przed: Zastanów się, czy nie zostajesz bez żadnego meldunku. To legalne, ale czasem utrudnia załatwianie spraw.
 kroki: Sprawdź, czy meldujesz się gdzie indziej. Wtedy wymeldujesz się przy zameldowaniu i osobny druk jest zbędny.; Wypełnij druk wymeldowania albo zrób to przez internet.; Złóż go w urzędzie gminy najpóźniej w dniu wyprowadzki.
+po: Odbierz potwierdzenie wymeldowania, jeśli jest Ci potrzebne, np. do nowej umowy.; Zgłoś zmianę adresu tam, gdzie przychodzą Twoje listy.
+problem: Ktoś się wyprowadził i sam się nie wymeldował? Właściciel może złożyć w gminie wniosek o wymeldowanie tej osoby decyzją.; @kpa
 przygotuj: dokument tożsamości albo dane do profilu zaufanego; pełnomocnictwo, jeśli działasz za kogoś
 dokumenty: wymeldowanie-staly
 koszt: Bezpłatnie
@@ -92,7 +117,10 @@ online: https://www.gov.pl/web/gov/wymelduj-sie-z-pobytu-stalego
 zrodlo: wymelduj-sie-z-pobytu-stalego
 @ wymeldowanie-czasowe | Wymeldowanie z pobytu czasowego | Dokumenty i meldunek | 0 | gmina
 kto: Osoba zameldowana czasowo, która wyprowadza się przed końcem zgłoszonego okresu.
+przed: Sprawdź na zaświadczeniu, do kiedy masz meldunek.
 kroki: Sprawdź, czy wyprowadzasz się przed końcem zgłoszonego okresu. Po jego upływie meldunek wygasa sam.; Wypełnij druk wymeldowania albo zrób to przez internet.; Złóż go w urzędzie gminy najpóźniej w dniu wyprowadzki.
+po: Zostajesz dłużej? Złóż nowe zgłoszenie pobytu czasowego, zanim skończy się poprzednie.; Zgłoś zmianę adresu tam, gdzie przychodzą Twoje listy.
+problem: @czynnosc
 przygotuj: dokument tożsamości albo dane do profilu zaufanego; pełnomocnictwo, jeśli działasz za kogoś
 dokumenty: wymeldowanie-czasowy
 koszt: Bezpłatnie
@@ -103,9 +131,12 @@ online: https://www.gov.pl/web/gov/wymelduj-sie-z-pobytu-czasowego
 zrodlo: wymelduj-sie-z-pobytu-czasowego
 @ powrot | Powrót z zagranicy | Dokumenty i meldunek | 0 | gmina
 kto: Osoba, która wcześniej zgłosiła wyjazd za granicę i wraca.
+przed: Sprawdź, czy zgłaszałeś wyjazd. Powrót zgłasza osoba, która była za granicą dłużej niż 6 miesięcy i to zgłosiła.
 kroki: Wypełnij zgłoszenie powrotu.; Złóż je przez internet albo w urzędzie gminy.; Zamelduj się, jeśli zamieszkasz pod nowym adresem.
+po: Zapisz się do lekarza rodzinnego i sprawdź, czy masz ubezpieczenie zdrowotne.; Zgłoś nowy adres w urzędzie skarbowym, jeśli tu rozliczasz podatki.; Przelicz, czy rok podatkowy rozliczasz w Polsce, czy za granicą.
+problem: @czynnosc
 przygotuj: dokument tożsamości albo dane do profilu zaufanego; pełnomocnictwo, jeśli działasz za kogoś
-dokumenty: powrot-z-zagranicy
+dokumenty: powrot-z-zagranicy; zap-3
 koszt: Bezpłatnie
 czas: Od razu, jeśli zgłaszasz siebie lub swoje niepełnoletnie dziecko.
 gdzie: Urząd gminy, na terenie której mieszkasz po powrocie.
@@ -113,7 +144,10 @@ online: https://www.gov.pl/web/gov/zglos-powrot-z-zagranicy
 zrodlo: zglos-powrot-z-zagranicy
 @ pesel | Nadanie numeru PESEL | Dokumenty i meldunek | 0 | gmina
 kto: Obywatel polski, który nie ma jeszcze numeru PESEL.
+przed: Sprawdź akt urodzenia lub stare dokumenty. Może już masz numer PESEL.; Zapytaj instytucję, która chce numeru, jaki przepis tego wymaga. Musisz go wpisać we wniosku.
 kroki: Sprawdź, czy nie dostaniesz numeru przy innej okazji, np. z dowodem lub paszportem.; Weź z urzędu wniosek i wpisz przepis, który wymaga od Ciebie numeru PESEL.; Złóż go w urzędzie gminy z dokumentem tożsamości.
+po: Odbierz powiadomienie z numerem i zachowaj je.; Podaj numer pracodawcy, bankowi albo szkole.
+problem: @kpa
 przygotuj: wniosek o nadanie numeru PESEL; dokument tożsamości; podstawa prawna, z której wynika obowiązek posiadania numeru
 koszt: Bezpłatnie
 czas: Urzędnik przyjmuje zgłoszenie od razu.
@@ -123,9 +157,12 @@ uwaga: Jeśli składasz wniosek o dowód lub paszport, numer PESEL dostaniesz au
 zrodlo: uzyskaj-numer-pesel-dla-obywateli-polskich
 @ zastrzez-pesel | Zastrzeżenie numeru PESEL | Dokumenty i meldunek | 1 | gmina
 kto: Każda pełnoletnia osoba, która ma numer PESEL.
+przed: Upewnij się, że masz profil zaufany, e-dowód albo aplikację mObywatel. Bez nich pójdziesz do urzędu.
 kroki: Otwórz w mObywatelu usługę „Zastrzeż PESEL” albo zaloguj się na stronie.; Włącz zastrzeżenie. Działa od razu.; Przed kredytem, umową u notariusza lub wyrobieniem duplikatu karty SIM cofnij je na chwilę.
+po: Sprawdź historię zastrzeżeń. Zobaczysz tam też, kto pytał o Twój numer.; Po podpisaniu kredytu lub umowy włącz zastrzeżenie z powrotem.
+problem: Ktoś wziął kredyt mimo zastrzeżenia? Bank nie może żądać od Ciebie spłaty. Napisz reklamację i podaj datę zastrzeżenia.; Nie działa usługa? Zastrzeżesz PESEL w każdym urzędzie gminy.
 przygotuj: dowód osobisty (może być w aplikacji mObywatel) lub paszport, jeśli idziesz do urzędu
-dokumenty: pesel-zastrzezenie
+dokumenty: pesel-zastrzezenie; reklamacja-bank
 koszt: Bezpłatnie
 czas: Od razu.
 gdzie: Dowolny urząd gminy.
@@ -136,7 +173,10 @@ mobywatel: Zastrzeż PESEL | Zastrzeżenie włączysz i cofniesz jednym przełą
 zrodlo: zastrzez-swoj-numer-pesel-lub-cofnij-zastrzezenie
 @ profil-zaufany | Profil zaufany | Dokumenty i meldunek | 1 | gmina
 kto: Każdy, kto chce załatwiać sprawy urzędowe przez internet.
+przed: Przygotuj numer PESEL, adres e-mail i telefon komórkowy, który masz przy sobie.; Sprawdź, czy telefon w banku jest aktualny. Bank wyśle na niego kod.
 kroki: Sprawdź, czy Twój bank potwierdza profil zaufany. Większość dużych banków to robi.; Załóż profil przez bankowość internetową. Trwa to kilka minut.; Nie masz takiego konta? Wypełnij wniosek w internecie i potwierdź go w punkcie, np. w urzędzie gminy lub w ZUS.; Zapamiętaj login i nie podawaj nikomu hasła.
+po: Zaloguj się raz na mobywatel.gov.pl i sprawdź, czy profil działa.; Zapisz datę ważności. Przed jej upływem przedłużysz profil przez internet jednym kliknięciem.
+problem: Zmieniłeś numer telefonu? Popraw go w ustawieniach profilu. Bez starego numeru potwierdzisz profil od nowa w banku albo w urzędzie.; Bank nie potwierdza profilu? Wybierz punkt potwierdzający, np. urząd gminy, ZUS lub urząd skarbowy.
 przygotuj: numer PESEL; konto w banku, który potwierdza profil, albo dokument tożsamości do okazania w punkcie potwierdzającym
 koszt: Bezpłatnie
 online: https://pz.gov.pl/dt/login/login
@@ -144,7 +184,10 @@ uwaga: To klucz do większości spraw online z tego przewodnika. Warto założy�
 zrodlo: zaloz-profil-zaufany
 @ edoreczenia | Skrzynka do e-Doręczeń | Dokumenty i meldunek | 0 | -
 kto: Każdy, kto ma profil zaufany, podpis kwalifikowany lub e-dowód.
+przed: Sprawdź, czy masz profil zaufany lub e-dowód.; Zastanów się, czy będziesz czytać skrzynkę. Po jej założeniu listy z urzędów przestaną przychodzić na papierze.
 kroki: Zaloguj się profilem zaufanym i złóż wniosek o adres do doręczeń.; Poczekaj na e-mail o utworzeniu skrzynki.; Aktywuj skrzynkę. Dopiero wtedy działa.; Zaglądaj do niej regularnie, bo urzędy zaczną tam wysyłać pisma.
+po: Włącz powiadomienia e-mail o nowych listach.; Pamiętaj, że list uznaje się za odebrany po 14 dniach, nawet jeśli go nie otworzysz.
+problem: Skrzynka nie działa? Zgłoś to operatorowi, czyli Poczcie Polskiej, i zachowaj numer zgłoszenia.; Chcesz wrócić do papieru? Skrzynkę możesz wykreślić, jeśli jesteś osobą prywatną.
 przygotuj: adres e-mail; adres do korespondencji
 koszt: Bezpłatnie
 online: https://www.gov.pl/web/gov/uzyskaj-adres-do-e-doreczen-u-publicznego-dostawcy-uslugi-e-doreczen
@@ -152,7 +195,11 @@ uwaga: List wysłany na tę skrzynkę ma taką samą moc jak list polecony, wię
 zrodlo: uzyskaj-adres-do-e-doreczen-u-publicznego-dostawcy-uslugi-e-doreczen
 @ glosowanie | Głosowanie poza miejscem zamieszkania | Dokumenty i meldunek | 0 | gmina
 kto: Wyborca, który w dniu głosowania będzie w Polsce, ale poza swoją gminą.
+przed: Sprawdź na mobywatel.gov.pl, w jakim spisie teraz jesteś.; Zostajesz w nowym miejscu na dłużej? Lepsza będzie zmiana miejsca głosowania albo stały wpis do obwodu.
 kroki: Złóż w urzędzie gminy wniosek o zaświadczenie o prawie do głosowania.; Odbierz zaświadczenie i pilnuj go, bo nie dostaniesz drugiego.; W dniu wyborów idź z nim i z dowodem do dowolnej komisji.
+po: Schowaj zaświadczenie razem z dowodem. Komisja zabierze je w dniu wyborów.
+problem: Minął termin? Możesz jeszcze głosować tam, gdzie jesteś w spisie.; Nie ma Cię w spisie? Zgłoś to w urzędzie gminy, najlepiej jeszcze przed wyborami.
+dokumenty: wybory-miejsce; wybory-obwod
 przygotuj: dokument tożsamości; wniosek o zaświadczenie o prawie do głosowania z numerem PESEL i nazwą wyborów
 koszt: Bezpłatnie
 czas: Zwykle od razu po złożeniu wniosku.
@@ -163,9 +210,12 @@ online-opis: Aktualne drogi złożenia wniosku opisuje karta usługi.
 zrodlo: uzyskaj-zaswiadczenie-i-glosuj-tam-gdzie-bedziesz-w-dniu-wyborow
 @ wyjazd-zagranica | Wyjazd za granicę na stałe lub na dłużej | Dokumenty i meldunek | 0 | gmina
 kto: Obywatel Polski, który wyjeżdża na stałe albo na dłużej niż 6 miesięcy. Kraj nie ma znaczenia.
+przed: Sprawdź, na jak długo wyjeżdżasz. Wyjazd zgłasza się, gdy ma trwać ponad 6 miesięcy albo na stałe.; Sprawdź datę ważności dowodu i paszportu całej rodziny.
 kroki: Zgłoś wyjazd w gminie albo przez internet.; W Unii, Norwegii, Islandii, Liechtensteinie i Szwajcarii weź kartę EKUZ na czas podróży.; Jeśli wysyła Cię polska firma, poproś ją o zaświadczenie A1 z ZUS.; Jeśli przenosisz centrum życia, sprawdź, w którym kraju będziesz płacić podatki.
+po: Weź z Polski dokumenty, które się przydadzą: odpisy aktów, dyplomy, świadectwa pracy.; Przenieś lub zamknij umowy: prąd, telefon, najem.; Podaj urzędowi skarbowemu nowy adres, jeśli dalej coś tu rozliczasz.
+problem: Zapomniałeś zgłosić wyjazd? Zrób to przez internet z zagranicy.; Zgubiłeś dokumenty w innym kraju? Pomoże Ci polski konsulat.
 przygotuj: dowód osobisty lub paszport; kraj i planowany czas wyjazdu
-dokumenty: wyjazd; ekuz
+dokumenty: wyjazd; ekuz; us-36; ezz
 koszt: Bezpłatnie
 czas: Od razu.
 termin: Najpóźniej w dniu wyjazdu z Polski.
@@ -175,7 +225,10 @@ uwaga: Zgłoszenie wyjazdu na stałe kończy meldunek stały i czasowy.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/384/text.pdf
 @ pobyt-obywatel-ue | Pobyt w Polsce obywatela Unii | Dokumenty i meldunek | 0 | paszporty
 kto: Obywatel Unii, Norwegii, Islandii, Liechtensteinu lub Szwajcarii, który zostaje w Polsce dłużej niż 3 miesiące.
+przed: Ustal, z jakiego powodu jesteś w Polsce: praca, studia, własne środki. Od tego zależą dokumenty.; Umów wizytę w urzędzie wojewódzkim. Na termin często się czeka.
 kroki: Zamelduj się w gminie, jeśli zostajesz dłużej niż 3 miesiące. Numer PESEL dostaniesz przy tym od razu.; Wypełnij wniosek o zarejestrowanie pobytu, po polsku.; Złóż go osobiście w urzędzie wojewódzkim.; Odbierz zaświadczenie. Jest ważne 10 lat.
+po: Noś przy sobie paszport lub dowód ze swojego kraju. Zaświadczenie samo nie potwierdza tożsamości.; Zmieniło się nazwisko, adres lub dokument? Wymień zaświadczenie.; Po 5 latach legalnego pobytu możesz poprosić o prawo stałego pobytu.
+problem: @kpa
 przygotuj: ważny paszport lub dowód; zaświadczenie od pracodawcy, z uczelni albo dowód ubezpieczenia i oszczędności
 dokumenty: pobyt-ue; pobyt-czasowy
 koszt: Bezpłatnie
@@ -185,7 +238,10 @@ online: nie
 zrodlo: https://mos.cudzoziemcy.gov.pl/kategorie-informacji/dokumenty/dokumenty-ue/zaswiadczenie-o-zarejestrowaniu-pobytu-obywatela-ue/
 @ pobyt-rodzina-ue | Pobyt członka rodziny spoza Unii | Dokumenty i meldunek | 0 | paszporty
 kto: Mąż, żona, dziecko lub rodzic obywatela Unii albo Polski, który sam nie ma obywatelstwa Unii i zostaje dłużej niż 3 miesiące.
+przed: Sprawdź, czy Twój krewny z Unii ma już zarejestrowany pobyt. Bez tego Twojego wniosku urząd nie przyjmie.; Przetłumacz akty u tłumacza przysięgłego.
 kroki: Zbierz dokumenty, które potwierdzają rodzinę, np. akt małżeństwa z tłumaczeniem.; Wypełnij wniosek o kartę pobytową, po polsku.; Złóż go osobiście w urzędzie wojewódzkim i zostaw odciski palców.; Odbierz kartę.
+po: Weź zaświadczenie o złożeniu wniosku. Z nim Twój pobyt jest legalny do czasu decyzji.; Noś kartę razem z paszportem. Tak wjedziesz do Polski bez wizy.; Pilnuj daty ważności i zgłaszaj zmiany w rodzinie.
+problem: @kpa
 przygotuj: ważny paszport; aktualne zdjęcie; akt małżeństwa lub urodzenia; dokument osoby, z którą mieszkasz
 dokumenty: karta-pobytowa
 koszt: Bezpłatnie
@@ -197,7 +253,11 @@ osobiscie: Wniosku nie złożysz przez system MOS, tylko osobiście.
 zrodlo: https://mos.cudzoziemcy.gov.pl/kategorie-informacji/dokumenty/dokumenty-ue/karta-pobytowa/
 @ pobyt-cudzoziemiec | Pobyt w Polsce cudzoziemca spoza Unii | Dokumenty i meldunek | 0 | -
 kto: Obywatel kraju spoza Unii, np. Ukrainy, Białorusi, Gruzji, Indii, Wielkiej Brytanii lub USA, który chce zostać dłużej, żeby pracować, studiować lub mieszkać z rodziną.
+przed: Policz, do kiedy Twój pobyt jest legalny. Sprawdź wizę, pieczątki i dni ruchu bezwizowego.; Zbierz dokumenty o pracy, studiach, mieszkaniu i ubezpieczeniu.
 kroki: Załóż konto w systemie MOS.; Wybierz powód pobytu, np. praca albo studia. System pokaże właściwy wniosek.; Wypełnij i wyślij wniosek, zanim skończy się Twój legalny pobyt.; Przyjdź na wezwanie do urzędu, żeby oddać odciski palców i pokazać dokumenty.; Odbierz kartę pobytu.
+po: Zachowaj potwierdzenie wysłania. Od złożenia w terminie Twój pobyt jest legalny aż do decyzji.; Zgłoś urzędowi każdą zmianę: nowy adres, pracodawcę, paszport.; Kilka miesięcy przed końcem karty zacznij zbierać papiery do następnej.
+problem: @kpa; Boisz się wracać do swojego kraju? Możesz poprosić Straż Graniczną o ochronę międzynarodową.
+dokumenty: karta-pobytu-ukraina; ochrona-miedzynarodowa; zaproszenie
 przygotuj: ważny paszport; aktualne zdjęcie; umowa o pracę, zaświadczenie z uczelni albo dokumenty rodziny; ubezpieczenie zdrowotne; profil zaufany lub podpis elektroniczny
 koszt: Opłata zależy od rodzaju zezwolenia. Dokładną kwotę pokaże system.
 termin: Najpóźniej ostatniego dnia legalnego pobytu.
@@ -207,7 +267,11 @@ uwaga: Osoby z ochroną czasową z Ukrainy mają osobne zasady i kartę „CUKR�
 zrodlo: https://mos.cudzoziemcy.gov.pl/
 @ urodzenie | Rejestracja urodzenia dziecka | Rodzina i stan cywilny | 1 | usc
 kto: Matka lub ojciec dziecka urodzonego w Polsce. Ojciec, który nie jest mężem matki, musi wcześniej uznać ojcostwo.
+przed: Ustalcie imię dziecka. Możecie wybrać najwyżej dwa.; Po ślubie zagranicznym przygotujcie polski odpis aktu małżeństwa.
 kroki: Poczekaj, aż szpital wyśle kartę urodzenia do urzędu. Robi to sam.; Nie jesteście małżeństwem? Ojciec uznaje dziecko w urzędzie stanu cywilnego.; Zgłoś urodzenie w 21 dni, przez internet, w mObywatelu albo w urzędzie.; Dziecko dostanie akt urodzenia, PESEL i meldunek przy rodzicu.; Zgłoś dziecko do ubezpieczenia zdrowotnego i złóż wniosek o 800+.
+po: Odbierz bezpłatny odpis aktu urodzenia i sprawdź każdą literę.; Zapisz dziecko do lekarza rodzinnego.; Złóż wniosek o zasiłek macierzyński u pracodawcy albo w ZUS.; Złóż wniosek o becikowe, jeśli dochód na to pozwala.
+problem: Błąd w akcie? Poproś ten sam urząd o sprostowanie.; Minęło 21 dni? Kierownik urzędu wpisze dziecko sam i wybierze mu imię. Zmienicie je potem w 6 miesięcy.; Ojciec nie chce uznać dziecka? Ojcostwo ustala sąd rodzinny.
+dokumenty: zas-55
 przygotuj: dokument tożsamości albo dane do profilu zaufanego; imię lub imiona dziecka
 koszt: Bezpłatnie
 czas: Akt powstaje następnego dnia roboczego, jeśli urząd ma już kartę urodzenia ze szpitala.
@@ -218,7 +282,11 @@ mobywatel: Załatw sprawę > Rodzina > Zgłoś urodzenie dziecka | Potrzebna jes
 zrodlo: zglos-urodzenie-dziecka
 @ zgon | Zgłoszenie zgonu | Rodzina i stan cywilny | 0 | usc
 kto: Małżonek lub inna osoba z rodziny zmarłego albo jej pełnomocnik.
+przed: Zgon był w domu? Wezwij lekarza, który opiekował się zmarłym, a w nocy pogotowie lub nocną pomoc.; Przygotuj dowód zmarłego i swój.
 kroki: Weź od lekarza kartę zgonu.; Zgłoś zgon w urzędzie stanu cywilnego w 3 dni. Może to zrobić zakład pogrzebowy z pełnomocnictwem.; Odbierz odpis aktu zgonu. Dokup kilka, jeśli bank lub sąd będą ich chcieli.; Złóż w ZUS wniosek o zasiłek pogrzebowy.; Sprawdź, czy są długi. Na odrzucenie spadku masz 6 miesięcy.
+po: Oddaj w urzędzie dowód zmarłego. Zostanie unieważniony.; Zawiadom bank, ZUS, pracodawcę, spółdzielnię i dostawców prądu oraz telefonu.; Sprawdź, czy należy Ci się renta rodzinna albo niewypłacona emerytura.; Zajmij się spadkiem i zgłoś go w urzędzie skarbowym.
+problem: Błąd w karcie lub akcie zgonu? Zgłoś go w urzędzie, który sporządził akt.; Śmierć za granicą? Poproś konsulat o pomoc w sprowadzeniu ciała i dokumentów.
+dokumenty: ens; zas-59
 przygotuj: karta zgonu od lekarza; dowód osobisty zmarłej osoby; swój dokument tożsamości
 koszt: Bezpłatnie
 czas: Akt zgonu powstaje w dniu zgłoszenia. Dostaniesz jeden bezpłatny odpis skrócony.
@@ -228,7 +296,10 @@ online: nie
 zrodlo: https://www.gov.pl/web/gov/zglos-zgon
 @ slub | Ślub cywilny | Rodzina i stan cywilny | 1 | usc
 kto: Dwie pełnoletnie osoby, które nie są w związku małżeńskim i nie są blisko spokrewnione.
+przed: Sprawdźcie, czy ktoś z Was był już po ślubie. Rozwód musi być wpisany w akcie małżeństwa.; Cudzoziemiec przygotowuje zaświadczenie, że może zawrzeć ślub, i tłumacza, jeśli nie zna polskiego.; Zdecydujcie, jakie nazwiska będziecie nosić.
 kroki: Wybierzcie urząd i zarezerwujcie termin.; Podpiszcie razem zapewnienia, że nie ma przeszkód do ślubu.; Wpłaćcie 84 zł opłaty skarbowej.; Na ślub przyjdźcie z dowodami i dwoma pełnoletnimi świadkami.; Po zmianie nazwiska wymieńcie dowody.
+po: Odbierzcie odpis aktu małżeństwa. Jeden jest bezpłatny.; Wymieńcie dowody, a potem prawa jazdy i paszporty, jeśli zmieniło się nazwisko.; Zawiadomcie bank, pracodawcę i ZUS o nowym nazwisku.; Zgłoś małżonka do ubezpieczenia, jeśli nie pracuje.
+problem: Urzędnik odmawia ślubu? Poproś o pismo z powodem. W 14 dni możecie zapytać o to sąd rodzinny.; Potrzebujecie ślubu przed upływem miesiąca? Napiszcie prośbę do kierownika urzędu i podajcie ważny powód.
 przygotuj: dokumenty tożsamości; dowód opłaty skarbowej; zezwolenie sądu, jeśli jest potrzebne
 koszt: 84 zł, a za ślub poza urzędem na Wasze życzenie dodatkowo 1000 zł
 czas: Po miesiącu od złożenia zapewnienia. Zapewnienie jest ważne 6 miesięcy.
@@ -238,7 +309,10 @@ osobiscie: Zapewnienie podpisujecie osobiście przed kierownikiem USC.
 zrodlo: wez-slub-cywilny
 @ odpis-aktu | Odpis aktu urodzenia, małżeństwa lub zgonu | Rodzina i stan cywilny | 1 | usc
 kto: Osoba, której dotyczy akt, jej małżonek, dzieci, wnuki, rodzice, dziadkowie, rodzeństwo lub opiekun. Inne osoby muszą wykazać interes prawny.
+przed: Zapytaj instytucję, czy chce odpisu skróconego, czy zupełnego, i czy może być elektroniczny.; Sprawdź, czy masz prawo do odpisu: swojego, małżonka, rodziców, dzieci lub innej osoby, gdy masz ważny powód.
 kroki: Sprawdź, jaki odpis jest potrzebny. Skrócony zwykle wystarcza.; Zamów go przez internet albo zanieś wniosek do dowolnego urzędu stanu cywilnego.; Wpłać opłatę i odbierz odpis elektronicznie, pocztą lub na miejscu.
+po: Sprawdź daty i nazwiska od razu po odbiorze.; Schowaj odpis. Nie traci ważności, dopóki dane w akcie się nie zmienią.
+problem: @kpa; Aktu nie ma w rejestrze elektronicznym? Urząd przeniesie go i potrwa to do 10 dni roboczych.
 przygotuj: dane z aktu: imię, nazwisko, data i miejsce zdarzenia; potwierdzenie opłaty; pełnomocnictwo, jeśli działasz za kogoś
 dokumenty: odpis-aktu
 koszt: 22 zł za odpis skrócony lub wielojęzyczny, 33 zł za zupełny, 17 zł za pełnomocnictwo
@@ -248,7 +322,10 @@ online: https://www.gov.pl/web/gov/uzyskaj-odpis-aktu-stanu-cywilnego-urodzenia-
 zrodlo: uzyskaj-odpis-aktu-stanu-cywilnego-urodzenia-malzenstwa-zgonu
 @ stan-cywilny | Zaświadczenie o stanie cywilnym | Rodzina i stan cywilny | 0 | usc
 kto: Osoba, której dotyczy zaświadczenie.
+przed: Zapytaj, do czego jest potrzebne zaświadczenie. Czasem wystarczy odpis aktu urodzenia.
 kroki: Złóż wniosek przez internet albo w dowolnym urzędzie stanu cywilnego.; Wpłać opłatę.; Odbierz zaświadczenie i użyj go szybko, bo jest ważne 6 miesięcy.
+po: Oddaj zaświadczenie za granicą razem z tłumaczeniem, jeśli tego wymagają.
+problem: @kpa
 przygotuj: dokument tożsamości albo dane do profilu zaufanego; potwierdzenie opłaty
 koszt: 38 zł, przy płatności online dodatkowo 59 groszy
 czas: Od razu, jeśli akt jest w rejestrze stanu cywilnego.
@@ -257,7 +334,10 @@ online: https://www.gov.pl/web/gov/uzyskaj-zaswiadczenie-o-stanie-cywilnym
 zrodlo: uzyskaj-zaswiadczenie-o-stanie-cywilnym
 @ nazwisko-rozwod | Powrót do nazwiska po rozwodzie | Rodzina i stan cywilny | 0 | usc
 kto: Osoba rozwiedziona, która po ślubie zmieniła nazwisko.
+przed: Sprawdź datę uprawomocnienia na wyroku. Od niej liczą się 3 miesiące.
 kroki: Poczekaj, aż wyrok rozwodowy się uprawomocni.; Umów wizytę w dowolnym urzędzie stanu cywilnego przed upływem 3 miesięcy.; Wpłać 11 zł i złóż oświadczenie o powrocie do dawnego nazwiska.; Wymień dowód, a potem prawo jazdy i paszport.
+po: Odbierz odpis aktu małżeństwa z dopiskiem o nazwisku.; Zawiadom bank, pracodawcę, ZUS i lekarza rodzinnego.
+problem: Minęły 3 miesiące? Zostaje zwykła zmiana nazwiska decyzją kierownika urzędu stanu cywilnego. Trzeba podać ważny powód.; @kpa
 przygotuj: dokument tożsamości; dowód opłaty skarbowej; miejsce sporządzenia aktu małżeństwa i data uprawomocnienia się rozwodu
 koszt: 11 zł, a przed konsulem 50 EUR
 czas: Od razu.
@@ -267,7 +347,10 @@ online: nie
 zrodlo: wroc-do-nazwiska-noszonego-przed-slubem
 @ 800plus | Świadczenie 800+ | Rodzina i stan cywilny | 1 | zus
 kto: Rodzic lub opiekun dziecka, które nie ukończyło 18 lat.
+przed: Sprawdź, kto mieszka z dzieckiem na co dzień. Wniosek składa ten rodzic, a przy opiece na zmianę każde z rodziców połowę.; Upewnij się, że konto w banku należy do Ciebie.
 kroki: Przygotuj PESEL dziecka i numer konta.; Złóż wniosek w banku internetowym, na koncie eZUS albo w Emp@tii.; Sprawdź decyzję na koncie eZUS. Pieniądze przychodzą na konto w banku.; Co roku od 1 lutego złóż nowy wniosek.
+po: Zachowaj numer wniosku.; Zmieniłeś konto, adres albo sytuację rodzinną? Zgłoś to w eZUS.; Zanotuj, że następny wniosek składasz od 1 lutego. Złożony po terminie nie daje pieniędzy za poprzednie miesiące.
+problem: @zus
 przygotuj: numery PESEL swój i dzieci; adres e-mail; numer rachunku; orzeczenie sądu, jeśli opieka jest prawna lub naprzemienna
 koszt: Bezpłatnie. Dostajesz 800 zł miesięcznie na dziecko, niezależnie od dochodu.
 czas: Wypłata do 30 czerwca, jeśli kompletny wniosek złożysz w lutym, marcu lub kwietniu.
@@ -278,7 +361,11 @@ osobiscie: Papierowego wniosku nie ma.
 zrodlo: skorzystaj-z-programu-rodzina-500
 @ becikowe | Becikowe | Rodzina i stan cywilny | 1 | gmina
 kto: Rodzic lub opiekun nowo narodzonego dziecka, jeśli dochód na osobę nie przekracza 1922 zł netto miesięcznie.
+przed: Sprawdź próg dochodu. Liczy się dochód wszystkich osób w rodzinie z poprzedniego roku.; Policz, czy mama była pod opieką lekarza od 10. tygodnia ciąży.
 kroki: Weź od lekarza lub położnej zaświadczenie o opiece w ciąży.; Policz dochód na osobę w rodzinie i zbierz dokumenty.; Złóż wniosek w urzędzie lub ośrodku pomocy społecznej, zanim dziecko skończy rok.
+po: Poczekaj na decyzję lub informację o wypłacie.; Zapytaj w gminie o dodatkowe pieniądze. Niektóre gminy mają własne becikowe bez progu dochodu.
+problem: @kpa
+dokumenty: za-zyciem; zas-2
 przygotuj: zaświadczenie, że matka była pod opieką medyczną co najmniej od 10. tygodnia ciąży; numery PESEL rodziny; dane o dochodach; numer rachunku
 koszt: Bezpłatnie. Dostajesz jednorazowo 1000 zł.
 czas: Do miesiąca, a w trudniejszych sprawach do 2 miesięcy.
@@ -288,7 +375,10 @@ online: https://empatia.gov.pl/
 zrodlo: uzyskaj-becikowe
 @ kdr | Karta Dużej Rodziny | Rodzina i stan cywilny | 0 | gmina
 kto: Członek rodziny, która ma lub miała na utrzymaniu co najmniej troje dzieci.
+przed: Policz dzieci. Karta należy się rodzicom, którzy mają lub mieli na utrzymaniu co najmniej troje dzieci.
 kroki: Wypełnij wniosek dla wszystkich członków rodziny.; Złóż go przez internet, na portalu Emp@tia, albo w gminie.; Kartę zobaczysz w mObywatelu, a plastikową odbierzesz w gminie.
+po: Pokaż kartę w aplikacji mObywatel przy zakupach i przejazdach.; Sprawdź na stronie rządowej listę firm, które dają zniżki.; Dziecko kończy szkołę? Przedłuż kartę na podstawie nowego zaświadczenia.
+problem: @kpa
 przygotuj: oświadczenie o władzy rodzicielskiej; numery PESEL rodziny; zaświadczenie ze szkoły lub oświadczenie o nauce dla starszych dzieci
 koszt: Bezpłatnie. Duplikat 16 zł, plastikowa karta do posiadanej mobilnej 10 zł.
 gdzie: Urząd gminy lub ośrodek pomocy społecznej w miejscu zamieszkania.
@@ -297,9 +387,12 @@ uwaga: Rodzice mają kartę na całe życie, uczące się dzieci najdłużej do 
 zrodlo: uzyskaj-karte-duzej-rodziny
 @ dziecko-zagranica | Dziecko urodzone za granicą | Rodzina i stan cywilny | 0 | usc
 kto: Rodzic, który chce wpisać zagraniczny akt urodzenia dziecka do polskiego rejestru. Bez tego dziecko nie dostanie polskiego dowodu ani paszportu.
+przed: Sprawdź, czy choć jedno z rodziców ma obywatelstwo polskie. Wtedy dziecko też je ma od urodzenia.
 kroki: Zdobądź oryginał aktu urodzenia z kraju, w którym dziecko się urodziło.; Oddaj go do tłumacza przysięgłego. Akt na druku wielojęzycznym nie wymaga tłumaczenia.; Złóż w dowolnym urzędzie stanu cywilnego wniosek o transkrypcję. Druk dostaniesz na miejscu.; Złóż wniosek o dowód lub paszport. Numer PESEL dziecko dostanie wtedy samo.
+po: Odbierz polski odpis aktu i sprawdź polskie znaki w nazwisku.; Zgłoś dziecko do ubezpieczenia zdrowotnego i do lekarza.; Złóż wniosek o 800+, jeśli mieszkacie w Polsce.
+problem: @kpa; W zagranicznym akcie brakuje danych? Poproś razem z transkrypcją o uzupełnienie aktu.
 przygotuj: oryginał zagranicznego aktu urodzenia; tłumaczenie przysięgłe; dokument tożsamości rodzica; dowód opłaty
-dokumenty: dowod
+dokumenty: dowod; ob-potwierdzenie
 koszt: 50 zł
 gdzie: Dowolny urząd stanu cywilnego w Polsce, a za granicą polski konsulat.
 online: nie
@@ -307,7 +400,10 @@ uwaga: Zasady są takie same dla wszystkich krajów. Poza Unią akt może wymaga
 zrodlo: https://powroty.gov.pl/rejestracja-w-polsce-dziecka-urodzonego-za-granica-10056/
 @ slub-zagranica | Ślub zawarty za granicą | Rodzina i stan cywilny | 0 | usc
 kto: Małżonkowie, którzy wzięli ślub w innym kraju i chcą mieć polski akt małżeństwa, np. do zmiany nazwiska w dowodzie.
+przed: Sprawdź, czy akt ma pieczęć apostille, jeśli kraj jej wymaga. Dokumenty z Unii zwykle jej nie potrzebują.
 kroki: Zdobądź oryginał aktu małżeństwa z zagranicy.; Oddaj go do tłumacza przysięgłego. Akt na druku wielojęzycznym nie wymaga tłumaczenia.; Złóż w dowolnym urzędzie stanu cywilnego wniosek o transkrypcję.; Jeśli zmieniasz nazwisko, wymień dowód.
+po: Odbierz polski odpis aktu małżeństwa.; Zawiadom o ślubie bank, pracodawcę i urząd skarbowy, jeśli chcecie się rozliczać razem.
+problem: @kpa
 przygotuj: oryginał aktu małżeństwa; tłumaczenie przysięgłe; dokument tożsamości; dowód opłaty; oświadczenie o nazwiskach, jeśli nie ma ich w akcie
 dokumenty: dowod
 koszt: 50 zł
@@ -316,9 +412,12 @@ online: nie
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/393/text.pdf
 @ rejestracja | Rejestracja auta kupionego w Polsce | Auto i prawo jazdy | 1 | starostwo
 kto: Właściciel. Współwłaściciele powinni przyjść razem albo dać pełnomocnictwo.
+przed: Sprawdź historię auta za darmo na historiapojazdu.gov.pl. Potrzebujesz numeru rejestracyjnego, VIN i daty pierwszej rejestracji.; Upewnij się, że auto nie jest zastawione ani zajęte przez komornika.; Sprawdź, czy sprzedaje je właściciel z dowodu rejestracyjnego. Współwłaściciele podpisują umowę razem.
 kroki: Spisz umowę i odbierz dowód rejestracyjny, tablice, kluczyki i polisę OC.; Kupujesz od osoby prywatnej? Zapłać w 14 dni podatek PCC-3, czyli 2% wartości auta.; Umów wizytę w wydziale komunikacji i wypełnij wniosek o rejestrację.; Zanieś dokumenty w 30 dni od zakupu i zapłać za rejestrację. Możesz zachować dotychczasowe tablice, jeśli są zgodne z obecnym wzorem.; Dostaniesz pozwolenie czasowe na 30 dni. Możesz już jeździć.; Sprawdź w internecie, czy dowód rejestracyjny jest gotowy, i odbierz go.; Kup własne OC albo jeździj na polisie sprzedawcy do jej końca. Ona sama się nie przedłuży.
+po: Przepisz polisę OC na siebie albo wypowiedz ją i kup nową tego samego dnia.; Zachowaj umowę i potwierdzenie zapłaty PCC przez 5 lat.; Zmieniły się tablice? Podaj nowy numer w ubezpieczeniu i w aplikacji do autostrad.
+problem: @kpa; Sprzedawca nie zarejestrował auta na siebie? Zanieś wszystkie umowy po kolei, od osoby z dowodu rejestracyjnego do Ciebie.; Zgubiłeś dowód lub tablice? Poproś o wtórnik w tym samym urzędzie.
 przygotuj: umowa sprzedaży lub faktura; dowód rejestracyjny z ważnym badaniem technicznym; dotychczasowe tablice; dokument tożsamości
-dokumenty: umowa-auto; pojazd; pcc-3
+dokumenty: umowa-auto; pojazd; pcc-3; pojazd-wtornik; pojazd-tablica-bagaznik; drogomierz; cep; rz-3
 koszt: 66,50 zł za dowód rejestracyjny i znaki, 13,50 zł za pozwolenie czasowe, 80 zł za tablice samochodowe (motocyklowe 40 zł)
 termin: 30 dni od zakupu. Spóźnienie kosztuje 500 zł.
 gdzie: Starostwo powiatowe, urząd miasta na prawach powiatu, a w Warszawie urząd dzielnicy.
@@ -328,9 +427,12 @@ uwaga: Od 18 stycznia 2027 obowiązuje nowy wzór wniosku. Rozporządzenie wprow
 zrodlo: zarejestruj-pojazd
 @ wyrejestrowanie | Wyrejestrowanie pojazdu | Auto i prawo jazdy | 0 | starostwo
 kto: Właściciel pojazdu, gdy pojazd skradziono, sprzedano za granicę, zezłomowano lub trwale utracono.
+przed: Ustal powód. Auto wyrejestrujesz po oddaniu do stacji demontażu, kradzieży, wywozie za granicę albo trwałej utracie.; Auto na złom oddaj tylko do legalnej stacji. Tylko jej zaświadczenie urząd uzna.
 kroki: Zdobądź dokument z powodem, np. zaświadczenie ze stacji demontażu lub od policji.; Wypełnij wniosek i wpłać 10 zł.; Złóż wszystko w urzędzie, który zarejestrował auto.; Z decyzją wypowiedz OC i odbierz nadpłaconą składkę.
+po: Zachowaj decyzję. Będzie dowodem dla ubezpieczyciela i gminy.; Ciężarówka albo autobus? Zgłoś zmianę też do podatku od środków transportu.
+problem: @kpa
 przygotuj: dokument tożsamości; dowód wpłaty; dokument potwierdzający powód, np. zaświadczenie o demontażu
-dokumenty: pojazd
+dokumenty: pojazd; dt-1
 koszt: 10 zł
 czas: Do miesiąca, w trudniejszych sprawach do 2 miesięcy.
 gdzie: Starostwo lub urząd, który zarejestrował pojazd.
@@ -339,9 +441,12 @@ uwaga: Wyrejestrowanego auta zwykle nie da się zarejestrować ponownie. Wyjątk
 zrodlo: wyrejestruj-pojazd
 @ pcc-auto | Podatek PCC od kupna auta | Auto i prawo jazdy | 1 | us
 kto: Kupujący, jeśli kupuje od osoby prywatnej.
+przed: Sprawdź, czy podatek w ogóle jest. Nie płacisz go, gdy masz fakturę VAT albo fakturę VAT marża z komisu.; Ustal, kto płaci. Kilku kupujących odpowiada wspólnie i składa jedną deklarację z załącznikiem.
 kroki: Ustal rynkową wartość auta. Od niej liczysz podatek, nawet jeśli cena była niższa.; Wypełnij PCC-3 i oblicz 2%.; Wyślij deklarację przez e-Urząd Skarbowy albo zanieś ją do urzędu w 14 dni.; Wpłać podatek w tym samym terminie. Auto za 1000 zł lub mniej jest bez podatku.
+po: Zachowaj potwierdzenie wysłania i przelewu przez 5 lat.; Nie dostaniesz żadnej pieczątki. Do rejestracji auta nie jest już potrzebna.
+problem: @skarbowka; Minęło 14 dni? Zapłać od razu z odsetkami i złóż czynny żal razem z deklaracją.
 przygotuj: umowa sprzedaży; wartość rynkowa auta; numer PESEL lub NIP
-dokumenty: umowa-auto; pcc-3
+dokumenty: umowa-auto; pcc-3; pcc-3a; czynny-zal
 koszt: 2% wartości rynkowej rzeczy
 termin: 14 dni od zawarcia umowy, zarówno na deklarację, jak i na wpłatę.
 gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania.
@@ -350,9 +455,12 @@ uwaga: Zrób to przed wizytą w wydziale komunikacji, żeby zamknąć sprawę au
 zrodlo: zaplac-podatek-od-czynnosci-cywilnoprawnych
 @ prawo-jazdy | Pierwsze prawo jazdy (PKK) | Auto i prawo jazdy | 1 | starostwo
 kto: Osoba w odpowiednim wieku, która mieszka w Polsce co najmniej 185 dni w roku.
+przed: Sprawdź wiek. Na kategorię B kurs zaczniesz 3 miesiące przed 18. urodzinami, a z zasadami jazdy z opiekunem wcześniej.; Masz mniej niż 18 lat? Weź pisemną zgodę rodzica.
 kroki: Zrób badanie u lekarza medycyny pracy lub uprawnionego do badań kierowców.; Złóż w starostwie wniosek o PKK ze zdjęciem i orzeczeniem.; Z numerem PKK zapisz się na kurs.; Zdaj egzamin teoretyczny i praktyczny w ośrodku WORD.; Wpłać 100 zł i odbierz prawo jazdy.
+po: Przez pierwsze miesiące obowiązują Cię ostrzejsze zasady dla nowych kierowców. Sprawdź je przed jazdą.; Zmieniłeś nazwisko? Złóż wniosek o nowe prawo jazdy.
+problem: Lekarz wydał negatywne orzeczenie? W 14 dni możesz poprosić o ponowne badanie w wojewódzkim ośrodku medycyny pracy.; Oblałeś egzamin? Zapisz się na kolejny. Gdy uważasz, że był błąd egzaminatora, w 14 dni złóż skargę do marszałka województwa.; @kpa
 przygotuj: orzeczenie lekarskie; aktualne zdjęcie; dowód osobisty albo paszport; pisemna zgoda rodzica, jeśli nie masz 18 lat
-dokumenty: prawo-jazdy
+dokumenty: prawo-jazdy; cek
 koszt: 100 zł za wydanie prawa jazdy
 czas: Do 9 dni roboczych od potwierdzenia opłaty.
 gdzie: Starostwo powiatowe w miejscu zamieszkania, urząd miasta na prawach powiatu, a w Warszawie urząd dzielnicy.
@@ -361,9 +469,12 @@ uwaga: Najpierw dostajesz profil kandydata na kierowcę (PKK), z nim zapisujesz 
 zrodlo: uzyskaj-prawo-jazdy
 @ wymiana-pj | Wymiana prawa jazdy | Auto i prawo jazdy | 1 | starostwo
 kto: Kierowca, któremu zmieniły się dane, kończy się ważność albo zniszczył się dokument.
+przed: Sprawdź w dokumencie dwie daty: ważność plastiku i ważność uprawnień z tyłu karty.; Zmieniły się dane? Najpierw wymień dowód.
 kroki: Sprawdź, czy potrzebujesz badania lekarskiego. Zwykle tak, gdy kończy się ważność uprawnień.; Zrób zdjęcie i wpłać 100 zł.; Złóż wniosek w starostwie.; Odbierz nowe prawo jazdy i oddaj stare.
+po: Do czasu odbioru jeździsz na starym dokumencie, jeśli jest ważny.; Noś w telefonie aplikację mObywatel. W Polsce zastępuje plastikowe prawo jazdy.
+problem: @kpa
 przygotuj: aktualne zdjęcie; potwierdzenie opłaty; dowód osobisty albo paszport; dotychczasowe prawo jazdy; orzeczenie lekarskie, jeśli jest wymagane
-dokumenty: prawo-jazdy
+dokumenty: prawo-jazdy; cek
 koszt: 100 zł
 czas: Do miesiąca, zwykle szybciej.
 gdzie: Starostwo powiatowe, urząd miasta na prawach powiatu lub urząd dzielnicy w Warszawie.
@@ -372,7 +483,10 @@ uwaga: We wniosku zaznaczysz, czy odbierzesz dokument w urzędzie, czy pocztą.
 zrodlo: wymien-prawo-jazdy
 @ zagraniczne-pj | Wymiana zagranicznego prawa jazdy | Auto i prawo jazdy | 0 | starostwo
 kto: Osoba mieszkająca w Polsce, która ma prawo jazdy z innego kraju.
+przed: Policz, od kiedy mieszkasz w Polsce na stałe. Od tego dnia biegną terminy.
 kroki: Sprawdź, czy musisz wymienić dokument. Prawo jazdy z Unii działa do końca ważności, a spoza Unii zwykle 6 miesięcy od zamieszkania w Polsce.; Przetłumacz dokument u tłumacza przysięgłego, jeśli urząd tego wymaga.; Złóż wniosek w starostwie i wpłać 100 zł.; Poczekaj, aż urząd potwierdzi dane za granicą. Czasem trzeba też zdać egzamin teoretyczny.
+po: Oddaj zagraniczny dokument przy odbiorze polskiego. Urząd odeśle go do kraju, który go wydał.
+problem: @kpa
 przygotuj: aktualne zdjęcie; dowód osobisty, paszport lub karta pobytu; zagraniczne prawo jazdy; dokument potwierdzający adres
 dokumenty: prawo-jazdy
 koszt: 100 zł
@@ -382,7 +496,10 @@ online: nie
 zrodlo: wymien-zagraniczne-prawo-jazdy-na-polskie
 @ miedzynarodowe-pj | Międzynarodowe prawo jazdy | Auto i prawo jazdy | 0 | starostwo
 kto: Każdy, kto ma ważne polskie prawo jazdy. Można działać przez pełnomocnika.
+przed: Sprawdź, czy w ogóle go potrzebujesz. W całej Unii wystarczy polskie prawo jazdy.
 kroki: Sprawdź, którego wzoru wymaga kraj, do którego jedziesz.; Wypełnij wniosek, dołącz zdjęcie i wpłać 35 zł.; Złóż go w dowolnym starostwie i odbierz dokument.; W podróży noś też polskie prawo jazdy.
+po: Sprawdź datę ważności. Dokument działa krócej niż zwykłe prawo jazdy.
+problem: @kpa
 przygotuj: aktualne zdjęcie (dwa, jeśli chcesz oba wzory); ważne polskie prawo jazdy; potwierdzenie opłaty
 dokumenty: prawo-jazdy
 koszt: 35 zł, a za oba wzory 70 zł
@@ -393,7 +510,11 @@ uwaga: Wzór (konwencja wiedeńska albo genewska) zależy od kraju, do którego 
 zrodlo: uzyskaj-miedzynarodowe-prawo-jazdy
 @ karta-parkingowa | Karta parkingowa | Auto i prawo jazdy | 0 | orzekanie
 kto: Osoba, która ma w orzeczeniu wskazanie do karty parkingowej.
+przed: Nie masz orzeczenia albo brakuje w nim wskazania? Najpierw złóż wniosek o orzeczenie.
 kroki: Sprawdź w orzeczeniu, czy masz wskazanie do karty parkingowej.; Pobierz wniosek ze strony swojego zespołu i nie podpisuj go w domu.; Wpłać 21 zł i idź do zespołu z orzeczeniem i zdjęciem.; Odbierz kartę osobiście.
+po: Kładź kartę za przednią szybą, numerem do góry. Bez tego możesz dostać mandat.; Używaj jej tylko wtedy, gdy jedzie osoba, na którą jest wydana.; Karta traci ważność? Złóż nowy wniosek miesiąc wcześniej.
+problem: @kpa; Karta skradziona lub zgubiona? Zgłoś to w zespole i poproś o wtórnik.
+dokumenty: karta-parkingowa
 przygotuj: oryginał prawomocnego orzeczenia; aktualne zdjęcie 35 x 45 mm; dowód opłaty; wniosek, ale bez podpisu
 koszt: 21 zł
 czas: Do 30 dni zespół odpowie listem.
@@ -403,9 +524,12 @@ uwaga: Wniosku nie podpisuj w domu. Podpis składasz przy urzędniku.
 zrodlo: uzyskaj-karte-parkingowa
 @ auto-ue | Rejestracja auta sprowadzonego z Unii | Auto i prawo jazdy | 1 | starostwo
 kto: Właściciel używanego auta przywiezionego z kraju Unii, np. ze Szwecji, Niemiec, Francji, Holandii, Belgii, Danii, Włoch lub Czech. Szwajcaria, Norwegia i Wielka Brytania to już inna sprawa.
+przed: Sprawdź numer VIN i przebieg przed kupnem. Poproś sprzedawcę o oba dokumenty rejestracyjne.; Policz akcyzę. Zależy od pojemności silnika i wartości auta.; Kup ubezpieczenie na drogę. Bez niego nie wolno jechać do Polski.
 kroki: Złóż deklarację AKC-US i zapłać akcyzę. Zrób to w 14 dni od przywozu, najszybciej na puesc.gov.pl.; Zrób badanie techniczne, jeśli zagraniczne nie jest już ważne.; Oddaj umowę lub fakturę do tłumacza przysięgłego. Dowodu rejestracyjnego z Unii zwykle nie trzeba tłumaczyć.; Kup ubezpieczenie OC.; Złóż wniosek o rejestrację w starostwie, z potwierdzeniem zapłaty akcyzy.
+po: Odbierz stały dowód rejestracyjny po wezwaniu.; Zachowaj potwierdzenie akcyzy i tłumaczenia przez 5 lat.
+problem: @kpa; Urząd skarbowy kwestionuje cenę auta? Przygotuj zdjęcia uszkodzeń i wycenę rzeczoznawcy.
 przygotuj: umowa lub faktura; zagraniczny dowód rejestracyjny; potwierdzenie akcyzy albo zwolnienia; zaświadczenie o badaniu technicznym; tablice rejestracyjne albo oświadczenie o ich braku; dokument tożsamości
-dokumenty: akc-us; pojazd
+dokumenty: akc-us; pojazd; wzbo; vat-23; akcyza-auto-zwrot
 koszt: 160 zł za rejestrację, a osobno akcyza. Rejestracja to 66,50 zł za dowód i znaki, 13,50 zł za pozwolenie czasowe i 80 zł za tablice.
 czas: Pozwolenie czasowe zwykle od razu, na 30 dni.
 termin: 30 dni od przywozu auta. Spóźnienie kosztuje 500 zł.
@@ -416,7 +540,10 @@ uwaga: Wniosek o rejestrację jest jeden dla wszystkich krajów. Różnią się 
 zrodlo: https://powroty.gov.pl/niezbedne-dokumenty-9532/
 @ auto-poza-ue | Rejestracja auta sprowadzonego spoza Unii | Auto i prawo jazdy | 1 | starostwo
 kto: Właściciel używanego auta przywiezionego spoza Unii, np. z Wielkiej Brytanii (Anglii), Szwajcarii, Norwegii, USA, Kanady, Japonii, Ukrainy lub Turcji. Strefa Schengen nie ma tu znaczenia, liczy się Unia.
+przed: Zapytaj agencję celną o koszt całości, zanim kupisz auto. Podatki mogą podwoić cenę.; Sprawdź, czy auto spełnia unijne normy. Z USA często trzeba przerobić światła.
 kroki: Zgłoś auto do odprawy celnej w urzędzie celno-skarbowym albo przez agencję celną.; Zapłać cło, akcyzę i VAT. Akcyzę wykazujesz w zgłoszeniu celnym, więc nie składasz AKC-US.; Zrób badanie techniczne w Polsce.; Oddaj wszystkie obce dokumenty do tłumacza przysięgłego, także dowód rejestracyjny.; Kup ubezpieczenie OC.; Złóż wniosek o rejestrację w starostwie, z dowodem odprawy celnej.
+po: Odbierz stały dowód rejestracyjny.; Zachowaj zgłoszenie celne. Będzie potrzebne przy sprzedaży auta.
+problem: @kpa; Auto nie przeszło badania technicznego? Napraw je i wróć na badanie w tej samej stacji w 14 dni.
 przygotuj: dowód odprawy celnej; umowa lub faktura; zagraniczny dowód rejestracyjny; tłumaczenia przysięgłe; zaświadczenie o badaniu technicznym; tablice rejestracyjne albo oświadczenie o ich braku
 dokumenty: pojazd
 koszt: 160 zł za rejestrację, a osobno cło i podatki. Cło na auta osobowe to zwykle 10%, a VAT 23%. Rejestracja to 66,50 zł za dowód i znaki, 13,50 zł za pozwolenie czasowe i 80 zł za tablice.
@@ -429,7 +556,10 @@ uwaga: Auto z kierownicą po prawej stronie zarejestrujesz tylko w niektórych p
 zrodlo: https://powroty.gov.pl/procedura-rejestracji-9531/
 @ auto-przeprowadzka-ue | Przeprowadzka do Polski z autem z Unii | Auto i prawo jazdy | 0 | us
 kto: Osoba, która przeprowadza się do Polski na stałe z kraju Unii, Norwegii, Islandii, Liechtensteinu lub Szwajcarii i miała tam auto co najmniej 6 miesięcy. Dotyczy też powrotu z emigracji.
+przed: Sprawdź warunki. Auto musi być Twoje i używane przez Ciebie za granicą co najmniej 6 miesięcy przed przyjazdem.; Zbierz dowody życia za granicą: umowę najmu, rachunki, zameldowanie.
 kroki: Złóż deklarację AKC-US z tytułem zwolnienia „mienie przesiedlenia” w polu 48. Masz na to 14 dni od przywozu auta.; Złóż wniosek WZZA z dowodami, że mieszkałeś za granicą i używałeś tam auta.; Odbierz zaświadczenie o zwolnieniu z akcyzy.; Zarejestruj auto w starostwie. Zaświadczenie dołączasz zamiast dowodu zapłaty akcyzy.
+po: Nie sprzedawaj, nie pożyczaj i nie wynajmuj auta przez 12 miesięcy. Inaczej zapłacisz akcyzę.
+problem: @skarbowka
 przygotuj: zagraniczny dowód rejestracyjny; umowa kupna; polisa auta z zagranicy; umowa najmu, rachunki lub świadectwo pracy z zagranicy; dowód powrotu, np. zaświadczenie o zameldowaniu
 dokumenty: akc-us; wzza; pojazd
 koszt: 17 zł za zaświadczenie, bez akcyzy
@@ -441,7 +571,10 @@ uwaga: Przez 12 miesięcy od przywozu nie wolno auta sprzedać, wynająć ani po
 zrodlo: https://podatki.gov.pl/media/sj4bua3a/wniosek-wzza.pdf
 @ auto-przeprowadzka-poza-ue | Przeprowadzka do Polski z autem spoza Unii | Auto i prawo jazdy | 0 | celny
 kto: Osoba, która mieszkała poza Unią co najmniej 12 miesięcy, np. w Wielkiej Brytanii, USA lub Kanadzie, i miała auto co najmniej 6 miesięcy przed przeprowadzką.
+przed: Sprawdź warunki. Musisz mieszkać poza Unią co najmniej 12 miesięcy i używać auta przynajmniej 6 miesięcy przed przeprowadzką.
 kroki: Na granicy Unii zgłoś auto do tranzytu, jeśli odprawa ma być w Polsce.; Złóż w urzędzie celno-skarbowym zgłoszenie celne z prośbą o zwolnienie z cła.; Dołącz spis rzeczy w dwóch egzemplarzach i dowody pobytu za granicą.; Zarejestruj auto w starostwie z dowodem odprawy celnej.
+po: Nie sprzedawaj, nie pożyczaj i nie wynajmuj auta przez 12 miesięcy od odprawy.; Zachowaj decyzję o zwolnieniu z cła.
+problem: @skarbowka
 przygotuj: spis przywożonych rzeczy z ilością i wartością; dowód rejestracyjny na Twoje nazwisko; umowa o pracę, zaświadczenie podatkowe lub rachunki z 12 miesięcy; dowód zakupu auta
 dokumenty: pojazd
 koszt: Bez cła, jeśli spełnisz warunki. Zwolnienie z VAT i akcyzy urząd sprawdza osobno.
@@ -453,9 +586,12 @@ uwaga: Przez 12 miesięcy nie wolno auta sprzedać, wynająć ani pożyczyć bez
 zrodlo: https://powroty.gov.pl/mienie-przesiedlencze-5274/
 @ auto-nowe-ue | Nowe auto kupione w innym kraju Unii | Auto i prawo jazdy | 0 | us
 kto: Osoba, która kupiła w Unii auto mające najwyżej 6 miesięcy albo przejechane najwyżej 6000 km. Od takiego auta VAT płaci się w Polsce, także prywatnie.
+przed: Sprawdź, czy auto jest „nowe” dla podatku. Jest, gdy ma do 6 miesięcy albo przejechało najwyżej 6000 km.
 kroki: Poproś sprzedawcę o fakturę z ceną bez zagranicznego VAT.; Złóż w urzędzie skarbowym VAT-10 oraz VAT-23 z kopią faktury i zapłać 23% VAT.; Złóż AKC-US i zapłać akcyzę.; Zarejestruj auto w starostwie.
+po: Zachowaj potwierdzenia zapłaty VAT i akcyzy. Urząd komunikacji może o nie poprosić.
+problem: @skarbowka
 przygotuj: faktura; świadectwo zgodności auta (COC); numer PESEL
-dokumenty: vat-10; akc-us; pojazd
+dokumenty: vat-10; akc-us; pojazd; vat-23; wzbo
 koszt: 23% VAT od ceny auta, a do tego akcyza
 termin: 14 dni od odbioru auta.
 gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania.
@@ -465,7 +601,10 @@ uwaga: VAT-23 jest dostępny tylko jako formularz online, dlatego nie ma go w za
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2025/231/text.pdf
 @ auto-darowizna | Auto w darowiźnie | Auto i prawo jazdy | 0 | us
 kto: Osoba, która dostała auto. Od rodziców, dzieci, małżonka, rodzeństwa, dziadków lub wnuków jest bez podatku, jeśli to zgłosisz.
+przed: Ustal, do jakiej grupy należysz. Najbliższa rodzina to małżonek, dzieci, wnuki, rodzice, dziadkowie, rodzeństwo, ojczym, macocha i pasierb.
 kroki: Spiszcie umowę darowizny auta.; Zgłoś darowiznę w urzędzie skarbowym: od najbliższej rodziny na SD-Z2, od innych osób na SD-3.; Zarejestruj auto na siebie w starostwie.; Osoba, która dała auto, zawiadamia swoje starostwo i ubezpieczyciela.
+po: Przepisz polisę OC na siebie lub kup nową.; Zachowaj umowę i potwierdzenie zgłoszenia przez 5 lat.
+problem: @skarbowka; Minęło 6 miesięcy na SD-Z2? Zwolnienie przepada i trzeba zapłacić podatek. Skonsultuj to z urzędem, zanim cokolwiek podpiszesz.
 przygotuj: umowa darowizny; dowód rejestracyjny; wartość rynkowa auta; dokument tożsamości
 dokumenty: umowa-darowizny; sd-z2; sd-3; pojazd
 koszt: Zgłoszenie bezpłatne. Od obcej osoby podatek liczy urząd skarbowy. Rejestracja kosztuje tak jak przy zakupie.
@@ -477,9 +616,12 @@ uwaga: Przy darowiźnie nie płacisz PCC i nie składasz PCC-3.
 zrodlo: https://www.podatki.gov.pl/podatki-osobiste/sd/formularze-sd/
 @ auto-spadek | Auto w spadku | Auto i prawo jazdy | 0 | starostwo
 kto: Spadkobierca, który dostał auto po zmarłej osobie.
+przed: Znajdź dowód rejestracyjny, kartę pojazdu i polisę OC zmarłego.; Zapłać OC w terminie. Polisa przechodzi na spadkobierców.
 kroki: Potwierdź spadek u notariusza albo w sądzie.; Zgłoś spadek w urzędzie skarbowym: najbliższa rodzina na SD-Z2, inne osoby na SD-3.; Jeśli spadkobierców jest kilku, spiszcie, kto bierze auto.; Złóż w starostwie wniosek o rejestrację.
+po: Zawiadom ubezpieczyciela o zmianie właściciela.; Chcesz sprzedać auto? Najpierw dokończ sprawę spadku.
+problem: @kpa
 przygotuj: akt poświadczenia dziedziczenia lub postanowienie sądu; umowa o dział spadku, jeśli auto bierze jedna osoba; dowód rejestracyjny; ważne ubezpieczenie OC
-dokumenty: pojazd; sd-z2; sd-3
+dokumenty: pojazd; sd-z2; sd-3; spadek-stwierdzenie
 koszt: Tyle co zwykła rejestracja auta
 termin: 30 dni od aktu notarialnego lub prawomocnego postanowienia sądu. Spóźnienie kosztuje 500 zł.
 gdzie: Starostwo powiatowe, urząd miasta na prawach powiatu, a w Warszawie urząd dzielnicy.
@@ -488,7 +630,10 @@ uwaga: OC zmarłego jest ważne do końca umowy. Potem nie przedłuży się samo
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2024/1251/text.pdf
 @ auto-sprzedaz | Sprzedaż lub oddanie auta | Auto i prawo jazdy | 1 | starostwo
 kto: Osoba, która sprzedała auto albo dała je w darowiźnie. Wystarczy, że zgłosi to jeden ze współwłaścicieli.
+przed: Przygotuj dowód rejestracyjny, polisę OC i historię napraw.; Powiedz kupującemu o znanych wadach i wpisz je do umowy. Ochroni Cię to przed reklamacją.
 kroki: Spiszcie umowę i zachowaj swój egzemplarz.; Oddaj kupującemu dowód rejestracyjny i polisę OC.; Zawiadom starostwo o sprzedaży. Służy do tego ten sam druk co do rejestracji.; Wyślij kopię umowy ubezpieczycielowi, najlepiej w ciągu 14 dni.
+po: Zachowaj umowę przez 5 lat.; Sprzedałeś auto przed upływem pół roku od końca miesiąca zakupu i zarobiłeś? Wykaż to w PIT-36.; Odbierz zwrot składki OC, jeśli kupujący wypowie Twoją polisę.
+problem: Kupujący nie przerejestrował auta i przychodzą do Ciebie mandaty? Wyślij urzędowi lub straży kopię umowy sprzedaży.; Kupujący żąda zwrotu pieniędzy przez ukrytą wadę? Odpowiedz na piśmie i powołaj się na zapis w umowie.
 przygotuj: umowa sprzedaży lub darowizny; dane nowego właściciela
 dokumenty: umowa-auto; zbycie-pojazdu; pojazd
 koszt: Bezpłatnie
@@ -500,7 +645,10 @@ uwaga: Jeśli sprzedajesz auto przed upływem 6 miesięcy od kupna i zarabiasz n
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2024/1251/text.pdf
 @ pj-kraje | Zagraniczne prawo jazdy: zasady dla różnych krajów | Auto i prawo jazdy | 0 | starostwo
 kto: Osoba mieszkająca w Polsce co najmniej 185 dni, która ma prawo jazdy z innego kraju. Zasady zależą od tego, gdzie je wydano.
+przed: Sprawdź datę wydania i kraj na dokumencie. Od tego zależy, czy musisz go wymieniać.
 kroki: Z Unii, Szwajcarii, Norwegii, Islandii lub Liechtensteinu: jeździsz dalej, wymiana nie jest obowiązkowa.; Z Wielkiej Brytanii wydane do 31 grudnia 2020: też nie musisz wymieniać. Wydane później wymieniasz.; Z kraju, który podpisał Konwencję wiedeńską lub genewską, np. z Ukrainy lub USA: wymieniasz bez egzaminu.; Z innego kraju: zdajesz egzamin teoretyczny i dołączasz tłumaczenie prawa jazdy.; W każdym przypadku składasz ten sam wniosek o prawo jazdy.
+po: Dostaniesz polski dokument. Zagraniczny oddasz w urzędzie.
+problem: @kpa
 przygotuj: zagraniczne prawo jazdy; aktualne zdjęcie; dokument tożsamości, a u cudzoziemca także karta pobytu lub wiza; potwierdzenie opłaty; tłumaczenie przysięgłe, jeśli jest potrzebne
 dokumenty: prawo-jazdy
 koszt: 100 zł
@@ -510,9 +658,12 @@ online: nie
 zrodlo: https://powroty.gov.pl/prawo-jazdy-5285/
 @ pit-etat | Roczny PIT z etatu i zlecenia | Podatki | 1 | us
 kto: Każdy, kto w minionym roku miał dochody z pracy lub zlecenia rozliczane przez płatnika.
+przed: Zbierz wszystkie PIT-11. Każdy pracodawca wysyła osobny.; Sprawdź, czy masz ulgi: na dziecko, internet, leki, darowizny.; Zdecyduj, czy rozliczasz się sam, z małżonkiem czy jako samotny rodzic.
 kroki: Poczekaj do końca lutego na PIT-11 od pracodawcy.; Zaloguj się do usługi Twój e-PIT. Zeznanie jest już wypełnione.; Sprawdź dane i dopisz ulgi, np. na dziecko.; Wybierz organizację, której dasz 1,5% podatku.; Wyślij PIT do 30 kwietnia i wpłać podatek, jeśli wyszła dopłata.
+po: Pobierz urzędowe poświadczenie odbioru, czyli UPO. To dowód, że złożyłeś PIT.; Zwrot przyjdzie na konto w 45 dni przy zeznaniu przez internet i w 3 miesiące przy papierowym.; Trzymaj rachunki do ulg przez 5 lat.
+problem: @skarbowka; Pracodawca nie dał PIT-11? Upomnij go na piśmie i zawiadom urząd skarbowy. Rozlicz się z pasków wypłat i popraw PIT, gdy dokument przyjdzie.; Spóźniłeś się? Wyślij PIT razem z czynnym żalem.
 przygotuj: PIT-11 od każdego pracodawcy lub zleceniodawcy; numer KRS organizacji, której chcesz przekazać 1,5%; dokumenty do ulg
-dokumenty: pit-37; pit-o
+dokumenty: pit-37; pit-o; pit-2k; pit-dz; czynny-zal
 koszt: Bezpłatnie
 termin: Do 30 kwietnia roku następującego po roku podatkowym.
 gdzie: Urząd skarbowy właściwy dla miejsca zamieszkania.
@@ -521,7 +672,10 @@ online-opis: Usługa Twój e-PIT w e-Urzędzie Skarbowym ma już wypełnione dan
 zrodlo: https://www.podatki.gov.pl/podatki-osobiste/pit/informacje-podstawowe/co-jest-opodatkowane/dochody-z-pracy
 @ pit-kapitaly | PIT z giełdy i kryptowalut | Podatki | 0 | us
 kto: Osoba, która sprzedawała akcje, fundusze lub kryptowaluty.
+przed: Sprawdź, czy masz straty z poprzednich lat. Możesz je odliczyć.; Dochody od zagranicznego brokera policz sam, bo nie przyśle on PIT-8C.
 kroki: Zbierz PIT-8C i historię transakcji z giełd kryptowalut.; Policz przychód i koszty w złotych, po kursie NBP z ostatniego dnia roboczego przed transakcją.; Wypełnij PIT-38.; Wyślij go do 30 kwietnia i zapłać 19% od dochodu.
+po: Zachowaj historię transakcji i wyliczenia przez 5 lat.; Pobierz UPO.
+problem: @skarbowka
 przygotuj: PIT-8C od biura maklerskiego; historia transakcji z giełdy kryptowalut; potwierdzenia kosztów zakupu
 dokumenty: pit-38
 koszt: Bezpłatnie
@@ -532,9 +686,12 @@ uwaga: Zakupy kryptowalut wykazuje się także w roku, w którym nic nie sprzeda
 zrodlo: https://www.podatki.gov.pl/media/g5ebnm2e/broszura-do-pit-38-za-2025-r.pdf
 @ ulga-dziecko | Ulga podatkowa na dziecko | Podatki | 1 | us
 kto: Rodzic, opiekun prawny lub rodzic zastępczy, który faktycznie sprawuje opiekę.
+przed: Sprawdź, czy dziecko mieści się w warunkach. Przy jednym dziecku liczy się Wasz dochód, a przy uczącym się do 25 lat także jego zarobki.
 kroki: Ustal z drugim rodzicem, kto i ile ulgi odlicza.; Dodaj załącznik PIT/O i wpisz PESEL dziecka.; Przenieś kwotę ulgi do PIT-37 albo PIT-36.; Wyślij zeznanie do 30 kwietnia.
+po: Podatek był za mały na całą ulgę? Wpisz w PIT dodatkowy zwrot. Dostaniesz resztę do wysokości zapłaconych składek.; Zachowaj akt urodzenia i zaświadczenie ze szkoły na wypadek pytań urzędu.
+problem: @skarbowka; Drugi rodzic też odliczył całą ulgę? Ustalcie podział i jedno z Was składa korektę.
 przygotuj: numery PESEL dzieci; PIT-11
-dokumenty: pit-37; pit-o
+dokumenty: pit-37; pit-o; pit-dz
 koszt: Bezpłatnie. Na pierwsze i na drugie dziecko po 92,67 zł miesięcznie, czyli 1112,04 zł rocznie.
 termin: Razem z rocznym PIT.
 gdzie: Urząd skarbowy właściwy dla miejsca zamieszkania.
@@ -543,9 +700,12 @@ uwaga: Jeśli podatek jest za niski na całą ulgę, resztę możesz dostać jak
 zrodlo: skorzystaj-z-ulgi-podatkowej-na-dziecko
 @ darowizna | Darowizna lub spadek od najbliższej rodziny | Podatki | 1 | us
 kto: Małżonek, dzieci, wnuki, rodzice, dziadkowie, rodzeństwo, pasierb, ojczym lub macocha osoby, od której pochodzi majątek.
+przed: Policz darowizny od tej samej osoby z ostatnich 5 lat. Do pewnej kwoty nic nie zgłaszasz.; Sprawdź, czy jesteście najbliższą rodziną. Teść, zięć i synowa nie mają pełnego zwolnienia.
 kroki: Przy pieniądzach poproś o przelew na konto. Gotówka z ręki do ręki może zabrać Ci zwolnienie.; Spisz krótką umowę darowizny, jeśli to pieniądze lub rzecz.; Wypełnij SD-Z2 i wyślij go w 6 miesięcy, np. przez e-Urząd Skarbowy.; Darowiznę u notariusza zgłasza notariusz, więc Ty nic nie wysyłasz.
+po: Zachowaj potwierdzenie przelewu i zgłoszenia. Urząd może zapytać o nie po latach.
+problem: @skarbowka; Spóźniłeś się ze zgłoszeniem? Zwolnienie przepada. Wyjątkiem jest sytuacja, gdy dowiedziałeś się o spadku później i to udowodnisz.
 przygotuj: numer PESEL swój i darczyńcy lub zmarłego; opis i wartość rynkowa majątku; dowód przelewu, jeśli to pieniądze
-dokumenty: umowa-darowizny; sd-z2
+dokumenty: umowa-darowizny; sd-z2; sd-3a; sd-zp
 koszt: Bezpłatnie. Zgłoszenie w terminie daje pełne zwolnienie z podatku.
 termin: 6 miesięcy od powstania obowiązku podatkowego.
 gdzie: Urząd skarbowy wskazany w objaśnieniach do SD-Z2.
@@ -553,9 +713,12 @@ online: https://www.podatki.gov.pl/podatki-osobiste/sd/formularze-sd/
 zrodlo: zglos-otrzymanie-majatku-ze-spadku-lub-darowizny-formularz-podatkowy-sd-z2
 @ spadek-obcy | Spadek lub darowizna od dalszych osób | Podatki | 0 | us
 kto: Osoba spoza najbliższej rodziny albo ktoś, kto spóźnił się ze zgłoszeniem SD-Z2.
+przed: Policz, ile jest warte to, co dostałeś, i odejmij długi oraz koszty.
 kroki: Wypełnij SD-3 i opisz, co dostałeś i ile to jest warte.; Dołącz dokument nabycia, np. umowę lub postanowienie sądu.; Złóż wszystko w urzędzie skarbowym w miesiąc.; Poczekaj na decyzję i zapłać podatek w 14 dni.
+po: Zapłać podatek na konto z decyzji i zachowaj potwierdzenie.; Nie masz z czego zapłacić? Poproś o raty.
+problem: @skarbowka
 przygotuj: formularz SD-3; dokument potwierdzający nabycie, np. orzeczenie, testament, umowa; dokumenty o wartości majątku
-dokumenty: umowa-darowizny; sd-3
+dokumenty: umowa-darowizny; sd-3; sd-3a; raty-podatku
 koszt: Złożenie bezpłatne. Podatek oblicza urząd w decyzji.
 termin: Miesiąc od powstania obowiązku podatkowego. Podatek płacisz w 14 dni od dnia, w którym dostaniesz decyzję.
 gdzie: Urząd skarbowy, osobiście lub pocztą.
@@ -563,7 +726,10 @@ online: https://www.podatki.gov.pl/podatki-osobiste/sd/formularze-sd/
 zrodlo: zloz-zeznanie-podatkowe-o-nabyciu-rzeczy-lub-praw-majatkowych-formularz-podatkowy-sd-3
 @ opp | 1,5% podatku od emeryta lub rencisty | Podatki | 0 | us
 kto: Emeryt lub rencista, który dostał PIT-40A, nie korzysta z odliczeń i nie składa własnego zeznania.
+przed: Sprawdź, czy organizacja jest na aktualnej liście uprawnionych do 1,5%. Lista jest na stronie Narodowego Instytutu Wolności.
 kroki: Znajdź numer KRS organizacji, którą chcesz wesprzeć.; Wypełnij PIT-OP.; Złóż go do 30 kwietnia w urzędzie skarbowym albo przez Twój e-PIT.
+po: Urząd przekaże pieniądze latem. Ty nic nie dopłacasz.; Możesz podać organizacji swoje dane, żeby wiedziała, od kogo są.
+problem: Pomyliłeś numer KRS? Popraw PIT-OP do 30 kwietnia.
 przygotuj: numer KRS organizacji pożytku publicznego
 dokumenty: pit-op
 koszt: Bezpłatnie
@@ -573,9 +739,12 @@ online: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
 zrodlo: przekaz-1-podatku-jako-emeryt-lub-rencista
 @ upl | Pełnomocnik do e-deklaracji (UPL-1) | Podatki | 0 | us
 kto: Podatnik, który chce, żeby ktoś inny podpisywał za niego deklaracje elektroniczne.
+przed: Sprawdź, czy pełnomocnik ma podpis kwalifikowany lub profil zaufany.
 kroki: Ustal, kto będzie Twoim pełnomocnikiem, i weź jego NIP lub PESEL.; Wypełnij UPL-1 i podpisz go.; Złóż go w urzędzie skarbowym albo przez internet.; Chcesz odwołać pełnomocnika? Służy do tego druk OPL-1.
+po: Sprawdź w e-Urzędzie Skarbowym, czy pełnomocnictwo jest widoczne.; Powiedz pełnomocnikowi, od kiedy może wysyłać deklaracje.
+problem: @skarbowka
 przygotuj: NIP albo PESEL pełnomocnika; jego imię i nazwisko
-dokumenty: upl-1
+dokumenty: upl-1; opl-1; upl-1p; opl-1p
 koszt: Bezpłatnie
 termin: Najlepiej dzień roboczy przed wysłaniem deklaracji.
 gdzie: Urząd skarbowy właściwy dla danego podatku.
@@ -583,9 +752,12 @@ online: https://www.gov.pl/web/gov/wyznacz-pelnomocnika-do-podpisywania-elektron
 zrodlo: wyznacz-pelnomocnika-do-podpisywania-elektronicznej-deklaracji-podatkowej
 @ nieruchomosc | Podatek od nieruchomości po zakupie | Podatki | 0 | gmina
 kto: Nowy właściciel, użytkownik wieczysty lub posiadacz mieszkania, domu albo działki.
+przed: Sprawdź, do czego gmina zalicza Twoją działkę: budowlana, rolna, leśna. Od tego zależy druk.
 kroki: Przepisz z aktu notarialnego adres, numer działki i powierzchnię.; Wypełnij IN-1 z załącznikiem ZIN-1.; Złóż druki w gminie w 14 dni od zakupu.; Poczekaj na decyzję i zapłać podatek, zwykle w czterech ratach.
+po: Pilnuj terminów rat z decyzji.; Rozbudowałeś dom, sprzedałeś go albo zacząłeś w nim firmę? Złóż nową informację w 14 dni.
+problem: @kpa; Podatek za duży? Sprawdź powierzchnię w decyzji. Poddasza o niskiej wysokości liczy się w połowie albo wcale.
 przygotuj: druk IN-1; załącznik ZIN-1, a przy zwolnieniach lub współwłasności ZIN-2 i ZIN-3; akt notarialny
-dokumenty: in-1; zin-1; zin-3
+dokumenty: in-1; zin-1; zin-3; zin-2; ir-1; il-1; dn-1; zir-1; zil-1
 koszt: Złożenie bezpłatne. Wysokość podatku ustala gmina w decyzji.
 termin: 14 dni od zakupu lub innej zmiany.
 gdzie: Urząd gminy, w której leży nieruchomość: osobiście, pocztą lub przez internet.
@@ -594,9 +766,12 @@ uwaga: Nie licz podatku sam. Płacisz dopiero po decyzji gminy.
 zrodlo: zaplac-podatek-od-nieruchomosci
 @ dochody-zagranica | Praca za granicą a polski PIT | Podatki | 0 | us
 kto: Osoba, która mieszka w Polsce, a zarabiała w innym kraju. Kto przeniósł się za granicę na dobre, rozlicza w Polsce tylko polskie dochody.
+przed: Zbierz zagraniczne zaświadczenia o zarobkach i zapłaconym podatku.; Przelicz kwoty po kursie NBP z dnia roboczego przed wypłatą.
 kroki: Ustal, gdzie masz miejsce zamieszkania do podatków. Decyduje rodzina i praca albo pobyt powyżej 183 dni w roku.; Sprawdź metodę rozliczenia w umowie z tym krajem.; Wypełnij PIT-36 i dołącz PIT/ZG dla każdego kraju osobno.; Wyślij zeznanie do końca kwietnia.
+po: Zachowaj zagraniczne dokumenty przez 5 lat.; Pobierz UPO.
+problem: @skarbowka; Ten sam dochód opodatkowały dwa kraje? Poproś zagraniczny urząd o zwrot albo zapytaj Krajową Informację Skarbową.
 przygotuj: roczne zaświadczenie o zarobkach z zagranicy; dowody zapłaty podatku; PIT-11, jeśli pracowałeś też w Polsce
-dokumenty: pit-36; pit-zg
+dokumenty: pit-36; pit-zg; pit-nz
 koszt: Bezpłatnie
 termin: Do 30 kwietnia roku następującego po roku podatkowym.
 gdzie: Urząd skarbowy właściwy dla miejsca zamieszkania.
@@ -605,7 +780,10 @@ uwaga: PIT/ZG jest ten sam dla krajów Unii i spoza niej. Różni się tylko umo
 zrodlo: https://powroty.gov.pl/miejsce-zamieszkania-do-celow-podatkowych-5307/
 @ sprzedaz-mieszkania | Podatek od sprzedaży mieszkania | Podatki | 0 | us
 kto: Osoba, która sprzedała mieszkanie, dom lub działkę przed upływem 5 lat, licząc od końca roku zakupu.
+przed: Znajdź akt kupna albo dokument spadku z datą nabycia.
 kroki: Policz, czy minęło 5 lat od końca roku, w którym kupiłeś. Przy spadku liczy się data zakupu przez zmarłego.; Zbierz rachunki za remont i koszty sprzedaży.; Wypełnij PIT-39.; Jeśli wydasz pieniądze na własne mieszkanie, zaznacz ulgę mieszkaniową.
+po: Skorzystałeś z ulgi mieszkaniowej? Masz 3 lata na wydanie pieniędzy na własne mieszkanie. Zachowaj faktury i umowy.; Nie wydałeś całości? Złóż korektę i zapłać podatek z odsetkami.
+problem: @skarbowka
 przygotuj: akt sprzedaży; akt zakupu; faktury za remont; rachunek od notariusza i pośrednika
 dokumenty: pit-39
 koszt: 19% zysku ze sprzedaży
@@ -616,16 +794,22 @@ uwaga: Na wydanie pieniędzy na własne mieszkanie masz 3 lata od końca roku sp
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/592/text.pdf
 @ us-pelnomocnictwo | Pełnomocnik w urzędzie skarbowym | Podatki | 0 | us
 kto: Osoba, która chce, żeby ktoś inny załatwiał jej sprawy podatkowe, np. rodzic, dziecko lub księgowa.
+przed: Ustal, czy pełnomocnik ma działać w jednej sprawie, czy we wszystkich. Do wszystkich spraw służy pełnomocnictwo ogólne.
 kroki: Wybierz druk: PPS-1 do jednej sprawy, UPL-1 tylko do wysyłania deklaracji przez internet.; Wpisz dane swoje i pełnomocnika.; Złóż druk w urzędzie i zapłać opłatę, jeśli jest potrzebna.
+po: Zostaw kopię dla siebie i dla pełnomocnika.; Pełnomocnictwo nie jest już potrzebne? Odwołaj je drukiem OPS-1, a ogólne drukiem OPO-1.
+problem: @skarbowka
 przygotuj: PESEL lub NIP obu osób; adres pełnomocnika; opis sprawy
-dokumenty: pps-1; upl-1
+dokumenty: pps-1; upl-1; ppo-1; ops-1; opo-1; ppd-1; opd-1
 koszt: 17 zł za PPS-1, a dla najbliższej rodziny bezpłatnie. UPL-1 jest zawsze bezpłatne.
 gdzie: Urząd, który prowadzi sprawę.
 online: https://www.podatki.gov.pl/pelnomocnictwa/formularze
 zrodlo: https://www.podatki.gov.pl/pelnomocnictwa/formularze
 @ zmiana-danych-us | Zmiana adresu lub konta w urzędzie skarbowym | Podatki | 0 | us
 kto: Osoba z numerem PESEL, która nie prowadzi firmy, a zmieniła adres zamieszkania lub numer konta do zwrotu podatku.
+przed: Prowadzisz firmę? Zmiany zgłaszasz wtedy w CEIDG, a nie na ZAP-3.; Mieszkasz tam, gdzie się meldujesz? Adres z meldunku urząd dostaje sam.
 kroki: Wypełnij ZAP-3 i zaznacz, co się zmieniło.; Wyślij go przez internet, zanieś albo wyślij pocztą.
+po: Sprawdź po kilku dniach w e-Urzędzie Skarbowym, czy dane są nowe.
+problem: @skarbowka
 przygotuj: numer PESEL; nowy adres; numer konta
 dokumenty: zap-3
 koszt: Bezpłatnie
@@ -635,7 +819,10 @@ uwaga: Nowy numer konta możesz też wpisać w rocznym PIT.
 zrodlo: https://www.podatki.gov.pl/formularze-rejestracja
 @ urzad-pracy | Rejestracja w urzędzie pracy | Praca i ZUS | 1 | pup
 kto: Osoba pełnoletnia przed wiekiem emerytalnym, która nie pracuje i jest gotowa podjąć pracę.
+przed: Sprawdź, który urząd jest Twój. Decyduje adres, pod którym mieszkasz lub masz meldunek.; Policz przepracowane dni. Zasiłek dostaje zwykle osoba, która w ostatnich 18 miesiącach miała co najmniej 365 dni pracy ze składkami.
 kroki: Zbierz świadectwa pracy, dyplomy i dokument tożsamości.; Zarejestruj się przez praca.gov.pl albo w powiatowym urzędzie pracy.; Poproś o zasiłek i zgłoś rodzinę do ubezpieczenia.; Pilnuj kontaktu z urzędem i zgłoś nową pracę w 7 dni.
+po: Stawiaj się w urzędzie w wyznaczonych terminach. Opuszczona wizyta zabiera status i zasiłek.; Znalazłeś pracę? Zgłoś to w 7 dni.; Zapytaj o szkolenia, staż i dotację na firmę.
+problem: @kpa; Straciłeś status? Możesz zarejestrować się ponownie, czasem dopiero po przerwie.
 przygotuj: dokument tożsamości; dyplom lub świadectwo szkolne; wszystkie świadectwa pracy; zaświadczenia o kursach
 koszt: Bezpłatnie
 czas: Decyzja do 7 dni.
@@ -644,9 +831,12 @@ online: https://www.praca.gov.pl/
 zrodlo: zglos-sie-do-urzedu-pracy
 @ chorobowy | Zasiłek chorobowy | Praca i ZUS | 1 | zus
 kto: Osoba z ubezpieczeniem chorobowym, która ma zwolnienie lekarskie e-ZLA.
+przed: Sprawdź, czy opłacasz składkę chorobową. Na zleceniu i w firmie jest dobrowolna.; Pracujesz krótko? Na etacie prawo do zasiłku zaczyna się po 30 dniach, a przy dobrowolnej składce po 90 dniach.
 kroki: Weź od lekarza e-zwolnienie. Do pracodawcy trafi samo.; Zawiadom pracodawcę o nieobecności najpóźniej drugiego dnia.; Płaci Ci ZUS, a nie firma? Pracodawca wyśle mu dokumenty.; Prowadzisz firmę albo praca już się skończyła? Złóż wniosek ZAS-53.
+po: W czasie zwolnienia nie pracuj i bądź pod adresem, który podałeś lekarzowi. Zmianę adresu zgłoś w 3 dni.; Choroba trwa dłużej niż 182 dni? Złóż wniosek o świadczenie rehabilitacyjne co najmniej 6 tygodni przed końcem zasiłku.; Zatrudnienie się skończyło? Złóż w ZUS druk Z-10.
+problem: @zus; @zus-lekarz
 przygotuj: przy dużym pracodawcy zwykle nic, bo widzi zwolnienie w systemie; jeśli płaci ZUS, dokumenty od płatnika składek
-dokumenty: zas-53
+dokumenty: zas-53; z-10; z-3; z-3a; zas-58
 koszt: Bezpłatnie
 czas: Do 30 dni od wyjaśnienia ostatniej okoliczności.
 termin: 6 miesięcy od ostatniego dnia zwolnienia.
@@ -655,9 +845,12 @@ online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: uzyskaj-zasilek-chorobowy
 @ opiekunczy | Zasiłek opiekuńczy na chore dziecko | Praca i ZUS | 1 | zus
 kto: Ubezpieczony rodzic, który nie pracuje, bo opiekuje się chorym dzieckiem do 14 lat (z niepełnosprawnością do 18 lat).
+przed: Policz wykorzystane dni. Na zdrowe dziecko do 8 lat i chore do 14 lat masz razem 60 dni w roku.; Sprawdź, czy drugi rodzic nie może się zająć dzieckiem.
 kroki: Poproś lekarza dziecka o e-zwolnienie na opiekę.; Wypełnij wniosek Z-15A.; Oddaj go pracodawcy albo wyślij przez eZUS.
+po: Oddaj wniosek pracodawcy, a na działalności prosto do ZUS.; Pieniądze dostaniesz w terminie wypłaty albo w 30 dni od złożenia dokumentów.
+problem: @zus
 przygotuj: zwolnienie lekarskie e-ZLA; numer PESEL dziecka
-dokumenty: z-15
+dokumenty: z-15; zas-36; zdo; zas-38
 koszt: Bezpłatnie. Zasiłek wynosi 80% podstawy.
 czas: Do 30 dni od wyjaśnienia ostatniej okoliczności.
 termin: 6 miesięcy od ostatniego dnia, za który przysługuje zasiłek.
@@ -666,9 +859,12 @@ online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: uzyskaj-zasilek-opiekunczy-na-opieke-nad-chorym-dzieckiem
 @ pogrzebowy | Zasiłek pogrzebowy | Praca i ZUS | 0 | zus
 kto: Osoba, która zapłaciła za pogrzeb ubezpieczonego, emeryta lub rencisty albo członka jego rodziny.
+przed: Zbierz oryginały rachunków. Zasiłek dostaje osoba, która zapłaciła za pogrzeb.; Sprawdź, czy zmarły był ubezpieczony, pobierał emeryturę lub rentę albo był członkiem Twojej rodziny.
 kroki: Zbierz rachunki za pogrzeb i odpis aktu zgonu.; Wypełnij wniosek Z-12.; Złóż go w ZUS w 12 miesięcy od śmierci. Zakład pogrzebowy może to zrobić za Ciebie.
+po: Pieniądze przyjdą na konto w 30 dni od wyjaśnienia sprawy.; Zapytaj ZUS o niewypłaconą emeryturę zmarłego i o rentę rodzinną.
+problem: @zus
 przygotuj: wniosek Z-12; odpis aktu zgonu albo dane, z którymi ZUS pobierze go sam; rachunki za pogrzeb
-dokumenty: z-12
+dokumenty: z-12; ens; easc
 koszt: Bezpłatnie. Od 1 stycznia 2026 rodzina dostaje 7000 zł.
 czas: Do 14 dni od wyjaśnienia ostatniej okoliczności.
 termin: 12 miesięcy od dnia śmierci.
@@ -677,27 +873,36 @@ online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: uzyskaj-zasilek-pogrzebowy
 @ zus-zaswiadczenie | Zaświadczenie z ZUS | Praca i ZUS | 0 | zus
 kto: Osoba, która ma konto ubezpieczonego w ZUS.
+przed: Zapytaj, jakiego dokładnie zaświadczenia chce bank lub urząd i z jakiego dnia.
 kroki: Sprawdź na koncie eZUS, czy pobierzesz zaświadczenie od razu.; Jeśli nie, wypełnij druk US-7 i napisz, czego ma dotyczyć.; Złóż go w dowolnej placówce ZUS albo przez eZUS.
+po: Zaświadczenie z eZUS wydrukuj lub wyślij w pliku PDF. Ma podpis elektroniczny i jest ważne bez pieczątki.
+problem: Na koncie są błędne składki albo brakuje miesięcy? Złóż reklamację stanu konta.; @zus
 przygotuj: numer PESEL; okres, którego ma dotyczyć zaświadczenie
-dokumenty: us-7
+dokumenty: us-7; uru; uwz; uiu; er-13; rwn
 koszt: Bezpłatnie
 gdzie: Dowolna placówka ZUS albo pocztą.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://www.zus.pl/-/wniosek-us-7
 @ emerytura | Emerytura | Praca i ZUS | 0 | zus
 kto: Osoba, która osiągnęła wiek emerytalny lub zbliża się do niego.
+przed: Sprawdź w eZUS, ile masz składek i lat pracy. Zrób to rok przed emeryturą, żeby zdążyć uzupełnić braki.; Policz, czy opłaca się poczekać. Każdy miesiąc pracy dłużej podnosi emeryturę.; Umów się z doradcą emerytalnym w ZUS. To nic nie kosztuje.
 kroki: Umów się z doradcą emerytalnym w ZUS i zapytaj, w którym miesiącu najlepiej złożyć wniosek.; Zbierz świadectwa pracy i zaświadczenia o zarobkach.; Wypełnij wnioski EMP i ERP-6.; Złóż je najwcześniej 30 dni przed osiągnięciem wieku emerytalnego.; Sprawdź decyzję. Na odwołanie masz miesiąc.
+po: Odbierz decyzję i sprawdź w niej staż, składki i kapitał początkowy.; Chcesz dalej pracować? Zwolnij się chociaż na jeden dzień, inaczej ZUS zawiesi wypłatę. Potem możesz wrócić.; Pracowałeś po przyznaniu emerytury? Raz w roku poproś o jej doliczenie.; Złóż oświadczenie podatkowe, jeśli chcesz wyższych lub niższych zaliczek.
+problem: @zus; Brakuje papierów ze starej pracy? Szukaj w archiwach zakładowych i państwowych. Pomogą też zeznania świadków.
 przygotuj: świadectwa pracy i dokumenty o stażu; zaświadczenia o zarobkach sprzed 1999 roku; numer rachunku
-dokumenty: emp; erp-6; odwolanie-zus
+dokumenty: emp; erp-6; odwolanie-zus; emz; erp-7; erp-8; erp-9; epom; esp; ensk; ersu; erl; ezs; eswk
 koszt: Bezpłatnie
 gdzie: Oddział ZUS, osobiście lub pocztą.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://www.zus.pl/-/wniosek-zus-rp-1
 @ renta | Renta z tytułu niezdolności do pracy | Praca i ZUS | 0 | zus
 kto: Osoba z orzeczoną przez ZUS niezdolnością do pracy i odpowiednim stażem ubezpieczeniowym.
+przed: Zbierz dokumentację od wszystkich lekarzy i ze szpitali.; Poproś lekarza o zaświadczenie OL-9. Musi być wystawione najwyżej miesiąc przed złożeniem wniosku.
 kroki: Weź od lekarza zaświadczenie o stanie zdrowia OL-9, wystawione w ostatnim miesiącu.; Zbierz dokumentację medyczną i świadectwa pracy.; Wypełnij wnioski ERN i ERP-6 i złóż je w ZUS.; Przyjdź na badanie do lekarza orzecznika.; Nie zgadzasz się z orzeczeniem? Złóż sprzeciw w 14 dni.
+po: Idź na badanie do lekarza ZUS, gdy dostaniesz wezwanie. Weź nowe wyniki.; Renta na czas określony kończy się sama. Wniosek o dalszą złóż w ostatnich 3 miesiącach.; Zapytaj o rehabilitację i o orzeczenie o niepełnosprawności. To osobne sprawy.
+problem: @zus-lekarz; @zus
 przygotuj: świadectwa pracy; dokumentacja medyczna i zaświadczenie o stanie zdrowia; dokumenty o zarobkach
-dokumenty: ern; erp-6; odwolanie-zus
+dokumenty: ern; erp-6; odwolanie-zus; ol-9; ol-9a; ol-10; ol-4; ern-p; renta-socjalna
 koszt: Bezpłatnie
 czas: ZUS przyjmie wniosek od razu i wyznaczy termin badania u lekarza orzecznika.
 gdzie: ZUS w miejscu zamieszkania, osobiście lub pocztą.
@@ -705,7 +910,10 @@ online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: uzyskaj-rente-z-tytulu-niezdolnosci-do-pracy
 @ ekuz | Karta EKUZ na wyjazd | Zdrowie i ubezpieczenie | 1 | nfz
 kto: Osoba ubezpieczona w NFZ albo mająca prawo do opieki zdrowotnej w Polsce.
+przed: Sprawdź, czy masz ubezpieczenie w NFZ. Zobaczysz to na Internetowym Koncie Pacjenta.; Kup też prywatne ubezpieczenie na wyjazd. EKUZ nie opłaci transportu do Polski ani ratownictwa w górach.
 kroki: Złóż wniosek na Internetowym Koncie Pacjenta albo w aplikacji mojeIKP.; Wolisz papier? Wypełnij druk i zanieś go do dowolnego oddziału NFZ albo wyślij pocztą.; Poczekaj na kartę pocztą lub odbierz ją w oddziale.; Nie zdążyłeś? Pobierz w mojeIKP certyfikat, który zastępuje kartę.
+po: Sprawdź datę ważności na karcie. U wielu osób jest krótka.; Za granicą pokazuj ją od razu przy rejestracji u lekarza.; Zapłaciłeś mimo karty? Zachowaj rachunki i złóż w NFZ wniosek o zwrot.
+problem: @nfz; Zgubiłeś kartę w podróży? Poproś NFZ o certyfikat zastępczy, który wyśle go mailem.
 przygotuj: numer PESEL; upoważnienie, jeśli odbiera ktoś inny
 dokumenty: ekuz; cert-ekuz
 koszt: Bezpłatnie
@@ -717,7 +925,11 @@ email: tak | ekuz.praca@nfz.gov.pl | Tylko wyjazd związany z pracą i tylko z p
 zrodlo: uzyskaj-europejska-karte-ubezpieczenia-zdrowotnego-ekuz
 @ niepelnosprawnosc | Orzeczenie o stopniu niepełnosprawności | Praca i ZUS | 0 | orzekanie
 kto: Osoba, która ma więcej niż 16 lat i naruszoną sprawność organizmu.
+przed: Zbierz dokumentację medyczną z ostatnich 2 lat i zrób kopie.; Poproś lekarza o zaświadczenie dla zespołu. Jest ważne 30 dni.
 kroki: Pobierz wniosek i druk zaświadczenia ze strony swojego zespołu.; Poproś lekarza prowadzącego o wypełnienie zaświadczenia. Potem masz 3 miesiące na złożenie wniosku.; Skseruj dokumentację medyczną i złóż wszystko w zespole.; Przyjdź na posiedzenie komisji.; Nie zgadzasz się z orzeczeniem? Odwołaj się w 14 dni.
+po: Przyjdź na komisję albo odpowiedz na pismo, jeśli zespół oceni Cię bez wizyty.; Poproś o legitymację osoby z niepełnosprawnością.; Zapytaj o ulgi: karta parkingowa, ulga rehabilitacyjna, dopłaty z PFRON.
+problem: Nie zgadzasz się z orzeczeniem? Masz 14 dni na odwołanie do zespołu wojewódzkiego. Składasz je w swoim zespole.; Zespół wojewódzki też odmówił? Masz miesiąc na odwołanie do sądu pracy. Nic nie kosztuje.
+dokumenty: swiadczenie-wspierajace; swiadczenie-wspierajace-ankieta; karta-parkingowa
 przygotuj: wniosek ze strony zespołu; zaświadczenie lekarskie, ważne 3 miesiące; dokumentacja medyczna
 koszt: Bezpłatnie
 czas: Do miesiąca dostaniesz pismo z terminem posiedzenia.
@@ -728,9 +940,12 @@ uwaga: Wzory wniosku różnią się między zespołami, więc pobierz go ze stro
 zrodlo: uzyskaj-orzeczenie-o-stopniu-niepelnosprawnosci
 @ macierzynski | Zasiłek macierzyński i rodzicielski | Praca i ZUS | 1 | zus
 kto: Rodzic objęty ubezpieczeniem chorobowym, który urodził lub przyjął dziecko. Ojciec dostaje zasiłek za 2 tygodnie urlopu ojcowskiego.
+przed: Wybierz wariant. Możesz od razu wziąć cały urlop z równą wypłatą albo decydować po kawałku.; Ustal z drugim rodzicem jego 9 tygodni. Nie można ich oddać.
 kroki: Zdecyduj, czy bierzesz od razu cały rok. Wniosek w 21 dni po porodzie daje 81,5% przez cały okres.; Złóż wniosek ZAM u pracodawcy albo w ZUS, jeśli prowadzisz firmę lub pracodawca zatrudnia do 20 osób.; Dołącz zaświadczenie Z-3 od pracodawcy, a przy zleceniu Z-3a.
+po: Zapisz datę końca urlopu. O urlop wychowawczy lub krótszy etat prosisz pracodawcę 21 dni wcześniej.; Wracasz szybciej? Zawiadom pracodawcę lub ZUS na druku ZAS-23.
+problem: @zus; Pracodawca nie chce przyjąć wniosku o urlop? Nie wolno mu odmówić. Wyślij wniosek listem poleconym i zawiadom Państwową Inspekcję Pracy.
 przygotuj: numer PESEL dziecka; numer konta; zaświadczenie od pracodawcy
-dokumenty: zam
+dokumenty: zam; zas-15; zas-23; zas-26; zas-33; zas-39; urlop-rodzica
 koszt: Bezpłatnie. Zasiłek to 100% za urlop macierzyński i 70% za rodzicielski albo 81,5% przez cały czas.
 termin: 21 dni po porodzie, jeśli chcesz 81,5%. Inaczej przed każdą częścią urlopu.
 gdzie: U pracodawcy albo w dowolnej placówce ZUS.
@@ -739,9 +954,12 @@ uwaga: Przy jednym dziecku macierzyński trwa 20 tygodni, a rodzicielski 41 tygo
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/854/text.pdf
 @ rehabilitacyjne | Świadczenie rehabilitacyjne | Praca i ZUS | 0 | zus
 kto: Osoba, której kończy się zasiłek chorobowy, a leczenie może przywrócić zdolność do pracy.
+przed: Policz dni zasiłku. Trwa 182 dni, a w ciąży i przy gruźlicy 270 dni.; Zapytaj lekarza, czy widzi szansę na powrót do pracy. To warunek tego świadczenia.
 kroki: Poproś lekarza o zaświadczenie OL-9.; Poproś pracodawcę o wywiad zawodowy OL-10.; Wypełnij swoją część ZNp-7, a resztę wypełni pracodawca.; Złóż całość w ZUS i przyjdź na badanie, jeśli ZUS wezwie.
+po: Idź na badanie do lekarza ZUS lub czekaj na decyzję z dokumentów.; Świadczenie trwa najwyżej 12 miesięcy. Jeśli dalej nie możesz pracować, złóż wniosek o rentę.
+problem: @zus-lekarz; @zus
 przygotuj: zaświadczenie lekarskie OL-9; wywiad zawodowy OL-10; dokumentacja leczenia
-dokumenty: znp-7
+dokumenty: znp-7; ol-9; ol-10; ol-4
 koszt: Bezpłatnie. Przez pierwsze 3 miesiące to 90% podstawy, potem 75%, a w ciąży 100%.
 termin: Najpóźniej 6 tygodni przed końcem zasiłku chorobowego.
 gdzie: Dowolna placówka ZUS.
@@ -749,16 +967,22 @@ online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/854/text.pdf
 @ renta-rodzinna | Renta rodzinna | Praca i ZUS | 0 | zus
 kto: Dziecko do 16 lat, uczące się do 25 lat, a także wdowa, wdowiec lub rodzic osoby zmarłej, jeśli spełniają warunki wieku lub zdrowia.
+przed: Sprawdź, kto ma prawo: dzieci do 16 lat, a uczące się do 25 lat, oraz małżonek po spełnieniu warunków wieku lub opieki nad dzieckiem.; Zbierz dokumenty o pracy zmarłego, jeśli nie był jeszcze na emeryturze.
 kroki: Zbierz akt zgonu i świadectwa pracy osoby zmarłej.; Wypełnij ERR, a okresy pracy osoby zmarłej wpisz w ERP-6.; Złóż wniosek w ZUS. Zrób to jeszcze w miesiącu śmierci albo w następnym, żeby nie stracić pieniędzy.
+po: Dalej się uczysz? Co roku wyślij zaświadczenie ze szkoły.; Zgłoś ZUS, gdy zaczniesz zarabiać. Zbyt wysoki dochód zmniejsza rentę.
+problem: @zus
 przygotuj: akt zgonu; akt małżeństwa lub urodzenia; zaświadczenie ze szkoły lub uczelni; świadectwa pracy osoby zmarłej
-dokumenty: err; erp-6
+dokumenty: err; erp-6; err-kn; err-w; errd; errz; ens
 koszt: Bezpłatnie. Jedna osoba dostaje 85% świadczenia zmarłego, dwie 90%, a trzy i więcej 95%.
 gdzie: Dowolna placówka ZUS.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1533/text.pdf
 @ renta-wdowia | Renta wdowia | Praca i ZUS | 0 | zus
 kto: Wdowa od 60 lat lub wdowiec od 65 lat, kto ma prawo do własnej emerytury lub renty i do renty po małżonku.
+przed: Sprawdź warunki: wiek, wspólne życie do śmierci małżonka i brak nowego ślubu.; Poproś ZUS o wyliczenie, który wariant da więcej.
 kroki: Sprawdź w kalkulatorze na zus.pl, który wariant jest wyższy.; Wypełnij ERWD i zaznacz wariant. Możesz też zostawić wybór ZUS.; Jeśli nie masz jeszcze renty rodzinnej, dołącz wniosek ERR.
+po: Sprawdź w decyzji, które świadczenie ZUS wypłaca w całości, a które w części.; Weźmiesz nowy ślub? Od razu zawiadom ZUS.
+problem: @zus
 przygotuj: numery obu świadczeń; numer konta
 dokumenty: erwd; err
 koszt: Bezpłatnie. Dostajesz jedno świadczenie w całości i 15% drugiego, a od 1 stycznia 2027 roku 25%.
@@ -768,34 +992,46 @@ uwaga: Razem nie dostaniesz więcej niż trzy najniższe emerytury. Nowy ślub k
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1533/text.pdf
 @ kapital | Kapitał początkowy | Praca i ZUS | 0 | zus
 kto: Osoba urodzona po 1948 roku, która pracowała przed 1999 rokiem.
+przed: Zbierz świadectwa pracy, druki RP-7 i legitymacje ubezpieczeniowe sprzed 1999 roku.
 kroki: Zbierz świadectwa pracy sprzed 1999 roku. Jeśli zakładu już nie ma, ZUS podpowie, gdzie są dokumenty.; Wypełnij EKP, a okresy pracy i nauki wpisz w ERP-6.; Złóż wniosek w ZUS.
+po: Sprawdź w decyzji, czy są w niej wszystkie lata pracy i nauki.; Znalazłeś nowe dokumenty? Możesz w każdej chwili poprosić o przeliczenie.
+problem: @zus; Zakład pracy już nie istnieje? Zapytaj archiwum państwowe, gdzie są jego akta.
 przygotuj: świadectwa pracy; zaświadczenia o zarobkach; książeczka wojskowa; dyplom
-dokumenty: ekp; erp-6
+dokumenty: ekp; erp-6; erp-7; erp-8; erp-9
 koszt: Bezpłatnie
 gdzie: Dowolna placówka ZUS.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://www.zus.pl/swiadczenia/kapital-poczatkowy
 @ przeliczenie | Przeliczenie emerytury lub renty | Praca i ZUS | 0 | zus
 kto: Emeryt lub rencista, który dalej pracował albo znalazł nowe dokumenty o pracy lub zarobkach.
+przed: Porównaj decyzję z dokumentami. Szukaj brakujących lat pracy, nauki, wojska i opieki nad dziećmi.
 kroki: Zbierz nowe dokumenty.; Wypełnij ERPO i zaznacz, co ZUS ma przeliczyć.; Złóż wniosek w ZUS i poczekaj na decyzję.
+po: Nowa kwota nie może być niższa od starej, więc nic nie ryzykujesz.; Wyrównanie dostaniesz najwcześniej od miesiąca, w którym złożyłeś wniosek.
+problem: @zus
 przygotuj: numer świadczenia; nowe świadectwa pracy lub zaświadczenia o zarobkach
-dokumenty: erpo
+dokumenty: erpo; erp-7; ue-2; ezs
 koszt: Bezpłatnie
 gdzie: Dowolna placówka ZUS.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://www.zus.pl/-/wniosek-zus-er-wps-01
 @ uzupelniajace | 500+ dla osoby niesamodzielnej | Praca i ZUS | 0 | zus
 kto: Osoba, która skończyła 18 lat i nie może samodzielnie funkcjonować.
+przed: Policz swoje świadczenia. Razem nie mogą przekraczać progu, który ZUS podaje na swojej stronie.; Masz już orzeczenie o niezdolności do samodzielnej egzystencji? Weź je, wtedy nie idziesz na badanie.
 kroki: Zdobądź orzeczenie o niezdolności do samodzielnej egzystencji albo zaświadczenie OL-9 od lekarza.; Wypełnij ESUN.; Złóż wniosek w ZUS. Osoby z KRUS składają go w KRUS.
+po: Zgłaszaj ZUS każdą zmianę dochodów i pobyt w zakładzie opiekuńczym.
+problem: @zus-lekarz; @zus
 przygotuj: orzeczenie lub zaświadczenie OL-9; decyzje o innych świadczeniach; numer konta
-dokumenty: esun
+dokumenty: esun; ol-9; edp
 koszt: Bezpłatnie. Dostajesz najwyżej 500 zł miesięcznie, zależnie od innych świadczeń.
 gdzie: Dowolna placówka ZUS.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://www.zus.pl/-/wniosek-es-1
 @ rehabilitacja | Bezpłatna rehabilitacja z ZUS | Praca i ZUS | 0 | zus
 kto: Osoba ubezpieczona, która może stracić zdolność do pracy, a rehabilitacja może temu zapobiec.
+przed: Porozmawiaj z lekarzem, który Cię leczy. To on wypisuje wniosek PR-4.
 kroki: Poproś lekarza, który Cię leczy, o wypełnienie wniosku PR-4.; Uzupełnij i podpisz swoją część.; Złóż wniosek w ZUS i przyjdź na badanie.; Czekaj na zawiadomienie z miejscem i terminem.
+po: Dostaniesz zawiadomienie z miejscem i datą. Zwykle to 24 dni w ośrodku.; Nie możesz jechać? Zawiadom ZUS od razu i podaj powód.; Na czas pobytu dostaniesz zwolnienie lekarskie.
+problem: Lekarz ZUS odmówił? Zapytaj go o powód i złóż nowy wniosek, gdy stan zdrowia się zmieni.; Potrzebujesz rehabilitacji szybciej? Poproś lekarza rodzinnego o skierowanie z NFZ.
 przygotuj: wyniki badań; dokumentacja leczenia
 dokumenty: pr-4
 koszt: Bezpłatnie, razem z dojazdem, noclegiem i jedzeniem
@@ -804,16 +1040,22 @@ online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://www.zus.pl/-/wniosek-zus-pr-4
 @ zus-pelnomocnictwo | Pełnomocnik w ZUS | Praca i ZUS | 0 | zus
 kto: Osoba, która chce, żeby ktoś inny załatwiał jej sprawy w ZUS, np. dziecko za rodzica.
+przed: Ustal, do czego pełnomocnik ma mieć prawo: do jednej sprawy czy do wszystkich, także do Twojego konta w eZUS.
 kroki: Wypełnij PEL i zaznacz zakres pełnomocnictwa.; Złóż druk w ZUS albo przez konto eZUS.
+po: Pełnomocnik okazuje w ZUS swój dokument.; Nie potrzebujesz już pomocy? Odwołaj pełnomocnictwo drukiem PEL-O.
+problem: @zus
 przygotuj: PESEL obu osób; dokument tożsamości
-dokumenty: pel
+dokumenty: pel; pel-o; pel-z
 koszt: Bezpłatnie
 gdzie: Dowolna placówka ZUS.
 online: https://www.zus.pl/portal/logowanie.npi
 zrodlo: https://www.zus.pl/-/pelnomocnictwo-zus-pel
 @ lekarz-rodzinny | Wybór lekarza rodzinnego | Zdrowie i ubezpieczenie | 1 | -
 kto: Każda osoba ubezpieczona. Osobno wybierasz lekarza, pielęgniarkę i położną.
+przed: Sprawdź opinie i godziny pracy przychodni oraz to, czy przyjmuje nowych pacjentów.
 kroki: Zadzwoń do przychodni i zapytaj, czy przyjmuje nowych pacjentów.; Wypełnij deklarację wyboru lekarza, a osobno pielęgniarki i położnej.; Oddaj je w rejestracji. Ze starej przychodni nie musisz się wypisywać.
+po: Sprawdź na Internetowym Koncie Pacjenta, czy deklaracja jest widoczna.; Zmieniłeś adres lub telefon? Zaktualizuj dane w przychodni.
+problem: @nfz; Przychodnia ma komplet pacjentów? Wybierz inną. Rejonizacji nie ma.
 przygotuj: numer PESEL; dokument tożsamości
 dokumenty: poz-lekarz; poz-pielegniarka; poz-polozna
 koszt: Bezpłatnie dwa razy w roku, a każda kolejna zmiana 80 zł
@@ -825,9 +1067,12 @@ uwaga: Trzecia zmiana też jest bezpłatna, jeśli się przeprowadzasz albo przy
 zrodlo: https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/poradnik-pacjenta-lekarz-podstawowej-opieki-zdrowotnej-jak-moze-ci-pomoc,8413.html
 @ budowa | Pozwolenie na budowę domu | Dom i nieruchomości | 0 | starostwo
 kto: Inwestor, który ma prawo do działki. Można działać przez pełnomocnika.
+przed: Sprawdź, czy działka ma plan miejscowy. Bez niego najpierw poproś o warunki zabudowy.; Zapytaj o prąd, wodę i drogę. Bez dostępu do drogi publicznej nie dostaniesz pozwolenia.; Mały dom często można zgłosić bez pozwolenia. Porównaj obie drogi z projektantem.
 kroki: Sprawdź w gminie plan miejscowy. Jeśli go nie ma, złóż wniosek o warunki zabudowy.; Zamów projekt u architekta.; Złóż PB-1 z projektem i oświadczeniem PB-5.; Poczekaj na decyzję i na jej uprawomocnienie.; Przed startem robót wyślij PB-12 do nadzoru budowlanego.
+po: Poczekaj, aż decyzja stanie się ostateczna.; Zatrudnij kierownika budowy i załóż dziennik budowy.; Zawiadom nadzór budowlany o rozpoczęciu robót.; Zacznij w 3 lata, bo pozwolenie wygaśnie.; Na koniec zgłoś zakończenie budowy.
+problem: Projekt ma braki? Starostwo wyda postanowienie z terminem. Pokaż je od razu projektantowi.; Urząd przekroczył 65 dni? Złóż ponaglenie. Za zwłokę płaci karę, ale nie Tobie, tylko do budżetu.; @kpa
 przygotuj: projekt zagospodarowania działki i projekt architektoniczno-budowlany (3 egzemplarze papierowe lub elektronicznie); zaświadczenie o uprawnieniach projektanta; wymagane opinie i uzgodnienia
-dokumenty: pb-1; pb-5; pb-12
+dokumenty: pb-1; pb-5; pb-12; warunki-zabudowy; warunki-zabudowy-oswiadczenie; plan-miejscowy; pb-2a; pb-7; pb-9; mapa-p
 koszt: Bezpłatnie, jeśli dom służy tylko do mieszkania. Przy części usługowej 1 zł za m2, najwyżej 539 zł.
 czas: Do 65 dni.
 gdzie: Starostwo powiatowe lub urząd miasta na prawach powiatu, właściwe dla działki.
@@ -835,16 +1080,22 @@ online: https://e-budownictwo.gunb.gov.pl/
 zrodlo: uzyskaj-zgode-na-budowe-domu
 @ roboty | Zgłoszenie robót budowlanych | Dom i nieruchomości | 0 | starostwo
 kto: Inwestor, który planuje roboty niewymagające pozwolenia, np. garaż lub altanę objętą zgłoszeniem.
+przed: Sprawdź w starostwie, czy Twoje roboty wymagają pozwolenia, zgłoszenia, czy niczego.; Budynek jest zabytkiem albo stoi w strefie ochrony? Najpierw idź do konserwatora zabytków.
 kroki: Sprawdź, czy budowa wymaga zgłoszenia, pozwolenia, czy niczego.; Wypełnij PB-2 i oświadczenie PB-5, dołącz szkic.; Złóż je w starostwie albo przez e-budownictwo.gov.pl.; Poczekaj 21 dni. Brak sprzeciwu oznacza, że możesz zaczynać.
+po: Urząd ma 21 dni na sprzeciw. Jeśli milczy, możesz zaczynać.; Zacznij w 3 lata od daty ze zgłoszenia.; Zachowaj kopię zgłoszenia z pieczątką.
+problem: Dostałeś sprzeciw? Masz 14 dni na odwołanie do wojewody. Składasz je w starostwie.; Zrobiłeś coś bez zgłoszenia? Zadzwoń do nadzoru budowlanego i zapytaj o legalizację.
 przygotuj: opis rodzaju, zakresu i miejsca robót; planowany termin rozpoczęcia; szkice lub rysunki
-dokumenty: pb-2; pb-5
+dokumenty: pb-2; pb-5; pb-3; pb-4; pb-14; pb-18; pb-15
 gdzie: Starostwo powiatowe lub urząd miasta na prawach powiatu.
 online: https://e-budownictwo.gunb.gov.pl/
 uwaga: PB-2 nie dotyczy budowy ani przebudowy domu jednorodzinnego. Do tego służy PB-2a.
 zrodlo: https://www.gov.pl/web/gunb/wzory-wnioskow-zgloszen-i-zawiadomien
 @ wycinka | Wycinka drzewa na działce | Dom i nieruchomości | 0 | gmina
 kto: Właściciel działki albo jej posiadacz ze zgodą właściciela.
+przed: Zmierz obwód pnia na wysokości 5 cm nad ziemią. Cienkich drzew i owocowych nie trzeba zgłaszać.; Sprawdź, czy są na nim gniazda. W czasie lęgów nie wolno wycinać.
 kroki: Zmierz obwód pnia na wysokości 5 cm. Cienkie drzewa i owocowe zwykle wytniesz bez zgłoszenia.; Weź druk ze strony gminy i zgłoś zamiar wycinki.; Poczekaj na oględziny, a potem 14 dni na ewentualny sprzeciw.; Upewnij się w urzędzie, że sprzeciwu nie ma, i dopiero wtedy tnij.
+po: Poczekaj na oględziny. Urząd ma na nie 21 dni.; Potem przez 14 dni może zgłosić sprzeciw. Jeśli milczy, możesz wycinać.; Zrób to w 6 miesięcy od oględzin.
+problem: Dostałeś sprzeciw? Masz 14 dni na odwołanie. Składasz je w gminie.; Drzewo grozi zawaleniem? Zadzwoń do straży pożarnej. Zrób zdjęcia, zanim coś zostanie usunięte.
 przygotuj: gatunek i obwód pnia każdego drzewa; adres lub numer działki; mapka z zaznaczonymi drzewami; zgoda właściciela, jeśli nim nie jesteś
 koszt: Opłatę, jeśli się należy, podaje zezwolenie. Zależy od obwodu pnia na wysokości 130 cm.
 czas: Po zgłoszeniu oględziny do 21 dni, potem 14 dni na sprzeciw. Zezwolenie do 30 dni, w trudniejszych sprawach do 60.
@@ -855,7 +1106,10 @@ uwaga: Wiele gmin ma własny wzór wniosku.
 zrodlo: zglos-zamiar-wycinki-drzew-i-krzewow-lub-uzyskaj-na-nia-zezwolenie
 @ ksiega-odpis | Odpis z księgi wieczystej | Dom i nieruchomości | 1 | sad
 kto: Każdy, kto zna numer księgi.
+przed: Znajdź numer księgi. Jest w akcie notarialnym i w umowie kredytu.
 kroki: Znajdź numer księgi, np. w akcie notarialnym. Swoje księgi zobaczysz w mObywatelu.; Chcesz tylko sprawdzić treść? Zrób to za darmo w internecie.; Potrzebujesz dokumentu? Zamów odpis przez internet i wydrukuj go albo zamów wersję papierową.
+po: Sprawdź działy: II to właściciel, III to prawa innych osób, IV to hipoteki.; Kupujesz mieszkanie? Sprawdź księgę jeszcze raz w dniu podpisania umowy.
+problem: Nie znasz numeru? Zapytaj w sądzie wieczystoksięgowym albo w starostwie. Musisz podać powód.; Znalazłeś błąd we wpisie? Złóż wniosek o sprostowanie.
 przygotuj: numer księgi wieczystej
 koszt: Przeglądanie online bezpłatne. Odpis zwykły pocztą 45 zł, zupełny 90 zł.
 czas: Od razu przy okienku, pocztą do 30 dni.
@@ -865,16 +1119,23 @@ mobywatel: Księgi wieczyste > Twoje księgi | Tylko dla nieruchomości, której
 zrodlo: uzyskaj-odpis-wyciag-albo-zaswiadczenie-z-ksiegi-wieczystej
 @ ksiega-wpis | Wpis do księgi wieczystej | Dom i nieruchomości | 0 | sad
 kto: Właściciel lub inna osoba, której prawo ma być wpisane.
+przed: Zbierz oryginały albo urzędowe odpisy. Kserokopii sąd nie przyjmie.; Zapłać na konto sądu i dołącz potwierdzenie.
 kroki: Sprawdź, czy wniosku nie złożył już notariusz.; Wypełnij KW-WPIS i dołącz oryginał dokumentu.; Wpłać opłatę sądową. Jej wysokość zależy od rodzaju wpisu.; Złóż wniosek w wydziale ksiąg wieczystych.
+po: Sprawdzaj księgę w internecie. Najpierw pojawi się wzmianka, że wniosek czeka.; Dostaniesz zawiadomienie o wpisie. Sprawdź w nim każdą literę.
+problem: Referendarz oddalił wniosek? Złóż skargę w tydzień. Rozpozna ją sędzia.; @sad
 przygotuj: numer księgi wieczystej; oryginał dokumentu, który jest podstawą wpisu, np. akt notarialny; dowód opłaty sądowej
-dokumenty: kw-wpis
+dokumenty: kw-wpis; kw-zal; kw-oznaczenie; kw-wnioskodawca; kw-zadanie; kw-pelnomocnik
 gdzie: Wydział ksiąg wieczystych sądu rejonowego właściwego dla nieruchomości, osobiście lub pocztą.
 online: nie
 uwaga: Przy umowie u notariusza wniosek zwykle składa notariusz, więc nie wypełniasz go sam.
 zrodlo: https://www.gov.pl/web/sprawiedliwosc/formularze-pism-procesowych-w-postepowaniu-cywilnym
 @ mieszkaniowy | Dodatek mieszkaniowy | Dom i nieruchomości | 0 | gmina
 kto: Osoba z prawem do mieszkania lub domu, która spełnia warunki dochodu i metrażu.
+przed: Sprawdź trzy warunki: prawo do mieszkania, dochód i powierzchnię. Kalkulator ma większość gmin.
 kroki: Weź z gminy wniosek i deklarację o dochodach.; Policz dochody domowników z ostatnich 3 miesięcy.; Daj wniosek do potwierdzenia zarządcy budynku.; Złóż go w gminie i poczekaj na decyzję. Dodatek dostaniesz na 6 miesięcy, potem składasz nowy wniosek.
+po: Płać swoją część czynszu. Przy zaległościach gmina wstrzyma dodatek.; Dodatek przyznają na 6 miesięcy. Miesiąc przed końcem złóż nowy wniosek.
+problem: @kpa
+dokumenty: doplata-czynsz; doplata-czynsz-osoby; doplata-czynsz-dochody
 przygotuj: deklaracja o dochodach domowników z ostatnich 3 miesięcy; potwierdzenie zarządcy na wniosku, jeśli mieszkasz w bloku; rachunki
 koszt: Bezpłatnie
 czas: Do 30 dni.
@@ -884,7 +1145,11 @@ uwaga: Wzór wniosku ustala gmina, więc weź go z jej strony.
 zrodlo: uzyskaj-dodatek-mieszkaniowy
 @ wypis | Wypis i wyrys z ewidencji gruntów | Dom i nieruchomości | 0 | starostwo
 kto: Właściciel lub osoba z prawnym powodem uzyskania dokumentu.
+przed: Zapytaj, do czego jest potrzebny: do sądu, notariusza czy budowy. Od tego zależy rodzaj i cena.; Znajdź numer działki na geoportal.gov.pl.
 kroki: Ustal numer działki, np. na geoportal.gov.pl.; Wypełnij wniosek ze strony starostwa.; Wpłać opłatę i odbierz dokument.
+po: Sprawdź datę. Notariusz i sąd chcą zwykle wypisu z ostatnich 3 miesięcy.
+problem: @kpa
+dokumenty: wypis-egib; mapa-p
 przygotuj: numer działki i obręb; wniosek na wzorze z rozporządzenia
 koszt: 140 zł za wersję elektroniczną, 150 zł za wydruk
 czas: Termin podaje urząd.
@@ -893,9 +1158,12 @@ online: https://www.gov.pl/web/gov/uzyskaj-wypis-i-wyrys-z-ewidencji-gruntow-i-b
 zrodlo: uzyskaj-wypis-i-wyrys-z-ewidencji-gruntow-i-budynkow
 @ koniec-budowy | Zakończenie budowy domu | Dom i nieruchomości | 0 | nadzor
 kto: Inwestor, który skończył budowę i chce się wprowadzić.
+przed: Zrób pomiar geodezyjny gotowego domu.; Odbierz protokoły od elektryka, kominiarza i gazownika oraz świadectwo energetyczne.
 kroki: Zamów mapę powykonawczą u geodety.; Zbierz protokoły badań instalacji i oświadczenie kierownika budowy.; Złóż PB-16a w powiatowym nadzorze budowlanym.; Poczekaj 14 dni. Jeśli nie ma sprzeciwu, możesz się wprowadzić.; Zgłoś dom do podatku od nieruchomości na IN-1.
+po: Nadzór ma 14 dni na sprzeciw. Jeśli milczy, możesz się wprowadzić.; Poproś gminę o numer domu, jeśli go jeszcze nie masz.; Zgłoś dom do podatku od nieruchomości.; Zamelduj się i dopisz budynek do księgi wieczystej.
+problem: Nadzór zgłosił sprzeciw? Uzupełnij, czego brakuje, i złóż zawiadomienie jeszcze raz.; @kpa
 przygotuj: dziennik budowy; mapa powykonawcza; protokoły badań; oświadczenie kierownika budowy
-dokumenty: pb-16a; in-1
+dokumenty: pb-16a; in-1; pb-16; pb-17; pb-17a; pb-13
 koszt: Bezpłatnie
 czas: 14 dni na sprzeciw nadzoru.
 gdzie: Powiatowy inspektorat nadzoru budowlanego.
@@ -903,9 +1171,12 @@ online: https://e-budownictwo.gunb.gov.pl/
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/524/text.pdf
 @ firma-start | Założenie jednoosobowej firmy | Firma | 1 | -
 kto: Każda osoba pełnoletnia.
+przed: Sprawdź, czy nie wystarczy działalność nierejestrowana. Przy małych przychodach nie musisz zakładać firmy.; Wybierz kody PKD i formę podatku. Policz ją na swoich liczbach, najlepiej z księgową.; Zapytaj urząd pracy o dotację, zanim zarejestrujesz firmę. Potem jej nie dostaniesz.
 kroki: Załóż profil zaufany, jeśli go nie masz.; Wybierz nazwę, adres, kody PKD i sposób płacenia podatku.; Złóż wniosek CEIDG-1 na biznes.gov.pl. NIP i REGON dostaniesz automatycznie.; Zgłoś się do ZUS w 7 dni od startu. Na początku składki są niższe albo żadne.; Sprawdź, czy musisz płacić VAT i mieć kasę fiskalną.
+po: W 7 dni zgłoś się do ZUS. Zwykle robisz to od razu w tym samym wniosku.; Zapamiętaj ulgę na start: przez 6 miesięcy płacisz tylko składkę zdrowotną.; Zgłoś się do VAT, jeśli musisz lub chcesz.; Załóż konto w banku i prowadź księgę przychodów albo ewidencję.; Zacznij wystawiać faktury w KSeF.
+problem: Pomyłka we wpisie? Popraw ją w CEIDG. Zmiany są bezpłatne i masz na nie 7 dni.; Ktoś żąda opłaty za wpis do rejestru firm? To oszustwo. CEIDG jest zawsze darmowe.
 przygotuj: profil zaufany, e-dowód lub podpis kwalifikowany; adres firmy; kody PKD; forma opodatkowania
-dokumenty: ceidg-1; vat-r; zus-zua; zza
+dokumenty: ceidg-1; vat-r; zus-zua; zza; zfa; rg-sc
 koszt: Bezpłatnie. Uważaj na płatne „rejestry firm”, które wysyłają podobne pisma.
 czas: Najpóźniej następnego dnia roboczego po dniu wpływu wniosku.
 online: https://www.biznes.gov.pl/pl/portal/ou736
@@ -915,9 +1186,12 @@ mobywatel: Firma | Tylko dla pierwszej działalności. Wniosek podpiszesz profil
 zrodlo: https://www.biznes.gov.pl/pl/portal/ou736
 @ firma-zmiana | Zmiana, zawieszenie lub zamknięcie firmy | Firma | 0 | gmina
 kto: Przedsiębiorca wpisany do CEIDG albo jego pełnomocnik.
+przed: Zawieszasz firmę? Sprawdź, czy nie masz pracowników. Z nimi zwykle nie wolno.; Zamykasz? Zrób spis towarów i wyposażenia na ostatni dzień.
 kroki: Zaloguj się na biznes.gov.pl i otwórz swój wpis.; Wybierz zmianę, zawieszenie, wznowienie lub zamknięcie i podpisz wniosek.; Zmianę danych zgłoś w 7 dni.; Po zamknięciu rozlicz VAT i kasę fiskalną, jeśli je miałeś.
+po: W ZUS sprawdź, czy zniknęły składki. CEIDG przekazuje zmianę sam.; Byłeś w VAT? Złóż VAT-Z w 7 dni od końca działalności.; Przechowuj dokumenty firmy przez 5 lat.; Sprawdź swoje ubezpieczenie zdrowotne. Po zamknięciu działa jeszcze 30 dni.
+problem: @skarbowka
 przygotuj: numer NIP; data zmiany, zawieszenia lub zakończenia; profil zaufany
-dokumenty: ceidg-1
+dokumenty: ceidg-1; vat-z; zwpa; zus-zwua
 koszt: Bezpłatnie
 gdzie: Dowolny urząd gminy przyjmie też papierowy wniosek na nowym wzorze 3.3.
 online: https://www.biznes.gov.pl/pl/portal/ou736
@@ -925,7 +1199,10 @@ mobywatel: Firma | Zawiesisz tu i wznowisz działalność. Inne zmiany zrób na 
 zrodlo: https://pliki.biznes.gov.pl/akademia/20261016/Zmiany_w_CEIDG_najczesciej_zadawane_pytania_16_10_2026.pdf
 @ niekaralnosc | Zaświadczenie o niekaralności | Sąd i odwołania | 1 | sad
 kto: Każdy, kto potrzebuje informacji o sobie z Krajowego Rejestru Karnego.
+przed: Zapytaj, czy ma być informacja o osobie, czy o firmie, i czy może być elektroniczna.
 kroki: Zapytaj, czy wystarczy zaświadczenie elektroniczne. Jest tańsze i szybsze.; Złóż zapytanie na e-krk.ms.gov.pl albo wypełnij druk i idź do punktu KRK.; Wpłać opłatę i odbierz zaświadczenie.
+po: Elektroniczne zaświadczenie to plik XML z podpisem. Wydruk nie jest dokumentem, więc wyślij sam plik.; Jedziesz za granicę? Zapytaj w Ministerstwie Spraw Zagranicznych o apostille.
+problem: W zaświadczeniu jest skazanie, które powinno być zatarte? Napisz do Biura Informacyjnego KRK z prośbą o sprostowanie.
 przygotuj: numer PESEL i dane rodziców; cel, dla którego potrzebujesz zaświadczenia; dowód opłaty
 dokumenty: krk
 koszt: 20 zł przez internet, 30 zł na papierze
@@ -934,16 +1211,23 @@ online: https://ekrk.ms.gov.pl/
 zrodlo: https://www.gov.pl/krajowy-rejestr-karny/oplaty
 @ koszty | Zwolnienie z kosztów sądowych | Sąd i odwołania | 0 | sad
 kto: Osoba, która nie zapłaci kosztów sprawy bez uszczerbku dla utrzymania siebie i rodziny.
+przed: Policz dochody i wydatki całej rodziny. Zbierz zaświadczenia i wyciągi.
 kroki: Wypełnij oświadczenie o majątku i dochodach. Pisz prawdę, bo sąd to sprawdza.; Złóż je razem z pozwem albo w trakcie sprawy.; Możesz od razu poprosić o adwokata z urzędu.; Sąd odmówił? Masz tydzień na zażalenie.
+po: Sąd może zwolnić Cię w całości albo w części. Sprawdź to w postanowieniu.; Twoja sytuacja się poprawiła? Zawiadom o tym sąd.
+problem: Sąd odmówił? Masz tydzień na zażalenie lub skargę na referendarza. Do tego czasu nie płać.; Potrzebujesz też prawnika? W tym samym piśmie poproś o adwokata z urzędu.
 przygotuj: dane o dochodach domowników; wykaz majątku; stałe wydatki i zobowiązania; sygnatura sprawy, jeśli już trwa
-dokumenty: koszty-sadowe
+dokumenty: koszty-sadowe; adwokat-z-urzedu; prawo-pomocy; prawo-pomocy-firma
 koszt: Bezpłatnie
 gdzie: Sąd, który prowadzi lub ma prowadzić sprawę.
 online: nie
 zrodlo: https://www.gov.pl/web/sprawiedliwosc/formularze-pism-procesowych-w-postepowaniu-cywilnym
 @ pomoc-prawna | Darmowa pomoc prawna | Sąd i odwołania | 0 | starostwo
 kto: Każdy, kogo nie stać na płatną poradę, także jednoosobowy przedsiębiorca bez pracowników.
+przed: Zapisz pytania i weź wszystkie pisma z datami odbioru.
 kroki: Zapisz się przez internet albo zadzwoń do starostwa.; Weź wszystkie pisma dotyczące sprawy.; Na miejscu podpisz oświadczenie, że nie stać Cię na płatną poradę.; Trudno Ci wyjść z domu? Poproś o poradę przez telefon.
+po: Poproś o projekt pisma albo o pouczenie na kartce.; Punkt nie pójdzie za Ciebie do sądu. Jeśli tego potrzebujesz, poproś sąd o adwokata z urzędu.
+problem: Długo się czeka? Zadzwoń do innego punktu w powiecie. Możesz iść do dowolnego.; Masz mało dni na odpowiedź? Powiedz to przy zapisie.
+dokumenty: adwokat-z-urzedu
 przygotuj: dokument tożsamości; dokumenty dotyczące problemu, jeśli je masz
 koszt: Bezpłatnie
 czas: Ten sam dzień lub kilka najbliższych dni.
@@ -951,7 +1235,10 @@ online: https://zapisy-np.ms.gov.pl/
 zrodlo: skorzystaj-z-darmowej-pomocy-prawnej
 @ informacja-publiczna | Wniosek o informację publiczną | Sąd i odwołania | 0 | -
 kto: Każdy. Nie musisz podawać powodu ani pokazywać dokumentów.
+przed: Zapytaj o konkretne dokumenty i daty. Na ogólne pytanie dostaniesz ogólną odpowiedź.
 kroki: Napisz, o co dokładnie pytasz i jak chcesz dostać odpowiedź.; Wyślij wniosek e-mailem do instytucji, która ma te dane.; Poczekaj 14 dni. Gdy instytucja milczy, możesz złożyć skargę do sądu administracyjnego.
+po: Odpowiedź powinna przyjść w 14 dni. Urząd może wydłużyć to najwyżej do 2 miesięcy, ale musi Cię o tym zawiadomić.
+problem: Dostałeś odmowę w formie decyzji? Masz 14 dni na odwołanie.; Urząd milczy? Złóż skargę na bezczynność do sądu administracyjnego. Ponaglenie nie jest tu potrzebne.
 przygotuj: dokładne pytanie; sposób, w jaki chcesz dostać odpowiedź
 dokumenty: wniosek-informacja
 koszt: Zwykle bezpłatnie
@@ -963,9 +1250,12 @@ email: opis | | Tak. To jedna z nielicznych spraw, które załatwisz zwykłym ma
 zrodlo: uzyskaj-informacje-publiczna
 @ komornik | Odzyskanie długu przez komornika | Sąd i odwołania | 0 | sad
 kto: Osoba, która ma wyrok lub nakaz zapłaty, a dłużnik dalej nie płaci.
+przed: Sprawdź, czy wyrok ma klauzulę wykonalności. Bez niej komornik nic nie zrobi.; Zbierz, co wiesz o majątku dłużnika: praca, konto, auto, mieszkanie.
 kroki: Poproś sąd o klauzulę wykonalności, jeśli nie ma jej na wyroku.; Wybierz komornika działającego przy sądzie rejonowym dłużnika albo w tej samej apelacji.; Wypełnij wniosek i dołącz oryginał wyroku z klauzulą.; Zanieś go do kancelarii albo wyślij listem poleconym.
+po: Odpowiadaj na pisma komornika. Możesz dopisywać nowe tropy.; Pieniądze przyjdą na konto, które podałeś we wniosku.
+problem: Komornik niczego nie znalazł? Umorzy sprawę. Możesz wrócić do niej, gdy dłużnik zacznie zarabiać.; Komornik zwleka lub robi błędy? Złóż skargę do sądu w tydzień.; Zajęto Twoje rzeczy, choć dług nie jest Twój? Najpierw napisz do wierzyciela, a potem w miesiąc złóż pozew o ich zwolnienie.
 przygotuj: oryginał wyroku lub nakazu z klauzulą wykonalności; adres dłużnika; numer konta; informacje o majątku dłużnika
-dokumenty: wezwanie-zaplata; pozew-zaplata; egzekucja
+dokumenty: wezwanie-zaplata; pozew-zaplata; egzekucja; skarga-komornik
 koszt: Zwykle płaci dłużnik. Komornik może poprosić o zaliczkę na wydatki.
 gdzie: Kancelaria komornika. Listę mają sądy rejonowe.
 online: nie
@@ -973,9 +1263,12 @@ uwaga: Jeśli wybierasz komornika spoza rejonu dłużnika, dołącz oświadczeni
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2018/2307/text.pdf
 @ zwrot-zakupow | Zwrot zakupów z internetu | Zakupy i umowy | 1 | -
 kto: Osoba, która kupiła coś od firmy przez internet, telefon albo u akwizytora i się rozmyśliła. Nie musisz podawać powodu.
+przed: Policz 14 dni od odebrania paczki. Liczy się dzień wysłania oświadczenia.; Sprawdź wyjątki: rzeczy na zamówienie, żywność, otwarte płyty i kosmetyki.
 kroki: Wypełnij odstąpienie od umowy i wyślij je sprzedawcy, najlepiej e-mailem.; Odeślij rzecz w ciągu 14 dni od wysłania pisma.; Sprzedawca oddaje pieniądze w ciągu 14 dni, razem z najtańszą dostawą. Może poczekać, aż dostanie paczkę.
+po: Odeślij rzecz w 14 dni od oświadczenia. Zachowaj numer nadania.; Sklep oddaje cenę i najtańszą dostawę w 14 dni. Może poczekać, aż dostanie paczkę lub dowód wysłania.
+problem: @firma
 przygotuj: numer zamówienia; adres e-mail sklepu; dowód wysłania pisma
-dokumenty: odstapienie
+dokumenty: odstapienie; wezwanie-zaplata; pozew-zaplata
 koszt: Bezpłatnie. Zwykle płacisz tylko za odesłanie paczki.
 termin: 14 dni od odebrania paczki.
 gdzie: Prosto do sprzedawcy, listem lub e-mailem.
@@ -986,9 +1279,12 @@ uwaga: Nie zwrócisz m.in. rzeczy robionych na zamówienie, szybko psujących si
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf
 @ ubezpieczenie-dobrowolne | Dobrowolne ubezpieczenie zdrowotne | Zdrowie i ubezpieczenie | 1 | nfz
 kto: Osoba, która mieszka w Polsce i nie ma ubezpieczenia z pracy, firmy, urzędu pracy, studiów ani od rodziny.
+przed: Sprawdź, czy nie możesz ubezpieczyć się taniej: przy małżonku, przez urząd pracy albo uczelnię.; Policz przerwę w ubezpieczeniu. Po dłuższej płaci się opłatę dodatkową.
 kroki: Wypełnij wniosek do NFZ w dwóch egzemplarzach.; Złóż go w swoim oddziale wojewódzkim NFZ i podpisz umowę.; Zgłoś się w ZUS na druku ZUS ZZA, a rodzinę na druku ZUS ZCNA.; Co miesiąc składaj deklarację ZUS DRA i płać składkę.
+po: Podpisz umowę z NFZ i w 7 dni zgłoś się do ZUS drukiem ZUS ZZA.; Płać składkę do 20. dnia każdego miesiąca.; Znalazłeś pracę? Wypowiedz umowę i wyrejestruj się.
+problem: @nfz; Zapomniałeś o składce? Zapłać od razu. Po miesiącu zaległości umowa wygasa.
 przygotuj: dowód osobisty lub paszport; dokument ostatniego ubezpieczenia, np. świadectwo pracy; potwierdzenie opłaty dodatkowej, jeśli ją płacisz
-dokumenty: wduz; zza; zcna
+dokumenty: wduz; zza; zcna; zus-zwua
 koszt: 844,77 zł składki miesięcznie. Tyle wynosi najniższa składka do grudnia 2026. Przy przerwie dłuższej niż 3 miesiące dochodzi jednorazowa opłata od 1877,26 zł. Studenci spoza Unii płacą 55,80 zł miesięcznie.
 czas: Ochrona działa najwcześniej od dnia złożenia wniosku.
 termin: Składkę płacisz do 20. dnia następnego miesiąca.
@@ -999,9 +1295,12 @@ uwaga: Umowa wygasa po miesiącu niepłacenia składek. Opłatę dodatkową NFZ 
 zrodlo: https://www.nfz.gov.pl/dla-pacjenta/zalatw-sprawe-krok-po-kroku/jak-ubezpieczyc-sie-dobrowolnie
 @ ubezpieczenie-rodzina | Zgłoszenie dziecka lub małżonka do ubezpieczenia | Zdrowie i ubezpieczenie | 1 | zus
 kto: Osoba ubezpieczona, której dziecko, małżonek lub rodzic nie ma własnego ubezpieczenia. Dziecko zgłosisz do 18 lat, a gdy się uczy, do 26 lat.
+przed: Sprawdź, czy dana osoba nie ma własnego ubezpieczenia. Osoba, która pracuje, ma swoje.
 kroki: Podaj pracodawcy dane bliskich. To on wysyła zgłoszenie do ZUS.; Masz firmę albo ubezpieczasz się dobrowolnie? Złóż druk ZUS ZCNA sam.; Po zmianie pracy zgłoś rodzinę od nowa.; Gdy bliski zacznie pracować, wyrejestruj go tym samym drukiem.
+po: Zapytaj pracodawcę o kopię zgłoszenia ZCNA.; Sprawdź po kilku dniach w rejestracji lub na IKP, czy system widzi ubezpieczenie.; Dziecko skończyło 18 lat i się uczy? Przynieś zaświadczenie. Ochrona trwa najwyżej do 26 lat.
+problem: Pracodawca nie zgłosił rodziny? Upomnij go na piśmie. Ma na to 7 dni.; @nfz
 przygotuj: PESEL bliskich; adres, jeśli mieszkają gdzie indziej; orzeczenie o niepełnosprawności, jeśli je mają
-dokumenty: zcna
+dokumenty: zcna; uwz
 koszt: Bezpłatnie
 termin: 7 dni, np. od narodzin dziecka lub zmiany pracy.
 gdzie: U pracodawcy. Jeśli sam płacisz składki, w dowolnej placówce ZUS.
@@ -1011,7 +1310,10 @@ uwaga: Rodzica lub dziadka zgłosisz tylko wtedy, gdy mieszkacie i gospodarujeci
 zrodlo: https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/e-wus/co-zrobic-gdy-ewus-wyswietli-nas-na-czerwono/
 @ ubezpieczenie-emeryt | Ubezpieczenie rodziny emeryta lub rencisty | Zdrowie i ubezpieczenie | 0 | zus
 kto: Osoba z emeryturą lub rentą z ZUS, której małżonek, dziecko lub wnuk nie ma ubezpieczenia.
+przed: Sprawdź, czy małżonek lub wnuk nie ma innego ubezpieczenia.
 kroki: Wypełnij druk EUZ i wpisz do trzech bliskich.; Złóż go w ZUS.; Gdy bliski zacznie pracować, wyrejestruj go tym samym drukiem.
+po: Sprawdź na IKP, czy zgłoszenie działa.; Zawiadom ZUS, gdy ta osoba zacznie pracę.
+problem: @zus
 przygotuj: numer świadczenia z decyzji ZUS; PESEL bliskich
 dokumenty: euz
 koszt: Bezpłatnie
@@ -1023,7 +1325,11 @@ uwaga: Druk EUZ zastąpił dawny ZUS Rp-13.
 zrodlo: https://www.zus.pl/-/zgloszenie-zus-rp-1
 @ brak-potwierdzenia | Przychodnia nie widzi mojego ubezpieczenia | Zdrowie i ubezpieczenie | 0 | nfz
 kto: Osoba, której system eWUŚ pokazał się na czerwono, chociaż ma prawo do leczenia.
+przed: Sprawdź na Internetowym Koncie Pacjenta, od kiedy nie masz ubezpieczenia.
 kroki: Podpisz w rejestracji oświadczenie, że masz ubezpieczenie. Lekarz musi Cię wtedy przyjąć.; Możesz też pokazać dokument, np. zaświadczenie od pracodawcy.; Zapytaj pracodawcę, czy zgłosił Ciebie i rodzinę.; Jeśli to nie pomoże, wyjaśnij sprawę w NFZ.
+po: Wyjaśnij przyczynę w pracy, na uczelni albo w ZUS i popraw ją.; Donieś potwierdzenie do przychodni, jeśli o to poprosi.
+problem: Dostałeś rachunek za leczenie? Pokaż dowód ubezpieczenia w 14 dni od wizyty, a po pobycie w szpitalu w 7 dni od wyjścia. Później też go pokaż i poproś o anulowanie rachunku.; NFZ chce zwrotu pieniędzy? Dostaniesz decyzję z pouczeniem, jak się odwołać.
+dokumenty: prawo-do-leczenia; prawo-do-leczenia-dziecko; uwz
 przygotuj: dokument tożsamości; dokument ubezpieczenia, jeśli go masz
 koszt: Bezpłatnie
 czas: Od razu, na podstawie oświadczenia.
@@ -1034,7 +1340,10 @@ uwaga: Podpisz oświadczenie tylko wtedy, gdy masz prawo do leczenia. Inaczej za
 zrodlo: https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/e-wus/co-zrobic-gdy-ewus-wyswietli-nas-na-czerwono/
 @ ubezpieczenie-po-pracy | Ubezpieczenie zdrowotne po końcu pracy | Zdrowie i ubezpieczenie | 1 | pup
 kto: Osoba, której skończyła się umowa, która zamknęła firmę albo jest na urlopie bezpłatnym.
+przed: Zanotuj ostatni dzień pracy. Ubezpieczenie działa jeszcze 30 dni.; Zapytaj małżonka lub rodzica, czy może Cię zgłosić.
 kroki: Zarejestruj się w urzędzie pracy. Wtedy urząd opłaca Twoją składkę.; Zamiast tego może Cię zgłosić małżonek albo rodzic, jeśli się uczysz i nie masz 26 lat.; Nie pasuje żadna z tych dróg? Podpisz umowę dobrowolną z NFZ.
+po: Sprawdź na IKP, czy nowe ubezpieczenie już działa.; Znalazłeś pracę? Pracodawca zgłosi Cię sam.
+problem: @nfz
 przygotuj: świadectwo pracy; dokument tożsamości
 dokumenty: zcna; wduz
 koszt: Bezpłatnie, a umowa dobrowolna z NFZ jest płatna.
@@ -1045,7 +1354,10 @@ online-opis: Zarejestrujesz się przez internet z profilem zaufanym.
 zrodlo: https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/
 @ leczenie-bez-ubezpieczenia | Leczenie bez ubezpieczenia przy niskich dochodach | Zdrowie i ubezpieczenie | 0 | gmina
 kto: Osoba bez ubezpieczenia, której dochód mieści się w progu pomocy społecznej.
+przed: Sprawdź, czy naprawdę nie masz ubezpieczenia. Dzieci i kobiety w ciąży leczą się bezpłatnie zawsze.
 kroki: Zgłoś się do ośrodka pomocy społecznej w swojej gminie.; Złóż wniosek o decyzję, że masz prawo do leczenia.; Pracownik socjalny przyjdzie na wywiad.; Z decyzją idź do lekarza.
+po: Decyzja działa 90 dni od złożenia wniosku. Po tym czasie możesz poprosić o nową.; W tym czasie zarejestruj się w urzędzie pracy. To rozwiązanie na dłużej.
+problem: @kpa
 przygotuj: dokument tożsamości; dokumenty o dochodach rodziny
 koszt: Bezpłatnie
 czas: Decyzja działa 90 dni od złożenia wniosku. Potem możesz złożyć kolejny.
@@ -1055,7 +1367,10 @@ uwaga: W nagłym wypadku wniosek może złożyć szpital. Dzieci do 18 lat i kob
 zrodlo: https://www.nfz.gov.pl/dla-pacjenta/ubezpieczenia-w-nfz/
 @ ubezpieczenie-student | Ubezpieczenie zdrowotne studenta | Zdrowie i ubezpieczenie | 0 | -
 kto: Student, którego nie ubezpiecza praca. Do 26 lat zgłasza Cię rodzic, a potem uczelnia.
+przed: Zapytaj rodziców, czy jesteś zgłoszony u jednego z nich. To najprostsza droga do 26 lat.
 kroki: Nie masz 26 lat? Poproś rodzica, żeby zgłosił Cię u swojego pracodawcy.; Masz 26 lat albo rodzice nie mają ubezpieczenia? Złóż wniosek w dziekanacie.; Po pracy na etacie, np. wakacyjnej, zgłoszenie trzeba powtórzyć.
+po: Znalazłeś pracę lub przerwałeś studia? Zawiadom uczelnię i rodziców.; Zacząłeś zlecenie jako uczeń lub student do 26 lat? Zlecenie zwykle nie daje ubezpieczenia, więc zostajesz przy rodzicu.
+problem: @nfz
 przygotuj: legitymacja studencka; PESEL
 dokumenty: zcna
 koszt: Bezpłatnie
@@ -1066,7 +1381,10 @@ uwaga: Uczelnia nie zgłasza Cię sama z siebie, trzeba złożyć wniosek. Stude
 zrodlo: https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/poradnik-pacjenta-studencie-pamietaj-o-ubezpieczeniu,8478.html
 @ leczenie-za-granica | Rachunek za leczenie za granicą | Zdrowie i ubezpieczenie | 1 | -
 kto: Osoba ubezpieczona w Polsce, która zachorowała w Unii, Norwegii, Islandii, Liechtensteinie, Szwajcarii lub Wielkiej Brytanii.
+przed: Sprawdź, czy miałeś EKUZ i czy leczenie było w publicznej placówce.; Zapytaj też prywatnego ubezpieczyciela. Czasem zapłaci więcej i szybciej.
 kroki: Nie miałeś karty EKUZ? Poproś NFZ o certyfikat z datą wsteczną i wyślij go placówce. Może anulować rachunek.; Jeśli placówka odmówi, zapłać rachunek.; Wyślij wniosek o zwrot z rachunkami i potwierdzeniem zapłaty.
+po: NFZ zapyta zagraniczną kasę o stawki, dlatego sprawa trwa miesiącami.; Pieniądze przyjdą na konto w złotych.
+problem: @kpa; Rachunek jest wciąż nieopłacony? Nie czekaj, wyślij go do NFZ i zawiadom placówkę, że masz polskie ubezpieczenie.
 przygotuj: oryginały rachunków; potwierdzenia zapłaty; kopie recept; numer konta
 dokumenty: zwrot-leczenia; cert-ekuz; ekuz
 koszt: Bezpłatnie
@@ -1078,7 +1396,10 @@ uwaga: Dostaniesz zwrot według zasad kraju, w którym się leczyłeś. Część
 zrodlo: https://www.nfz.gov.pl/dla-pacjenta/nasze-zdrowie-w-ue/zwrot-kosztow-leczenia-w-panstwach-ueefta-
 @ sanatorium | Sanatorium z NFZ | Zdrowie i ubezpieczenie | 1 | nfz
 kto: Osoba ubezpieczona, której lekarz zaleci leczenie w uzdrowisku.
+przed: Porozmawiaj z lekarzem, czy leczenie uzdrowiskowe Ci nie zaszkodzi.; Od ostatniego pobytu powinno minąć 12 miesięcy.
 kroki: Poproś lekarza, który leczy na NFZ, o e-skierowanie do sanatorium.; NFZ sprawdzi skierowanie i wpisze Cię na listę oczekujących.; Termin i miejsce przyjdą na Internetowe Konto Pacjenta i pocztą.
+po: Sprawdzaj numer w kolejce na stronie NFZ.; Dostaniesz potwierdzone skierowanie co najmniej 14 dni przed wyjazdem.; Weź pieniądze na opłatę za pokój i wyżywienie oraz opłatę uzdrowiskową. Etatowiec bierze urlop.; Po powrocie oddaj kartę leczenia swojemu lekarzowi.
+problem: Nie możesz jechać? Zwróć skierowanie do NFZ i podaj ważny powód. Bez niego spadniesz na koniec kolejki.; NFZ nie potwierdził skierowania? Od tej decyzji nie ma odwołania, ale lekarz może wystawić nowe.
 przygotuj: PESEL; wyniki badań dla lekarza
 koszt: Leczenie jest bezpłatne. Za pokój i wyżywienie płacisz od 10,60 zł do 40,90 zł dziennie, zależnie od pokoju i pory roku.
 czas: Zależy od kolejki w Twoim oddziale NFZ.
@@ -1089,9 +1410,12 @@ uwaga: Kolejne skierowanie dostaniesz najwcześniej po 12 miesiącach od poprzed
 zrodlo: https://www.nfz.gov.pl/dla-pacjenta/leczenie-uzdrowiskowe1/
 @ faktura-firma | Faktura dla firmy w KSeF | Firma | 1 | us
 kto: Każdy, kto sprzedaje innej firmie. Od 1 stycznia 2027 także najmniejsze firmy do 10 000 zł sprzedaży na fakturach miesięcznie.
+przed: Sprawdź NIP klienta na białej liście podatników.; Ustal, od kiedy musisz używać KSeF. Zależy to od Twojej sprzedaży.
 kroki: Zaloguj się do bezpłatnej Aplikacji Podatnika KSeF profilem zaufanym albo mObywatelem.; Wybierz wystawienie faktury i wpisz NIP klienta. System pobierze jego dane.; Uzupełnij pozycje i wyślij. Faktura jest ważna, gdy dostanie numer KSeF.; Klient z NIP zobaczy ją w swoim KSeF. Niczego nie drukujesz.
+po: Wyślij klientowi numer faktury z KSeF.; Zaksięguj ją i wpisz do JPK.; Pilnuj terminu płatności.
+problem: Pomyłka w danych lub kwocie? Wystaw fakturę korygującą. W KSeF nie skasujesz faktury.; KSeF nie działa? Wystaw fakturę w trybie awaryjnym i prześlij ją po naprawie.
 przygotuj: swój NIP; NIP klienta; nazwy, ilości i ceny; stawka VAT lub podstawa zwolnienia
-dokumenty: proforma; zaw-fa; nota-obciazeniowa
+dokumenty: proforma; zaw-fa; nota-obciazeniowa; vat-r; zaw-nr
 koszt: Bezpłatnie
 termin: Do 15. dnia miesiąca po miesiącu sprzedaży.
 online: https://ksef.podatki.gov.pl
@@ -1100,7 +1424,10 @@ uwaga: Spółka musi najpierw wskazać osobę do obsługi KSeF, np. drukiem ZAW-
 zrodlo: https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/
 @ faktura-prywatna | Faktura lub rachunek dla osoby prywatnej | Firma | 1 | -
 kto: Firma albo osoba z działalnością nierejestrowaną, której klient bez firmy prosi o fakturę lub rachunek.
+przed: Sprawdź, czy sprzedaż musi iść przez kasę fiskalną.
 kroki: Płacisz VAT? Wypełnij fakturę z VAT.; Jesteś zwolniony z VAT? Wystarczy faktura bez VAT albo rachunek.; Zapisz PDF i wyślij go klientowi albo wydrukuj. Kopię zachowaj.
+po: Dołącz paragon do swojego egzemplarza faktury.; Wpisz sprzedaż do ewidencji.
+problem: Klient prosi o fakturę po czasie? Musisz ją wystawić, jeśli poprosił w 3 miesiące od końca miesiąca sprzedaży.
 przygotuj: imię, nazwisko i adres klienta; kolejny numer; ceny
 dokumenty: faktura-vat; faktura-zw; rachunek; faktura-zaliczkowa
 koszt: Bezpłatnie
@@ -1109,7 +1436,10 @@ uwaga: Takiej faktury nie musisz wysyłać do KSeF. Sprzedaż osobom prywatnym c
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf
 @ faktura-poprawka | Błąd na fakturze lub zgubiona faktura | Firma | 0 | -
 kto: Sprzedawca, który pomylił się na fakturze, oraz klient, który ją zgubił.
+przed: Porównaj fakturę z umową i paragonem.
 kroki: Każdy błąd poprawia sprzedawca fakturą korygującą. Not korygujących od kupującego już nie ma.; Fakturę z KSeF popraw w KSeF. Fakturę dla osoby prywatnej popraw na druku z Petenta.; Zgubiona faktura? Poproś sprzedawcę o ponowne wystawienie, czyli duplikat. Faktury z KSeF są w systemie przez 10 lat.
+po: Zaksięguj korektę w dobrym miesiącu. Zapytaj księgową, jeśli zmienia się podatek.; Zachowaj obie faktury.
+problem: @firma
 przygotuj: faktura z błędem; powód zmiany
 dokumenty: faktura-korygujaca
 koszt: Bezpłatnie
@@ -1117,9 +1447,12 @@ online: https://ksef.podatki.gov.pl
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf
 @ klient-nie-placi | Klient lub znajomy nie oddaje pieniędzy | Firma | 0 | sad
 kto: Każdy, komu ktoś nie zapłacił za fakturę, nie oddał pożyczki albo zaliczki.
+przed: Zbierz dowody: umowę, faktury, wiadomości, potwierdzenia dostawy.; Sprawdź, czy dług się nie przedawnił. Przy sprzedaży to zwykle 2 lata, a między firmami 3 lata.; Sprawdź dłużnika w CEIDG lub KRS. Może ogłosił upadłość.
 kroki: Wyślij wezwanie do zapłaty listem poleconym i daj 7 dni.; Brak pieniędzy? Złóż pozew o zapłatę w sądzie rejonowym albo w e-sądzie.; Po wygranej poproś o tytuł wykonawczy i idź do komornika.
+po: Dostałeś nakaz zapłaty? Poczekaj, czy dłużnik złoży sprzeciw. Potem poproś o klauzulę wykonalności.; Dalej nie płaci? Idź z wyrokiem do komornika.; W firmie odzyskaj VAT ulgą na złe długi po 90 dniach.
+problem: @sad; Dłużnik ogłosił upadłość? Zgłoś swój dług syndykowi w 30 dni od ogłoszenia.
 przygotuj: umowa lub faktura; adres dłużnika; dowód nadania wezwania
-dokumenty: wezwanie-zaplata; pozew-zaplata; egzekucja; nota-obciazeniowa
+dokumenty: wezwanie-zaplata; pozew-zaplata; egzekucja; nota-obciazeniowa; wierzytelnosc-upadlosc; rz-1; upadlosc-wierzyciel
 koszt: Pozew od 30 zł. Do 20 000 zł długu najwyżej 1000 zł. Przegrany zwraca koszty.
 termin: Faktury za usługi przedawniają się zwykle po 2 albo 3 latach.
 online: https://www.e-sad.gov.pl
@@ -1127,7 +1460,10 @@ online-opis: E-sąd rozpatruje proste długi bez rozprawy.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2025/1228/text.pdf
 @ nierejestrowana | Działalność nierejestrowana, czyli zarabianie bez firmy | Firma | 0 | us
 kto: Osoba, która dorabia, np. korepetycjami lub rękodziełem, i mieści się w limicie przychodu na kwartał. W ostatnich 60 miesiącach nie mogła prowadzić firmy.
+przed: Policz planowaną sprzedaż i sprawdź aktualny limit. Zmienia się co roku razem z płacą minimalną.; Sprawdź, czy Twoja branża nie wymaga zezwolenia. Wtedy potrzebujesz firmy.
 kroki: Pilnuj limitu: 225% minimalnej pensji na kwartał, czyli w 2027 roku 11 137,50 zł.; Zapisuj każdą sprzedaż w prostej ewidencji.; Na prośbę klienta wystaw rachunek albo fakturę.; Zarobek wpisz raz w roku do PIT-36 w rubryce „działalność nierejestrowana”.; Po przekroczeniu limitu masz 7 dni na wpis do CEIDG.
+po: Prowadź prostą listę sprzedaży, dzień po dniu.; Rozlicz dochód w PIT-36.; Przekroczyłeś limit? Zarejestruj firmę w 7 dni.
+problem: Klient składa reklamację? Musisz ją rozpatrzyć tak samo jak firma.; @skarbowka
 przygotuj: ewidencja sprzedaży; dane klientów, którzy chcą rachunku
 dokumenty: rachunek; faktura-zw; pit-36; nip-7
 koszt: Bezpłatnie. Nie płacisz składek ZUS od samej działalności.
@@ -1135,65 +1471,89 @@ uwaga: Klient jest firmą i chce faktury? Musi ona powstać w KSeF, a do tego po
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1484/text.pdf
 @ rejestracja-vat | Rejestracja do VAT | Firma | 0 | us
 kto: Firma, która przekroczyła 240 000 zł sprzedaży w roku, sprzedaje towary bez prawa do zwolnienia albo sama chce płacić VAT. Także firma, która handluje z Unią.
+przed: Policz sprzedaż z poprzedniego i z tego roku. Po przekroczeniu limitu zwolnienia VAT jest obowiązkowy.; Porozmawiaj z księgową, czy VAT Ci się opłaci.
 kroki: Wypełnij VAT-R.; Złóż go przed pierwszą sprzedażą z VAT.; Po rejestracji co miesiąc wysyłaj plik JPK_V7.
+po: Sprawdź po kilku dniach, czy jesteś na białej liście.; Od tej chwili co miesiąc wysyłasz JPK i płacisz VAT do 25. dnia.
+problem: @skarbowka; Urząd nie chce Cię wpisać? Zwykle pyta o adres firmy. Pokaż umowę najmu i opisz, co robisz.
 przygotuj: NIP; data pierwszej sprzedaży z VAT; adres firmy
-dokumenty: vat-r; nip-7
+dokumenty: vat-r; nip-7; vat-26; vat-8; vat-z
 koszt: Bezpłatnie. Pisemne potwierdzenie rejestracji kosztuje 170 zł, ale nie jest potrzebne.
 online: https://www.podatki.gov.pl/e-urzad-skarbowy/
 online-opis: Zgłoszenie wyślesz z e-Urzędu Skarbowego albo razem z wpisem do CEIDG.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf
 @ zatrudnienie | Zatrudnienie pracownika | Firma | 0 | zus
 kto: Firma lub osoba, która chce kogoś zatrudnić.
+przed: Zarejestruj się w ZUS jako płatnik drukiem ZFA, jeśli to Twój pierwszy pracownik.; Umów pracownikowi badania wstępne i szkolenie BHP. Bez nich nie może zacząć.
 kroki: Wyślij kandydata na badania lekarskie i zrób szkolenie BHP.; Podpisz umowę przed pierwszym dniem pracy.; W 7 dni zgłoś pracownika do ZUS na ZUA i daj mu informację o warunkach zatrudnienia.; Poproś o PIT-2, żeby dobrze liczyć zaliczki na podatek.; Na koniec pracy wydaj świadectwo pracy i wyrejestruj go w 7 dni na ZWUA.
+po: Zgłoś pracownika do ZUS w 7 dni od pierwszego dnia pracy.; Załóż akta osobowe i ewidencję czasu pracy.; Daj informację o warunkach zatrudnienia w 7 dni.; Co miesiąc wysyłaj DRA i RCA i płać składki.; Sprawdź, czy musisz założyć PPK dla pracowników.
+problem: Spóźniłeś się ze zgłoszeniem? Zrób to od razu. Za brak zgłoszenia grozi grzywna.; Kontrola z Inspekcji Pracy lub ZUS? Poproś o upoważnienie i przygotuj akta.
 przygotuj: dane i PESEL pracownika; orzeczenie lekarskie; NIP firmy
-dokumenty: umowa-o-prace; informacja-zatrudnienie; zus-zua; pit-2; swiadectwo-pracy; zus-zwua; wypowiedzenie-pracodawca
+dokumenty: umowa-o-prace; informacja-zatrudnienie; zus-zua; pit-2; swiadectwo-pracy; zus-zwua; wypowiedzenie-pracodawca; zfa; dra; rca; pit-4r; pit-11; wypadek-protokol; ppk-rezygnacja; pel-k
 koszt: Zgłoszenia są bezpłatne. Za badania lekarskie płaci pracodawca.
 online: https://www.zus.pl/ezus
 online-opis: Zgłoszenia do ZUS wyślesz z konta eZUS.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf
 @ zlecenie-dzielo | Umowa zlecenia lub o dzieło | Firma | 0 | zus
 kto: Firma albo osoba prywatna, która komuś zleca pracę bez etatu.
+przed: Sprawdź, która umowa pasuje. Efekt, który da się sprawdzić, to dzieło. Praca z dnia na dzień to zlecenie albo etat.
 kroki: Stałe czynności, np. sprzątanie, to zlecenie. Jeden gotowy efekt, np. projekt, to dzieło.; Podpisz umowę przed rozpoczęciem pracy.; Zlecenie zgłoś w ZUS na ZUA, a dzieło na druku RUD. W obu przypadkach masz 7 dni.; Przy zleceniu zbieraj ewidencję godzin.
+po: Zgłoś zlecenie do ZUS w 7 dni.; Umowę o dzieło też zgłoś do ZUS w 7 dni, drukiem RUD.; Wypłać pieniądze i odprowadź podatek do 20. dnia następnego miesiąca.; Do końca lutego wyślij PIT-11.
+problem: Zleceniodawca nie płaci? Wyślij wezwanie do zapłaty, a potem pozew.; Praca wygląda jak etat? Zawiadom Państwową Inspekcję Pracy albo złóż pozew do sądu pracy.
 przygotuj: dane obu stron; zakres pracy; stawka
-dokumenty: umowa-zlecenie; umowa-dzielo; zus-zua; rud; ewidencja-godzin; rachunek
+dokumenty: umowa-zlecenie; umowa-dzielo; zus-zua; rud; ewidencja-godzin; rachunek; pit-11; wypadek-karta
 koszt: Bezpłatnie
 uwaga: Uczeń i student do 26 lat na zleceniu nie płaci składek ZUS.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/518/text.pdf
 @ odejscie-z-pracy | Odejście z pracy | Praca i ZUS | 1 | -
 kto: Pracownik na umowie o pracę, który chce odejść.
+przed: Policz okres wypowiedzenia: 2 tygodnie, miesiąc albo 3 miesiące. Zależy od stażu w tej firmie.; Sprawdź, ile masz urlopu i czy masz zakaz konkurencji.
 kroki: Sprawdź okres wypowiedzenia: 2 tygodnie, miesiąc albo 3 miesiące, zależnie od stażu w firmie.; Wręcz wypowiedzenie i poproś o podpis na kopii. Możesz też zaproponować porozumienie stron.; Rozlicz urlop. Za niewykorzystany dostaniesz ekwiwalent.; Odbierz świadectwo pracy w ostatnim dniu.
+po: Odbierz świadectwo pracy. Pracodawca wydaje je w ostatnim dniu.; Sprawdź wypłatę za urlop, którego nie wykorzystałeś.; Rozlicz sprzęt i weź potwierdzenie.; Zapewnij sobie ubezpieczenie zdrowotne. Stare działa 30 dni.
+problem: Błąd w świadectwie pracy? Masz 14 dni na wniosek o poprawkę.; Nie dostałeś pieniędzy? Złóż skargę do Państwowej Inspekcji Pracy i pozew do sądu pracy. Za pozew nic nie płacisz.
 przygotuj: umowa o pracę; liczba dni urlopu
-dokumenty: wypowiedzenie-pracownik; porozumienie-stron; swiadectwo-wniosek
+dokumenty: wypowiedzenie-pracownik; porozumienie-stron; swiadectwo-wniosek; ofe-majatek
 koszt: Bezpłatnie
 termin: Błędy w świadectwie zgłoś w 14 dni.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf
 @ zwolnienie-z-pracy | Zwolnili mnie z pracy | Praca i ZUS | 0 | sad
 kto: Pracownik, który dostał wypowiedzenie albo zwolnienie dyscyplinarne i się z nim nie zgadza.
+przed: Zapisz datę, w której dostałeś pismo. Masz 21 dni na odwołanie.; Nie podpisuj porozumienia pod presją. Możesz poprosić o czas do namysłu.
 kroki: Zapisz datę otrzymania pisma, bo od niej liczysz 21 dni.; Sprawdź, czy firma podała powód i czy jest prawdziwy.; Złóż odwołanie w sądzie pracy. Możesz żądać powrotu do pracy albo odszkodowania.; Zarejestruj się w urzędzie pracy, żeby mieć ubezpieczenie.
+po: Zarejestruj się w urzędzie pracy. Zasiłek zależy od daty rejestracji.; Sprawdź, czy należy Ci się odprawa. Zwykle tak, gdy firma ma co najmniej 20 osób i to ona zlikwidowała stanowisko.; Pamiętaj o ubezpieczeniu zdrowotnym.
+problem: Minęło 21 dni? Poproś sąd o przywrócenie terminu w 7 dni od ustania przeszkody.; Firma upadła i nie płaci? Pieniądze może wypłacić Fundusz Gwarantowanych Świadczeń Pracowniczych.
 przygotuj: pismo o zwolnieniu; umowa o pracę; dowody i świadkowie
-dokumenty: odwolanie-praca; swiadectwo-wniosek
+dokumenty: odwolanie-praca; swiadectwo-wniosek; fgsp-pracownik; fgsp-zaliczka
 koszt: Bezpłatnie
 termin: 21 dni od otrzymania pisma o zwolnieniu.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf
 @ urlop | Urlop i dni wolne w pracy | Praca i ZUS | 0 | -
 kto: Pracownik na umowie o pracę.
+przed: Policz staż pracy. Do 10 lat masz 20 dni, a potem 26 dni. Szkoła też liczy się do stażu.
 kroki: Urlop wypoczynkowy to 20 dni, a od 10 lat stażu 26 dni.; Urlop na żądanie, do 4 dni w roku, zgłosisz nawet rano tego samego dnia.; Rodzic dziecka do 14 lat ma 2 dodatkowe dni w roku.; W nagłej sprawie rodzinnej weź 2 dni z powodu siły wyższej, płatne w połowie.; Na opiekę nad chorym bliskim przysługuje 5 dni bezpłatnego urlopu.
+po: Zachowaj zgodę na urlop, np. wiadomość e-mail.; Urlop z tego roku wykorzystaj do 30 września następnego.
+problem: Pracodawca odmawia terminu? Może to zrobić, ale nie wolno mu zabrać całego urlopu. Zaproponuj inny termin.; Nie dostałeś 4 dni na żądanie? Zgłoś to Państwowej Inspekcji Pracy.
 dokumenty: wniosek-urlop; urlop-rodzica; praca-zdalna
 koszt: Bezpłatnie
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf
 @ odwolanie-od-zus | Odwołanie od decyzji ZUS | Praca i ZUS | 0 | zus
 kto: Osoba, której ZUS odmówił świadczenia, zaniżył je albo żąda zwrotu pieniędzy.
+przed: Znajdź na decyzji datę i numer. Policz miesiąc od dnia, w którym ją dostałeś.; Poproś ZUS o wgląd w akta. Zobaczysz, czego zabrakło.
 kroki: Zapisz datę odebrania decyzji.; Napisz odwołanie i złóż je w oddziale ZUS, który wydał decyzję.; ZUS w 30 dni zmieni decyzję albo wyśle sprawę do sądu.; Nie zgadzasz się z lekarzem orzecznikiem? Najpierw złóż sprzeciw w 14 dni.
+po: ZUS ma 30 dni. Może zmienić decyzję sam albo przekazać sprawę do sądu.; Czekaj na wezwanie. Sąd zwykle powołuje biegłego lekarza, więc idź na badanie.; Wygrałeś? ZUS wypłaci pieniądze z wyrównaniem.
+problem: Minął miesiąc? Wyjaśnij, dlaczego się spóźniłeś. Sąd może przyjąć odwołanie, jeśli zwłoka jest mała i nie z Twojej winy.; Przegrałeś? Poproś o uzasadnienie w tydzień, a potem złóż apelację. Kosztuje 30 zł.
 przygotuj: decyzja ZUS; dokumenty medyczne lub zaświadczenia
-dokumenty: odwolanie-zus; pel
+dokumenty: odwolanie-zus; pel; ol-4
 koszt: Bezpłatnie
 termin: Miesiąc od odebrania decyzji.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/468/text.pdf
 @ reklamacja | Reklamacja zakupu lub usługi | Zakupy i umowy | 1 | -
 kto: Osoba prywatna, która kupiła od firmy rzecz lub usługę, a ta jest wadliwa.
+przed: Znajdź dowód zakupu. Może to być paragon, ale też wyciąg z karty.; Zrób zdjęcia lub film wady.; Wybierz, czego chcesz: naprawy, wymiany, obniżki ceny albo zwrotu pieniędzy.
 kroki: Idź do sprzedawcy, nie do producenta. Wybór należy do Ciebie.; Żądaj naprawy albo wymiany. Gdy sklep odmówi lub naprawa nic nie da, żądaj zwrotu pieniędzy.; Brak odpowiedzi przez 14 dni oznacza zgodę na reklamację.; Sklep się nie zgadza? Bezpłatnie pomoże rzecznik konsumentów w starostwie.
+po: Sprzedawca ma 14 dni na odpowiedź. Jeśli milczy, reklamacja jest uznana.; Odbierz odpowiedź na piśmie lub mailem.
+problem: @firma
 przygotuj: dowód zakupu, wystarczy potwierdzenie z karty; zdjęcia wady
-dokumenty: reklamacja-towaru; reklamacja-uslugi; odstapienie; wezwanie-zaplata
+dokumenty: reklamacja-towaru; reklamacja-uslugi; odstapienie; wezwanie-zaplata; pozew-zaplata
 koszt: Bezpłatnie. Odesłanie wadliwej rzeczy opłaca sprzedawca.
 termin: 2 lata od odebrania rzeczy.
 online: https://prawakonsumenta.uokik.gov.pl/
@@ -1201,16 +1561,22 @@ online-opis: Strona UOKiK wyjaśnia Twoje prawa. Pismo wysyłasz do sklepu.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1244/text.pdf
 @ wynajem | Wynajem mieszkania | Zakupy i umowy | 1 | -
 kto: Właściciel, który wynajmuje mieszkanie, i lokator.
+przed: Obejrzyj mieszkanie za dnia i sprawdź wodę, prąd i okna.; Sprawdź w księdze wieczystej, czy wynajmuje właściciel.; Ustalcie, kto płaci za co i na jak długo jest umowa.
 kroki: Sprawdź w księdze wieczystej, kto jest właścicielem.; Podpisz umowę najmu i spisz protokół ze stanem liczników.; Lokator może się zameldować. Zgoda na zameldowanie nie jest potrzebna, wystarczy umowa.; Właściciel płaci ryczałt od czynszu i rozlicza go na PIT-28.; Na koniec oddaj klucze za protokołem i rozlicz kaucję.
+po: Spiszcie protokół ze zdjęciami i licznikami.; Płać przelewem i zachowaj potwierdzenia.; Właściciel zgłasza najem do urzędu skarbowego i płaci ryczałt.; Zamelduj się, jeśli mieszkasz tam ponad 30 dni.
+problem: Coś się zepsuło? Zgłoś to właścicielowi na piśmie od razu.; Właściciel chce Cię wyrzucić bez wyroku? Nie wolno mu wymieniać zamków. Zadzwoń na policję.
 przygotuj: dowody osobiste; numer księgi wieczystej; stany liczników
-dokumenty: umowa-najmu; protokol-mieszkania; wypowiedzenie-najmu; pobyt-czasowy; pit-28
+dokumenty: umowa-najmu; protokol-mieszkania; wypowiedzenie-najmu; pobyt-czasowy; pit-28; doplata-czynsz
 koszt: Umowa jest bezpłatna. Podatek właściciela to 8,5% czynszu, a powyżej 100 000 zł rocznie 12,5%.
 termin: Kaucję oddaje się w miesiąc od opróżnienia mieszkania.
 uwaga: Najem okazjonalny lepiej chroni właściciela. Wymaga oświadczenia lokatora u notariusza i zgłoszenia do urzędu skarbowego w 14 dni.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2023/725/text.pdf
 @ zwrot-kaucji | Właściciel nie oddaje kaucji | Zakupy i umowy | 0 | sad
 kto: Lokator, który oddał mieszkanie i od miesiąca czeka na pieniądze.
+przed: Znajdź umowę, protokół i potwierdzenie wpłaty kaucji.; Poczekaj miesiąc od wyprowadzki. Tyle ma właściciel na zwrot.
 kroki: Zbierz umowę, dowód wpłaty i protokół zdania mieszkania.; Wyślij wezwanie do zwrotu kaucji listem poleconym.; Brak pieniędzy? Złóż pozew o zapłatę.
+po: Właściciel potrącił część? Poproś o rachunki za naprawy.; Po bezskutecznym wezwaniu złóż pozew do sądu rejonowego.
+problem: @sad
 przygotuj: umowa najmu; dowód wpłaty kaucji; protokół i zdjęcia
 dokumenty: zwrot-kaucji; pozew-zaplata; protokol-mieszkania
 koszt: Wezwanie jest bezpłatne. Pozew kosztuje od 30 zł.
@@ -1218,9 +1584,12 @@ termin: Żądania z najmu, np. o zwrot nakładów, przedawniają się już po ro
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2023/725/text.pdf
 @ lot | Opóźniony lub odwołany lot | Zakupy i umowy | 0 | -
 kto: Pasażer lotu z Unii albo do Unii unijną linią, który doleciał co najmniej 3 godziny po czasie.
+przed: Zachowaj kartę pokładową i zapytaj obsługę o powód opóźnienia. Najlepiej na piśmie.; Weź na lotnisku posiłek i hotel od linii. Należą Ci się, gdy długo czekasz.
 kroki: Zachowaj kartę pokładową i zapytaj o powód opóźnienia.; Na lotnisku żądaj jedzenia, a w razie noclegu hotelu.; Wyślij wniosek do linii.; Linia odmawia? Bezpłatnie pomoże Rzecznik Praw Pasażerów przy Urzędzie Lotnictwa Cywilnego.
+po: Linia ma 30 dni na odpowiedź.; Uważaj na firmy, które chcą prowizji. Sam zrobisz to za darmo.
+problem: Linia odmawia lub milczy? Napisz do Rzecznika Praw Pasażerów przy Urzędzie Lotnictwa Cywilnego. To bezpłatne.; Zostaje też pozew. Masz na niego rok od dnia lotu.
 przygotuj: numer rezerwacji; karta pokładowa; rachunki
-dokumenty: lot-odszkodowanie
+dokumenty: lot-odszkodowanie; pozew-zaplata
 koszt: Bezpłatnie. Firmy odszkodowawcze zabierają nawet jedną trzecią kwoty.
 termin: Rok od lotu.
 uwaga: Od 23 października 2027 zaczną obowiązywać nowe unijne zasady, m.in. krótszy czas na wniosek.
@@ -1229,7 +1598,10 @@ online-opis: Strona rzecznika. Wniosek najpierw wysyłasz do linii.
 zrodlo: https://pasazerlotniczy.ulc.gov.pl
 @ kradziez-z-konta | Kradzież z konta lub oszustwo w internecie | Zakupy i umowy | 0 | -
 kto: Osoba, z której konta zniknęły pieniądze albo która dała się nabrać oszustowi.
+przed: Zadzwoń do banku od razu i zablokuj kartę oraz dostęp do konta. Każda minuta ma znaczenie.; Zrób zdjęcia ekranu: wiadomości, stron, przelewów.
 kroki: Od razu zadzwoń na infolinię banku i zablokuj konto oraz karty.; Zgłoś przestępstwo na policji i weź potwierdzenie.; Złóż w banku reklamację o zwrot nieautoryzowanej transakcji.; Zastrzeż PESEL w mObywatelu.; Fałszywy SMS prześlij na numer 8080.
+po: Bank powinien oddać pieniądze do końca następnego dnia roboczego. Może odmówić, gdy podejrzewa Twój udział.; Zmień hasła i zastrzeż PESEL.; Zgłoś oszustwo na incydent.cert.pl, a podejrzany SMS prześlij na 8080.
+problem: Bank odrzucił reklamację? Napisz do Rzecznika Finansowego. Pomoc jest bezpłatna albo prawie bezpłatna.; Policja umorzyła sprawę? Nadal możesz pozwać bank.
 przygotuj: wyciąg z konta; zrzuty ekranu; numer zgłoszenia na policji
 dokumenty: reklamacja-bank; pesel-zastrzezenie
 koszt: Bezpłatnie
@@ -1240,22 +1612,31 @@ online-opis: Tu zgłosisz fałszywą stronę lub wiadomość.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/623/text.pdf
 @ pozyczka-prywatna | Pożyczka od rodziny lub znajomego | Zakupy i umowy | 0 | us
 kto: Osoba, która pożycza pieniądze komuś lub od kogoś prywatnie.
+przed: Ustalcie kwotę, termin i raty. Przy większej kwocie rozważcie zabezpieczenie.; Sprawdź, czy pożyczka jest zwolniona z podatku. W najbliższej rodzinie zwykle tak, ale czasem trzeba ją zgłosić.
 kroki: Spisz umowę, nawet w rodzinie.; Przelej pieniądze na konto, to najlepszy dowód.; Pożyczający płaci 0,5% podatku i składa PCC-3 w 14 dni.; Nie oddaje? Wyślij wezwanie do zapłaty.
+po: Każdą spłatę potwierdzaj przelewem albo na piśmie.; Spłaciłeś całość? Poproś o oświadczenie, że dług jest uregulowany.
+problem: Nie oddaje? Wyślij wezwanie do zapłaty z terminem, a potem pozew. Roszczenie przedawnia się po 6 latach.; Zapomniałeś zgłosić pożyczkę w urzędzie skarbowym? Zrób to teraz z czynnym żalem, zanim urząd zapyta.
 przygotuj: dane obu stron; termin zwrotu; numer konta
-dokumenty: umowa-pozyczki; pcc-3; wezwanie-zaplata
+dokumenty: umowa-pozyczki; pcc-3; wezwanie-zaplata; pozew-zaplata; sd-z2; rz-1
 koszt: Podatek 0,5% kwoty. Od najbliższej rodziny zwykle zero, jeśli dopełnisz formalności.
 termin: 14 dni na PCC-3.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/191/text.pdf
 @ rezygnacja | Rezygnacja z internetu, telefonu, siłowni lub OC | Zakupy i umowy | 0 | -
 kto: Osoba, która chce zakończyć umowę z firmą.
+przed: Sprawdź w umowie okres wypowiedzenia i karę za wcześniejsze odejście.; Policz, czy nie minęło 14 dni od umowy zawartej przez internet lub telefon. Wtedy odstępujesz za darmo.
 kroki: Sprawdź w umowie okres wypowiedzenia i datę jej końca.; Wyślij wypowiedzenie i zachowaj potwierdzenie.; Oddaj sprzęt za pokwitowaniem.; Stare OC wypowiedz najpóźniej dzień przed końcem polisy, inaczej samo się przedłuży.
+po: Zachowaj dowód wysłania i potwierdzenie firmy.; Oddaj sprzęt i weź pokwitowanie.; Zatrzymaj stałe zlecenie w banku dopiero po ostatnim rachunku.
+problem: @firma; Umowa jest z operatorem? Możesz poprosić o pomoc Urząd Komunikacji Elektronicznej.
 przygotuj: numer umowy lub polisy
 dokumenty: wypowiedzenie-uslugi; odstapienie; rodo
 koszt: Bezpłatnie. Przed końcem umowy na czas określony możesz zapłacić zwrot ulgi.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/783/text.pdf
 @ faktura-od-sklepu | Sklep nie chce dać faktury | Zakupy i umowy | 0 | -
 kto: Osoba prywatna, która chce fakturę, np. do ulgi podatkowej lub gwarancji.
+przed: Znajdź paragon. Chcesz faktury na firmę? Paragon musi mieć Twój NIP.
 kroki: Poproś sprzedawcę o fakturę i pokaż paragon.; Masz na to 3 miesiące, licząc od końca miesiąca zakupu.; Sprzedawca odmawia? Zgłoś to w urzędzie skarbowym.
+po: Zachowaj fakturę do gwarancji lub kosztów.
+problem: Sklep dalej odmawia? Zawiadom urząd skarbowy. Za odmowę grozi grzywna.; @firma
 przygotuj: paragon; imię, nazwisko i adres
 koszt: Bezpłatnie
 termin: 3 miesiące, licząc od końca miesiąca zakupu.
@@ -1263,15 +1644,21 @@ uwaga: Kupujesz na firmę? NIP musi być już na paragonie. Do paragonu bez NIP 
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1263/text.pdf
 @ pelnomocnik | Ktoś ma załatwić sprawę za mnie | Zakupy i umowy | 0 | -
 kto: Osoba, która nie może przyjść sama.
+przed: Wybierz osobę, której ufasz, i zapisz dokładnie, co może zrobić.; Sprawdź, czy urząd nie ma własnego druku. Mają go m.in. ZUS i urząd skarbowy.
 kroki: Wypełnij pełnomocnictwo i podpisz je długopisem.; Do podatków użyj UPL-1 lub PPS-1, a do ZUS druku PEL.; W urzędzie zapłać 17 zł. Małżonek, rodzice, dzieci i rodzeństwo nie płacą.
+po: Pełnomocnik idzie z oryginałem i swoim dowodem.; Sprawa załatwiona? Odbierz pełnomocnictwo albo je odwołaj na piśmie.
+problem: Urząd nie przyjmuje pełnomocnictwa? Zapytaj, czego brakuje. Zwykle to opłata 17 zł albo za ogólny opis.; Sprzedaż domu wymaga pełnomocnictwa u notariusza.
 przygotuj: dane pełnomocnika; opis sprawy
-dokumenty: pelnomocnictwo; upowaznienie-odbior; upl-1; pps-1; pel
+dokumenty: pelnomocnictwo; upowaznienie-odbior; upl-1; pps-1; pel; ppo-1
 koszt: 17 zł w urzędzie, najbliższa rodzina bezpłatnie.
 uwaga: Mieszkanie sprzedasz tylko z pełnomocnictwem od notariusza.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf
 @ kolizja | Stłuczka i odszkodowanie z OC | Auto i prawo jazdy | 1 | -
 kto: Kierowca, który miał kolizję bez rannych.
+przed: Sprawdź, czy nikt nie jest ranny. Jeśli tak, dzwoń pod 112 i niczego nie przestawiaj.; Zrób zdjęcia aut, śladów, tablic i dokumentów.
 kroki: Zabezpiecz miejsce i zrób zdjęcia aut oraz tablic.; Spisz oświadczenie sprawcy. Policję wezwij, gdy ktoś jest ranny, sprawca pił, nie ma OC albo zaprzecza.; Zgłoś szkodę ubezpieczycielowi sprawcy lub swojemu.; Nie naprawiaj auta przed oględzinami.; Kwota za niska? Złóż reklamację.
+po: Zgłoś szkodę ubezpieczycielowi sprawcy w 7 dni.; Nie naprawiaj auta przed oględzinami.; Ubezpieczyciel ma 30 dni na wypłatę.; Należy Ci się auto zastępcze na czas naprawy.
+problem: Za mała wypłata? Złóż reklamację z kosztorysem z warsztatu. Odpowiedź dostaniesz w 30 dni.; Dalej się nie zgadzacie? Napisz do Rzecznika Finansowego albo złóż pozew. Masz na niego 3 lata.; Sprawca nie ma OC albo uciekł? Wypłaci Ubezpieczeniowy Fundusz Gwarancyjny.
 przygotuj: prawo jazdy i dowód rejestracyjny; numer polisy sprawcy; zdjęcia
 dokumenty: kolizja; szkoda-oc; reklamacja-bank
 koszt: Bezpłatnie
@@ -1281,68 +1668,95 @@ online-opis: Po numerze rejestracyjnym sprawdzisz tu ubezpieczyciela sprawcy.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/783/text.pdf
 @ nakaz-zaplaty | Dostałem nakaz zapłaty z sądu | Sąd i odwołania | 0 | sad
 kto: Osoba, która dostała nakaz zapłaty, także z e-sądu w Lublinie, i nie zgadza się z długiem.
+przed: Zapisz datę odbioru. Masz 2 tygodnie na sprzeciw.; Sprawdź, czy dług jest Twój, czy się nie przedawnił i czy kwota się zgadza.
 kroki: Zapisz datę odebrania listu. Masz 2 tygodnie.; Sprawdź, czy dług jest prawdziwy i czy się nie przedawnił.; Napisz sprzeciw i wyślij go listem poleconym do sądu z nakazu.; Po sprzeciwie nakaz traci moc, a wierzyciel musi udowodnić dług.
+po: Po sprzeciwie sprawa trafi na rozprawę. Zbieraj dowody i świadków.; Uznajesz dług? Zapłać w 2 tygodnie albo zaproponuj raty.
+problem: Nie wiedziałeś o nakazie, bo poszedł na stary adres? Poproś sąd o ponowne doręczenie na dobry adres i wstrzymanie komornika.; @sad; Długów jest więcej, niż udźwigniesz? Sprawdź upadłość konsumencką.
 przygotuj: nakaz zapłaty; koperta z datą; dowody zapłaty
-dokumenty: sprzeciw-nakaz; koszty-sadowe
+dokumenty: sprzeciw-nakaz; koszty-sadowe; upadlosc; skarga-komornik; wyrok-uzasadnienie
 koszt: Bezpłatnie
 termin: 2 tygodnie od odebrania nakazu.
 uwaga: Nie ignoruj listu. Bez sprzeciwu nakaz staje się prawomocny i sprawa trafia do komornika.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/468/text.pdf
 @ alimenty | Alimenty na dziecko | Sąd i odwołania | 1 | sad
 kto: Rodzic, z którym mieszka dziecko, albo pełnoletnie dziecko, które się uczy.
+przed: Spróbujcie się dogadać. Ugodę możecie zawrzeć za darmo u mediatora i zatwierdzić w sądzie.; Spisz miesięczne koszty dziecka i zbierz rachunki.
 kroki: Policz miesięczne koszty dziecka i zbierz rachunki.; Złóż pozew w sądzie rejonowym właściwym dla miejsca zamieszkania dziecka.; Poproś w pozwie o zabezpieczenie, czyli pieniądze jeszcze w trakcie sprawy.; Rodzic nie płaci mimo wyroku? Idź do komornika, a potem po fundusz alimentacyjny do gminy.
+po: Poproś w pozwie o zabezpieczenie. Pieniądze popłyną już w czasie sprawy.; Masz wyrok, a drugi rodzic nie płaci? Idź do komornika. Tu nie płacisz zaliczek.; Komornik nic nie ściągnie przez 2 miesiące? Złóż w gminie wniosek do funduszu alimentacyjnego.; Koszty dziecka wzrosły? Złóż pozew o podwyższenie.
+problem: @sad; Rodzic nie płaci od 3 miesięcy? To przestępstwo. Możesz zgłosić je na policji.
 przygotuj: odpis aktu urodzenia dziecka; rachunki; dane drugiego rodzica
 dokumenty: pozew-alimenty; egzekucja
 koszt: Bezpłatnie
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/236/text.pdf
 @ rozwod | Rozwód | Sąd i odwołania | 0 | -
 kto: Małżonkowie, których małżeństwo trwale się rozpadło.
+przed: Zbierz odpis aktu małżeństwa i aktów urodzenia dzieci.; Ustalcie, jeśli się da, z kim mieszkają dzieci, kontakty i alimenty. Sprawa będzie dużo krótsza.; Zdecyduj, czy chcesz orzekania o winie. Wydłuża ono proces.
 kroki: Zdecyduj, czy chcesz orzekania o winie. Bez niego jest szybciej.; Przy dzieciach spiszcie plan opieki, kontakty i alimenty.; Złóż pozew w sądzie okręgowym i zapłać 600 zł.; Po wyroku masz 3 miesiące na powrót do dawnego nazwiska.
+po: Wyrok staje się prawomocny, gdy przez tydzień od ogłoszenia nikt nie poprosi o uzasadnienie. Z uzasadnieniem i apelacją trwa to dłużej.; Masz 3 miesiące na powrót do dawnego nazwiska.; Podzielcie majątek umową u notariusza albo w sądzie.; Zmień dane w banku, ZUS i urzędzie skarbowym.
+problem: @sad; Boisz się małżonka? Zadzwoń na policję albo na Niebieską Linię 800 120 002. Sąd może też nakazać mu wyprowadzkę.
 przygotuj: odpis aktu małżeństwa; odpisy aktów urodzenia dzieci; zaświadczenie o dochodach
-dokumenty: pozew-rozwod; pozew-alimenty; koszty-sadowe
+dokumenty: pozew-rozwod; pozew-alimenty; koszty-sadowe; przemoc-nakaz
 koszt: 600 zł. Przy rozwodzie bez orzekania o winie sąd zwraca połowę.
 uwaga: Majątek zwykle dzieli się osobno, u notariusza albo w sądzie rejonowym. W trudnej sytuacji skorzystaj z darmowej pomocy prawnej.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/236/text.pdf
 @ kontakty | Kontakty z dzieckiem | Sąd i odwołania | 0 | sad
 kto: Rodzic, dziadkowie lub rodzeństwo, którym utrudnia się spotkania z dzieckiem.
+przed: Zaproponuj na piśmie konkretny plan spotkań. Pomoże mediator.; Zapisuj daty spotkań, które się nie odbyły.
 kroki: Zaproponuj drugiej stronie konkretny plan spotkań na piśmie.; Brak zgody? Złóż wniosek w sądzie rejonowym.; Poproś o ustalenie kontaktów także na czas sprawy.; Ktoś łamie postanowienie? Sąd może nałożyć karę pieniężną.
+po: Trzymaj się planu z postanowienia. Zmiany ustalajcie na piśmie.; Sytuacja się zmieniła? Możesz poprosić sąd o nowy plan.
+problem: Drugi rodzic nie daje się spotykać mimo postanowienia? Poproś sąd o zagrożenie zapłatą za każde złamanie planu.; @sad
 przygotuj: odpis aktu urodzenia dziecka; propozycja terminów
 dokumenty: kontakty-dziecko
 koszt: 100 zł
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/236/text.pdf
 @ spadek | Spadek: sąd czy notariusz | Sąd i odwołania | 1 | sad
 kto: Rodzina po śmierci bliskiej osoby.
+przed: Sprawdź, czy jest testament. Zapytaj rodzinę i poszukaj w rejestrze testamentów u notariusza.; Ustal długi. Na decyzję o odrzuceniu masz 6 miesięcy.; Zbierz akty: zgonu, urodzenia i małżeństwa.
 kroki: Wszyscy są zgodni? Idźcie razem do notariusza, załatwi to jednego dnia.; Jest spór albo kogoś brakuje? Złóż wniosek w sądzie rejonowym.; Zgłoś spadek w urzędzie skarbowym na SD-Z2 w 6 miesięcy.; Z dokumentem idź do banku, starostwa i sądu wieczystoksięgowego.
+po: Zgłoś spadek w urzędzie skarbowym. Najbliższa rodzina ma na to 6 miesięcy.; Podzielcie majątek umową albo w sądzie.; Przepisz mieszkanie w księdze wieczystej, auto w starostwie i pieniądze w banku.
+problem: Pominięto Cię w testamencie? Dzieciom, małżonkowi, a czasem rodzicom należy się zachowek. Masz 5 lat na pozew.; Spadkobiercy się kłócą? U notariusza muszą być wszyscy zgodni. Zostaje sąd.; @sad
 przygotuj: odpis aktu zgonu; akty urodzenia i małżeństwa; testament
-dokumenty: spadek-stwierdzenie; sd-z2; sd-3; kw-wpis
+dokumenty: spadek-stwierdzenie; sd-z2; sd-3; kw-wpis; wykaz-inwentarza; easc
 koszt: W sądzie 100 zł i 5 zł za rejestr. U notariusza zwykle 200-400 zł.
 termin: 6 miesięcy na zgłoszenie do urzędu skarbowego.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/468/text.pdf
 @ spadek-dlugi | Spadek z długami | Sąd i odwołania | 0 | sad
 kto: Osoba, która dziedziczy po kimś z długami.
+przed: Policz 6 miesięcy od dnia, w którym dowiedziałeś się o spadku.; Zapytaj bank, ZUS i gminę o długi zmarłego.
 kroki: Zapisz dzień, w którym dowiedziałeś się o spadku.; Odrzuć spadek w sądzie albo szybciej u notariusza.; Odrzuć go też w imieniu swoich dzieci, bo teraz dziedziczą one.; Nic nie zrobiłeś? Odpowiadasz za długi tylko do wartości spadku. Złóż wykaz inwentarza.
+po: Po odrzuceniu spadek przechodzi na Twoje dzieci. Odrzuć go też w ich imieniu, jeśli są niepełnoletnie.; Przyjąłeś spadek z ograniczeniem odpowiedzialności? Złóż wykaz inwentarza, żeby odpowiadać tylko do jego wartości.
+problem: Minęło 6 miesięcy? Przyjąłeś spadek z ograniczeniem, więc nie zapłacisz więcej, niż dostałeś.; Nie wiedziałeś o długach mimo starań? W ciągu roku możesz poprosić sąd o uchylenie skutków milczenia.
 przygotuj: odpis aktu zgonu; dane kolejnych spadkobierców
-dokumenty: spadek-odrzucenie
+dokumenty: spadek-odrzucenie; wykaz-inwentarza
 koszt: 100 zł w sądzie, 50 zł plus VAT u notariusza.
 termin: 6 miesięcy od dnia, w którym dowiedziałeś się o spadku.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf
 @ testament | Napisanie testamentu | Sąd i odwołania | 0 | -
 kto: Każda pełnoletnia osoba, która chce sama zdecydować, kto po niej dziedziczy.
+przed: Spisz majątek i zdecyduj, co komu zostawiasz. Pamiętaj o zachowku dla najbliższych.
 kroki: Napisz cały tekst własną ręką. Wydruk jest nieważny.; Wpisz datę, swoje dane i komu co zapisujesz, np. „Do całości spadku powołuję moją żonę Annę Nowak”.; Podpisz się pod spodem imieniem i nazwiskiem.; Schowaj go w bezpiecznym miejscu i powiedz komuś zaufanemu, gdzie jest. Notariusz może go wpisać do rejestru.
+po: Powiedz zaufanej osobie, gdzie leży testament, albo zostaw go u notariusza.; Możesz go zmienić w każdej chwili. Ważny jest ostatni.; Po rozwodzie, ślubie lub urodzeniu dziecka przeczytaj go jeszcze raz.
+problem: Testament z komputera jest nieważny, nawet z podpisem. Napisz go cały ręką.; Rodzina może go podważać? Zrób testament u notariusza.
 koszt: Własnoręczny bezpłatnie. U notariusza 50 zł plus VAT.
 uwaga: Pominięte dzieci, małżonek i rodzice mogą żądać zachowku. Dlatego Petent nie daje druku: musi to być Twoje pismo odręczne.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf
 @ odwolanie-decyzja | Odwołanie od decyzji urzędu | Sąd i odwołania | 1 | -
 kto: Osoba, która dostała decyzję i się z nią nie zgadza.
+przed: Przeczytaj pouczenie na końcu decyzji. Jest tam termin i adres.; Zapisz datę odbioru. Poproś o wgląd w akta, zanim napiszesz.
 kroki: Przeczytaj pouczenie na końcu decyzji: jest tam termin i organ.; Napisz odwołanie. Wystarczy, że wskażesz, z czym się nie zgadzasz.; Złóż je w urzędzie, który wydał decyzję.; Po przegranej zostaje skarga do sądu administracyjnego w 30 dni.
+po: Odwołanie wstrzymuje wykonanie decyzji, chyba że ma ona rygor natychmiastowej wykonalności.; Organ wyższy ma miesiąc na odpowiedź.; Dalej się nie zgadzasz? Masz 30 dni na skargę do sądu administracyjnego.
+problem: Minęło 14 dni? Poproś o przywrócenie terminu w 7 dni od ustania przeszkody i od razu dołącz odwołanie.; Nie stać Cię na sąd administracyjny? Złóż wniosek o prawo pomocy.
 przygotuj: decyzja; data jej odebrania
-dokumenty: odwolanie-decyzja; podanie
+dokumenty: odwolanie-decyzja; podanie; prawo-pomocy; odwolanie-zus
 koszt: Bezpłatnie
 termin: 14 dni od odebrania decyzji.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2025/1691/text.pdf
 @ opieszaly-urzad | Urząd zwleka albo źle traktuje | Sąd i odwołania | 0 | -
 kto: Osoba, której sprawa leży w urzędzie po terminie albo którą źle potraktował urzędnik.
+przed: Policz czas od złożenia wniosku. Prosta sprawa ma trwać najwyżej miesiąc, a trudna 2 miesiące.; Znajdź potwierdzenie złożenia.
 kroki: Sprawdź termin. Zwykle to miesiąc, w trudnej sprawie dwa.; Po terminie złóż ponaglenie w tym samym urzędzie.; Na zachowanie urzędnika złóż skargę do organu, który nadzoruje urząd.; Potrzebujesz danych? Złóż wniosek o informację publiczną.
+po: Organ wyższy rozpatruje ponaglenie w 7 dni i może wyznaczyć urzędowi termin.; Na skargę dotyczącą zachowania urzędnika odpowiedź przychodzi w miesiąc.
+problem: Ponaglenie nie pomogło? Złóż skargę na bezczynność do sądu administracyjnego.; Napisz też do Rzecznika Praw Obywatelskich. To bezpłatne.
 przygotuj: numer sprawy; data złożenia wniosku
 dokumenty: ponaglenie; skarga-urzad; wniosek-informacja; podanie
 koszt: Bezpłatnie
@@ -1350,23 +1764,32 @@ termin: Odpowiedź na skargę przychodzi w miesiąc.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2025/1691/text.pdf
 @ czynny-zal | Spóźniłem się z PIT-em lub innym podatkiem | Podatki | 1 | us
 kto: Osoba, która nie złożyła deklaracji albo nie zapłaciła podatku na czas.
+przed: Działaj szybko. Czynny żal nie działa, gdy urząd już wie o sprawie albo zaczął kontrolę.
 kroki: Złóż zaległą deklarację.; Policz odsetki i wpłać podatek.; Tego samego dnia złóż czynny żal, zanim urząd sam wykryje spóźnienie.; Nie masz pieniędzy? Dołącz wniosek o raty.
+po: Zapłać podatek z odsetkami od razu lub w terminie z urzędu.; Zachowaj potwierdzenie wysłania.
+problem: Dostałeś mandat? Możesz go nie przyjąć i wyjaśnić sprawę w sądzie.; @skarbowka
 przygotuj: zaległa deklaracja; potwierdzenie przelewu
-dokumenty: czynny-zal; raty-podatku; pit-37
+dokumenty: czynny-zal; raty-podatku; pit-37; zap-3
 koszt: Bezpłatnie. Płacisz tylko podatek i odsetki.
 online: https://www.podatki.gov.pl/e-urzad-skarbowy/
 online-opis: Czynny żal wyślesz w e-Urzędzie Skarbowym jako pismo.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2025/633/text.pdf
 @ raty-podatku | Nie mam z czego zapłacić podatku | Podatki | 0 | us
 kto: Osoba lub firma w trudnej sytuacji.
+przed: Wyślij deklarację w terminie, nawet gdy nie masz pieniędzy.; Policz, ile możesz płacić co miesiąc, i zbierz na to dowody.
 kroki: Złóż wniosek, najlepiej przed terminem zapłaty.; Opisz sytuację i dołącz dowody.; Urząd odpowie w miesiąc, a w trudnej sprawie w dwa.
+po: Dostałeś zgodę? Płać raty w terminie. Jedna spóźniona rata kończy umowę dla tej raty.; Zapłacisz też opłatę prolongacyjną, niższą niż odsetki.
+problem: @skarbowka
 przygotuj: dochody i wydatki; dokumenty, np. od lekarza
 dokumenty: raty-podatku; zaswiadczenie-us
 koszt: Wniosek jest bezpłatny. Przy ratach płacisz opłatę prolongacyjną.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/622/text.pdf
 @ ikp | Internetowe Konto Pacjenta (IKP) | Zdrowie i ubezpieczenie | 1 | -
 kto: Każdy, kto ma numer PESEL. Konto już istnieje, wystarczy się zalogować.
+przed: Sprawdź, czy masz profil zaufany, e-dowód albo konto w banku, który loguje do IKP.
 kroki: Wejdź na pacjent.gov.pl i zaloguj się profilem zaufanym, przez bank, mObywatelem albo e-dowodem.; Wpisz numer telefonu i e-mail. Kody recept będą przychodzić same.; Zainstaluj aplikację mojeIKP, jeśli wolisz telefon.; Sprawdź tam recepty, skierowania, wyniki badań, zwolnienia i swoje ubezpieczenie.; Zmień lekarza rodzinnego, zamów kartę EKUZ albo upoważnij bliską osobę.
+po: Podaj telefon i e-mail. Dostaniesz SMS-y z kodami recept.; Zainstaluj aplikację mojeIKP.; Sprawdź, czy lista leków i wizyt się zgadza.
+problem: Nie widzisz nowych wyników lub recept? Lekarz mógł jeszcze ich nie wysłać. Zadzwoń do przychodni.; Nie możesz się zalogować? Infolinia ma numer 19 239.
 przygotuj: numer PESEL; profil zaufany, konto w banku albo mObywatel
 koszt: Bezpłatnie
 czas: Od razu. Przy pierwszym logowaniu starsze dane mogą się wczytywać do miesiąca.
@@ -1376,7 +1799,10 @@ uwaga: Placówka nie zawsze wysyła wyniki do IKP. Gdy czegoś brakuje, zapytaj 
 zrodlo: https://pacjent.gov.pl/print/pdf/node/4266
 @ recepta | Recepta na stałe leki bez wizyty | Zdrowie i ubezpieczenie | 1 | -
 kto: Pacjent, który stale bierze lek i ma wybranego lekarza rodzinnego.
+przed: Zapisz nazwy leków, dawki i to, na ile Ci wystarczą.
 kroki: Zaloguj się na IKP albo w aplikacji mojeIKP.; Otwórz „Recepty” i znajdź wcześniejszą receptę na ten lek.; Zaznacz lek i wybierz „Zamów receptę”. Możesz dopisać lekarzowi krótką wiadomość.; Sprawdzaj status w zamówionych receptach.; W aptece podaj kod i PESEL albo pokaż kod QR z aplikacji.
+po: Sprawdź kod recepty w SMS-ie lub na IKP.; Recepta działa 30 dni, a zaznaczona na rok 365 dni. Pierwsze opakowanie kup w 30 dni.
+problem: Lekarz odmówił? Pewnie chce Cię zbadać. Umów wizytę.; Leku nie ma w aptece? Sprawdź na gdziepolek.pl lub ktomalek.pl.; Skończył Ci się lek na stałe? Farmaceuta może wypisać receptę w nagłej potrzebie.
 przygotuj: nazwa leku; wybrana przychodnia i lekarz rodzinny na IKP
 koszt: Zamówienie recepty jest bezpłatne. Za lek płacisz w aptece.
 gdzie: Przychodnia lekarza rodzinnego, jeśli nie przyjmuje zamówień przez internet.
@@ -1386,7 +1812,10 @@ uwaga: Masz nowe objawy albo gorzej się czujesz? Skontaktuj się z lekarzem, za
 zrodlo: https://pacjent.gov.pl/aktualnosc/zamow-e-recepte-na-ikp
 @ specjalista | Wizyta u specjalisty przez internet | Zdrowie i ubezpieczenie | 1 | -
 kto: Osoba ubezpieczona, która ma e-skierowanie do specjalisty.
+przed: Sprawdź, czy potrzebujesz skierowania. Nie trzeba go m.in. do ginekologa, dentysty, psychiatry i onkologa.
 kroki: Weź od lekarza e-skierowanie.; Zaloguj się na IKP albo w aplikacji mojeIKP i otwórz „E-rejestracja”.; Wybierz skierowanie, okolicę i pasujące dni.; Zatwierdź termin. Nie ma go w ciągu 40 dni? Zapisz się do poczekalni, a system sam znajdzie wizytę.; Nie możesz przyjść? Odwołaj wizytę, bo inaczej trafisz na koniec kolejki.
+po: Weź wyniki i listę leków.; Nie możesz przyjść? Odwołaj wizytę, żeby nie stracić miejsca.; Skierowanie zachowuje ważność, dopóki trwa leczenie.
+problem: @nfz; Za długi termin? Sprawdź inne miasta na terminyleczenia.nfz.gov.pl.
 przygotuj: e-skierowanie; numer PESEL
 koszt: Bezpłatnie
 gdzie: Przychodnia z umową z NFZ. Zapisze Cię też telefonicznie albo na miejscu.
@@ -1396,7 +1825,10 @@ uwaga: Na mammografię i test HPV zapiszesz się tu bez skierowania. O wolne ter
 zrodlo: https://pacjent.gov.pl/e-rejestracja
 @ ikp-dziecko | Konto pacjenta mojego dziecka | Zdrowie i ubezpieczenie | 0 | nfz
 kto: Rodzic lub opiekun dziecka do 18 lat.
+przed: Sprawdź, czy dziecko jest zgłoszone do ubezpieczenia u tego rodzica, który chce mieć dostęp.
 kroki: Zaloguj się na swoje IKP i otwórz „Uprawnienia”. Konto dziecka widzi rodzic, który zgłosił je do ubezpieczenia.; Nie widzisz tam dziecka? Zapytaj pracodawcę, czy zgłosił je do ZUS, szczególnie po zmianie pracy.; Upoważnij drugiego rodzica na liście opiekunów.; Zgłoszenie jest, a konta nadal nie widać? Napisz do oddziału NFZ.
+po: Zobaczysz recepty, szczepienia i skierowania dziecka do jego 18. urodzin.
+problem: Nie widzisz dziecka? Zapytaj w NFZ, u kogo jest zgłoszone, i popraw zgłoszenie w pracy.
 przygotuj: PESEL dziecka; wyrok sądu, jeśli drugi rodzic nie chce dać dostępu
 koszt: Bezpłatnie
 czas: Po zgłoszeniu do ZUS do 21 dni.
@@ -1407,7 +1839,10 @@ uwaga: Nastolatek od 16 lat może sam zaglądać na swoje konto. Po 18. urodzina
 zrodlo: https://pacjent.gov.pl/internetowe-konto-pacjenta/pytania-i-odpowiedzi
 @ ikp-upowaznienie | Dostęp bliskiego do moich recept i wyników | Zdrowie i ubezpieczenie | 0 | -
 kto: Osoba, która chce, żeby ktoś zaufany odbierał jej recepty lub widział wyniki badań.
+przed: Zdecyduj, co ta osoba ma widzieć: wszystko czy tylko recepty lub skierowania.
 kroki: Zaloguj się na IKP i otwórz „Upoważnienia”.; Wybierz dodanie pełnomocnika i wpisz jego nazwisko i PESEL.; Zaznacz, co ma widzieć i jak długo.; Sprawdź z tą osobą, czy widzi Twoje dane na swoim IKP.
+po: Upoważniona osoba zaloguje się na swoje konto i przełączy na Twoje.; Możesz odwołać upoważnienie jednym kliknięciem.
+problem: Bliski nie ma internetu? Może dać Ci upoważnienie na papierze w swojej przychodni.
 przygotuj: imię, nazwisko i PESEL bliskiego
 koszt: Bezpłatnie
 czas: Od razu.
@@ -1416,7 +1851,10 @@ uwaga: Dostęp cofniesz w każdej chwili. Po trzech błędach w danych konto mo�
 zrodlo: https://pacjent.gov.pl/internetowe-konto-pacjenta/pytania-i-odpowiedzi
 @ moje-zdrowie | Bezpłatne badania kontrolne (Moje Zdrowie) | Zdrowie i ubezpieczenie | 0 | -
 kto: Osoba ubezpieczona od 20 lat. Do 49 lat co 5 lat, a od 50 lat co 3 lata.
+przed: Sprawdź, kiedy ostatnio robiłeś te badania. Program ma swoje odstępy między nimi.
 kroki: Zaloguj się na IKP albo w mojeIKP i otwórz „Profilaktyka”.; Wypełnij do końca ankietę Moje Zdrowie, bo nie da się jej zapisać w połowie.; Poczekaj na telefon z przychodni. Gdy minie 30 dni, zadzwoń sam.; Zrób badania krwi i moczu.; Idź na wizytę, na której omówicie wyniki i plan.
+po: Zrób badania i umów wizytę z wynikami.; Dostaniesz plan, co badać i jak często.
+problem: Przychodnia nie chce Cię zapisać? Każda przychodnia z lekarzem rodzinnym prowadzi ten program. Zadzwoń do NFZ.
 przygotuj: wybrany lekarz rodzinny; wzrost, waga i informacje o chorobach w rodzinie
 koszt: Bezpłatnie
 czas: Przychodnia odzywa się w 30 dni od ankiety.
@@ -1425,7 +1863,10 @@ online: https://pacjent.gov.pl/program-moje-zdrowie
 zrodlo: https://pacjent.gov.pl/program-moje-zdrowie
 @ ikp-blad | Błąd w mojej historii leczenia | Zdrowie i ubezpieczenie | 0 | nfz
 kto: Pacjent, który widzi na IKP wizytę, której nie było, albo złe dane.
+przed: Zapisz datę i miejsce wizyty, której nie było, albo złe dane.
 kroki: Sprawdź na IKP nazwę placówki przy wpisie.; Błąd w recepcie, skierowaniu lub wyniku? Zgłoś go placówce, bo tylko ona może go poprawić.; Wizyta, której nie było? Zgłoś ją przez IKP do oddziału NFZ.; Zachowaj odpowiedź.
+po: NFZ sprawdzi sprawę w placówce i odpisze Ci.
+problem: Podejrzewasz oszustwo? Możesz zawiadomić też policję.
 przygotuj: data i nazwa placówki z IKP
 koszt: Bezpłatnie
 gdzie: Placówka, która dodała wpis, albo oddział NFZ.
@@ -1433,7 +1874,10 @@ online: https://pacjent.gov.pl/internetowe-konto-pacjenta
 zrodlo: https://pacjent.gov.pl/internetowe-konto-pacjenta/pytania-i-odpowiedzi
 @ pismo-online | Pismo do urzędu przez internet: e-Doręczenia czy ePUAP | Dokumenty i meldunek | 1 | -
 kto: Każdy, kto chce wysłać pismo do urzędu bez wychodzenia z domu.
+przed: Sprawdź, czy urząd ma własny formularz dla Twojej sprawy. Taki jest szybszy niż pismo ogólne.
 kroki: Sprawdź, czy sprawa ma własny formularz w internecie, np. na gov.pl, w eZUS lub e-Urzędzie Skarbowym. To najszybsza droga.; Nie ma formularza? Załóż skrzynkę do e-Doręczeń.; Napisz pismo w Petencie, np. podanie lub odwołanie, i zapisz je jako PDF.; Podpisz plik profilem zaufanym na podpis.gov.pl.; Wyślij go przez e-Doręczenia i zachowaj potwierdzenie.
+po: Pobierz potwierdzenie złożenia, czyli UPP. Ma datę i godzinę.; Odpowiedź przyjdzie na tę samą skrzynkę.
+problem: Urząd twierdzi, że pisma nie ma? Pokaż UPP.; Plik jest za duży? Podziel go albo zanieś załączniki do urzędu.
 przygotuj: profil zaufany; adres urzędu do e-Doręczeń, znajdziesz go w wyszukiwarce przy pisaniu listu
 dokumenty: podanie; odwolanie-decyzja; ponaglenie; skarga-urzad
 koszt: Bezpłatnie, jeśli piszesz do urzędu

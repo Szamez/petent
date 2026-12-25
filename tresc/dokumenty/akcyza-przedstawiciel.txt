@@ -1,0 +1,14 @@
+nazwa: Przedstawiciel podatkowy
+krotko: Zezwolenie dla przedstawiciela podatkowego w akcyzie
+kategoria: Podatki
+dzial: VAT i akcyza
+wersja: wzór z podatki.gov.pl
+kiedy: Gdy rozliczasz akcyzę za sprzedawcę z innego kraju Unii.
+gdzie: Urząd skarbowy właściwy w sprawach akcyzy, najłatwiej przez puesc.gov.pl
+strona: https://www.podatki.gov.pl/akcyza/wnioski-akcyzowe
+link: media/[^ ]*wniosek-o-wydanie-zezwolenia-na-wykonywanie
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dane firmy; umowa ze sprzedawcą
+==

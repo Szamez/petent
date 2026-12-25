@@ -1,0 +1,13 @@
+nazwa: ERP-70
+krotko: Zaświadczenie o pracy i dochodach spółdzielcy
+kategoria: ZUS i świadczenia
+dzial: Emerytury
+wersja: wzór z zus.pl
+kiedy: Wypełnia je spółdzielnia produkcyjna dla swojego członka.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zaswiadczenie-zus-rp-70
+link: Pobierz plik\s*"\s*Zaświadczenie\ ERP\-70
+sposob: zw
+zsieci: 1
+przygotuj: dniówki i dochody z poszczególnych lat
+==

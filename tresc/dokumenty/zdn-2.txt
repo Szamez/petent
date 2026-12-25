@@ -1,0 +1,13 @@
+nazwa: ZDN-2
+krotko: Zwolnione nieruchomości do DN-1
+kategoria: Podatki
+dzial: Gmina: nieruchomości, grunty i lasy
+wersja: ZDN-2(1)
+kiedy: Razem z DN-1, gdy część nieruchomości jest zwolniona z podatku.
+gdzie: Urząd gminy lub miasta, w którym leży nieruchomość
+strona: https://www.podatki.gov.pl/podatki-lokalne/formularze
+link: media/[^ ]*zdn2[-_]
+sposob: num
+zsieci: 1
+przygotuj: adresy i powierzchnie; podstawa zwolnienia
+==

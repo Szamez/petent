@@ -1,0 +1,17 @@
+nazwa: RFR-ZY
+krotko: Załącznik: NIP i REGON
+kategoria: Firma
+dzial: Fundacja rodzinna
+wersja: Dz.U. 2023 poz. 974
+kiedy: Gdy w rejestrze brakuje NIP lub REGON albo jest w nim błąd.
+gdzie: Razem z RFR-Z
+strona: https://eli.gov.pl/eli/DU/2023/974/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/974/text.pdf#56
+akt: wniosków o wpis do rejestru fundacji rodzinnych
+kotwica: rfrzy11załącz
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: NIP; REGON
+razem: rfr-z
+==

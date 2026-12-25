@@ -1,0 +1,14 @@
+nazwa: PIT-6
+krotko: Deklaracja do zaliczek z działów specjalnych
+kategoria: Podatki
+dzial: PIT: inne zeznania i wnioski
+wersja: PIT-6(14)
+kiedy: Do 20 stycznia, a gdy zaczynasz w ciągu roku, w 7 dni od startu.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit-6[-_]
+sposob: num
+zsieci: 1
+uwaga: Nie dotyczy osób, które prowadzą księgi.
+przygotuj: rodzaj i wielkość produkcji
+==

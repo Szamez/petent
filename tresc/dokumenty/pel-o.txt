@@ -1,0 +1,13 @@
+nazwa: PEL-O
+krotko: Odwołanie pełnomocnictwa w ZUS
+kategoria: ZUS i świadczenia
+dzial: Konto i pełnomocnictwa
+wersja: wzór z zus.pl
+kiedy: Gdy ktoś nie ma już działać za Ciebie w ZUS albo sam nie chcesz być pełnomocnikiem.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-pel-o
+link: Pobierz plik\s*"\s*Wniosek\ PEL\-O
+sposob: zw
+zsieci: 1
+przygotuj: PESEL pełnomocnika; data udzielenia pełnomocnictwa
+==

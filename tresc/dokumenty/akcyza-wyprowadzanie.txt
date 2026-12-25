@@ -1,0 +1,14 @@
+nazwa: Wyprowadzanie ze składu
+krotko: Zezwolenie na wyprowadzanie wyrobów z cudzego składu
+kategoria: Podatki
+dzial: VAT i akcyza
+wersja: wzór z podatki.gov.pl
+kiedy: Gdy firma sama rozlicza akcyzę od swoich wyrobów z cudzego składu podatkowego.
+gdzie: Urząd skarbowy właściwy w sprawach akcyzy, najłatwiej przez puesc.gov.pl
+strona: https://www.podatki.gov.pl/akcyza/wnioski-akcyzowe
+link: media/[^ ]*wniosek-o-wydanie-zezwolenia-na-wyprowadzanie
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: umowa ze składem; dane firmy
+==

@@ -1,0 +1,14 @@
+nazwa: EPD-18
+krotko: Zaliczka bez kwoty zmniejszającej podatek
+kategoria: ZUS i świadczenia
+dzial: Podatek od świadczeń
+wersja: wzór z zus.pl
+kiedy: Gdy ulgę odlicza już inne miejsce, np. pracodawca.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-er-18
+link: Pobierz plik\s*"\s*Wniosek\ EPD\-18
+sposob: zw
+zsieci: 1
+uwaga: Jeśli dwa miejsca odliczą tę samą kwotę, dopłacisz w rocznym PIT.
+przygotuj: numer świadczenia
+==

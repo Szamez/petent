@@ -1,0 +1,14 @@
+nazwa: ZDO
+krotko: Dodatkowy zasiłek opiekuńczy
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Gdy ZUS ogłosi dodatkowy zasiłek, np. po powodzi lub w czasie epidemii.
+gdzie: Pracodawca albo placówka ZUS, zależnie od tego, kto wypłaca zasiłek.
+strona: https://www.zus.pl/-/o%C5%9Bwiadczenie-zdo
+link: Pobierz plik\s*"\s*Oświadczenie\ ZDO
+sposob: zw
+zsieci: 1
+uwaga: Sprawdź na zus.pl, czy dodatkowy zasiłek teraz obowiązuje.
+przygotuj: dane dziecka; daty opieki
+==

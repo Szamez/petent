@@ -1,0 +1,14 @@
+nazwa: DN-1
+krotko: Podatek od nieruchomości dla firm i organizacji
+kategoria: Podatki
+dzial: Gmina: nieruchomości, grunty i lasy
+wersja: DN-1(1)
+kiedy: Do 31 stycznia każdego roku i w 14 dni od zmiany. Dla spółek, fundacji i jednostek.
+gdzie: Urząd gminy lub miasta, w którym leży nieruchomość
+strona: https://www.podatki.gov.pl/podatki-lokalne/formularze
+link: media/[^ ]*dn1[-_]
+sposob: num
+zsieci: 1
+uwaga: Osoba prywatna składa IN-1.
+przygotuj: powierzchnie gruntów i budynków; wartość budowli; numery ksiąg
+==

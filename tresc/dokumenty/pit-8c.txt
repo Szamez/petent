@@ -1,0 +1,13 @@
+nazwa: PIT-8C
+krotko: Informacja o innych przychodach i giełdzie
+kategoria: Podatki
+dzial: PIT: dla płatnika i pracodawcy
+wersja: PIT-8C(13)
+kiedy: Do końca lutego dla osoby, której wypłaciłeś np. stypendium albo pieniądze z akcji.
+gdzie: Do urzędu skarbowego tylko przez internet na podatki.gov.pl. Papier dajesz osobie, której dotyczy
+strona: https://www.podatki.gov.pl/podatki-firmowe/pit/formularze-pit/
+link: media/[^ ]*pit-8c[-_]
+sposob: num
+zsieci: 1
+przygotuj: dane osoby; kwoty wypłat
+==

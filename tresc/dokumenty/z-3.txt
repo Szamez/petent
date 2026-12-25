@@ -1,0 +1,14 @@
+nazwa: Z-3
+krotko: Zaświadczenie o zarobkach do zasiłku pracownika
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: wzór z zus.pl
+kiedy: Gdy zasiłek pracownika na etacie wypłaca ZUS.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zaswiadczenie-zus-z-3
+link: Pobierz plik\s*"\s*Zaświadczenie\ Z\-3
+sposob: zw
+zsieci: 1
+uwaga: Wyślij je do ZUS najpóźniej w 7 dni od otrzymania dokumentów od pracownika.
+przygotuj: wynagrodzenie z 12 miesięcy; okresy nieobecności; numer konta pracownika
+==

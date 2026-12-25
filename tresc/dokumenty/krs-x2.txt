@@ -1,0 +1,16 @@
+nazwa: KRS-X2
+krotko: Wykreślenie organizacji z KRS
+kategoria: Firma
+dzial: KRS: stowarzyszenia i fundacje
+wersja: Dz.U. 2021 poz. 1173
+kiedy: Po zakończeniu likwidacji.
+gdzie: Sąd rejonowy, wydział gospodarczy Krajowego Rejestru Sądowego, na papierze lub przez Portal Rejestrów Sądowych
+strona: https://eli.gov.pl/eli/DU/2021/1173/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2021/1173/text.pdf#43-46
+akt: wniosków o wpis do Krajowego Rejestru Sądowego oraz sposobu i miejsca ich udostępniania
+kotwica: krsx2sygnatur
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: sprawozdanie z likwidacji; uchwała; oświadczenie likwidatora; dowód opłaty
+==

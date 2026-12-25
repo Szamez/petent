@@ -1,0 +1,13 @@
+nazwa: ZDR-2
+krotko: Zwolnione grunty do DR-1
+kategoria: Podatki
+dzial: Gmina: nieruchomości, grunty i lasy
+wersja: ZDR-2(1)
+kiedy: Razem z DR-1, gdy część gruntów jest zwolniona z podatku.
+gdzie: Urząd gminy lub miasta, w którym leży nieruchomość
+strona: https://www.podatki.gov.pl/podatki-lokalne/formularze
+link: media/[^ ]*zdr2[-_]
+sposob: num
+zsieci: 1
+przygotuj: numery działek; podstawa zwolnienia
+==

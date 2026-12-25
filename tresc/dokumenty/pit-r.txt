@@ -1,0 +1,13 @@
+nazwa: PIT-R
+krotko: Informacja o dietach i ryczałtach społecznych
+kategoria: Podatki
+dzial: PIT: dla płatnika i pracodawcy
+wersja: PIT-R(22)
+kiedy: Do końca lutego dla osoby, której wypłacałeś diety za pełnienie obowiązków społecznych, np. radnego.
+gdzie: Do urzędu skarbowego tylko przez internet na podatki.gov.pl. Papier dajesz osobie, której dotyczy
+strona: https://www.podatki.gov.pl/podatki-firmowe/pit/formularze-pit/
+link: media/[^ ]*pit-r[-_]
+sposob: num
+zsieci: 1
+przygotuj: lista wypłat; dane osoby
+==

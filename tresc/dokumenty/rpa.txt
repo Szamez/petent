@@ -1,0 +1,14 @@
+nazwa: RPA
+krotko: Raport o przychodach i pracy nauczycielskiej
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: wzór z zus.pl
+kiedy: Razem z DRA, gdy wypłacasz np. premię za inny rok albo zatrudniasz nauczyciela.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/raport-zus-rpa
+link: Pobierz plik\s*"\s*Raport\ ZUS\ RPA
+sposob: zw
+zsieci: 1
+linie: zus
+przygotuj: PESEL pracownika; kwoty przychodu
+==

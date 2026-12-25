@@ -1,0 +1,63 @@
+nazwa: Dane pojazdu z CEP
+krotko: Wniosek o dane auta, właściciela lub historię
+kategoria: Auto
+dzial: Dane z rejestrów
+wersja: Dz.U. 2017 poz. 2068
+kiedy: Gdy potrzebujesz danych pojazdu, np. do sprawy o szkodę lub spadku.
+gdzie: Ministerstwo Cyfryzacji
+strona: https://eli.gov.pl/eli/DU/2017/2068/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2017/2068/text.pdf#2-3
+akt: udostępnienie albo przekazanie danych z centralnej ewidencji pojazdów
+kotwica: WZÓR
+sposob: zw
+zsieci: 1
+linie: zus
+ostrzegaj: 1
+uwaga: Historię pojazdu sprawdzisz od razu i bez opłat na historiapojazdu.gov.pl.
+przygotuj: numer rejestracyjny lub VIN; powód; dowód opłaty
+razem: cek
+==
++ 1 33.14 35.15 51.14 2.02 tekst | Imię i nazwisko | Twoje pełne imię i nazwisko. |  | tekst
++ 1 33.14 37.68 51.14 2.02 tekst | Firma, instytucja lub organ | Zostaw puste, jeśli składasz jako osoba prywatna. |  | tekst
++ 1 33.14 41.62 34.29 2.02 k=16 tekst | Numer identyfikacyjny | PESEL albo REGON. Jeśli ich nie masz, seria i numer paszportu. | PESEL | tekst
++ 1 33.14 45.66 34.29 2.02 k=16 tel | Numer telefonu | Nieobowiązkowy, ale ułatwia kontakt. |  | tel
++ 1 33.14 49.80 51.14 2.02 tekst | Pełnomocnik | Tylko jeśli wniosek składa ktoś w Twoim imieniu. |  | tekst
++ 1 33.14 55.56 51.14 2.02 tekst | Ulica | Nazwa ulicy bez skrótu „ul.”. |  | tekst
++ 1 33.14 58.18 19.29 2.02 k=9 tekst | Numer domu | Numer budynku, z literą jeśli jest. |  | tekst
++ 1 66.71 58.18 15.00 2.02 k=7 tekst | Numer lokalu | W domu jednorodzinnym zostaw puste. |  | tekst
++ 1 33.14 60.81 4.29 2.02 k=2 tekst | Kod pocztowy: dwie cyfry | Pierwsze dwie cyfry kodu. |  | tekst
++ 1 39.57 60.81 6.29 2.02 k=3 tekst | Kod pocztowy: trzy cyfry | Ostatnie trzy cyfry kodu. |  | tekst
++ 1 58.71 60.81 25.57 2.02 tekst | Miejscowość | Nazwa miejscowości. |  | tekst
++ 1 33.14 63.43 51.14 2.02 tekst | Państwo | Np. POLSKA. |  | tekst
++ 1 30.14 67.68 1.71 1.21 ptak | Jestem właścicielem lub użytkownikiem pojazdu | Zaznacz, jeśli auto jest Twoje albo go używasz, też w leasingu. Części 3 wtedy nie wypełniasz. |  | ptak
++ 1 30.14 71.41 1.71 1.21 ptak | Wnioskuję w imieniu organu lub instytucji | Zaznacz, jeśli to dotyczy Ciebie. Jeśli nie, zostaw puste. |  | ptak
++ 1 49.14 72.93 34.57 1.92 tekst | Sygnatura postępowania | Numer sprawy, jeśli wnioskuje organ lub instytucja. |  | tekst
++ 1 30.14 75.35 1.71 1.21 ptak | Mam udokumentowany interes prawny | Zaznacz, jeśli masz np. nakaz zapłaty lub wyrok. Dołącz ten dokument. |  | ptak
++ 1 30.14 77.98 1.71 1.21 ptak | Dane do celów komercyjnych lub statystycznych | Zaznacz, jeśli to dotyczy Ciebie. Jeśli nie, zostaw puste. |  | ptak
++ 1 15.57 83.64 68.86 4.14 tekst | Cel udostępnienia danych | Napisz, do czego potrzebujesz danych. Możesz powołać się na wyrok lub szkodę. |  | tekst
++ 2 15.43 17.17 69.43 6.06 tekst | Kogo lub czego szukasz | O auta osoby: jej imię, nazwisko, adres i PESEL. O właściciela auta: numer rejestracyjny, VIN i marka. | dane auta lub osoby | tekst
++ 2 15.57 29.70 1.71 1.21 ptak | Numer rejestracyjny | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 15.57 31.21 1.71 1.21 ptak | Rodzaj pojazdu | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 15.57 32.73 1.71 1.21 ptak | Marka, typ i model | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 15.57 34.34 1.71 1.21 ptak | Numer VIN lub nadwozia | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 15.57 36.97 1.71 1.21 ptak | Rok produkcji | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 15.57 38.48 1.71 1.21 ptak | Data pierwszej rejestracji w kraju | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 15.57 40.10 1.71 1.21 ptak | Data pierwszej rejestracji za granicą | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 15.57 41.62 1.71 1.21 ptak | Pojemność i moc silnika | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 15.57 43.13 1.71 1.21 ptak | Dopuszczalna masa całkowita | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 49.57 29.70 1.71 1.21 ptak | Liczba osi | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 49.57 31.21 1.71 1.21 ptak | Liczba miejsc | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 49.57 32.73 1.71 1.21 ptak | Kto wydał dowód rejestracyjny | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 49.57 35.45 1.71 1.21 ptak | Seria i numer dowodu rejestracyjnego | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 49.57 39.49 1.71 1.21 ptak | Seria i numer karty pojazdu | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 49.57 41.01 1.71 1.21 ptak | Dane właściciela i użytkownika | Zaznacz, jeśli potrzebujesz tej informacji. |  | ptak
++ 2 15.43 47.58 1.71 1.21 ptak | Inne dane | Zaznacz i wpisz obok, czego szukasz. |  | ptak
++ 2 18.57 47.58 66.57 6.16 tekst | Inne dane: jakie | Wpisz, jakich jeszcze danych potrzebujesz. |  | tekst
++ 2 33.57 58.79 1.71 1.21 ptak | Dowód opłaty | Zaznacz, jeśli dołączasz potwierdzenie przelewu. |  | ptak
++ 2 33.57 60.30 1.71 1.21 ptak | Dokumenty o interesie prawnym | Zaznacz, jeśli dołączasz np. pismo z sądu. |  | ptak
++ 2 33.57 61.82 1.71 1.21 ptak | Inne dokumenty | Zaznacz i wpisz niżej, jakie. |  | ptak
++ 2 36.57 63.43 48.57 2.02 tekst | Inne dokumenty: jakie | Wypisz dodatkowe załączniki. |  | tekst
++ 2 33.29 69.90 4.29 2.02 k=2 tekst | Data: dzień | Dwie cyfry dnia. |  | tekst
++ 2 39.71 69.90 4.29 2.02 k=2 tekst | Data: miesiąc | Dwie cyfry miesiąca. |  | tekst
++ 2 46.00 69.90 8.57 2.02 k=4 rok | Data: rok | Cztery cyfry roku. |  | rok
++ 2 33.29 73.33 34.71 2.42 podpis | Podpis wnioskodawcy | Podpisz długopisem po wydrukowaniu. | długopis | podpis

@@ -1,0 +1,16 @@
+nazwa: Dopłata do czynszu: oświadczenie nr 8
+krotko: Oświadczenie najemcy (załącznik nr 8)
+kategoria: Dom i budowa
+dzial: Dopłaty do mieszkania
+wersja: Dz.U. 2018 poz. 2521
+kiedy: Gdy wymaga tego Twoja sytuacja, opisana w objaśnieniach na druku.
+gdzie: Urząd gminy
+strona: https://eli.gov.pl/eli/DU/2018/2521/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2018/2521/text.pdf#22-23
+akt: wzoru wniosku o dopłaty do czynszu
+kotwica: załączniknr8wzórimię
+sposob: zw
+zsieci: 1
+linie: etykiety
+razem: doplata-czynsz
+==

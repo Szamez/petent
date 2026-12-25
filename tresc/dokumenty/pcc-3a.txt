@@ -1,0 +1,13 @@
+nazwa: PCC-3/A
+krotko: Pozostali kupujący do PCC-3
+kategoria: Podatki
+dzial: Umowy, spadki i darowizny
+wersja: PCC-3/A(4)
+kiedy: Razem z PCC-3, gdy kupujących lub pożyczających jest kilku.
+gdzie: Ten sam urząd skarbowy co PCC-3, w 14 dni od umowy
+strona: https://www.podatki.gov.pl/podatki-osobiste/pcc/formularze-pcc/
+link: media/[^ ]*pcc-3a[-_]
+sposob: num
+zsieci: 1
+przygotuj: dane pozostałych osób
+==

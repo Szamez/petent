@@ -1,0 +1,14 @@
+nazwa: EWS
+krotko: Wycofanie wniosku o emeryturę, rentę lub inne świadczenie
+kategoria: ZUS i świadczenia
+dzial: Emerytury
+wersja: wzór z zus.pl
+kiedy: Zanim dostaniesz decyzję albo w ciągu miesiąca od jej odebrania.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-ews
+link: Pobierz plik\s*"\s*Wniosek\ EWS
+sposob: zw
+zsieci: 1
+uwaga: Dotyczy też wniosków o zagraniczne świadczenia.
+przygotuj: numer sprawy lub świadczenia
+==

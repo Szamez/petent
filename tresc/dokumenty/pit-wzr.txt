@@ -1,0 +1,13 @@
+nazwa: PIT/WZR
+krotko: Ulga na złe długi przy ryczałcie
+kategoria: Podatki
+dzial: PIT: załączniki
+wersja: PIT/WZR(2)
+kiedy: Razem z PIT-28, gdy ktoś nie zapłacił Ci faktury przez 90 dni.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit-wzr[-_]
+sposob: num
+zsieci: 1
+przygotuj: niezapłacone faktury i ich terminy
+==

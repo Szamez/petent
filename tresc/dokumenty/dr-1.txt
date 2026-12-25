@@ -1,0 +1,14 @@
+nazwa: DR-1
+krotko: Podatek rolny dla firm i organizacji
+kategoria: Podatki
+dzial: Gmina: nieruchomości, grunty i lasy
+wersja: DR-1(1)
+kiedy: Do 15 stycznia każdego roku i w 14 dni od zmiany.
+gdzie: Urząd gminy lub miasta, w którym leży nieruchomość
+strona: https://www.podatki.gov.pl/podatki-lokalne/formularze
+link: media/[^ ]*dr1[-_]
+sposob: num
+zsieci: 1
+uwaga: Osoba prywatna składa IR-1.
+przygotuj: wypis z ewidencji gruntów
+==

@@ -1,0 +1,18 @@
+nazwa: PB-15
+krotko: Legalizacja starej samowoli
+kategoria: Dom i budowa
+dzial: Prawo budowlane
+wersja: Dz.U. 2026 poz. 271
+kiedy: Gdy budynek powstał bez pozwolenia lub zgłoszenia, a od końca budowy minęło co najmniej 20 lat.
+gdzie: Powiatowy inspektor nadzoru budowlanego
+strona: https://eli.gov.pl/eli/DU/2026/271/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/271/text.pdf#2-3
+akt: wszczęcie uproszczonego postępowania legalizacyjnego
+kotwica: (PB-15)
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: W tej procedurze nie ma opłaty legalizacyjnej.
+przygotuj: dokumenty o wieku budynku; oświadczenie PB-5; dane właściciela
+razem: pb-5
+==

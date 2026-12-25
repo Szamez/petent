@@ -1,0 +1,13 @@
+nazwa: ZAS-12
+krotko: Zaświadczenie do dalszego zasiłku
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: wzór z zus.pl
+kiedy: Gdy ZUS ma wypłacać zasiłek za kolejny, nieprzerwany okres choroby.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zaswiadczenie-zas-4
+link: Pobierz plik\s*"\s*Zaświadczenie\ ZAS\-12
+sposob: zw
+zsieci: 1
+przygotuj: daty zwolnień; poprzednie Z-3 lub Z-3a
+==

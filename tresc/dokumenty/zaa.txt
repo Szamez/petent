@@ -1,0 +1,95 @@
+nazwa: ZUS ZAA
+krotko: Dodatkowe adresy prowadzenia działalności
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: załącznik do Dz.U. 2026 poz. 518
+kiedy: Gdy firma działa pod innym adresem niż siedziba.
+gdzie: ZUS, najłatwiej przez konto eZUS. Papier tylko do 5 osób
+strona: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000518
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/518/text.pdf#19-20
+akt: określenia wzorów zgłoszeń do ubezpieczeń społecznych
+kotwica: ZUS ZAA wzór
+ostrzegaj: 1
+sposob: zw
+linie: zus
+zsieci: 1
+uwaga: Dołącz go do ZUS ZPA lub ZUS ZFA.
+przygotuj: adresy miejsc pracy
+==
++ 1 14.47 21.93 20.58 1.59 k=10 nip | NIP | Dane osoby lub firmy, która opłaca składki. Tylko jeśli płatnik ma NIP. | | nip
++ 1 49.45 21.93 28.73 1.59 k=14 regon | REGON | Dane osoby lub firmy, która opłaca składki. Tylko dla firmy. | | regon
++ 1 14.47 24.36 22.64 1.59 k=11 pesel | PESEL | Dane osoby lub firmy, która opłaca składki. | | pesel
++ 1 55.6 24.36 2.06 1.59 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
++ 1 59.72 24.36 18.52 1.59 k=9 tekst | Seria i numer dokumentu | Tylko jeśli płatnik nie ma numeru PESEL. | | tekst
++ 1 14.47 26.83 63.77 1.59 k=31 tekst | Nazwa skrócona | Tylko dla firmy: nazwa skrócona z CEIDG lub KRS. | | tekst
++ 1 14.47 29.29 63.77 1.59 k=31 tekst | Nazwisko | Tylko osoba fizyczna. | | tekst
++ 1 14.47 31.76 45.25 1.59 k=22 tekst | Imię pierwsze | Tylko osoba fizyczna. | | tekst
++ 1 61.78 31.76 16.46 1.59 k=8 data | Data urodzenia | Dzień, miesiąc, rok. | | data
++ 1 14.47 35.44 2.06 1.59 tekst | Adres 1: nowy lub zakończony | Wpisz 1, jeśli to nowy adres firmy, albo 2, jeśli już tam nie działasz. | | tekst
++ 1 14.47 37.9 4.12 1.59 k=2 tekst | Adres 1: kod pocztowy: dwie cyfry | Pierwsze dwie cyfry kodu. | | tekst
++ 1 20.64 37.9 6.19 1.59 k=3 tekst | Adres 1: kod pocztowy: trzy cyfry | Ostatnie trzy cyfry kodu. | | tekst
++ 1 28.89 37.9 53.48 1.59 k=26 tekst | Adres 1: miejscowość | Nazwa miejscowości. | | tekst
++ 1 14.47 40.37 53.53 1.59 k=26 tekst | Adres 1: gmina lub dzielnica | W mieście zwykle nazwa miasta. | | tekst
++ 1 14.47 42.83 61.72 1.59 k=30 tekst | Adres 1: ulica | Nazwa ulicy bez skrótu „ul.”. | | tekst
++ 1 14.47 45.3 14.38 1.59 k=7 tekst | Adres 1: numer domu | Numer budynku, z literą jeśli jest. | | tekst
++ 1 30.91 45.3 14.34 1.59 k=7 tekst | Adres 1: numer lokalu | W domu jednorodzinnym zostaw puste. | | tekst
++ 1 14.47 47.73 24.67 1.59 k=12 tel | Adres 1: numer telefonu | Ułatwia kontakt w sprawie dokumentu. | | tel
++ 1 43.3 47.73 4.12 1.59 k=2 tekst | Adres 1: symbol państwa | Tylko dla adresu za granicą, np. DE. | | tekst
++ 1 49.47 47.73 18.52 1.59 k=9 tekst | Adres 1: zagraniczny kod pocztowy | Tylko dla adresu za granicą. | | tekst
++ 1 14.47 51.44 2.06 1.59 tekst | Adres 2: nowy lub zakończony | Wpisz 1, jeśli to nowy adres firmy, albo 2, jeśli już tam nie działasz. | | tekst
++ 1 14.47 53.88 4.12 1.59 k=2 tekst | Adres 2: kod pocztowy: dwie cyfry | Pierwsze dwie cyfry kodu. | | tekst
++ 1 20.64 53.88 6.19 1.59 k=3 tekst | Adres 2: kod pocztowy: trzy cyfry | Ostatnie trzy cyfry kodu. | | tekst
++ 1 28.89 53.88 53.48 1.59 k=26 tekst | Adres 2: miejscowość | Nazwa miejscowości. | | tekst
++ 1 14.47 56.4 53.53 1.59 k=26 tekst | Adres 2: gmina lub dzielnica | W mieście zwykle nazwa miasta. | | tekst
++ 1 14.47 58.81 61.72 1.59 k=30 tekst | Adres 2: ulica | Nazwa ulicy bez skrótu „ul.”. | | tekst
++ 1 14.47 61.27 14.38 1.59 k=7 tekst | Adres 2: numer domu | Numer budynku, z literą jeśli jest. | | tekst
++ 1 30.91 61.27 14.34 1.59 k=7 tekst | Adres 2: numer lokalu | W domu jednorodzinnym zostaw puste. | | tekst
++ 1 14.47 63.74 24.67 1.59 k=12 tel | Adres 2: numer telefonu | Ułatwia kontakt w sprawie dokumentu. | | tel
++ 1 43.3 63.74 4.12 1.59 k=2 tekst | Adres 2: symbol państwa | Tylko dla adresu za granicą, np. DE. | | tekst
++ 1 49.47 63.74 18.46 1.59 k=9 tekst | Adres 2: zagraniczny kod pocztowy | Tylko dla adresu za granicą. | | tekst
++ 1 14.47 67.48 2.06 1.59 tekst | Adres 3: nowy lub zakończony | Wpisz 1, jeśli to nowy adres firmy, albo 2, jeśli już tam nie działasz. | | tekst
++ 1 14.47 69.88 4.12 1.59 k=2 tekst | Adres 3: kod pocztowy: dwie cyfry | Pierwsze dwie cyfry kodu. | | tekst
++ 1 20.64 69.88 6.19 1.59 k=3 tekst | Adres 3: kod pocztowy: trzy cyfry | Ostatnie trzy cyfry kodu. | | tekst
++ 1 28.89 69.88 53.48 1.59 k=26 tekst | Adres 3: miejscowość | Nazwa miejscowości. | | tekst
++ 1 14.47 72.38 53.53 1.59 k=26 tekst | Adres 3: gmina lub dzielnica | W mieście zwykle nazwa miasta. | | tekst
++ 1 14.47 74.78 61.72 1.59 k=30 tekst | Adres 3: ulica | Nazwa ulicy bez skrótu „ul.”. | | tekst
++ 1 14.47 77.25 14.38 1.59 k=7 tekst | Adres 3: numer domu | Numer budynku, z literą jeśli jest. | | tekst
++ 1 30.91 77.25 14.34 1.59 k=7 tekst | Adres 3: numer lokalu | W domu jednorodzinnym zostaw puste. | | tekst
++ 1 14.47 79.77 24.67 1.59 k=12 tel | Adres 3: numer telefonu | Ułatwia kontakt w sprawie dokumentu. | | tel
++ 1 43.3 79.77 4.12 1.59 k=2 tekst | Adres 3: symbol państwa | Tylko dla adresu za granicą, np. DE. | | tekst
++ 1 49.47 79.77 18.52 1.59 k=9 tekst | Adres 3: zagraniczny kod pocztowy | Tylko dla adresu za granicą. | | tekst
++ 2 14.66 15.63 2.04 1.59 tekst | Adres 4: nowy lub zakończony | Wpisz 1, jeśli to nowy adres firmy, albo 2, jeśli już tam nie działasz. | | tekst
++ 2 14.66 18.07 4.09 1.59 k=2 tekst | Adres 4: kod pocztowy: dwie cyfry | Pierwsze dwie cyfry kodu. | | tekst
++ 2 20.81 18.07 6.13 1.59 k=3 tekst | Adres 4: kod pocztowy: trzy cyfry | Ostatnie trzy cyfry kodu. | | tekst
++ 2 29.0 18.07 53.17 1.59 k=26 tekst | Adres 4: miejscowość | Nazwa miejscowości. | | tekst
++ 2 14.66 20.56 53.23 1.59 k=26 tekst | Adres 4: gmina lub dzielnica | W mieście zwykle nazwa miasta. | | tekst
++ 2 14.66 22.97 61.36 1.59 k=30 tekst | Adres 4: ulica | Nazwa ulicy bez skrótu „ul.”. | | tekst
++ 2 14.66 25.4 14.32 1.59 k=7 tekst | Adres 4: numer domu | Numer budynku, z literą jeśli jest. | | tekst
++ 2 31.02 25.4 14.26 1.59 k=7 tekst | Adres 4: numer lokalu | W domu jednorodzinnym zostaw puste. | | tekst
++ 2 14.66 27.84 24.53 1.59 k=12 tel | Adres 4: numer telefonu | Ułatwia kontakt w sprawie dokumentu. | | tel
++ 2 43.3 27.84 4.12 1.59 k=2 tekst | Adres 4: symbol państwa | Tylko dla adresu za granicą, np. DE. | | tekst
++ 2 49.47 27.84 18.42 1.59 k=9 tekst | Adres 4: zagraniczny kod pocztowy | Tylko dla adresu za granicą. | | tekst
++ 2 14.66 31.55 2.04 1.59 tekst | Adres 5: nowy lub zakończony | Wpisz 1, jeśli to nowy adres firmy, albo 2, jeśli już tam nie działasz. | | tekst
++ 2 14.66 34.01 4.09 1.59 k=2 tekst | Adres 5: kod pocztowy: dwie cyfry | Pierwsze dwie cyfry kodu. | | tekst
++ 2 20.81 34.01 6.13 1.59 k=3 tekst | Adres 5: kod pocztowy: trzy cyfry | Ostatnie trzy cyfry kodu. | | tekst
++ 2 29.0 34.01 53.17 1.59 k=26 tekst | Adres 5: miejscowość | Nazwa miejscowości. | | tekst
++ 2 14.66 36.45 53.23 1.59 k=26 tekst | Adres 5: gmina lub dzielnica | W mieście zwykle nazwa miasta. | | tekst
++ 2 14.66 38.88 61.36 1.59 k=30 tekst | Adres 5: ulica | Nazwa ulicy bez skrótu „ul.”. | | tekst
++ 2 14.66 41.32 14.32 1.59 k=7 tekst | Adres 5: numer domu | Numer budynku, z literą jeśli jest. | | tekst
++ 2 31.02 41.32 14.26 1.59 k=7 tekst | Adres 5: numer lokalu | W domu jednorodzinnym zostaw puste. | | tekst
++ 2 14.66 43.78 24.53 1.59 k=12 tel | Adres 5: numer telefonu | Ułatwia kontakt w sprawie dokumentu. | | tel
++ 2 43.3 43.78 4.12 1.59 k=2 tekst | Adres 5: symbol państwa | Tylko dla adresu za granicą, np. DE. | | tekst
++ 2 49.47 43.78 18.42 1.59 k=9 tekst | Adres 5: zagraniczny kod pocztowy | Tylko dla adresu za granicą. | | tekst
++ 2 14.66 47.43 2.04 1.59 tekst | Adres 6: nowy lub zakończony | Wpisz 1, jeśli to nowy adres firmy, albo 2, jeśli już tam nie działasz. | | tekst
++ 2 14.66 49.9 4.09 1.59 k=2 tekst | Adres 6: kod pocztowy: dwie cyfry | Pierwsze dwie cyfry kodu. | | tekst
++ 2 20.81 49.9 6.13 1.59 k=3 tekst | Adres 6: kod pocztowy: trzy cyfry | Ostatnie trzy cyfry kodu. | | tekst
++ 2 29.0 49.9 53.17 1.59 k=26 tekst | Adres 6: miejscowość | Nazwa miejscowości. | | tekst
++ 2 14.66 52.33 53.23 1.59 k=26 tekst | Adres 6: gmina lub dzielnica | W mieście zwykle nazwa miasta. | | tekst
++ 2 14.66 54.77 61.36 1.59 k=30 tekst | Adres 6: ulica | Nazwa ulicy bez skrótu „ul.”. | | tekst
++ 2 14.66 57.23 14.32 1.59 k=7 tekst | Adres 6: numer domu | Numer budynku, z literą jeśli jest. | | tekst
++ 2 31.02 57.23 14.26 1.59 k=7 tekst | Adres 6: numer lokalu | W domu jednorodzinnym zostaw puste. | | tekst
++ 2 14.66 59.67 24.53 1.59 k=12 tel | Adres 6: numer telefonu | Ułatwia kontakt w sprawie dokumentu. | | tel
++ 2 43.3 59.67 4.12 1.59 k=2 tekst | Adres 6: symbol państwa | Tylko dla adresu za granicą, np. DE. | | tekst
++ 2 49.47 59.67 18.42 1.59 k=9 tekst | Adres 6: zagraniczny kod pocztowy | Tylko dla adresu za granicą. | | tekst
++ 2 14.66 63.38 16.36 1.59 k=8 data | Data wypełnienia | Dzień, w którym podpisujesz dokument. | | data
++ 2 15.13 72.47 34 5.5 podpis | Podpis płatnika | Podpisz długopisem po wydrukowaniu. | długopis | podpis

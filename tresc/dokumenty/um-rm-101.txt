@@ -1,0 +1,13 @@
+nazwa: UM-RM 101
+krotko: Zaświadczenie o ubezpieczeniu do pracy w Macedonii
+kategoria: ZUS i świadczenia
+dzial: Praca za granicą
+wersja: wzór z zus.pl
+kiedy: Gdy jedziesz do pracy w Macedonii Północnej i dalej płacisz składki w Polsce.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zaswiadczenie-pl-rm-101
+link: Pobierz plik\s*"\s*Wniosek\ UM\-RM\ 101
+sposob: zw
+zsieci: 1
+przygotuj: umowa; daty i miejsce pracy
+==

@@ -1,0 +1,20 @@
+nazwa: Karta pobytu dla obywatela Ukrainy
+krotko: Trzyletnia karta dla osoby z PESEL ze statusem UKR
+kategoria: Meldunek i dowód
+dzial: Cudzoziemcy
+wersja: Dz.U. 2026 poz. 530
+kiedy: Gdy masz numer PESEL ze statusem UKR i chcesz zmienić ochronę czasową na kartę pobytu.
+gdzie: Tylko przez internet, w systemie MOS Urzędu do Spraw Cudzoziemców. Papierowego wniosku wojewoda nie rozpatrzy
+strona: https://eli.gov.pl/eli/DU/2026/530/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/530/text.pdf#6-10
+akt: w art. 42c i art. 42d ustawy z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy
+kotwica: data złożenia wniosku
+sposob: zw
+zsieci: 1
+linie: etykiety
+tryb: online
+tryb_opis: Ten wniosek składa się tylko przez internet. Wzór pokazuje, jakie dane będą potrzebne.
+daty: rmd
+uwaga: Bez obu opłat dostaniesz odmowę wydania karty.
+przygotuj: PESEL ze statusem UKR; paszport; zdjęcie w pliku JPG; potwierdzenia opłat 340 zł i 100 zł
+==

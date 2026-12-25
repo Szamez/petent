@@ -1,0 +1,18 @@
+nazwa: RG-OP
+krotko: REGON dla organizacji, spółki cywilnej lub instytucji
+kategoria: Firma
+dzial: REGON
+wersja: Dz.U. 2026 poz. 1676
+kiedy: W ciągu 14 dni od powstania lub zmiany danych, gdy podmiotu nie wpisuje KRS ani CEIDG, np. spółka cywilna.
+gdzie: Urząd statystyczny lub na stat.gov.pl
+strona: https://eli.gov.pl/eli/DU/2026/1676/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1676/text.pdf#9-10
+akt: prowadzenia i aktualizacji rejestru REGON
+kotwica: wzórwewnioskunależypodaćdanepodmiotuktóregown
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Firma z CEIDG i spółka z KRS dostają REGON same.
+przygotuj: umowa lub uchwała; adres; kody działalności PKD
+razem: rg-sc; rg-rd
+==

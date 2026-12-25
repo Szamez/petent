@@ -1,0 +1,17 @@
+nazwa: RG-RD
+krotko: Załącznik: dalsze rodzaje działalności
+kategoria: Firma
+dzial: REGON
+wersja: Dz.U. 2026 poz. 1676
+kiedy: Gdy rodzaje działalności nie mieszczą się w RG-OP lub RG-OF.
+gdzie: Razem z RG-OP lub RG-OF
+strona: https://eli.gov.pl/eli/DU/2026/1676/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1676/text.pdf#11
+akt: prowadzenia i aktualizacji rejestru REGON
+kotwica: rgrdrgrdwyko
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: kody działalności PKD
+razem: rg-op
+==

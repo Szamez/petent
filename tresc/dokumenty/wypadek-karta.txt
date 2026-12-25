@@ -1,0 +1,17 @@
+nazwa: Karta wypadku przy zleceniu lub firmie
+krotko: Dla zleceniobiorcy, nianii i osoby z firmą
+kategoria: Praca
+dzial: Wypadki
+wersja: Dz.U. 2022 poz. 223
+kiedy: Gdy wypadek miała osoba ubezpieczona, która nie jest pracownikiem, np. na zleceniu.
+gdzie: Zleceniodawca, a przy własnej firmie ZUS
+strona: https://eli.gov.pl/eli/DU/2022/223/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2022/223/text.pdf#3-6
+akt: wypadek przy pracy, kwalifikacji prawnej zdarzenia, wzoru karty wypadku
+kotwica: KARTA WYPADKU
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Karta ma powstać w 14 dni od zgłoszenia wypadku.
+przygotuj: opis wypadku; świadkowie; dokumentacja lekarska; umowa
+==

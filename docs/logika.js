@@ -21,6 +21,9 @@ export const ile = (n, a, b, c) => n + ' ' + (n === 1 ? a : n % 10 >= 2 && n % 1
 export const dataPl = iso => { const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(iso); return m ? `${+m[3]} ${MIES[m[2] - 1]} ${m[1]}` : iso; };
 export const nazwaPliku = (d, r = 'pdf') => uprosc(d.nazwa).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.' + r;
 export const dzis = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+// Stary wzór widać jeszcze miesiąc po ostatnim dniu ważności, potem znika sam.
+export const znika = d => { if (!d.waznyDo) return ''; const [r, m, dz] = d.waznyDo.split('-').map(Number), x = new Date(Date.UTC(r, m, Math.min(dz, new Date(Date.UTC(r, m + 1, 0)).getUTCDate()))); return x.toISOString().slice(0, 10); };
+export const zniknal = (d, dz = dzis()) => !!d.waznyDo && dz > znika(d);
 export const stan = (d, dz = dzis()) => d.nieaktualny ? 'NIEAKTUALNY' : d.waznyDo && dz > d.waznyDo ? 'WYGASL' : d.waznyOd && dz < d.waznyOd ? 'PRZYSZLY' : 'AKTUALNY';
 
 // --- języki: tekst polski (liczby jako „#”, daty jako „@”) na tłumaczenie, a gdy go brakuje, tekst polski
@@ -94,7 +97,7 @@ export function blad(p, w = '') {
     default: return null;
   }
 }
-export const znakiDoKratek = (p, w) => p.typ === 'kod' ? (p.k.length >= 6 ? w : cyfry(w)) : p.typ === 'tel' ? w.replace(/[^\d+]/g, '') : p.typ === 'tekst' ? w.toUpperCase() : w;
+export const znakiDoKratek = (p, w) => p.typ === 'kwota' ? (([z, g = '']) => (z + g.padEnd(2, '0')).padStart(p.k.length))(w.split(',')) : p.typ === 'kod' ? (p.k.length >= 6 ? w : cyfry(w)) : p.typ === 'tel' ? w.replace(/[^\d+]/g, '') : p.typ === 'tekst' ? w.toUpperCase() : w;
 export const ladnie = (p, w) => p.typ === 'data' && w.length === 8 ? `${w.slice(0, 2)}.${w.slice(2, 4)}.${w.slice(4)}` : p.typ === 'konto' ? w.slice(0, 2) + ' ' + (w.slice(2).match(/.{1,4}/g) ?? []).join(' ') : w;
 
 // --- wyliczenia: to samo co Liczenie.kt
@@ -171,7 +174,7 @@ export class Pioro {
     else if (p.typ === 'kwota') this.kwota(p, w, r);
     else {
       const d = r.t + r.h; r.t = (p.g ?? p.y) * H; r.h = d - r.t; if (p.gx != null) { const e = r.l + r.w; r.l = p.gx * W; r.w = e - r.l; } if (p.kr) r.t -= 2.6 * pt;
-      this.dowolny(p.typ === 'email' || p.male ? w : ladnie(p, w).toUpperCase(), r);
+      const s = p.typ === 'email' || p.male ? w : ladnie(p, w).toUpperCase(); if (!(p.ln > 1 && this.naLiniach(s, r, p.ln))) this.dowolny(s, r);
     }
     if (p.typ === 'peselnip') { const o = p.sk?.[w.length === 10 ? 'pesel' : 'nip']; if (o) this.skresl(o); }
   }
@@ -200,6 +203,14 @@ export class Pioro {
       l.push(w);
     }
     return l;
+  }
+  naLiniach(s, r, ln) {                       // wiersz po wierszu na wykropkowanych liniach
+    const {c, pt} = this, odstep = r.h / ln, m = 2.2 * pt;
+    for (let roz = Math.min(odstep * .82, 10.5 * pt); roz > 6 * pt; roz *= .94) {
+      this.lamane = false; this.rozmiar(roz); const l = this.wiersze(s, Math.max(1, r.w - 2 * m));
+      if (l.length <= ln && !this.lamane) { l.forEach((x, i) => c.fillText(x, r.l + m, r.t + odstep * (i + 1))); return true; }
+    }
+    return false;
   }
   dowolny(s, r) {
     const {c, pt} = this, m = 2.2 * pt, szer = Math.max(1, r.w - 2 * m); let roz = Math.max(5 * pt, Math.min(r.h * .82, 10.5 * pt)), l;

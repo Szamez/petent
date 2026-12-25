@@ -1,0 +1,14 @@
+nazwa: PL-UA 11
+krotko: Wypłata ukraińskiego zasiłku pogrzebowego
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w Polsce, a zmarły miał ukraińską emeryturę lub rentę.
+gdzie: Dowolna placówka ZUS albo poczta.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/ukraina/-/asset_publisher/E9OmX36Mnwqn/content/wniosek-pl-ua-11-
+link: Pobierz plik\s*"\s*Wniosek\ PL\-UA\ 11
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: akt zgonu; numer konta
+==

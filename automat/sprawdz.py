@@ -17,8 +17,8 @@ def pobierz(u, prob=4):
     s = urllib.parse.urlsplit(u).netloc
     if _milczy.get(s, 0) >= 3: raise Blad(f"serwer {s} nie odpowiada")      # bez tego przerwa techniczna gov.pl zajmowała całą godzinę
     for i in range(prob):
-        r = subprocess.run(["curl", "-sL", "--fail", "--proto", "=https", "--connect-timeout", "25", "-m", "90", "--max-filesize", "60000000", "--compressed", "-A", UA, u], capture_output=True)
-        if r.returncode == 0 and r.stdout and b"Incapsula" not in r.stdout[:3000]: _strony[u] = r.stdout; _milczy[s] = 0; return r.stdout
+        r = subprocess.run(["curl", "-sL", "--fail", "--proto", "=https", "--connect-timeout", "25", "-m", "90", "--max-filesize", "60000000", "--compressed", "-A", UA, urllib.parse.quote(u, safe=":/?&=%#+,;()~!$'*@")], capture_output=True)
+        if r.returncode == 0 and r.stdout and b"Incapsula" not in r.stdout[:3000] and not (s == "www.podatki.gov.pl" and "/media/" in u and r.stdout[:1] == b"<"): _strony[u] = r.stdout; _milczy[s] = 0; return r.stdout
         time.sleep(4+8*i)
     _milczy[s] = _milczy.get(s, 0)+(r.returncode != 22)             # 22: serwer działa, tylko nie ma takiej strony
     raise Blad(f"nie udało się pobrać {u}")
@@ -69,9 +69,16 @@ def nowszy_akt(h, st):
 
 def obroc(pdf, h):
     """Druk ułożony na boku stawiamy prosto, żeby dało się go czytać i wypełniać."""
-    if "obrot" not in h: return
+    bok = {}
+    if "obrot" not in h:
+        with pdfplumber.open(str(pdf)) as d:
+            for i, p in enumerate(d.pages):
+                z = [c["matrix"][1] for c in p.chars if c["text"].strip()]; b = [x for x in z if abs(x) > .1]
+                if len(b) > .7*len(z) > 40: bok[i] = 90 if sum(x > 0 for x in b) > len(b)/2 else 270
+        if not bok: return
     w = pypdf.PdfWriter(clone_from=str(pdf))
-    for p in w.pages: p.rotate(int(h["obrot"])); p.transfer_rotation_to_content()
+    for i, p in enumerate(w.pages):
+        if k := int(h.get("obrot", bok.get(i, 0))): p.rotate(k); p.transfer_rotation_to_content()
     w.write(str(pdf))
 
 def wzor(id_, h, st, kat):
@@ -88,6 +95,7 @@ def wzor(id_, h, st, kat):
     for akt, wchodzi, tytul in nowszy_akt(h, st):
         st["akty"].append(akt); q = kat/"nowy.pdf"
         if wytnij(pobierz(f"{ELI}/DU/{akt}/text.pdf"), q, h["kotwica"], None, ksiaz, ile): st["czeka"] = dict(akt=akt, od=wchodzi, tytul=tytul); break
+        if h.get("ostrzegaj"): st["przejrzyj"] = akt      # druk jest w Dzienniku Ustaw obrazem, więc zmianę trzeba obejrzeć
     c = st.get("czeka")
     if c and c["od"] <= DZIS and not h.get("nastepca"):
         wytnij(pobierz(f"{ELI}/DU/{c['akt']}/text.pdf"), cel, h["kotwica"], None, ksiaz, ile); obroc(cel, h); return cel, f"{ELI}/DU/{c['akt']}/text.pdf"
@@ -136,6 +144,8 @@ def sprawdz_dokument(id_, stan, zm, start):
         k = Path(k); pdf, u = wzor(id_, h, st, k); c = st.get("czeka")
         if c and not st.get("zapowiedziany") == c["akt"] and c["od"] > DZIS and not h.get("nastepca"):
             st["zapowiedziany"] = c["akt"]; komunikat(zm, "zapowiedz", "dokument", id_, f"{h['nazwa']}: będzie nowy wzór", f"Nowy wzór obowiązuje od {c['od']} (Dz.U. {c['akt'].replace('/', ' poz. ')}). Do tego dnia używaj obecnego.")
+        if (akt := st.pop("przejrzyj", None)) and not start:
+            komunikat(zm, "zapowiedz", "dokument", id_, f"{h['nazwa']}: nowe przepisy o tym druku", f"Ogłoszono nowe rozporządzenie (Dz.U. {akt.replace('/', ' poz. ')}). Zanim użyjesz druku, sprawdź na zus.pl, czy wzór się nie zmienił.")
         if pdf is None: st["sprawdzono"] = DZIS; return False
         o = odcisk(pdf); zmiana = not start and st.get("odcisk") not in (None, o)
         if not start and not zmiana and stary and st.get("meta") and st.get("tresc") == tresc_h and not stary.get("nieaktualny"): st.update(sprawdzono=DZIS, odcisk=o, url=u); return False
@@ -165,12 +175,12 @@ def sprawdz_dokument(id_, stan, zm, start):
 
 # --- sprawy urzędowe
 def sprawy():
-    out, p = [], None
+    G = dict(l.split(" | ", 1) for l in (B.T/"problemy.txt").read_text().splitlines() if l and l[0] != "#"); out, p = [], None      # wspólne „co, gdy odmówią”: @kpa, @zus…
     for l in (B.T/"sprawy.txt").read_text().splitlines():
         if l.startswith("@"): a = [x.strip() for x in l[1:].split("|")]; p = dict(id=a[0], nazwa=a[1], kategoria=a[2], popularna=a[3] == "1", urzad="" if a[4] == "-" else a[4]); out.append(p)
         elif ":" in l and l[0] != "#":
             k, v = l.split(":", 1); v = v.strip(); k = re.sub(r"-(\w)", lambda m: m[1].upper(), k.strip())
-            if k in ("przygotuj", "dokumenty", "kroki"): p[k] = [x.strip() for x in v.split(";") if x.strip()]
+            if k in ("przygotuj", "dokumenty", "kroki", "przed", "po", "problem"): p[k] = [x.strip() for x in re.sub(r"(?<!\w)@([\w-]+)", lambda m: G[m[1]], v).split(";") if x.strip()]
             elif k == "email": a = [x.strip() for x in v.split("|")]+["", ""]; p["email"] = dict(rodzaj=a[0], adres=a[1], opis=a[2])
             elif k == "mobywatel": a = v.split("|"); p[k] = dict(gdzie=" › ".join(x.strip() for x in ("Usługi > "+a[0]).split(">")), opis=a[1].strip())   # ścieżka w aplikacji mObywatel
             elif k == "online" and v == "nie": pass
@@ -204,15 +214,24 @@ def wydawca(u, strona):
         if k in strona: return n
     return "Portal Rzeczypospolitej Polskiej (gov.pl)"
 
+# Kolejność działów w kategorii: najpierw codzienne druki (bez działu), potem działy od najczęściej potrzebnych.
+DZIALY = ["", "Zasiłki", "Emerytury", "Renty", "Wypłata i zmiana danych", "Orzeczenia i wypadki", "Dodatki i legitymacje", "Rehabilitacja", "Pomoc państwa", "Podatek od świadczeń", "Konto i pełnomocnictwa", "Długi wobec ZUS", "Praca za granicą",
+    "Umowy, spadki i darowizny", "PIT: załączniki", "PIT: inne zeznania i wnioski", "Gmina: nieruchomości, grunty i lasy", "Pełnomocnictwa", "VAT i akcyza", "PIT: dla płatnika i pracodawcy", "Interpretacje i oświadczenia", "Gmina: pojazdy i opłaty",
+    "Rejestracja i licznik", "Cudzoziemcy", "Obywatelstwo polskie", "Karta Polaka i repatriacja", "Dane z rejestrów", "Rodzina, spadek i ochrona", "Koszty i pomoc prawna", "Długi i komornik", "Rejestr zastawów",
+    "Prawo budowlane", "Plan miejscowy i warunki zabudowy", "Księgi wieczyste", "Mapy i geodezja", "Dopłaty do mieszkania", "ZUS: składki i ulgi", "ZUS: pracownicy", "Zezwolenia i wpisy", "REGON", "PFRON", "Rolnictwo", "KRS: stowarzyszenia i fundacje", "Fundacja rodzinna",
+    "Wypadki", "Zaległa pensja z funduszu", "PPK i emerytura", "Wybory", "Zbiórki publiczne", "Emerytury i renty z zagranicy"]
+
 def indeks(stan):
     dok = []
     for f in (D/"dokumenty").glob("*.json"):                        # skąd jest druk: adres pliku zapisuje automat przy pobieraniu
         d = js(f); u = stan["dokumenty"].get(d["id"], {}).get("url", ""); n = d | dict(plik=u, wydawca=B.WLASNY if d.get("wydawca") == B.WLASNY else wydawca(u, d["strona"]))
+        if "www.gov.pl/attachment/" in u and (lk := B.naglowek((B.T/"dokumenty"/f"{d['id']}.txt").read_text())[0].get("link")): n["link"] = lk      # ten druk sprawdza też telefon
         if n != d: zapisz(f, n)
     for f in sorted((D/"dokumenty").glob("*.json")):
-        d = js(f); dok.append({k: d.get(k, "") for k in ("id", "nazwa", "krotko", "kategoria", "skrot", "tryb", "waznyOd", "waznyDo", "nastepca", "nieaktualny")} | dict(sprawdzono=stan["dokumenty"].get(d["id"], {}).get("sprawdzono", "")))
+        d = js(f); dok.append({k: d.get(k, "") for k in ("id", "nazwa", "krotko", "kategoria", "skrot", "tryb", "waznyOd", "waznyDo", "nastepca", "nieaktualny")} | ({"dzial": d["dzial"]} if d.get("dzial") else {}) | ({"zSieci": True} if d.get("zSieci") else {}) | ({"link": True} if d.get("link") else {}) | dict(sprawdzono=stan["dokumenty"].get(d["id"], {}).get("sprawdzono", "")))
+    dok.sort(key=lambda d: DZIALY.index(n) if (n := d.get("dzial", "")) in DZIALY else len(DZIALY)-1.5)
     pliki = {str(p.relative_to(D)): [hashlib.sha256(p.read_bytes()).hexdigest(), p.stat().st_size] for p in sorted(D.rglob("*")) if p.is_file() and p.name not in ("indeks.json", "stan.json")}
-    zapisz(D/"indeks.json", dict(format=1, sprawdzono=TERAZ.isoformat(), dokumenty=dok, pliki=pliki))
+    zapisz(D/"indeks.json", dict(format=2, sprawdzono=TERAZ.isoformat(), dokumenty=dok, pliki=pliki))
 
 def main():
     start = "--start" in sys.argv; tylko = sys.argv[sys.argv.index("--tylko")+1].split(",") if "--tylko" in sys.argv else None
@@ -242,6 +261,6 @@ def main():
     zapisz(D/"sprawy.json", S); zapisz(D/"zmiany.json", zm[:200]); zapisz(D/"stan.json", stan); b = jezyki.zbuduj(); indeks(stan)
     if b: print("bez tłumaczenia (aplikacja pokaże po polsku):", len(b))
     print(f"sprawdzono {wszystkie}, zmian {zmiany}, niepobranych {len(bledy)}"); print("\n".join(bledy))
-    if len(bledy) > .3*wszystkie: sys.exit("Za dużo źródeł nie odpowiada.")
+    if len(bledy) > .9*wszystkie: sys.exit("Prawie żadne źródło nie odpowiada.")      # jedna milcząca strona nie wstrzymuje reszty, data przy druku i tak zostaje stara
 
 if __name__ == "__main__": main()

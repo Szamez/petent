@@ -1,0 +1,17 @@
+nazwa: PB-16
+krotko: Zakończenie budowy innej niż dom jednorodzinny
+kategoria: Dom i budowa
+dzial: Prawo budowlane
+wersja: Dz.U. 2026 poz. 272
+kiedy: Po zakończeniu budowy, która nie wymaga pozwolenia na użytkowanie.
+gdzie: Powiatowy inspektor nadzoru budowlanego. Także na e-budownictwo.gunb.gov.pl
+strona: https://eli.gov.pl/eli/DU/2026/272/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/272/text.pdf#2-4
+akt: zawiadomienia o zakończeniu budowy oraz wniosku o pozwolenie na użytkowanie
+kotwica: (PB-16)
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Budynku używaj po 14 dniach, jeśli inspektor nie wyśle sprzeciwu. Dla domu jest druk PB-16a.
+przygotuj: dziennik budowy; oświadczenie kierownika; mapa powykonawcza; protokoły badań
+==

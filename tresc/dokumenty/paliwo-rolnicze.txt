@@ -1,0 +1,87 @@
+nazwa: Zwrot akcyzy za paliwo rolnicze
+krotko: Wniosek rolnika o zwrot części ceny oleju napędowego
+kategoria: Firma
+dzial: Rolnictwo
+wersja: Dz.U. 2024 poz. 106
+kiedy: Dwa razy w roku: w lutym i w sierpniu.
+gdzie: Urząd gminy, na terenie której leżą grunty
+strona: https://eli.gov.pl/eli/DU/2024/106/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/106/text.pdf#2-3
+akt: zwrot podatku akcyzowego zawartego w cenie oleju napędowego wykorzystywanego do produkcji rolnej
+kotwica: Załącznik do rozporządzenia
+sposob: zw
+zsieci: 1
+linie: zus
+ostrzegaj: 1
+uwaga: Zwrot zależy od powierzchni gruntów i liczby zwierząt.
+przygotuj: faktury za olej napędowy z ostatnich 6 miesięcy; powierzchnia gruntów; numer konta
+==
++ 1 18.14 17.37 12.14 2.32 k=4 rok | Rok | Rok, za który składasz wniosek. |  | rok
++ 1 38.00 17.37 3.14 2.32 ptak | Wniosek lutowy | Zaznacz, jeśli składasz wniosek w lutym. Obejmuje faktury od 1 sierpnia do 31 stycznia. |  | ptak
++ 1 52.57 17.37 3.29 2.32 ptak | Wniosek sierpniowy | Zaznacz, jeśli składasz wniosek w sierpniu. Obejmuje faktury od 1 lutego do 31 lipca. |  | ptak
++ 1 11.71 30.30 76.00 2.53 tekst | Urząd, do którego składasz wniosek | Wójt, burmistrz lub prezydent miasta, na terenie którego leżą grunty. |  | tekst
++ 1 11.71 37.37 34.29 4.14 tekst | Nazwisko lub pełna nazwa | Twoje nazwisko albo nazwa gospodarstwa będącego firmą. |  | tekst
++ 1 11.71 42.83 34.29 2.42 tekst | Pierwsze imię lub nazwa skrócona | Tylko pierwsze imię. |  | tekst
++ 1 11.71 46.46 34.29 2.42 tekst | Drugie imię | Wpisz, jeśli je masz. |  | tekst
++ 1 12.43 50.20 21.71 1.52 k=10 nip | NIP | Tylko jeśli musisz mieć NIP, np. jako podatnik VAT. | NIP | nip
++ 1 12.43 53.33 23.86 1.52 k=11 pesel | PESEL | Jedenaście cyfr numeru PESEL. | PESEL | pesel
++ 1 47.14 37.98 19.57 1.52 k=9 dowod | Numer dowodu osobistego | Seria i numer dowodu. | dowód osobisty | dowod
++ 1 47.14 41.11 39.86 1.41 tekst | Dowód wydany przez | Urząd, który wydał dowód. |  | tekst
++ 1 47.14 44.85 39.86 1.41 tekst | Inny dokument tożsamości | Tylko jeśli nie masz dowodu ani numeru PESEL. |  | tekst
++ 1 47.14 47.88 39.86 1.41 tekst | Inny dokument wydany przez | Kto wydał ten dokument. |  | tekst
++ 1 47.14 52.63 21.71 1.52 k=10 tekst | Numer KRS | Tylko dla spółek i spółdzielni. |  | tekst
++ 1 11.71 58.59 24.71 1.41 tekst | Państwo | Np. POLSKA. |  | tekst
++ 1 36.86 58.59 24.71 1.41 tekst | Województwo | Np. MAZOWIECKIE. |  | tekst
++ 1 62.00 58.59 26.71 1.41 tekst | Powiat | Nazwa powiatu. |  | tekst
++ 1 11.71 61.11 24.71 1.41 tekst | Gmina | Nazwa gminy. |  | tekst
++ 1 36.86 61.11 24.71 1.41 tekst | Ulica | Nazwa ulicy bez skrótu „ul.”. |  | tekst
++ 1 62.00 61.11 13.43 1.41 tekst | Numer domu | Numer budynku. |  | tekst
++ 1 75.86 61.11 12.86 1.41 tekst | Numer lokalu | W domu jednorodzinnym zostaw puste. |  | tekst
++ 1 11.71 63.54 24.71 1.41 tekst | Miejscowość | Nazwa miejscowości. |  | tekst
++ 1 36.86 63.54 24.71 1.41 kod | Kod pocztowy | Pięć cyfr kodu. |  | kod
++ 1 62.00 63.54 26.71 1.41 tekst | Poczta | Miejscowość urzędu pocztowego. |  | tekst
++ 1 56.00 67.37 6.14 1.41 liczba | Twoje użytki rolne: hektary | Powierzchnia według ewidencji na 1 lutego. | wypis z ewidencji gruntów | liczba
++ 1 65.57 67.37 6.14 1.41 liczba | Twoje użytki rolne: ary | Reszta powierzchni w arach. | wypis z ewidencji gruntów | liczba
++ 1 44.86 68.89 6.14 1.41 liczba | Współposiadane użytki: hektary | Tylko jeśli masz grunty wspólnie z kimś. | wypis z ewidencji gruntów | liczba
++ 1 54.43 68.89 6.14 1.41 liczba | Współposiadane użytki: ary | Reszta powierzchni w arach. | wypis z ewidencji gruntów | liczba
++ 1 45.43 70.40 8.71 1.41 k=4 rok | Stan na 1 lutego roku | Rok, za który składasz wniosek. |  | rok
++ 1 32.43 72.02 52.00 1.41 tekst | Gmina położenia gruntów | Gmina, na terenie której leżą grunty. |  | tekst
++ 1 67.14 74.85 6.14 1.41 tekst | Średnia liczba zwierząt: bydło | Średnia roczna liczba dużych jednostek przeliczeniowych. Pomoże ją policzyć zaświadczenie z ARiMR. Nie masz takich zwierząt? Wpisz 0. | zaświadczenie z ARiMR | tekst
++ 1 49.29 77.88 6.14 1.41 tekst | Średnia liczba zwierząt: świnie | Średnia roczna liczba dużych jednostek przeliczeniowych. Pomoże ją policzyć zaświadczenie z ARiMR. Nie masz takich zwierząt? Wpisz 0. | zaświadczenie z ARiMR | tekst
++ 1 67.14 80.91 6.14 1.41 tekst | Średnia liczba zwierząt: owce | Średnia roczna liczba dużych jednostek przeliczeniowych. Pomoże ją policzyć zaświadczenie z ARiMR. Nie masz takich zwierząt? Wpisz 0. | zaświadczenie z ARiMR | tekst
++ 1 67.14 83.94 6.14 1.41 tekst | Średnia liczba zwierząt: kozy | Średnia roczna liczba dużych jednostek przeliczeniowych. Pomoże ją policzyć zaświadczenie z ARiMR. Nie masz takich zwierząt? Wpisz 0. | zaświadczenie z ARiMR | tekst
++ 1 67.14 86.97 6.14 1.41 tekst | Średnia liczba zwierząt: konie | Średnia roczna liczba dużych jednostek przeliczeniowych. Pomoże ją policzyć zaświadczenie z ARiMR. Nie masz takich zwierząt? Wpisz 0. | zaświadczenie z ARiMR | tekst
++ 2 11.57 12.93 5.14 1.82 k=2 tekst | Liczba załączników | Ile faktur i innych dokumentów dołączasz. | faktury za olej napędowy | tekst
++ 2 13.14 17.98 52.14 1.11 tekst | Załącznik 1: nazwa | Np. FAKTURY VAT. |  | tekst
++ 2 70.43 17.98 13.14 1.11 liczba | Załącznik 1: liczba | Ile sztuk. |  | liczba
++ 2 13.14 19.76 52.14 1.11 tekst | Załącznik 2: nazwa | Np. FAKTURY VAT. |  | tekst
++ 2 70.43 19.76 13.14 1.11 liczba | Załącznik 2: liczba | Ile sztuk. |  | liczba
++ 2 13.14 21.54 52.14 1.11 tekst | Załącznik 3: nazwa | Np. FAKTURY VAT. |  | tekst
++ 2 70.43 21.54 13.14 1.11 liczba | Załącznik 3: liczba | Ile sztuk. |  | liczba
++ 2 13.14 23.31 52.14 1.11 tekst | Załącznik 4: nazwa | Np. FAKTURY VAT. |  | tekst
++ 2 70.43 23.31 13.14 1.11 liczba | Załącznik 4: liczba | Ile sztuk. |  | liczba
++ 2 13.14 25.09 52.14 1.11 tekst | Załącznik 5: nazwa | Np. FAKTURY VAT. |  | tekst
++ 2 70.43 25.09 13.14 1.11 liczba | Załącznik 5: liczba | Ile sztuk. |  | liczba
++ 2 56.57 27.58 2.57 1.82 ptak | Wypłata w gotówce | Zaznacz, jeśli odbierzesz pieniądze w kasie. |  | ptak
++ 2 56.57 29.60 2.57 1.82 ptak | Wypłata na konto | Zaznacz, jeśli chcesz przelew. |  | ptak
++ 2 11.43 35.56 73.71 1.52 k=35 tekst | Posiadacz konta | Imię, nazwisko i adres osoby, do której należy konto. |  | tekst
++ 2 11.43 37.58 73.71 1.52 k=35 tekst | Posiadacz konta, dalszy ciąg | Tylko jeśli dane nie zmieściły się wyżej. |  | tekst
++ 2 11.43 41.41 73.71 1.52 k=35 tekst | Nazwa banku | Pełna nazwa banku. |  | tekst
++ 2 11.43 44.75 73.71 1.52 k=35 tekst | Numer konta | Dwadzieścia sześć cyfr numeru konta. | numer konta | tekst
++ 2 15.00 49.90 43.43 1.11 tekst | Współposiadacz 1: imię i nazwisko | Tylko jeśli gospodarstwo ma kilku współposiadaczy. Mąż i żona nie muszą się tu wpisywać. |  | tekst
++ 2 66.14 49.49 17.29 1.52 podpis | Współposiadacz 1: data i podpis | Podpisuje współposiadacz po wydrukowaniu. | długopis | podpis
++ 2 15.00 52.77 43.43 1.11 tekst | Współposiadacz 2: imię i nazwisko | Tylko jeśli gospodarstwo ma kilku współposiadaczy. Mąż i żona nie muszą się tu wpisywać. |  | tekst
++ 2 66.14 52.36 17.29 1.52 podpis | Współposiadacz 2: data i podpis | Podpisuje współposiadacz po wydrukowaniu. | długopis | podpis
++ 2 15.00 55.64 43.43 1.11 tekst | Współposiadacz 3: imię i nazwisko | Tylko jeśli gospodarstwo ma kilku współposiadaczy. Mąż i żona nie muszą się tu wpisywać. |  | tekst
++ 2 66.14 55.23 17.29 1.52 podpis | Współposiadacz 3: data i podpis | Podpisuje współposiadacz po wydrukowaniu. | długopis | podpis
++ 2 15.00 58.51 43.43 1.11 tekst | Współposiadacz 4: imię i nazwisko | Tylko jeśli gospodarstwo ma kilku współposiadaczy. Mąż i żona nie muszą się tu wpisywać. |  | tekst
++ 2 66.14 58.10 17.29 1.52 podpis | Współposiadacz 4: data i podpis | Podpisuje współposiadacz po wydrukowaniu. | długopis | podpis
++ 2 15.00 61.37 43.43 1.11 tekst | Współposiadacz 5: imię i nazwisko | Tylko jeśli gospodarstwo ma kilku współposiadaczy. Mąż i żona nie muszą się tu wpisywać. |  | tekst
++ 2 66.14 60.97 17.29 1.52 podpis | Współposiadacz 5: data i podpis | Podpisuje współposiadacz po wydrukowaniu. | długopis | podpis
++ 2 15.00 64.24 43.43 1.11 tekst | Współposiadacz 6: imię i nazwisko | Tylko jeśli gospodarstwo ma kilku współposiadaczy. Mąż i żona nie muszą się tu wpisywać. |  | tekst
++ 2 66.14 63.84 17.29 1.52 podpis | Współposiadacz 6: data i podpis | Podpisuje współposiadacz po wydrukowaniu. | długopis | podpis
++ 2 14.43 75.86 5.29 1.72 k=2 tekst | Data: dzień | Dwie cyfry dnia. |  | tekst
++ 2 21.71 75.86 5.29 1.72 k=2 tekst | Data: miesiąc | Dwie cyfry miesiąca. |  | tekst
++ 2 29.14 75.86 10.43 1.72 k=4 rok | Data: rok | Cztery cyfry roku. |  | rok
++ 2 52.00 76.77 31.57 2.42 podpis | Podpis wnioskodawcy | Podpisz długopisem po wydrukowaniu. | długopis | podpis
++ 2 11.43 84.14 77.14 5.45 urzad | Uwagi urzędu | Wypełnia urząd. Nic tu nie wpisuj. |  | urzad

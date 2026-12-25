@@ -1,0 +1,15 @@
+nazwa: PL-UA 7
+krotko: Ukraińska emerytura lub renta dla mieszkańca Polski
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w Polsce i pracowałeś na Ukrainie.
+gdzie: Dowolna placówka ZUS albo poczta.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/ukraina/-/asset_publisher/E9OmX36Mnwqn/content/wniosek-pl-ua-7-
+link: Pobierz plik\s*"\s*Wniosek\ PL\-UA\ 7
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Wniosek składasz w ZUS, który wyśle go na Ukrainę.
+przygotuj: książeczka pracy; dokument tożsamości; numer konta
+==

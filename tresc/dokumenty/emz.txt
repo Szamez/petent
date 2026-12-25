@@ -1,0 +1,14 @@
+nazwa: EMZ
+krotko: Załącznik do wniosku o emeryturę, gdy pracowałeś za granicą
+kategoria: ZUS i świadczenia
+dzial: Emerytury
+wersja: wzór z zus.pl
+kiedy: Razem z EMP, jeśli chcesz też emeryturę z innego kraju Unii, EFTA lub kraju z umową.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/wzory-formularzy/emerytury-renty/przyznanie-emerytury/-/asset_publisher/X1GqLyTE2rrD/content/zalacznik-emz
+link: Pobierz plik\s*"\s*Załącznik\ EMZ
+sposob: zw
+zsieci: 1
+uwaga: Jeden wniosek w ZUS wystarczy, ZUS sam wyśle go do zagranicznych instytucji.
+przygotuj: numery ubezpieczenia z zagranicy; nazwy i adresy zagranicznych pracodawców; daty pracy i pobytu
+==

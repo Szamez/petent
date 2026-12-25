@@ -1,0 +1,13 @@
+nazwa: PR-2
+krotko: Zwrot kosztów wyrobów medycznych po wypadku przy pracy
+kategoria: ZUS i świadczenia
+dzial: Rehabilitacja
+wersja: wzór z zus.pl
+kiedy: Gdy po wypadku przy pracy lub przy chorobie zawodowej zapłaciłeś np. za protezę lub wózek.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/wzory-formularzy/prewencja-i-rehabilitacja/wnioski-dla-ubezpieczonych/-/asset_publisher/j1iKTN2XdrnU/content/wniosek-zus-pr-2
+link: Pobierz plik\s*"\s*Wniosek\ PR\-2
+sposob: zw
+zsieci: 1
+przygotuj: protokół powypadkowy lub karta wypadku; decyzja sanepidu przy chorobie zawodowej; faktury
+==

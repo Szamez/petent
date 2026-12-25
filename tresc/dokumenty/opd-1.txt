@@ -1,0 +1,13 @@
+nazwa: OPD-1
+krotko: Odwołanie pełnomocnictwa do odbioru pism
+kategoria: Podatki
+dzial: Pełnomocnictwa
+wersja: OPD-1(4)
+kiedy: Gdy odwołujesz, zmieniasz lub wypowiadasz pełnomocnictwo z druku PPD-1.
+gdzie: Urząd, który prowadzi sprawę
+strona: https://www.podatki.gov.pl/pelnomocnictwa/formularze
+link: media/[^ ]*opd-1[-_]
+sposob: num
+zsieci: 1
+przygotuj: dane pełnomocnika
+==

@@ -1,0 +1,18 @@
+nazwa: Rejestracja pojazdu cudzoziemca (dwujęzyczny)
+krotko: Wniosek po polsku i angielsku
+kategoria: Auto
+dzial: Rejestracja i licznik
+wersja: Dz.U. 2024 poz. 1709
+kiedy: Gdy pojazd rejestruje osoba lub firma, o której mowa w art. 73 ust. 2a prawa o ruchu drogowym.
+gdzie: Wydział komunikacji wskazany w ustawie
+strona: https://eli.gov.pl/eli/DU/2024/1709/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/1709/text.pdf#20-22
+akt: rejestracji i oznaczania pojazdów, wymagań dla tablic rejestracyjnych
+kotwica: którymmowawart73ust2austawyzd
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Zwykłą rejestrację załatwisz drukiem „Wniosek o rejestrację pojazdu”.
+przygotuj: zagraniczny dowód rejestracyjny; dokument własności; dowód akcyzy; stare tablice; tłumaczenia
+razem: pojazd
+==

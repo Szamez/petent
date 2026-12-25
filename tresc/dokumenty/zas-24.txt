@@ -1,0 +1,13 @@
+nazwa: ZAS-24
+krotko: Zaświadczenie o wypłaconym zasiłku macierzyńskim
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: wzór z zus.pl
+kiedy: Gdy część zasiłku wypłaciłeś jednemu rodzicowi, a resztę bierze drugi.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zaswiadczenie-zas-3
+link: Pobierz plik\s*"\s*Zaświadczenie\ ZAS\-24
+sposob: zw
+zsieci: 1
+przygotuj: daty i kwoty zasiłku
+==

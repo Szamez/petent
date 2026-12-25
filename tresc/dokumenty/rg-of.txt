@@ -1,0 +1,17 @@
+nazwa: RG-OF
+krotko: REGON dla osoby fizycznej spoza CEIDG
+kategoria: Firma
+dzial: REGON
+wersja: Dz.U. 2026 poz. 1676
+kiedy: Gdy prowadzisz działalność poza CEIDG, np. gospodarstwo rolne.
+gdzie: Urząd statystyczny lub na stat.gov.pl
+strona: https://eli.gov.pl/eli/DU/2026/1676/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1676/text.pdf#13-14
+akt: prowadzenia i aktualizacji rejestru REGON
+kotwica: tyfikacyjnyregonoilezostałnadanyinformacjeodn
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: PESEL; adres; rodzaj i powierzchnia gospodarstwa
+razem: rg-rd
+==

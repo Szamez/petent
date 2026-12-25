@@ -23,7 +23,7 @@ class LogikaTest {
     }
     @Test fun wpisywanie() {
         assertEquals("30-001", oczysc(pole("kod"), "30001")); assertEquals("1234,56", oczysc(pole("kwota"), "1 234.567")); assertEquals("61109010140000071219812874", oczysc(pole("konto"), "PL61 1090 1014 0000 0712 1981 2874"))
-        assertEquals("30001", znakiDoKratek(pole("kod", 5), "30-001")); assertEquals("30-001", znakiDoKratek(pole("kod", 6), "30-001"))
+        assertEquals("30001", znakiDoKratek(pole("kod", 5), "30-001")); assertEquals("30-001", znakiDoKratek(pole("kod", 6), "30-001")); assertEquals("   123450", znakiDoKratek(pole("kwota", 9), "1234,5")); assertEquals("  5000", znakiDoKratek(pole("kwota", 6), "50"))
         assertNull(blad(pole("pesel"), "")); assertNotNull(blad(pole("pesel"), "123")); assertNotNull(blad(pole("tel", 9), "+48 600 700 800"))
     }
     @Test fun tlumaczenia() {
@@ -34,7 +34,8 @@ class LogikaTest {
         assertEquals("Changed wording of the field “Surname” (item 7)", e.tlumacz("Zmieniony tekst rubryki „Nazwisko” (poz. 7)")); assertTrue(e.tlumacz("Zabierz: dowód osobisty").startsWith("Take: "))
         assertTrue(e.tlumacz("PIT-37: znowu aktualny").endsWith(": up to date again")); assertEquals("a\nDocuments", e.tlumacz("a\nDokumenty"))
         // Każdy tekst dokumentów i spraw ma tłumaczenie, bez resztek znaczników.
-        val T = (dane.indeks.dokumenty.map { dane.dokument(it.id) }.flatMap { d -> listOf(d.nazwa, d.krotko, d.kiedy, d.gdzie, d.uwaga, d.trybOpis) + d.przygotuj + d.pola.filter { it.typ != "urzad" }.flatMap { p -> listOf(p.t, p.o, p.p) + p.op.map { it.t } } } + dane.sprawy().flatMap { listOf(it.nazwa, it.kto, it.koszt, it.czas, it.termin, it.gdzie, it.osobiscie, it.onlineOpis, it.uwaga) + it.przygotuj }).filter { it.isNotBlank() }.distinct()
+        // Rzadsze druki z sieci tłumaczymy partiami, więc brak pokazuje się po polsku; popularne i sprawy muszą mieć wszystko.
+        val T = (dane.indeks.dokumenty.filter { !it.zSieci }.map { dane.dokument(it.id) }.flatMap { d -> listOf(d.nazwa, d.krotko, d.kiedy, d.gdzie, d.uwaga, d.trybOpis) + d.przygotuj + d.pola.filter { it.typ != "urzad" }.flatMap { p -> listOf(p.t, p.o, p.p) + p.op.map { it.t } } } + dane.sprawy().flatMap { listOf(it.nazwa, it.kto, it.koszt, it.czas, it.termin, it.gdzie, it.osobiscie, it.onlineOpis, it.uwaga) + it.przygotuj + it.przed + it.kroki + it.po + it.problem }).filter { it.isNotBlank() }.distinct()
         for (j in listOf(u, e, n)) { val x = T.map { it to j.tlumacz(it) }; val zle = x.filter { (a, b) -> '#' in b && '#' !in a || '@' in b && '@' !in a || a.filter { it.isDigit() }.length > b.filter { it.isDigit() }.length }; assertTrue("${j.kod} ${zle.size} ${zle.take(5)}", zle.isEmpty()) }
         val bez = T.filter { it.length > 12 && u.tlumacz(it) == it }; assertTrue("${bez.size} ${bez.take(8)}", bez.size < 15); println("bez uk: $bez")
         assertNotNull(blad(pole("tekst"), "Шевченко")); assertNull(blad(pole("tekst"), "Shevchenko"))
@@ -43,6 +44,7 @@ class LogikaTest {
     @Test fun stany() {
         val d = DokInfo("a", "A", "k", "x"); assertEquals(Stan.AKTUALNY, d.stan()); assertEquals(Stan.NIEAKTUALNY, d.copy(nieaktualny = "2026-12-01").stan())
         val t = LocalDate.of(2027, 1, 18); assertEquals(Stan.WYGASL, d.copy(waznyDo = "2027-01-17").stan(t)); assertEquals(Stan.AKTUALNY, d.copy(waznyDo = "2027-01-17").stan(t.minusDays(1)))
+        val st = d.copy(waznyDo = "2027-01-17"); assertFalse(st.zniknal(LocalDate.of(2027, 2, 17))); assertTrue(st.zniknal(LocalDate.of(2027, 2, 18))); assertFalse(d.zniknal(t))
         assertEquals(Stan.PRZYSZLY, d.copy(waznyOd = "2027-01-18").stan(t.minusDays(1))); assertEquals(Stan.AKTUALNY, d.copy(waznyOd = "2027-01-18").stan(t))
     }
     @Test fun wszystkieDaneDajaSieOdczytac() {
@@ -87,6 +89,39 @@ class LogikaTest {
         proba(d, pliki = mapOf("zmiany.json" to Plik("../../szkice/x", 10))); proba(d, pliki = mapOf("zmiany.json" to Plik("a".repeat(64), Long.MAX_VALUE)))
         assertThrows(Exception::class.java) { dane.aktualizuj(t) { _, _ -> ByteArray(2_000_000) { '['.code.toByte() } } }
         assertEquals(stary, dane.indeks)
+    }
+    /** Obrazu rzadszego druku nie ma w APK: pierwszy raz z sieci (uszkodzony odrzucamy), potem z telefonu. */
+    @Test fun drukZSieci() {
+        val ix = probne(tmp).indeks.let { x -> x.copy(dokumenty = x.dokumenty.map { if (it.id == "pit-37") it.copy(zSieci = true) else it }) }; var siec: (String, Long) -> ByteArray = { _, _ -> throw IOException("bez sieci") }
+        fun nowe() = Dane(File(tmp, "zsieci"), { p, n -> siec(p, n) }) { p -> if (p == "indeks.json") JSON.encodeToString(Indeks.serializer(), ix).encodeToByteArray() else if ("dokumenty/pit-37-" in p) throw java.io.FileNotFoundException(p) else File("../dane/$p").readBytes() }
+        val dane = nowe(); val d = dane.dokument("pit-37"); dane.pobierzStrony(dane.dokument("pcc-3"), ix); assertThrows(IOException::class.java) { dane.pobierzStrony(d, ix) }
+        siec = { _, _ -> ByteArray(9) }; assertThrows(IOException::class.java) { dane.pobierzStrony(d, ix) }
+        siec = { p, _ -> File("../dane/$p").readBytes() }; dane.pobierzStrony(d, ix); siec = { _, _ -> throw IOException("bez sieci") }; dane.pobierzStrony(d, ix); nowe().pobierzStrony(d, ix)
+        // aktualizacja nie ściąga takich obrazów na zapas i nie odrzuca przez to danych
+        val t = java.time.Instant.parse("2099-06-01T00:00:00Z"); val nowy = JSON.encodeToString(Indeks.serializer(), ix.copy(format = 2, sprawdzono = "2099-01-01T00:00:00Z", pliki = ix.pliki + ("dokumenty/pit-37-1-00000000.webp" to Plik("b".repeat(64), 9)))).encodeToByteArray()
+        dane.aktualizuj(t) { p, _ -> if (p == "indeks.json") nowy else throw IOException("nie powinno pobierać $p") }; assertEquals("2099-01-01T00:00:00Z", nowe().indeks.sprawdzono)
+    }
+    /** Nowy druk z gov.pl: rubryki idą za napisami, a te, których napis zniknął, zgłaszamy. */
+    @Test fun przenoszenieRubryk() {
+        fun strona(wiersze: Map<Int, Int>) = Szara(720, 1018, ByteArray(720 * 1018)).also { z -> for ((y, ziarno) in wiersze) { val r = java.util.Random(ziarno.toLong()); for (lit in 0 until 30) if (r.nextInt(4) > 0) { val ks = r.nextInt(31) + 1; for (j in 0 until 11) for (i in 0 until 7) if (ks and 1 > 0 && i < 1 || ks and 2 > 0 && i > 5 || ks and 4 > 0 && j < 1 || ks and 8 > 0 && j == 5 || ks and 16 > 0 && j > 9) z.a[(y + j) * 720 + 60 + lit * 10 + i] = -1 }; for (x in 40 until 680) z.a[(y - 5) * 720 + x] = -1 } }
+        val pola = (0 until 8).map { pole("tekst").copy(id = "$it", x = 60 / 720f, y = (100 + it * 60 - 3) / 1018f, w = .5f, h = 40 / 1018f) }
+        val stara = strona((0 until 8).associate { 100 + it * 60 to it + 1 })
+        // Wiersz 3 ma inny napis, a od wiersza 4 wszystko zjechało o 25 pikseli.
+        val nowa = strona((0 until 8).associate { 100 + it * 60 + (if (it > 3) 25 else 0) to if (it == 3) 99 else it + 1 })
+        val (sa, brak) = Dopasowanie.przenies(pola, listOf(stara), listOf(nowa)); assertEquals(listOf("3"), brak.map { it.id })
+        for (p in sa) assertEquals(p.id, pola[p.id.toInt()].y + (if (p.id.toInt() > 3) 25 else 0) / 1018f, p.y, .002f)
+        // Ta sama treść przeniesiona na drugą stronę.
+        assertEquals(setOf(1), Dopasowanie.przenies(pola, listOf(stara), listOf(strona(mapOf(100 to 77)), stara)).first.map { it.s }.toSet())
+    }
+    @Test fun drukiZGov() {
+        val dane = probne(tmp); val kat = File(tmp, "druki"); val gov = dane.indeks.dokumenty.filter { it.link }; assertTrue(gov.size >= 15); val pit = dane.dokument("pit-37"); val dzis = LocalDate.of(2027, 1, 10)
+        fun html(plik: String) = """<p>x</p><a class="file" href="$plik">PIT-37 (31) formularz <span>za 2026</span></a><a href="/attachment/stary">PIT-37 (30) za 2025</a><a href="https://oszust.com/">PIT-37 (99) attachment</a>"""
+        assertEquals("https://www.gov.pl/attachment/abc", linkWzoru(html("/attachment/abc"), pit.strona, pit.link, dzis)); assertNull(linkWzoru("<a href=\"/attachment/1\">Regulamin</a>", pit.strona, pit.link, dzis))
+        var teraz = pit.plik; var plik = "PK docx".encodeToByteArray(); val druki = Druki(kat, { u, _ -> if (u == pit.strona) html(teraz).encodeToByteArray() else if (u == teraz) plik else throw IOException("bez sieci") })
+        assertEquals(emptyList<Zmiana>(), druki.sprawdz(dane, dzis)); assertEquals("2027-01-10", druki.stan("pit-37")!!.sprawdzono); assertNull(druki.stan("ekuz"))
+        teraz = "https://www.gov.pl/attachment/nowy"; val z = druki.sprawdz(dane, dzis); assertEquals(listOf("pit-37"), z.map { it.cel }); assertEquals("drugi raz bez powtórki", emptyList<Zmiana>(), druki.sprawdz(dane, dzis))
+        val po = Druki(kat, { _, _ -> throw IOException("bez sieci") }); po.sprawdz(dane, dzis.plusDays(1)); assertTrue("stan przeżywa brak sieci", po.stan("pit-37")!!.opis.isNotEmpty()); assertEquals(pit, po.podmien(pit)); assertNull(po.obraz("../spis.json")); assertNull(po.obraz("telefon-../x.png"))
+        listOf("http://www.gov.pl/x", "https://oszust.com/", "https://gov.pl.oszust.com/", "https://www.gov.pl@oszust.com/", "file:///data").forEach { a -> assertThrows(a, IOException::class.java) { Druki.zGov(a, 9) } }
     }
     @Test fun adresy() {
         val d = probne(tmp); listOf("https://www.gov.pl/x", "https://www.podatki.gov.pl/a?b=c", "https://www.zus.pl/", "https://www.abramow.pl").forEach { assertTrue(it, d.bezpiecznaStrona(it)) }
@@ -135,4 +170,4 @@ class LogikaTest {
 }
 
 /** Prawdziwe dane z repozytorium, te same, które trafiają do APK. */
-fun probne(kat: File) = Dane(kat) { File("../dane/$it").readBytes() }
+fun probne(kat: File) = Dane(kat, siec = { p, _ -> File("../dane/$p").readBytes() }) { File("../dane/$it").readBytes() }

@@ -1,0 +1,13 @@
+nazwa: EPD-16
+krotko: Wspólne rozliczenie PIT z małżonkiem lub dzieckiem
+kategoria: ZUS i świadczenia
+dzial: Podatek od świadczeń
+wersja: wzór z zus.pl
+kiedy: Gdy masz emeryturę lub rentę i chcesz rozliczyć PIT wspólnie albo to odwołać.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/oswiadczenie-zus-er-1
+link: Pobierz plik\s*"\s*Oświadczenie\ EPD\-16
+sposob: zw
+zsieci: 1
+przygotuj: dane małżonka lub dziecka; numer świadczenia
+==

@@ -1,0 +1,14 @@
+nazwa: PIT/M
+krotko: Dochody małoletnich dzieci
+kategoria: Podatki
+dzial: PIT: załączniki
+wersja: PIT/M(10)
+kiedy: Razem z PIT-36, gdy dziecko miało dochód, np. rentę, a Ty rozliczasz go ze swoim.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit_m[-_]
+sposob: num
+zsieci: 1
+uwaga: Zarobki dziecka z jego własnej pracy i stypendia rozlicza się osobno, na PIT dziecka.
+przygotuj: PIT-11A lub PIT-40A dziecka; PESEL dziecka
+==

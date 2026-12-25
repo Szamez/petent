@@ -1,0 +1,14 @@
+nazwa: CAN-PL 1 (FR)
+krotko: Polska emerytura lub renta dla mieszkańca Kanady (francuski)
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w Kanadzie i pracowałeś w Polsce. Wersja francuska.
+gdzie: Instytucja ubezpieczeniowa w kraju, w którym mieszkasz. Ona wyśle wniosek do ZUS.
+strona: https://www.zus.pl/-/wniosek-can-pl-1-fr-
+link: Pobierz plik\s*"\s*Wniosek\ CAN\-PL\ 1\ \(FR\)
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: numer SIN; polskie świadectwa pracy; dane banku
+==

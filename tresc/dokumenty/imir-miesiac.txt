@@ -1,0 +1,35 @@
+nazwa: Informacja miesięczna
+krotko: Informacja miesięczna o składkach dla pracownika
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: wzór z zus.pl
+kiedy: Na żądanie pracownika, za wybrany miesiąc.
+gdzie: Dajesz ją pracownikowi, nie wysyłasz do ZUS.
+strona: https://www.zus.pl/wzory-formularzy/firmy/dokumenty-zgloszeniowe-i-rozliczeniowe/-/asset_publisher/7uG0nTlZ0aFc/content/informacja-miesieczna-dla-osoby-ubezpieczonej
+link: Pobierz plik\s*"\s*Formularz\ Informacja\ miesięczna\ dla\ osoby\ ubezpieczonej
+sposob: zw
+zsieci: 1
+linie: zus
+przygotuj: raporty miesięczne
+==
+1:05.24 | Podstawa składki emerytalnej i rentowej | Przychód, od którego liczone są te składki. | raporty miesięczne | kwota
+1:06.25 | Podstawa składki chorobowej | Zwykle taka sama jak emerytalna. | raporty miesięczne | kwota
+1:07.26 | Podstawa składki wypadkowej | Zwykle taka sama jak emerytalna. | raporty miesięczne | kwota
+1:08.27 | Składka emerytalna: ubezpieczony | Część składki, którą potrącasz z wynagrodzenia tej osoby. | raporty miesięczne | kwota
+1:09.28 | Składka rentowa: ubezpieczony | Część składki, którą potrącasz z wynagrodzenia tej osoby. | raporty miesięczne | kwota
+1:10.29 | Składka chorobowa: ubezpieczony | Część składki, którą potrącasz z wynagrodzenia tej osoby. | raporty miesięczne | kwota
+1:11.30 | Składka wypadkowa: ubezpieczony | Część składki, którą potrącasz z wynagrodzenia tej osoby. | raporty miesięczne | kwota
+1:12.31 | Składka emerytalna: płatnik | Część składki, którą płacisz jako firma. | raporty miesięczne | kwota
+1:13.32 | Składka rentowa: płatnik | Część składki, którą płacisz jako firma. | raporty miesięczne | kwota
+1:14.33 | Składka chorobowa: płatnik | Część składki, którą płacisz jako firma. | raporty miesięczne | kwota
+1:15.34 | Składka wypadkowa: płatnik | Część składki, którą płacisz jako firma. | raporty miesięczne | kwota
+1:16.35 | Składka emerytalna: budżet państwa | Część składki, którą opłaca budżet państwa. | raporty miesięczne | kwota
+1:17.36 | Składka rentowa: budżet państwa | Część składki, którą opłaca budżet państwa. | raporty miesięczne | kwota
+1:19.37 | Składka wypadkowa: budżet państwa | Część składki, którą opłaca budżet państwa. | raporty miesięczne | kwota
+1:24.38 | Składka emerytalna: Fundusz Kościelny | Tylko dla osób duchownych. | raporty miesięczne | kwota
+1:25.39 | Składka rentowa: Fundusz Kościelny | Tylko dla osób duchownych. | raporty miesięczne | kwota
+1:27.40 | Składka wypadkowa: Fundusz Kościelny | Tylko dla osób duchownych. | raporty miesięczne | kwota
+1:01.16 | Kod tytułu: cyfry 1 i 2 | Pierwsze dwie cyfry kodu, np. 01 dla pracownika. | raporty miesięczne | tekst
+1:01.17 | Kod tytułu: cyfry 3 i 4 | Kolejne dwie cyfry kodu, np. 10. | raporty miesięczne | tekst
+1:01.18 | Kod tytułu: emerytura lub renta | 0 bez prawa do emerytury i renty, 1 z prawem do emerytury, 2 z prawem do renty. | raporty miesięczne | tekst
+1:01.19 | Kod tytułu: niepełnosprawność | 0 bez orzeczenia, 1 lekki stopień, 2 umiarkowany, 3 znaczny, 4 orzeczenie przed 16. rokiem życia. | raporty miesięczne | tekst

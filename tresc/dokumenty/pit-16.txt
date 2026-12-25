@@ -1,0 +1,14 @@
+nazwa: PIT-16
+krotko: Wniosek o kartę podatkową
+kategoria: Podatki
+dzial: PIT: inne zeznania i wnioski
+wersja: PIT-16(15)
+kiedy: Do 20 stycznia. Tylko dla osób, które płaciły kartę podatkową już wcześniej.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-firmowe/pit/formularze-pit/
+link: media/[^ ]*pit-16_15
+sposob: num
+zsieci: 1
+uwaga: Od 2022 r. nowe firmy nie mogą wybrać karty podatkowej.
+przygotuj: rodzaj działalności; liczba pracowników; NIP
+==

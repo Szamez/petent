@@ -1,0 +1,13 @@
+nazwa: SD-3/A
+krotko: Pozostali spadkobiercy lub obdarowani do SD-3
+kategoria: Podatki
+dzial: Umowy, spadki i darowizny
+wersja: SD-3/A(6)
+kiedy: Razem z SD-3, gdy spadek lub darowiznę dostało kilka osób.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/sd/formularze-sd/
+link: media/[^ ]*sd-3a[-_]
+sposob: num
+zsieci: 1
+przygotuj: dane pozostałych osób; ich udziały
+==

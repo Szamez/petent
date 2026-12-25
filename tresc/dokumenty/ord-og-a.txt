@@ -1,0 +1,16 @@
+nazwa: ORD-OG/A
+krotko: Załącznik na ciąg dalszy opisu
+kategoria: Podatki
+dzial: Interpretacje i oświadczenia
+wersja: Dz.U. 2026 poz. 1037
+kiedy: Gdy opis nie mieści się w ORD-OG.
+gdzie: Razem z ORD-OG
+strona: https://eli.gov.pl/eli/DU/2026/1037/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1037/text.pdf#7-9
+akt: wzoru wniosku o wydanie interpretacji ogólnej
+kotwica: ordoganależypo
+sposob: num
+zsieci: 1
+przygotuj: opis zagadnienia
+razem: ord-og
+==

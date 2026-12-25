@@ -1,0 +1,17 @@
+nazwa: RFR-WA
+krotko: Załącznik: jednostki terenowe
+kategoria: Firma
+dzial: Fundacja rodzinna
+wersja: Dz.U. 2023 poz. 974
+kiedy: Gdy fundacja ma jednostki terenowe.
+gdzie: Razem z RFR-W
+strona: https://eli.gov.pl/eli/DU/2023/974/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/974/text.pdf#32-33
+akt: wniosków o wpis do rejestru fundacji rodzinnych
+kotwica: rfrwa12załącz
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: nazwy i adresy jednostek
+razem: rfr-w
+==

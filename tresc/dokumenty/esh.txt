@@ -1,0 +1,14 @@
+nazwa: ESH
+krotko: Świadczenie honorowe z tytułu ukończenia 100 lat
+kategoria: ZUS i świadczenia
+dzial: Emerytury
+wersja: wzór z zus.pl
+kiedy: Gdy masz skończone 100 lat, polskie obywatelstwo i nie masz prawa do emerytury ani renty w Polsce.
+gdzie: Dowolna placówka ZUS albo poczta.
+strona: https://www.zus.pl/wzory-formularzy/emerytury-renty/wiadczenie-honorowe/-/asset_publisher/4e6GYUbiM4Xf/content/wniosek-esh
+link: Pobierz plik\s*"\s*Wniosek\ ESH
+sposob: zw
+zsieci: 1
+uwaga: Trzeba też, żeby po 16. urodzinach przez co najmniej 10 lat życie toczyło się głównie w Polsce.
+przygotuj: dowód osobisty; numer konta
+==

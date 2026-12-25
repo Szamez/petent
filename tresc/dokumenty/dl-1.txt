@@ -1,0 +1,14 @@
+nazwa: DL-1
+krotko: Podatek leśny dla firm i organizacji
+kategoria: Podatki
+dzial: Gmina: nieruchomości, grunty i lasy
+wersja: DL-1(1)
+kiedy: Do 15 stycznia każdego roku i w 14 dni od zmiany.
+gdzie: Urząd gminy lub miasta, w którym leży nieruchomość
+strona: https://www.podatki.gov.pl/podatki-lokalne/formularze
+link: media/[^ ]*dl1[-_]
+sposob: num
+zsieci: 1
+uwaga: Osoba prywatna składa IL-1.
+przygotuj: wypis z ewidencji gruntów
+==

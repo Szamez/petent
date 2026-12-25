@@ -1,0 +1,14 @@
+nazwa: Zwrot akcyzy od auta
+krotko: Zwrot akcyzy, gdy auto wyjechało z Polski
+kategoria: Podatki
+dzial: VAT i akcyza
+wersja: wzór z podatki.gov.pl
+kiedy: W rok od wywozu lub dostawy auta, które nie było wcześniej zarejestrowane w Polsce.
+gdzie: Urząd skarbowy właściwy w sprawach akcyzy, najłatwiej przez puesc.gov.pl
+strona: https://www.podatki.gov.pl/akcyza/wnioski-akcyzowe
+link: media/[^ ]*wniosek-o-zwrot-akcyzy-od-samochodu
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dowód zapłaty akcyzy; dokumenty wywozu; umowa sprzedaży
+==

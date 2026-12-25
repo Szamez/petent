@@ -1,0 +1,18 @@
+nazwa: PB-9
+krotko: Przeniesienie pozwolenia na budowę
+kategoria: Dom i budowa
+dzial: Prawo budowlane
+wersja: Dz.U. 2026 poz. 248
+kiedy: Gdy kupiłeś działkę z rozpoczętą budową lub ważnym pozwoleniem.
+gdzie: Urząd, który wydał pozwolenie. Także na e-budownictwo.gunb.gov.pl
+strona: https://eli.gov.pl/eli/DU/2026/248/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/248/text.pdf#2-3
+akt: wniosków o przeniesienie decyzji o pozwoleniu na budowę
+kotwica: (PB-9)
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Zgody nie potrzebujesz, jeśli własność działki przeszła na Ciebie po wydaniu pozwolenia.
+przygotuj: zgoda dotychczasowego inwestora; oświadczenie PB-5; numer i data pozwolenia
+razem: pb-5
+==

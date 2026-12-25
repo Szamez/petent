@@ -1,0 +1,16 @@
+nazwa: PPPr: prawo pomocy dla spółki lub organizacji
+krotko: Zwolnienie z kosztów w sądzie administracyjnym
+kategoria: Sąd i zaświadczenia
+dzial: Koszty i pomoc prawna
+wersja: Dz.U. 2024 poz. 1451
+kiedy: Gdy spółka, fundacja lub stowarzyszenie skarży decyzję urzędu i nie ma na koszty.
+gdzie: Wojewódzki sąd administracyjny, w którym toczy się sprawa
+strona: https://eli.gov.pl/eli/DU/2024/1451/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/1451/text.pdf#8-11
+akt: formularza wniosku o przyznanie prawa pomocy w postępowaniu przed sądami administracyjnymi
+kotwica: ppprwnioseko
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: KRS; bilans; wyciągi z kont
+==

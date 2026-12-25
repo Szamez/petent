@@ -1,0 +1,17 @@
+nazwa: PB-8
+krotko: Pozwolenie na budowę tymczasowego obiektu
+kategoria: Dom i budowa
+dzial: Prawo budowlane
+wersja: Dz.U. 2026 poz. 237
+kiedy: Gdy obiekt tymczasowy ma stać dłużej niż 180 dni.
+gdzie: Starostwo lub urząd miasta na prawach powiatu. Także na e-budownictwo.gunb.gov.pl
+strona: https://eli.gov.pl/eli/DU/2026/237/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/237/text.pdf#2-4
+akt: pozwolenia na budowę tymczasowego obiektu budowlanego
+kotwica: (PB-8)
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: projekt; oświadczenie PB-5; termin rozbiórki lub przeniesienia
+razem: pb-5
+==

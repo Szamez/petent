@@ -1,0 +1,14 @@
+nazwa: OL-9
+krotko: Zaświadczenie lekarskie o stanie zdrowia do ZUS
+kategoria: ZUS i świadczenia
+dzial: Renty
+wersja: wzór z zus.pl
+kiedy: Do wniosku o rentę, świadczenie rehabilitacyjne lub dodatek pielęgnacyjny.
+gdzie: Dołączasz do wniosku, który składasz w ZUS.
+strona: https://www.zus.pl/-/zaswiadczenie-zus-n-1
+link: Pobierz plik\s*"\s*Zaświadczenie\ OL\-9
+sposob: zw
+zsieci: 1
+uwaga: Wypełnia je lekarz. Ważne miesiąc od wystawienia, więc nie zwlekaj z wnioskiem.
+przygotuj: dowód osobisty; dokumentacja leczenia
+==

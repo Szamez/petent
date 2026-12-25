@@ -1,0 +1,14 @@
+nazwa: Skład podatkowy rolnika
+krotko: Zezwolenie na wytwarzanie biopaliwa na własny użytek
+kategoria: Podatki
+dzial: VAT i akcyza
+wersja: wzór z podatki.gov.pl
+kiedy: Gdy jako rolnik chcesz wytwarzać estry lub olej roślinny do własnych maszyn.
+gdzie: Urząd skarbowy właściwy w sprawach akcyzy, najłatwiej przez puesc.gov.pl
+strona: https://www.podatki.gov.pl/akcyza/wnioski-akcyzowe
+link: media/[^ ]*wniosek-o-wydanie-rolnikowi
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dane gospodarstwa; plan produkcji
+==

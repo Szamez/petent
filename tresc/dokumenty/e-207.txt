@@ -1,0 +1,54 @@
+nazwa: E 207
+krotko: Przebieg ubezpieczenia w krajach Unii
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Razem z wnioskiem o emeryturę lub rentę, gdy pracowałeś w kilku krajach Unii.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/kraje-ue/-/asset_publisher/lIHkdKJztwz8/content/informacje-dotyczace-przebiegu-ubezpieczenia-osoby-ubezpieczonej-e-207-pl
+link: Pobierz plik\s*"\s*Informacje\ dotyczące\ przebiegu\ ubezpieczenia\ osoby\ ubezpieczonej\ \-\ E\ 207\ PL
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: daty i miejsca pracy; numery ubezpieczenia
+==
+- 1:0-1:12
+- 2:0-2:10
+- 3:0
+- 4:0
+- 2:11
+- 2:19
+- 2:27
+- 2:35
+- 2:43
+- 2:51
+- 2:59
+- 2:67
++ 1 21 26.6 71.5 1.7 tekst | Nazwisko | Nazwisko używane teraz, też to przyjęte po ślubie. | | tekst
++ 1 24 28.5 68.5 1.7 tekst | Nazwisko rodowe | Nazwisko z aktu urodzenia. Jeśli jest takie samo, wpisz „IDEM”. | | tekst
++ 1 24.5 30.4 68.0 1.7 tekst | Imiona | Wszystkie imiona w kolejności z aktu urodzenia. | | tekst
++ 1 32 32.3 60.5 1.7 tekst | Poprzednie imiona i nazwiska | Tylko jeśli je zmieniałeś. | | tekst
++ 1 18 34.2 74.5 1.7 tekst | Płeć | M dla mężczyzny, F dla kobiety. | | tekst
++ 1 33 36.1 59.5 1.7 tekst | Nazwisko i imiona ojca | Wpisz, jeśli jesteś obywatelem Hiszpanii albo druk trafi do Francji lub na Węgry. | | tekst
++ 1 33.5 38 59.0 1.7 tekst | Nazwisko i imiona matki | Wpisz, jeśli jesteś obywatelem Hiszpanii albo druk trafi do Francji lub na Węgry. | | tekst
++ 1 49 39.9 43.5 1.7 tekst | Numer krajowego ubezpieczenia | Potrzebny dla Belgii (NISS) i Holandii (Sofi). | | tekst
++ 1 24 44.2 68.5 1.7 tekst | Obywatelstwo | Np. polskie. | | tekst
++ 1 29 46.1 63.5 1.7 tekst | Numer ubezpieczenia | Dla Polski wpisz PESEL. | | tekst
++ 1 27 52 65.5 1.7 tekst | Data urodzenia | Dzień i miesiąc dwiema cyframi, rok czterema, np. 01.08.1961. | | tekst
++ 1 28 53.9 64.5 1.7 tekst | Miejsce urodzenia | Miejscowość z aktu urodzenia. | | tekst
++ 1 37 55.7 55.5 1.7 tekst | Prowincja lub hrabstwo | Tylko dla obywateli Hiszpanii, Francji i Włoch. | | tekst
++ 1 21 57.6 71.5 1.7 tekst | Państwo urodzenia | Symbol kraju, np. PL. | | tekst
++ 1 12.5 63.4 80.0 1.7 tekst | Adres | Ulica, numer, kod pocztowy, miejscowość, państwo i telefon. | | tekst
++ 1 12.5 65.2 80.0 1.7 tekst | Adres, dalszy ciąg | Dokończ adres z poprzedniej linii. | | tekst
++ 1 47 70.9 45.5 1.7 tekst | Numer w instytucji rozpatrującej | Numer z pisma instytucji, do której złożyłeś wniosek. | | tekst
++ 1 45 72.8 47.5 1.7 tekst | Numer w instytucji właściwej | Numer ubezpieczenia w drugim kraju. | | tekst
++ 1 7.5 78.3 87 14.5 urzad | Instytucja rozpatrująca | Wypełnia ZUS lub zagraniczna instytucja. Nic tu nie wpisuj. | | urzad
+@ 2 16.8 21 6.4 41 | Okres od | Pierwszy dzień tego okresu. | | tekst
+@ 2 23.3 21 6.5 41 | Okres do | Ostatni dzień tego okresu. | | tekst
+@ 2 30 21 9.3 41 | Rodzaj okresu | Np. „zatrudnienie”, „własna firma”, „zamieszkanie”. | | tekst
+@ 2 39.6 21 12.1 41 | Pracodawca lub rodzaj firmy | Nazwa i siedziba pracodawcy albo rodzaj własnej działalności. | | tekst
+@ 2 51.9 21 10.8 41 | Miejsce i państwo pracy | Miejscowość i kraj. | | tekst
+@ 2 62.9 21 18.4 41 | Instytucja, numer i typ ubezpieczenia | Pod a) wpisz nazwę instytucji, pod b) numer ubezpieczenia, pod c) typ ubezpieczenia. | | tekst
+@ 2 81.5 21 12.3 41 | Miejsce zamieszkania w tym czasie | Gdzie wtedy mieszkałeś. | | tekst
++ 2 58 62.5 34 2 data | Data | Dzień, w którym podpisujesz. | | tekst
++ 2 54 65.5 32 3.6 podpis | Podpis | Podpisz długopisem po wydrukowaniu. | długopis | podpis

@@ -1,0 +1,16 @@
+nazwa: Zakład kosmetyczny: wykreślenie
+krotko: Zgłoszenie końca produkcji
+kategoria: Firma
+dzial: Zezwolenia i wpisy
+wersja: Dz.U. 2019 poz. 435
+kiedy: Gdy przestajesz produkować kosmetyki.
+gdzie: Powiatowa stacja sanitarno-epidemiologiczna
+strona: https://eli.gov.pl/eli/DU/2019/435/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2019/435/text.pdf#4
+akt: zaświadczenia związanych z wykazem zakładów wytwarzających produkty kosmetyczne
+kotwica: Wniosek o wykreślenie z wykazu
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: adres zakładu
+==

@@ -1,0 +1,14 @@
+nazwa: ER-13
+krotko: Zaświadczenie o emeryturze lub rencie
+kategoria: ZUS i świadczenia
+dzial: Wypłata i zmiana danych
+wersja: wzór z zus.pl
+kiedy: Gdy bank, urząd lub ośrodek pomocy chce potwierdzenia, ile dostajesz.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-o-wydanie-zaswiadczenia-w-sprawie-swiadczen-przyznanych-przez-zus
+link: Pobierz plik\s*"\s*Wniosek\ ER\-13
+sposob: zw
+zsieci: 1
+uwaga: To samo zaświadczenie pobierzesz od razu z konta eZUS.
+przygotuj: numer świadczenia; okres, którego ma dotyczyć zaświadczenie
+==

@@ -1,0 +1,14 @@
+nazwa: UA-PL 8
+krotko: Polska emerytura lub renta dla osoby z Ukrainy
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz na Ukrainie i pracowałeś w Polsce.
+gdzie: Instytucja ubezpieczeniowa w kraju, w którym mieszkasz. Ona wyśle wniosek do ZUS.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/ukraina/-/asset_publisher/E9OmX36Mnwqn/content/wniosek-ua-pl-8-
+link: Pobierz plik\s*"\s*Wniosek\ UA\-PL\ 8
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dokumenty o pracy w Polsce i na Ukrainie; dokument tożsamości
+==

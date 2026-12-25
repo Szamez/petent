@@ -1,0 +1,14 @@
+nazwa: USA-PL 11
+krotko: Zgoda na przekazanie danych do amerykańskiego ubezpieczenia
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy starasz się o świadczenie z USA i ZUS ma przekazać Twoje dane.
+gdzie: Dowolna placówka ZUS albo poczta.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/usa/-/asset_publisher/giFsrUqGUP9D/content/consent-statement-wyrazenie-zgody
+link: Pobierz plik\s*"\s*USA\-PL_11
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: numer SSN; PESEL
+==

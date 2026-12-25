@@ -1,0 +1,13 @@
+nazwa: PIT/BR
+krotko: Ulga na badania i rozwój
+kategoria: Podatki
+dzial: PIT: załączniki
+wersja: PIT/BR(7)
+kiedy: Razem z PIT-36 lub PIT-36L, gdy odliczasz koszty prac badawczo-rozwojowych.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit_br[-_]
+sposob: num
+zsieci: 1
+przygotuj: ewidencja kosztów badań i rozwoju
+==

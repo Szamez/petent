@@ -1,0 +1,14 @@
+nazwa: RIA
+krotko: Raport informacyjny za pracownika
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: wzór z zus.pl
+kiedy: Gdy kończysz współpracę z osobą zatrudnioną w latach 1999-2018 i chcesz skrócić przechowywanie jej akt.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/raport-zus-ria
+link: Pobierz plik\s*"\s*Raport\ ZUS\ RIA
+sposob: zw
+zsieci: 1
+linie: zus
+przygotuj: akta osobowe; okresy pracy; przychody
+==

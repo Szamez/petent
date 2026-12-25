@@ -1,0 +1,14 @@
+nazwa: DSF-1
+krotko: Danina solidarnościowa
+kategoria: Podatki
+dzial: PIT: inne zeznania i wnioski
+wersja: DSF-1(2)
+kiedy: Do 30 kwietnia, gdy Twój dochód za rok przekroczył 1 000 000 zł.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*dsf-1[-_]
+sposob: num
+zsieci: 1
+uwaga: Danina to 4% od nadwyżki ponad milion złotych.
+przygotuj: PIT-36, PIT-37, PIT-38 lub PIT-36L za ten rok
+==

@@ -1,0 +1,14 @@
+nazwa: SD-ZP
+krotko: Zgłoszenie nabycia firmy po zmarłym
+kategoria: Podatki
+dzial: Umowy, spadki i darowizny
+wersja: SD-ZP(1)
+kiedy: W 6 miesięcy od uprawomocnienia się orzeczenia o spadku lub zarejestrowania aktu poświadczenia dziedziczenia.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/sd/formularze-sd/
+link: media/[^ ]*sd-zp
+sposob: num
+zsieci: 1
+uwaga: Zgłoszenie w terminie i prowadzenie firmy przez dwa lata daje zwolnienie z podatku.
+przygotuj: orzeczenie sądu lub akt notarialny; dane firmy
+==

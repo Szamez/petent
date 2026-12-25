@@ -1,0 +1,14 @@
+nazwa: OL-10
+krotko: Opis Twojej pracy dla lekarza ZUS
+kategoria: ZUS i świadczenia
+dzial: Renty
+wersja: wzór z zus.pl
+kiedy: Do wniosku o rentę, jeśli nadal masz pracodawcę.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wywiad-zawodowy-n-10
+link: Pobierz plik\s*"\s*Wywiad\ zawodowy\ OL\-10
+sposob: zw
+zsieci: 1
+uwaga: Wypełnia go zakład pracy, w którym ostatnio pracowałeś.
+przygotuj: zakres obowiązków; warunki pracy
+==

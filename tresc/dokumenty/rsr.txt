@@ -1,0 +1,14 @@
+nazwa: RSR
+krotko: Rozłożenie składek na raty
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: wzór z zus.pl
+kiedy: Gdy masz zaległe składki i chcesz spłacać je po kawałku.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zus-rsr
+link: Pobierz plik\s*"\s*Wniosek\ RSR
+sposob: zw
+zsieci: 1
+uwaga: Układ ratalny zatrzymuje egzekucję. Bieżące składki trzeba płacić w terminie.
+przygotuj: kwota zaległości; oświadczenie ROD, ROU lub ROO; ostatnie dokumenty finansowe
+==

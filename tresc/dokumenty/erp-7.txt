@@ -1,0 +1,14 @@
+nazwa: ERP-7
+krotko: Zaświadczenie o zatrudnieniu i zarobkach do emerytury
+kategoria: ZUS i świadczenia
+dzial: Emerytury
+wersja: wzór z zus.pl
+kiedy: Wypełnia je pracodawca albo następca prawny firmy, gdy pracownik stara się o emeryturę, rentę lub kapitał początkowy.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/wzory-formularzy/emerytury-renty/przyznanie-emerytury/-/asset_publisher/X1GqLyTE2rrD/content/zaswiadczenie-rp-7
+link: Pobierz plik\s*"\s*Zaświadczenie\ ERP\-7
+sposob: zw
+zsieci: 1
+uwaga: Jesteś pracownikiem? Wyślij ten druk do dawnej firmy lub archiwum z prośbą o wypełnienie.
+przygotuj: listy płac i karty wynagrodzeń; okresy pracy; okresy zasiłków
+==

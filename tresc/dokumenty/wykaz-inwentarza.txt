@@ -1,0 +1,17 @@
+nazwa: Wykaz inwentarza
+krotko: Spis majątku i długów po zmarłym
+kategoria: Sąd i zaświadczenia
+dzial: Rodzina, spadek i ochrona
+wersja: Dz.U. 2015 poz. 1537
+kiedy: Gdy przyjąłeś spadek z dobrodziejstwem inwentarza i chcesz spłacać długi tylko do wartości spadku.
+gdzie: Sąd spadku lub notariusz
+strona: https://eli.gov.pl/eli/DU/2015/1537/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2015/1537/text.pdf#2-5
+akt: określenia wzoru wykazu inwentarza
+kotwica: WYKAZ INWENTARZA
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Znajdziesz potem nowy dług lub rzecz? Uzupełnij wykaz.
+przygotuj: majątek zmarłego i jego wartość; długi; dane wierzycieli
+==

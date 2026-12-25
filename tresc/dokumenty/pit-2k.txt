@@ -1,0 +1,14 @@
+nazwa: PIT-2K
+krotko: Oświadczenie o wydatkach na ulgę odsetkową
+kategoria: Podatki
+dzial: PIT: załączniki
+wersja: PIT-2K(9)
+kiedy: Razem z PIT, gdy pierwszy raz odliczasz odsetki od kredytu z lat 2002-2006.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit-2k[-_]
+sposob: num
+zsieci: 1
+uwaga: Dotyczy tylko starych kredytów, objętych dawną ulgą odsetkową.
+przygotuj: umowa kredytu; dokumenty budowy lub zakupu
+==

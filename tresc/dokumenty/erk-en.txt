@@ -1,0 +1,13 @@
+nazwa: ERK polsko-angielski
+krotko: Dodatek kombatancki, wersja polsko-angielska
+kategoria: ZUS i świadczenia
+dzial: Dodatki i legitymacje
+wersja: wzór z zus.pl
+kiedy: Gdy masz uprawnienia kombatanta i mieszkasz za granicą.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-rz-dkk-01
+link: Pobierz plik\s*"\s*Wniosek\ ERK\ polsko\-angielski
+sposob: zw
+zsieci: 1
+przygotuj: zaświadczenie Urzędu do Spraw Kombatantów; adres za granicą
+==

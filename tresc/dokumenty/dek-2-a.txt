@@ -1,0 +1,17 @@
+nazwa: DEK-2-a
+krotko: Wpłata na PFRON z zakładu pracy chronionej
+kategoria: Firma
+dzial: PFRON
+wersja: Dz.U. 2023 poz. 995
+kiedy: Do 20. dnia miesiąca, gdy trzeba oddać część zaliczek, funduszu lub pomocy.
+gdzie: PFRON, przez jego system internetowy
+strona: https://eli.gov.pl/eli/DU/2023/995/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/995/text.pdf#15-17
+akt: deklaracji składanych Zarządowi Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych
+kotwica: dek2astr11wzó
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: podstawa prawna wpłaty; kwoty
+razem: dek-z
+==

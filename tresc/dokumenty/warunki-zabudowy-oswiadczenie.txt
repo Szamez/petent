@@ -1,0 +1,18 @@
+nazwa: Oświadczenie o prawie do działki (warunki zabudowy)
+krotko: Załącznik do wniosku o warunki zabudowy
+kategoria: Dom i budowa
+dzial: Plan miejscowy i warunki zabudowy
+wersja: Dz.U. 2026 poz. 1758
+kiedy: Razem z wnioskiem o warunki zabudowy.
+gdzie: Urząd gminy lub miasta
+strona: https://eli.gov.pl/eli/DU/2026/1758/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1758/text.pdf#12-13
+akt: wniosku o ustalenie lokalizacji inwestycji celu publicznego albo warunków zabudowy
+kotwica: posiadanymprawiedodysponowanianieruchomościąnacelebudowlanep
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: To inny druk niż PB-5, który dołącza się do pozwolenia na budowę.
+przygotuj: tytuł prawny do działki; numer działki i księgi wieczystej
+razem: warunki-zabudowy
+==

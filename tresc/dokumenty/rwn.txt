@@ -1,0 +1,14 @@
+nazwa: RWN
+krotko: Zaświadczenie o niezaleganiu w składkach
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: wzór z zus.pl
+kiedy: Gdy bank, przetarg lub urząd chce dowodu, że nie masz długu w ZUS.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/wzory-formularzy/firmy/rozliczenia-konta-i-zwroty-skladek/-/asset_publisher/u0nNYfg9fGKh/content/wniosek-zus-ewn
+link: Pobierz plik\s*"\s*Wniosek\ RWN
+sposob: zw
+zsieci: 1
+uwaga: Na koncie eZUS pobierzesz je od razu.
+przygotuj: NIP lub PESEL
+==

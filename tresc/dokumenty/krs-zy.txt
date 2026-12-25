@@ -1,0 +1,17 @@
+nazwa: KRS-ZY
+krotko: Załącznik: NIP i REGON
+kategoria: Firma
+dzial: KRS: stowarzyszenia i fundacje
+wersja: Dz.U. 2021 poz. 1173
+kiedy: Gdy w KRS brakuje numeru NIP lub REGON albo jest w nim błąd.
+gdzie: Razem z wnioskiem o zmianę
+strona: https://eli.gov.pl/eli/DU/2021/1173/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2021/1173/text.pdf#62
+akt: wniosków o wpis do Krajowego Rejestru Sądowego oraz sposobu i miejsca ich udostępniania
+kotwica: wzórkrszynumeridentyfikacyjnyregonnipkrajowyr
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: NIP; REGON
+razem: krs-z20
+==

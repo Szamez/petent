@@ -1,0 +1,17 @@
+nazwa: PB-4
+krotko: Zgłoszenie rozbiórki
+kategoria: Dom i budowa
+dzial: Prawo budowlane
+wersja: Dz.U. 2026 poz. 262
+kiedy: Gdy chcesz zburzyć budynek niższy niż 8 metrów, odległy od granicy działki o co najmniej połowę swojej wysokości.
+gdzie: Starostwo lub urząd miasta na prawach powiatu. Także na e-budownictwo.gunb.gov.pl
+strona: https://eli.gov.pl/eli/DU/2026/262/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/262/text.pdf#2-3
+akt: wzoru formularza zgłoszenia rozbiórki
+kotwica: (PB-4)
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Zacznij po 21 dniach, jeśli urząd nie wyśle sprzeciwu.
+przygotuj: termin prac; opis rozbiórki; zgoda właściciela
+==

@@ -1,0 +1,13 @@
+nazwa: EZZ
+krotko: Zmiana danych emeryta mieszkającego za granicą
+kategoria: ZUS i świadczenia
+dzial: Wypłata i zmiana danych
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz za granicą i zmieniasz adres, konto lub nazwisko.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-osoby-zamieszkalej-za-granica-o-zmiane-danych-adresowych-zmiane-nazwiska-imienia-wy-1
+link: Pobierz plik\s*"\s*Wniosek\ EZZ
+sposob: zw
+zsieci: 1
+przygotuj: numer świadczenia; dane banku z IBAN i SWIFT
+==

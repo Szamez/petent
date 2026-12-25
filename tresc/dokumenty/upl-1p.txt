@@ -1,0 +1,14 @@
+nazwa: UPL-1P
+krotko: Pełnomocnictwo do podpisywania papierowych deklaracji
+kategoria: Podatki
+dzial: Pełnomocnictwa
+wersja: UPL-1P(1)
+kiedy: Gdy ktoś ma podpisywać za Ciebie deklaracje na papierze, np. w gminie.
+gdzie: Urząd, który prowadzi sprawę
+strona: https://www.podatki.gov.pl/pelnomocnictwa/formularze
+link: media/[^ ]*upl-1p[-_]
+sposob: num
+zsieci: 1
+uwaga: Z opłaty zwolnieni są małżonek, dzieci, rodzice i rodzeństwo.
+przygotuj: dane pełnomocnika; dowód opłaty 17 zł
+==

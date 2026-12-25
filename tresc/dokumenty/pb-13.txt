@@ -1,0 +1,17 @@
+nazwa: PB-13
+krotko: Zwolnienie z obowiązków przy budowie
+kategoria: Dom i budowa
+dzial: Prawo budowlane
+wersja: Dz.U. 2026 poz. 226
+kiedy: Gdy chcesz, by urząd zwolnił budowę np. z tablicy informacyjnej lub planu bezpieczeństwa.
+gdzie: Starostwo lub urząd miasta na prawach powiatu
+strona: https://eli.gov.pl/eli/DU/2026/226/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/226/text.pdf#2-3
+akt: wyłączeniu stosowania przepisów art. 45a ust. 1 ustawy
+kotwica: (PB-13)
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Dotyczy obowiązków z art. 45a prawa budowlanego. Potrzebne są szczególne powody.
+przygotuj: numer pozwolenia; uzasadnienie
+==

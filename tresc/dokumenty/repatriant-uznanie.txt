@@ -1,0 +1,17 @@
+nazwa: Uznanie za repatrianta
+krotko: Dla osoby polskiego pochodzenia, która już mieszka w Polsce
+kategoria: Meldunek i dowód
+dzial: Karta Polaka i repatriacja
+wersja: Dz.U. 2018 poz. 1199
+kiedy: Gdy masz polskie pochodzenie i mieszkasz w Polsce, np. po studiach, a nie masz wizy repatriacyjnej.
+gdzie: Wojewoda właściwy dla miejsca, w którym chcesz się osiedlić
+strona: https://eli.gov.pl/eli/DU/2018/1199/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2018/1199/text.pdf#3-22
+akt: wzoru formularza wniosku o uznanie za repatrianta
+kotwica: WNIOSEK O UZNANIE ZA REPATRIANTA
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Na każde dodatkowe dziecko dołóż osobną część III.
+przygotuj: życiorys; zdjęcia; decyzja konsula o polskim pochodzeniu; dokument tożsamości; akty stanu cywilnego; karta pobytu
+==

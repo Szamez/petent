@@ -1,0 +1,16 @@
+nazwa: Zwrot pensji za urlop powodziowy
+krotko: Wniosek pracodawcy
+kategoria: Praca
+dzial: Zaległa pensja z funduszu
+wersja: Dz.U. 2024 poz. 1581
+kiedy: Gdy pracownik dostał wolne na usuwanie skutków powodzi, a Ty wypłaciłeś mu pensję.
+gdzie: Marszałek województwa przez wojewódzki urząd pracy
+strona: https://eli.gov.pl/eli/DU/2024/1581/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/1581/text.pdf#2-4
+akt: zwrot, ze środków Funduszu Gwarantowanych Świadczeń Pracowniczych, kosztów
+kotwica: O ZWROT KOSZTÓW PONIESIONYCH NA WYNAGRODZENIA
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: lista pracowników; dni wolne; kwoty pensji i składek
+==

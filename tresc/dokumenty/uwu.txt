@@ -1,0 +1,13 @@
+nazwa: UWU
+krotko: Kto dostanie pieniądze z Twojego subkonta w ZUS
+kategoria: ZUS i świadczenia
+dzial: Konto i pełnomocnictwa
+wersja: wzór z zus.pl
+kiedy: Gdy nie jesteś w OFE i chcesz wskazać, komu po Twojej śmierci wypłacić środki z subkonta.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wskazanie-zmiana-osob-uprawnionych-do-otrzymania-srodkow-zgromadzonych-na-subkoncie-ubezpieczonego
+link: Pobierz plik\s*"\s*Wniosek\ UWU
+sposob: zw
+zsieci: 1
+przygotuj: imię, nazwisko i PESEL wskazanych osób
+==

@@ -1,0 +1,13 @@
+nazwa: EWG-P
+krotko: Wypłata gwarantowana dla dorosłego
+kategoria: ZUS i świadczenia
+dzial: Wypłata i zmiana danych
+wersja: wzór z zus.pl
+kiedy: Gdy po śmierci emeryta masz prawo do wypłaty gwarantowanej z jego subkonta.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-er-wgp-01
+link: Pobierz plik\s*"\s*Wniosek\ EWG\-P
+sposob: zw
+zsieci: 1
+przygotuj: akt zgonu; dowód osobisty; numer konta
+==

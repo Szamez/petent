@@ -1,0 +1,17 @@
+nazwa: Karta stałego pobytu członka rodziny obywatela UK
+krotko: Po 5 latach wspólnego mieszkania w Polsce
+kategoria: Meldunek i dowód
+dzial: Obywatele Wielkiej Brytanii i ich rodziny
+wersja: Dz.U. 2020 poz. 2443
+kiedy: Gdy jako bliski Brytyjczyka mieszkasz w Polsce nieprzerwanie co najmniej 5 lat.
+gdzie: Urząd wojewódzki właściwy dla miejsca zamieszkania, osobiście
+strona: https://eli.gov.pl/eli/DU/2020/2443/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2020/2443/text.pdf#12-18
+akt: dotyczących prawa stałego pobytu na terytorium Rzeczypospolitej Polskiej obywateli Zjednoczonego Królestwa
+kotwica: wzórformularzawnioskuowydaniekartystałegopoby
+sposob: zw
+zsieci: 1
+linie: etykiety
+daty: rmd
+przygotuj: paszport; karta pobytowa; dowody 5 lat pobytu; zdjęcie
+==

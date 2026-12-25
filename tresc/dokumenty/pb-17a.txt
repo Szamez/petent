@@ -1,0 +1,16 @@
+nazwa: PB-17a
+krotko: Użytkowanie przed końcem wszystkich robót
+kategoria: Dom i budowa
+dzial: Prawo budowlane
+wersja: Dz.U. 2026 poz. 272
+kiedy: Gdy chcesz korzystać z części obiektu, zanim skończysz całość.
+gdzie: Powiatowy inspektor nadzoru budowlanego. Także na e-budownictwo.gunb.gov.pl
+strona: https://eli.gov.pl/eli/DU/2026/272/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/272/text.pdf#11-14
+akt: zawiadomienia o zakończeniu budowy oraz wniosku o pozwolenie na użytkowanie
+kotwica: (PB-17a)
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dziennik budowy; lista robót do wykończenia; oświadczenie kierownika; protokoły badań
+==

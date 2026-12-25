@@ -1,0 +1,17 @@
+nazwa: Wymiana licznika w aucie
+krotko: Oświadczenie na stacji kontroli pojazdów
+kategoria: Auto
+dzial: Rejestracja i licznik
+wersja: Dz.U. 2019 poz. 2482
+kiedy: W ciągu 14 dni od wymiany drogomierza jedź na stację kontroli.
+gdzie: Stacja kontroli pojazdów
+strona: https://eli.gov.pl/eli/DU/2019/2482/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2019/2482/text.pdf#2-3
+akt: oświadczenia właściciela lub posiadacza pojazdu o wymianie drogomierza
+kotwica: owymianiedrogomierzanapodstawieart81bust5i6ustawyz
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Bez zgłoszenia grozi grzywna. Cofnięcie licznika jest przestępstwem.
+przygotuj: dowód rejestracyjny; numer VIN; data i powód wymiany
+==

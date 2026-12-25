@@ -1,0 +1,14 @@
+nazwa: E 124
+krotko: Wniosek o zasiłek pogrzebowy z innego kraju Unii
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy zmarły był ubezpieczony w innym kraju Unii.
+gdzie: Dowolna placówka ZUS albo poczta.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/kraje-ue/-/asset_publisher/lIHkdKJztwz8/content/wniosek-e-124
+link: Pobierz plik\s*"\s*Wniosek\ E\ 124
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: akt zgonu; rachunki za pogrzeb; numer ubezpieczenia zmarłego
+==

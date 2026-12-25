@@ -1,0 +1,14 @@
+nazwa: ERN-P
+krotko: Ponowne ustalenie prawa do renty
+kategoria: ZUS i świadczenia
+dzial: Renty
+wersja: wzór z zus.pl
+kiedy: Gdy kończy się okres, na który masz rentę, a nadal nie możesz pracować.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-rp-1a
+link: Pobierz plik\s*"\s*Wniosek\ ERN\-P
+sposob: zw
+zsieci: 1
+uwaga: Złóż go przed końcem renty, żeby nie było przerwy w wypłacie.
+przygotuj: zaświadczenie OL-9 sprzed najwyżej miesiąca; wywiad zawodowy OL-10, jeśli pracujesz; dokumentacja medyczna
+==

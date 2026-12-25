@@ -1,0 +1,13 @@
+nazwa: Renta socjalna
+krotko: Wniosek o rentę socjalną
+kategoria: ZUS i świadczenia
+dzial: Renty
+wersja: wzór z zus.pl
+kiedy: Gdy jesteś pełnoletni i całkowicie niezdolny do pracy z powodu choroby, która zaczęła się przed 18. rokiem życia, w czasie nauki lub studiów.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-o-rente-socjalna
+link: Pobierz plik\s*"\s*Wniosek\ o\ rentę\ socjalną
+sposob: zw
+zsieci: 1
+przygotuj: zaświadczenie OL-9; dokumentacja medyczna; zaświadczenie ze szkoły lub uczelni
+==

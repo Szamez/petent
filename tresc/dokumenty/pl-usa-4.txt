@@ -1,0 +1,14 @@
+nazwa: PL-USA 4
+krotko: Polska emerytura lub renta dla mieszkańca USA
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w USA i pracowałeś w Polsce.
+gdzie: Instytucja ubezpieczeniowa w kraju, w którym mieszkasz. Ona wyśle wniosek do ZUS.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/usa/-/asset_publisher/giFsrUqGUP9D/content/wniosek-o-polska-emeryture-rente-z-tytulu-niezdolnosci-do-pracy
+link: Pobierz plik\s*"\s*Wniosek\ o\ polską\ emeryturę\-rentę\ z\ tytułu\ niezdolności\ do\ pracy
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: numer SSN; polskie świadectwa pracy; dane banku
+==

@@ -1,0 +1,13 @@
+nazwa: REM
+krotko: Zwolnienie rzeczy spod egzekucji
+kategoria: ZUS i świadczenia
+dzial: Długi wobec ZUS
+wersja: wzór z zus.pl
+kiedy: Gdy ZUS zajął coś, bez czego trudno żyć lub pracować.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zus-rem
+link: Pobierz plik\s*"\s*Wniosek\ REM
+sposob: zw
+zsieci: 1
+przygotuj: opis zajętej rzeczy; dokument własności
+==

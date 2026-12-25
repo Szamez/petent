@@ -1,0 +1,14 @@
+nazwa: PCC-4
+krotko: Zbiorcza deklaracja od kilku umów
+kategoria: Podatki
+dzial: Umowy, spadki i darowizny
+wersja: PCC-4(1)
+kiedy: Do 7. dnia następnego miesiąca, gdy w miesiącu miałeś co najmniej trzy umowy kupna rzeczy lub pożyczki.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pcc/formularze-pcc/
+link: media/[^ ]*pcc-4[-_]
+sposob: num
+zsieci: 1
+uwaga: Masz jedną lub dwie umowy? Weź PCC-3.
+przygotuj: umowy z całego miesiąca; wartości rzeczy
+==

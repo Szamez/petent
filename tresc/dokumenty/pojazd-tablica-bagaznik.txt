@@ -1,0 +1,16 @@
+nazwa: Trzecia tablica na bagażnik
+krotko: Tablica na bagażnik rowerowy lub platformę
+kategoria: Auto
+dzial: Rejestracja i licznik
+wersja: Dz.U. 2024 poz. 1709
+kiedy: Gdy bagażnik na rowery zasłania tylną tablicę.
+gdzie: Wydział komunikacji, w którym auto jest zarejestrowane
+strona: https://eli.gov.pl/eli/DU/2024/1709/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/1709/text.pdf#27-28
+akt: rejestracji i oznaczania pojazdów, wymagań dla tablic rejestracyjnych
+kotwica: pojazduzarejestrowanegonaterytoriumrzeczypospolitejpolskiejfo
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dowód rejestracyjny; dokument tożsamości; dowód opłaty
+==

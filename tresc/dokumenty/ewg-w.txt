@@ -1,0 +1,14 @@
+nazwa: EWG-W
+krotko: Kto dostanie wypłatę gwarantowaną
+kategoria: ZUS i świadczenia
+dzial: Wypłata i zmiana danych
+wersja: wzór z zus.pl
+kiedy: Gdy chcesz wskazać uprawnionych, zmienić ich albo odwołać wcześniejsze wskazanie.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/formularz-zus-er-wug-01
+link: Pobierz plik\s*"\s*Formularz\ EWG\-W
+sposob: zw
+zsieci: 1
+uwaga: Wskazujesz kogoś spoza rodziny? Małżonek musi się zgodzić na druku EWG-O.
+przygotuj: imię, nazwisko i PESEL wskazanych osób
+==

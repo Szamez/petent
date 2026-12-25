@@ -1,0 +1,17 @@
+nazwa: Repatriant: jednorazowa pomoc
+krotko: Zwrot kosztów podróży, pieniądze na start i na szkołę dziecka
+kategoria: Meldunek i dowód
+dzial: Karta Polaka i repatriacja
+wersja: Dz.U. 2025 poz. 1805
+kiedy: Po przyjeździe do Polski z wizą repatriacyjną.
+gdzie: Pełnomocnik Rządu do Spraw Repatriacji
+strona: https://eli.gov.pl/eli/DU/2025/1805/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2025/1805/text.pdf#2-9
+akt: wniosku o udzielenie repatriantowi jednorazowej pomocy finansowej
+kotwica: WNIOSEK O UDZIELENIE REPATRIANTOWI
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Jeśli koszty podróży pokrył już konsul, nie dostaniesz ich drugi raz.
+przygotuj: decyzja wojewody o obywatelstwie; bilety i rachunki; numer konta; dane dzieci w wieku szkolnym
+==

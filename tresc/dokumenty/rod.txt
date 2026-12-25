@@ -1,0 +1,14 @@
+nazwa: ROD
+krotko: Sytuacja materialna osoby prowadzącej firmę
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: wzór z zus.pl
+kiedy: Razem z wnioskiem o raty, odroczenie lub umorzenie.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zus-rod
+link: Pobierz plik\s*"\s*Oświadczenie\ ROD
+sposob: zw
+zsieci: 1
+uwaga: Zastąpiło oświadczenia ROF i ROK.
+przygotuj: PIT z ostatnich lat; dochody i wydatki; majątek
+==

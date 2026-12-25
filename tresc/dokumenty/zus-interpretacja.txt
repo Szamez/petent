@@ -1,0 +1,14 @@
+nazwa: Interpretacja ZUS
+krotko: Interpretacja przepisów o składkach dla firmy
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: wzór z zus.pl
+kiedy: Gdy jako przedsiębiorca nie wiesz, czy masz płacić składkę.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-us-wsi-01
+link: Pobierz plik\s*"\s*Wniosek\ o\ interpretację
+sposob: zw
+zsieci: 1
+uwaga: Interpretacja wiąże ZUS w Twojej sprawie.
+przygotuj: opis sytuacji; własne stanowisko; dowód opłaty 40 zł
+==

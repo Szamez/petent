@@ -1,0 +1,16 @@
+nazwa: ORD-IN/A
+krotko: Załącznik na ciąg dalszy opisu
+kategoria: Podatki
+dzial: Interpretacje i oświadczenia
+wersja: Dz.U. 2026 poz. 1045
+kiedy: Gdy opis sytuacji nie mieści się w ORD-IN.
+gdzie: Razem z ORD-IN
+strona: https://eli.gov.pl/eli/DU/2026/1045/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1045/text.pdf#9-12
+akt: wzoru wniosku o wydanie interpretacji indywidualnej
+kotwica: ordinanależypo
+sposob: num
+zsieci: 1
+przygotuj: opis sytuacji
+razem: ord-in
+==

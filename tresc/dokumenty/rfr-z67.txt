@@ -1,0 +1,17 @@
+nazwa: RFR-Z67
+krotko: Restrukturyzacja fundacji rodzinnej
+kategoria: Firma
+dzial: Fundacja rodzinna
+wersja: Dz.U. 2023 poz. 974
+kiedy: Gdy sąd otworzył postępowanie restrukturyzacyjne.
+gdzie: Sąd Okręgowy w Piotrkowie Trybunalskim, który prowadzi rejestr fundacji rodzinnych
+strona: https://eli.gov.pl/eli/DU/2023/974/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/974/text.pdf#22-24
+akt: wniosków o wpis do rejestru fundacji rodzinnych
+kotwica: irodzinnychpostępowanierestrukturyzacyjneform
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: postanowienie sądu; dowód opłaty
+razem: rfr-zr
+==

@@ -1,0 +1,14 @@
+nazwa: AU-PL 5
+krotko: Okresy zamieszkania w Australii
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Razem z AU-PL 3, żeby policzyć lata pobytu.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/prosba-o-informacje-au-pl-5
+link: Pobierz plik\s*"\s*Prośba\ o\ informacje\ AU\-PL\ 5
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: daty wjazdu i wyjazdu; paszport
+==

@@ -1,0 +1,13 @@
+nazwa: PIT/RB
+krotko: Ulga na robotyzację
+kategoria: Podatki
+dzial: PIT: załączniki
+wersja: PIT/RB(2)
+kiedy: Razem z PIT, gdy odliczasz koszty robotów przemysłowych.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-firmowe/pit/formularze-pit/
+link: media/[^ ]*pit-rb[-_]
+sposob: num
+zsieci: 1
+przygotuj: faktury za roboty; ewidencja środków trwałych
+==

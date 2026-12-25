@@ -1,0 +1,18 @@
+nazwa: KRS-W22
+krotko: Rejestracja fundacji lub instytutu
+kategoria: Firma
+dzial: KRS: stowarzyszenia i fundacje
+wersja: Dz.U. 2024 poz. 65
+kiedy: Gdy zakładasz fundację bez działalności gospodarczej.
+gdzie: Sąd rejonowy, wydział gospodarczy Krajowego Rejestru Sądowego, na papierze lub przez Portal Rejestrów Sądowych
+strona: https://eli.gov.pl/eli/DU/2024/65/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/65/text.pdf#2-6
+akt: wniosków o wpis do Krajowego Rejestru Sądowego oraz sposobu i miejsca ich udostępniania
+kotwica: KRS-W22
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Organizacja, która prowadzi też działalność gospodarczą, składa wnioski tylko przez Portal Rejestrów Sądowych.
+przygotuj: akt notarialny lub testament z ustanowieniem fundacji; statut; uchwały o władzach; dowód opłaty
+razem: krs-wk
+==

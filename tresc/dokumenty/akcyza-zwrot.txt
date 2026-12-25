@@ -1,0 +1,14 @@
+nazwa: Zwrot akcyzy
+krotko: Zwrot akcyzy od wyrobów wysłanych za granicę
+kategoria: Podatki
+dzial: VAT i akcyza
+wersja: wzór z podatki.gov.pl
+kiedy: W rok od wywozu lub dostawy wyrobów z zapłaconą akcyzą.
+gdzie: Urząd skarbowy właściwy w sprawach akcyzy, najłatwiej przez puesc.gov.pl
+strona: https://www.podatki.gov.pl/akcyza/wnioski-akcyzowe
+link: media/[^ ]*wniosek-o-zwrot-akcyzy\.pdf
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dowód zapłaty akcyzy; dokumenty wywozu
+==

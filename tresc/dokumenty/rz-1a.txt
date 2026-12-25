@@ -1,0 +1,53 @@
+nazwa: RZ-1A
+krotko: Załącznik: adres w Polsce dla osoby z zagranicy
+kategoria: Sąd i zaświadczenia
+dzial: Rejestr zastawów
+wersja: Dz.U. 2008 poz. 1532
+kiedy: Gdy strona umowy mieszka lub ma siedzibę za granicą.
+gdzie: Razem z RZ-1
+strona: https://eli.gov.pl/eli/DU/2008/1532/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2008/1532/text.pdf#18-19
+akt: wzorów urzędowych formularzy wniosków o wpis do rejestru zastawów
+kotwica: Załącznik nr 7
+sposob: zw
+zsieci: 1
+linie: zus
+ostrzegaj: 1
+przygotuj: adres do doręczeń w Polsce
+razem: rz-1
+==
++ 1 11.81 19.78 77.26 3.13 urzad | Sygnatura akt | Wypełnia sąd. Nic tu nie wpisuj. | | urzad
++ 1 48.87 26.47 1.61 1.11 ptak | Uzupełnienie dotyczy: rubryka „Zastawnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 68.43 26.47 1.61 1.11 ptak | Uzupełnienie dotyczy: rubryka „Zastawca” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 86.33 26.47 1.57 1.11 ptak | Uzupełnienie dotyczy: rubryka „Dłużnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 11.81 29.78 20.32 1.77 liczba | Numer podmiotu w rubryce | Pierwsza osoba lub firma ma numer 1, następne 2, 3 i tak dalej. | | liczba
++ 1 11.81 31.89 77.26 11.57 tekst | Nazwa podmiotu albo imię i nazwisko | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 1 11.81 43.69 77.26 2.19 tekst | Miejscowość | Nazwa miejscowości. | | tekst
++ 1 11.81 46.08 52.42 2.22 tekst | Ulica | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 64.64 46.08 12.06 2.22 tekst | Numer domu | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 77.10 46.08 11.98 2.22 tekst | Numer lokalu | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 28.35 48.53 60.73 2.88 tekst | Poczta | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 13.68 49.12 12.55 2.29 k=6 kod | Kod pocztowy | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 48.63 54.97 1.61 1.14 ptak | Uzupełnienie dotyczy: rubryka „Zastawnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 68.43 54.97 1.61 1.14 ptak | Uzupełnienie dotyczy: rubryka „Zastawca” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 86.33 54.97 1.57 1.14 ptak | Uzupełnienie dotyczy: rubryka „Dłużnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 11.81 58.31 20.32 1.77 liczba | Numer podmiotu w rubryce | Pierwsza osoba lub firma ma numer 1, następne 2, 3 i tak dalej. | | liczba
++ 1 11.81 60.39 77.26 11.57 tekst | Nazwa podmiotu albo imię i nazwisko | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 1 11.81 72.19 77.26 2.19 tekst | Miejscowość | Nazwa miejscowości. | | tekst
++ 1 11.81 74.58 52.42 2.22 tekst | Ulica | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 64.64 74.58 12.06 2.22 tekst | Numer domu | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 77.10 74.58 11.98 2.22 tekst | Numer lokalu | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 28.35 77.03 60.73 2.85 tekst | Poczta | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 13.68 77.62 12.55 2.26 k=6 kod | Kod pocztowy | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 49.44 11.57 1.61 1.14 ptak | Uzupełnienie dotyczy: rubryka „Zastawnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 68.83 11.57 1.61 1.14 ptak | Uzupełnienie dotyczy: rubryka „Zastawca” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 86.57 11.57 1.57 1.14 ptak | Uzupełnienie dotyczy: rubryka „Dłużnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 11.61 14.88 20.24 1.80 liczba | Numer podmiotu w rubryce | Pierwsza osoba lub firma ma numer 1, następne 2, 3 i tak dalej. | | liczba
++ 2 11.61 16.98 77.22 11.57 tekst | Nazwa podmiotu albo imię i nazwisko | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 2 11.61 28.75 77.22 2.22 tekst | Miejscowość | Nazwa miejscowości. | | tekst
++ 2 11.61 31.18 52.42 2.22 tekst | Ulica | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 2 64.40 31.18 12.06 2.22 tekst | Numer domu | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 2 76.81 31.18 12.02 2.22 tekst | Numer lokalu | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 2 28.10 33.63 60.73 2.85 tekst | Poczta | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 13.44 34.22 12.55 2.26 k=6 kod | Kod pocztowy | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 12.34 39.64 75.85 5.41 podpis | Podpis wnioskodawcy | Podpisują się wszyscy wnioskodawcy, długopisem, na wydruku. | | podpis

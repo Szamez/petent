@@ -1,0 +1,14 @@
+nazwa: RUP-2
+krotko: Umorzenie składek po powodzi za dłuższy okres
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: wzór z zus.pl
+kiedy: Gdy masz już umorzenie na RUP i przysługuje Ci rozszerzony okres.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-rup-2
+link: Pobierz plik\s*"\s*Wniosek\ RUP\-2
+sposob: zw
+zsieci: 1
+uwaga: Dotyczy powodzi wskazanych w przepisach. Sprawdź na zus.pl, czy nabór trwa.
+przygotuj: dowód szkód; NIP
+==

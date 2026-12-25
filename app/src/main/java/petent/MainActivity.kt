@@ -63,11 +63,14 @@ class Magazyn(val dane: Dane, val schowek: Schowek, val polozenia: Polozenia, pr
     var komunikat by mutableStateOf<String?>(null)
     var szkice by mutableStateOf(schowek.zaczete()); private set
     var przeczytane by mutableStateOf(pref?.getStringSet("czytane", null) ?: emptySet<String>()); private set
-    val dokumenty get() = wersja.let { dane.indeks.dokumenty }
+    val dokumenty get() = wersja.let { dane.indeks.dokumenty.filterNot { it.zniknal() } }
+    init { dane.indeks.dokumenty.filter { it.zniknal() && it.id in szkice }.forEach { schowek.usun(it.id) }; szkice = schowek.zaczete() }
+    /** Druk, a gdy przestał obowiązywać, jego następca. */
+    fun druk(id: String): DokInfo? = dane.indeks.dokumenty.find { it.id == id }?.let { d -> if (d.stan() == Stan.WYGASL && d.nastepca.isNotEmpty()) dokumenty.find { it.id == d.nastepca } else d }
     private var spr: Pair<Int, List<Sprawa>>? = null; private var zm: Pair<Int, List<Zmiana>>? = null; private var urz: List<Urzad>? = null
     val sprawy: List<Sprawa> get() = spr?.takeIf { it.first == wersja }?.second ?: dane.sprawy().also { spr = wersja to it }
     /** Aktualne druki, które często składa się razem z tym. */
-    fun zNim(d: Dokument) = d.razem.mapNotNull { x -> dokumenty.find { it.id == x } }.filter { it.stan() == Stan.AKTUALNY }
+    fun zNim(d: Dokument) = d.razem.mapNotNull(::druk).distinct().filter { it.stan() == Stan.AKTUALNY }
     val zmiany: List<Zmiana> get() = zm?.takeIf { it.first == wersja }?.second ?: dane.zmiany().also { zm = wersja to it }
     val nowe get() = zmiany.count { it.id !in przeczytane }
     suspend fun urzedy(): List<Urzad> = urz ?: withContext(Dispatchers.Default) { dane.urzedy() }.also { urz = it }
@@ -78,8 +81,9 @@ class Magazyn(val dane: Dane, val schowek: Schowek, val polozenia: Polozenia, pr
         if (trwa) return
         trwa = true
         val blad = withContext(Dispatchers.IO) { try { dane.aktualizuj(); null } catch (e: Exception) { e } }
-        trwa = false
         if (blad == null) { urz = null; wersja++; Jezyk.ustaw(dane, Jezyk.teraz.kod) }
+        dane.druki?.let { d -> if (recznie || d.dawno()) withContext(Dispatchers.IO) { try { d.sprawdz(dane) } catch (_: Exception) { } }; wersja++ }
+        trwa = false
         if (recznie) komunikat = if (blad == null) "Sprawdzone. Masz najnowsze dane, jakie przygotował Petent." else "Nie udało się połączyć. Zostają dane zapisane w telefonie."
     }
 }

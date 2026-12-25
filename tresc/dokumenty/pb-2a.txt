@@ -1,0 +1,18 @@
+nazwa: PB-2a
+krotko: Zgłoszenie budowy lub przebudowy domu
+kategoria: Dom i budowa
+dzial: Prawo budowlane
+wersja: Dz.U. 2026 poz. 282
+kiedy: Gdy budujesz lub przebudowujesz dom jednorodzinny na zgłoszenie, bez pozwolenia.
+gdzie: Starostwo lub urząd miasta na prawach powiatu. Także na e-budownictwo.gunb.gov.pl
+strona: https://eli.gov.pl/eli/DU/2026/282/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/282/text.pdf#5-7
+akt: zgłoszenia budowy lub wykonywania innych robót budowlanych
+kotwica: (PB-2a)
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Zacznij po 21 dniach, jeśli urząd nie wyśle sprzeciwu.
+przygotuj: projekt od architekta; oświadczenie PB-5; warunki zabudowy, jeśli nie ma planu
+razem: pb-5; pb-12
+==

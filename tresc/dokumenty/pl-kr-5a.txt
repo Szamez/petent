@@ -1,0 +1,15 @@
+nazwa: PL-KR 5A
+krotko: Raport medyczny do koreańskiej renty
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Razem z PL-KR 5, gdy chodzi o rentę.
+gdzie: Dołączasz do wniosku, który składasz w ZUS.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/korea-poludniowa/-/asset_publisher/ivGYhbcfhA2O/content/raport-pl-kr-1
+link: Pobierz plik\s*"\s*Raport\ PL\-KR\ 5A
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Wypełnia go lekarz, po angielsku.
+przygotuj: dokumentacja medyczna
+==

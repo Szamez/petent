@@ -1,0 +1,13 @@
+nazwa: ZAS-59
+krotko: Niewypłacony zasiłek po zmarłym
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Gdy zasiłek należał się osobie, która zmarła.
+gdzie: Pracodawca albo placówka ZUS, zależnie od tego, kto wypłaca zasiłek.
+strona: https://www.zus.pl/-/wniosek-zas-59
+link: Pobierz plik\s*"\s*Wniosek\ ZAS\-59
+sposob: zw
+zsieci: 1
+przygotuj: akt zgonu; dokument pokrewieństwa; numer konta
+==

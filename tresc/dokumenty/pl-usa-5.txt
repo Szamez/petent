@@ -1,0 +1,14 @@
+nazwa: PL-USA 5
+krotko: Polska renta rodzinna dla mieszkańca USA
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w USA, a zmarły pracował w Polsce.
+gdzie: Instytucja ubezpieczeniowa w kraju, w którym mieszkasz. Ona wyśle wniosek do ZUS.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/usa/-/asset_publisher/giFsrUqGUP9D/content/wniosek-o-polska-rente-rodzinna-request-for-polish-family-pension-pl-usa_5
+link: Pobierz plik\s*"\s*Wniosek\ o\ polską\ rentę\ rodzinną\ /\ Request\ for\ polish\ family\ pension\ \-\ PL\-USA_5
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: akt zgonu; numer SSN zmarłego; dokument pokrewieństwa
+==

@@ -1,0 +1,17 @@
+nazwa: Obywatel UK: wymiana dokumentu stałego pobytu
+krotko: Nowy dokument po zmianie danych lub utracie
+kategoria: Meldunek i dowód
+dzial: Obywatele Wielkiej Brytanii i ich rodziny
+wersja: Dz.U. 2020 poz. 2443
+kiedy: Gdy zmieniły się dane, minął termin ważności albo dokument zginął lub jest zniszczony.
+gdzie: Urząd wojewódzki właściwy dla miejsca zamieszkania
+strona: https://eli.gov.pl/eli/DU/2020/2443/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2020/2443/text.pdf#19-26
+akt: dotyczących prawa stałego pobytu na terytorium Rzeczypospolitej Polskiej obywateli Zjednoczonego Królestwa
+kotwica: wzórformularzawnioskuowymianęwydanienowegodok
+sposob: zw
+zsieci: 1
+linie: etykiety
+daty: rmd
+przygotuj: paszport; dotychczasowy dokument; zdjęcie
+==

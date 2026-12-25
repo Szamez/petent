@@ -1,0 +1,14 @@
+nazwa: ENSK
+krotko: Wniosek o nauczycielskie świadczenie kompensacyjne
+kategoria: ZUS i świadczenia
+dzial: Emerytury
+wersja: wzór z zus.pl
+kiedy: Gdy jesteś nauczycielem w odpowiednim wieku i stażu, a nie masz jeszcze wieku emerytalnego.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-rp-12
+link: Pobierz plik\s*"\s*Wniosek\ ENSK
+sposob: zw
+zsieci: 1
+uwaga: Żeby dostać świadczenie, trzeba rozwiązać umowę ze szkołą.
+przygotuj: świadectwa pracy nauczyciela; informacja ERP-6; zaświadczenia o zarobkach
+==

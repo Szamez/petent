@@ -1,0 +1,14 @@
+nazwa: ZUS-US-OFE-03
+krotko: Wybór: składka do OFE czy na subkonto w ZUS
+kategoria: ZUS i świadczenia
+dzial: Konto i pełnomocnictwa
+wersja: wzór z zus.pl
+kiedy: Raz na cztery lata, od 1 kwietnia do 31 lipca. Ostatnie okienko było w 2024 r., następne wypada w 2028 r.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/o%C5%9Bwiadczenie-zus-us-ofe-03
+link: Pobierz plik\s*"\s*Oświadczenie\ ZUS\-US\-OFE\-03
+sposob: zw
+zsieci: 1
+uwaga: Do OFE może trafiać 2,92% podstawy. Bez zmiany decyzji nie musisz nic składać.
+przygotuj: numer PESEL; nazwa OFE
+==

@@ -1,0 +1,17 @@
+nazwa: KRS-ZP
+krotko: Załącznik: wierzyciele
+kategoria: Firma
+dzial: KRS: stowarzyszenia i fundacje
+wersja: Dz.U. 2024 poz. 65
+kiedy: Gdy wpisujesz lub zmieniasz więcej niż jednego wierzyciela.
+gdzie: Razem z KRS-Z41 lub KRS-Z42
+strona: https://eli.gov.pl/eli/DU/2024/65/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/65/text.pdf#31-33
+akt: wniosków o wpis do Krajowego Rejestru Sądowego oraz sposobu i miejsca ich udostępniania
+kotwica: knr9wzórkrszp
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dane wierzycieli
+razem: krs-z41
+==

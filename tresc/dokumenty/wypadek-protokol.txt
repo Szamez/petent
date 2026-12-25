@@ -1,0 +1,17 @@
+nazwa: Protokół powypadkowy
+krotko: Wypisuje pracodawca po wypadku przy pracy
+kategoria: Praca
+dzial: Wypadki
+wersja: Dz.U. 2019 poz. 1071
+kiedy: Gdy pracownik miał wypadek w pracy. Zespół ma 14 dni na protokół.
+gdzie: Pracodawca. Kopię dostaje pracownik
+strona: https://eli.gov.pl/eli/DU/2019/1071/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2019/1071/text.pdf#2-6
+akt: wzoru protokołu ustalenia okoliczności i przyczyn wypadku przy pracy
+kotwica: ustaleniaokolicznościiprzyczynwypadkuprzypracy1danepra
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Nie zgadzasz się z protokołem? Wpisz uwagi, zanim go podpiszesz.
+przygotuj: zeznania poszkodowanego i świadków; zdjęcia miejsca; dokumentacja lekarska
+==

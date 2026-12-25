@@ -1,0 +1,18 @@
+nazwa: DEK-1-0
+krotko: Miesięczna wpłata na PFRON
+kategoria: Firma
+dzial: PFRON
+wersja: Dz.U. 2023 poz. 995
+kiedy: Do 20. dnia miesiąca, gdy firma ma co najmniej 25 etatów i za mało osób z niepełnosprawnością.
+gdzie: PFRON, przez jego system internetowy
+strona: https://eli.gov.pl/eli/DU/2023/995/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/995/text.pdf#3-5
+akt: deklaracji składanych Zarządowi Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych
+kotwica: w art. 21 ust. 1 ustawy z dnia
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Wpłaty dokonujesz w tym samym terminie.
+przygotuj: liczba etatów; liczba osób z orzeczeniem; przeciętne wynagrodzenie z komunikatu GUS
+razem: dek-z
+==

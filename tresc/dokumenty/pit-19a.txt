@@ -1,0 +1,13 @@
+nazwa: PIT-19A
+krotko: Rozliczenie składki zdrowotnej duchownego
+kategoria: Podatki
+dzial: PIT: inne zeznania i wnioski
+wersja: PIT-19A(11)
+kiedy: Do 31 stycznia za poprzedni rok.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit-19a_11-05
+sposob: num
+zsieci: 1
+przygotuj: decyzja o wysokości ryczałtu; dowody wpłat składki
+==

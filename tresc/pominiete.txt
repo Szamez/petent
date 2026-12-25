@@ -1,0 +1,18 @@
+# Druki, których nie ma w aplikacji, i dlaczego. Format: urząd | druk | powód
+ZUS | Informatory do wniosku PL/CAN 1 (5 plików) | To poradniki po angielsku i francusku, nie formularze. Sam wniosek PL/CAN 1 jest w aplikacji.
+ZUS | Ulga na start, preferencyjna podstawa, działalność nieewidencjonowana | To poradnik, nie formularz.
+ZUS | Wniosek płatnika składek o dofinansowanie projektu (BHP) | Plik działa tylko w programie Adobe Reader i nie da się go pokazać ani wydrukować pustego.
+ZUS | Osobne strony RSR i UM-TR 1 | Prowadzą do druków, które już są w aplikacji.
+Ministerstwo Finansów | CIT, JPK, VAT-UE i inne deklaracje tylko elektroniczne | Urząd nie przyjmuje ich na papierze.
+Ministerstwo Finansów | WH-WPP i inne druki, które wypełnia urząd | Nie wypełnia ich obywatel ani firma.
+Dziennik Ustaw | 2008 poz. 950, abolicja dla dochodów z zagranicy | Termin składania minął.
+Dziennik Ustaw | 2009 poz. 1023, pomoc w spłacie kredytu po utracie pracy | Wniosków już się nie przyjmuje.
+Dziennik Ustaw | 2016 poz. 1322; 2022 poz. 1849; 2024 poz. 934 i 962 | Druki wystawia urząd lub policja.
+Dziennik Ustaw | 2026 poz. 337 | Dokument wystawia weterynarz.
+Dziennik Ustaw | 2026 poz. 1200, wykazy pracodawcy dla FGŚP | Wykazy zbiorcze pracodawcy albo syndyka. Wnioski pracownika są w aplikacji.
+Dziennik Ustaw | Karta Dużej Rodziny, licencja detektywa, sprowadzenie zwłok, odpisy akt stanu cywilnego | Przepisy nie dają wzoru druku, tylko listę danych. Do zrobienia jako wzór Petenta.
+# do zrobienia
+gov.pl | PIT/B, PIT/D, PIT-36L, PIT-36S | Do dodania, gdy gov.pl odpowie.
+KRUS | Wszystkie wnioski KRUS | Do dodania, gdy gov.pl odpowie.
+Ministerstwo Rodziny | Zasiłek rodzinny, zasiłek pielęgnacyjny, świadczenie pielęgnacyjne, fundusz alimentacyjny, wspierające | Do dodania, gdy gov.pl odpowie.
+PFRON | Dofinansowania dla osób z niepełnosprawnością (Aktywny samorząd, sprzęt, turnusy) | Do dodania, gdy strona PFRON odpowie.

@@ -1,0 +1,17 @@
+nazwa: Sprawozdanie ze zbiórki
+krotko: Ile zebrano i jakie były koszty
+kategoria: Urząd
+dzial: Zbiórki publiczne
+wersja: Dz.U. 2014 poz. 833
+kiedy: W ciągu 30 dni po zakończeniu zbiórki. Gdy trwa dłużej niż rok, także co 6 miesięcy.
+gdzie: Ministerstwo właściwe do spraw administracji, najłatwiej przez zbiorki.gov.pl
+strona: https://eli.gov.pl/eli/DU/2014/833/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2014/833/text.pdf#10-12
+akt: wzorów dokumentów dotyczących zbiórek publicznych
+kotwica: Sprawozdanie z przeprowadzonej zbiórki
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: numer zbiórki; zebrane kwoty i dary; koszty
+razem: zbiorka-rozliczenie
+==

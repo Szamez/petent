@@ -1,0 +1,13 @@
+nazwa: EPD-21
+krotko: Bez zaliczek przy dochodach do 30 000 zł
+kategoria: ZUS i świadczenia
+dzial: Podatek od świadczeń
+wersja: wzór z zus.pl
+kiedy: Gdy Twoje roczne dochody nie przekroczą 30 000 zł.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-epd-21
+link: Pobierz plik\s*"\s*Wniosek\ EPD\-21
+sposob: zw
+zsieci: 1
+przygotuj: numer świadczenia; szacunek rocznych dochodów
+==

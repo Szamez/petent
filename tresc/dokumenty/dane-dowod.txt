@@ -1,0 +1,16 @@
+nazwa: Dane z rejestru dowodów osobistych
+krotko: Wniosek o dane jednej osoby z rejestru dowodów
+kategoria: Meldunek i dowód
+dzial: Dane z rejestrów
+wersja: Dz.U. 2015 poz. 1604
+kiedy: Gdy masz interes prawny w poznaniu danych z czyjegoś dowodu, np. w sprawie sądowej.
+gdzie: Urząd gminy
+strona: https://eli.gov.pl/eli/DU/2015/1604/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2015/1604/text.pdf#3
+akt: wzorów wniosków o udostępnienie danych z Rejestru Dowodów Osobistych
+kotwica: wtrybiejednostkowymzrejestrudowodówosobistychadno
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: znane dane tej osoby; dokument potwierdzający interes prawny; dowód opłaty
+==

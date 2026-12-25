@@ -1,0 +1,64 @@
+nazwa: RZ-2A
+krotko: Załącznik: zmiana adresu w Polsce
+kategoria: Sąd i zaświadczenia
+dzial: Rejestr zastawów
+wersja: Dz.U. 2008 poz. 1532
+kiedy: Gdy zmienia się polski adres do doręczeń osoby z zagranicy.
+gdzie: Razem z RZ-2
+strona: https://eli.gov.pl/eli/DU/2008/1532/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2008/1532/text.pdf#20-21
+akt: wzorów urzędowych formularzy wniosków o wpis do rejestru zastawów
+kotwica: Załącznik nr 8
+sposob: zw
+zsieci: 1
+linie: zus
+ostrzegaj: 1
+przygotuj: nowy adres do doręczeń
+razem: rz-2
+==
++ 1 11.37 19.75 34.76 3.16 urzad | Sygnatura akt | Wypełnia sąd. Nic tu nie wpisuj. | | urzad
++ 1 46.65 19.75 41.98 3.16 liczba | Numer pozycji rejestru | Numer, pod którym zastaw jest wpisany. Znajdziesz go w postanowieniu sądu albo na odpisie z rejestru. | | liczba
++ 1 47.86 25.48 1.45 1.03 ptak | Zmiana dotyczy: rubryka „Zastawnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 65.60 25.48 1.49 1.03 ptak | Zmiana dotyczy: rubryka „Zastawca” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 86.37 25.48 1.49 1.03 ptak | Zmiana dotyczy: rubryka „Dłużnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 48.02 28.04 1.49 1.03 ptak | Rodzaj zmiany: wykreślenie adresu dla doręczeń | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 65.69 28.04 1.49 1.03 ptak | Rodzaj zmiany: wpis nowego adresu dla doręczeń | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 86.41 28.04 1.49 1.03 ptak | Rodzaj zmiany: zmiana adresu dla doręczeń | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 11.37 33.54 20.28 1.51 liczba | Numer podmiotu w rubryce – obecny wpis | Pierwsza osoba lub firma ma numer 1, następne 2, 3 i tak dalej. | | liczba
++ 1 11.37 35.37 77.26 11.57 tekst | Nazwa podmiotu albo imię i nazwisko – obecny wpis | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 1 11.37 47.16 77.26 2.19 tekst | Miejscowość – obecny wpis | Nazwa miejscowości. | | tekst
++ 1 11.37 49.59 52.46 2.19 tekst | Ulica – obecny wpis | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 64.19 49.59 12.06 2.19 tekst | Numer domu – obecny wpis | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.65 49.59 11.98 2.19 tekst | Numer lokalu – obecny wpis | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 27.94 51.98 60.69 2.91 tekst | Poczta – obecny wpis | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 13.20 52.63 12.55 2.26 k=6 kod | Kod pocztowy – obecny wpis | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 11.37 57.79 20.28 1.51 liczba | Numer podmiotu w rubryce – nowy wpis | Pierwsza osoba lub firma ma numer 1, następne 2, 3 i tak dalej. | | liczba
++ 1 11.37 59.62 77.26 11.57 tekst | Nazwa podmiotu albo imię i nazwisko – nowy wpis | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 1 11.37 71.42 77.26 2.22 tekst | Miejscowość – nowy wpis | Nazwa miejscowości. | | tekst
++ 1 11.37 73.84 52.46 2.22 tekst | Ulica – nowy wpis | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 64.19 73.84 12.06 2.22 tekst | Numer domu – nowy wpis | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.65 73.84 11.98 2.22 tekst | Numer lokalu – nowy wpis | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 13.20 76.88 12.55 2.26 k=6 kod | Kod pocztowy – nowy wpis | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 27.94 76.29 60.69 2.85 tekst | Poczta – nowy wpis | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 47.90 11.54 1.49 1.03 ptak | Zmiana dotyczy: rubryka „Zastawnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 65.60 11.54 1.45 1.03 ptak | Zmiana dotyczy: rubryka „Zastawca” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 86.33 11.54 1.49 1.03 ptak | Zmiana dotyczy: rubryka „Dłużnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 47.98 14.11 1.49 1.03 ptak | Rodzaj zmiany: wykreślenie adresu dla doręczeń | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 65.60 14.11 1.49 1.03 ptak | Rodzaj zmiany: wpis nowego adresu dla doręczeń | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 86.37 14.11 1.49 1.03 ptak | Rodzaj zmiany: zmiana adresu dla doręczeń | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 11.33 19.61 20.28 1.51 liczba | Numer podmiotu w rubryce – obecny wpis | Pierwsza osoba lub firma ma numer 1, następne 2, 3 i tak dalej. | | liczba
++ 2 11.33 21.43 77.30 11.57 tekst | Nazwa podmiotu albo imię i nazwisko – obecny wpis | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 2 11.33 33.23 77.30 2.22 tekst | Miejscowość – obecny wpis | Nazwa miejscowości. | | tekst
++ 2 11.33 35.65 52.46 2.19 tekst | Ulica – obecny wpis | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 2 64.15 35.65 12.06 2.19 tekst | Numer domu – obecny wpis | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 2 76.61 35.65 12.02 2.19 tekst | Numer lokalu – obecny wpis | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 2 13.16 38.69 12.55 2.26 k=6 kod | Kod pocztowy – obecny wpis | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 27.86 38.07 60.77 2.88 tekst | Poczta – obecny wpis | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 11.37 42.92 77.26 11.60 tekst | Nazwa podmiotu albo imię i nazwisko – nowy wpis | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 2 11.37 54.74 77.26 2.17 tekst | Miejscowość – nowy wpis | Nazwa miejscowości. | | tekst
++ 2 11.37 57.14 52.42 2.22 tekst | Ulica – nowy wpis | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 2 64.15 57.14 12.06 2.22 tekst | Numer domu – nowy wpis | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 2 76.61 57.14 12.02 2.22 tekst | Numer lokalu – nowy wpis | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 2 27.86 59.56 60.77 2.91 tekst | Poczta – nowy wpis | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 13.16 60.18 12.55 2.29 k=6 kod | Kod pocztowy – nowy wpis | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 12.10 65.23 75.85 5.41 podpis | Podpis wnioskodawcy | Podpisują się wszyscy wnioskodawcy, długopisem, na wydruku. | | podpis

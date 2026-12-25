@@ -1,0 +1,18 @@
+nazwa: Zaproszenie dla cudzoziemca
+krotko: Wniosek o wpisanie zaproszenia do ewidencji
+kategoria: Meldunek i dowód
+dzial: Cudzoziemcy
+wersja: Dz.U. 2023 poz. 637
+kiedy: Gdy zapraszasz do Polski osobę spoza Unii, a ona potrzebuje zaproszenia do wizy lub przekroczenia granicy.
+gdzie: Urząd wojewódzki właściwy dla Twojego miejsca zamieszkania
+strona: https://eli.gov.pl/eli/DU/2023/637/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/637/text.pdf#5-11
+akt: wzoru zaproszenia, wzoru formularza wniosku o wpisanie zaproszenia do ewidencji
+kotwica: WNIOSEK O WPISANIE ZAPROSZENIA DO EWIDENCJI
+sposob: zw
+zsieci: 1
+linie: etykiety
+daty: rmd
+uwaga: Zapraszając, zobowiązujesz się pokryć koszty pobytu, leczenia i podróży powrotnej gościa.
+przygotuj: dowód osobisty; dane z paszportu gościa; dokumenty o dochodach; tytuł prawny do mieszkania
+==

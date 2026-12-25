@@ -1,0 +1,17 @@
+nazwa: PB-6
+krotko: Osobna decyzja o projekcie budowlanym
+kategoria: Dom i budowa
+dzial: Prawo budowlane
+wersja: Dz.U. 2026 poz. 223
+kiedy: Gdy chcesz najpierw zatwierdzić projekt, a o pozwolenie na budowę wystąpić później.
+gdzie: Starostwo lub urząd miasta na prawach powiatu. Także na e-budownictwo.gunb.gov.pl
+strona: https://eli.gov.pl/eli/DU/2026/223/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/223/text.pdf#2-4
+akt: odrębnej decyzji o zatwierdzeniu projektu zagospodarowania działki lub terenu
+kotwica: (PB-6)
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: projekt zagospodarowania działki lub projekt architektoniczno-budowlany; oświadczenie PB-5; decyzja o warunkach zabudowy
+razem: pb-1; pb-5
+==

@@ -1,0 +1,13 @@
+nazwa: ZIMU
+krotko: Obiekty noclegowe do IMU
+kategoria: Podatki
+dzial: Gmina: pojazdy i opłaty
+wersja: ZIMU(1)
+kiedy: Razem z IMU, gdy masz więcej niż jeden obiekt.
+gdzie: Urząd gminy lub miasta, w którym wynajmujesz noclegi
+strona: https://www.podatki.gov.pl/podatki-lokalne/formularze
+link: media/[^ ]*zimu
+sposob: num
+zsieci: 1
+przygotuj: adresy obiektów; kwoty opłat
+==

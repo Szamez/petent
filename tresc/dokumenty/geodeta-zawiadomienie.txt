@@ -1,0 +1,16 @@
+nazwa: Przekazanie wyników prac geodezyjnych
+krotko: Składa geodeta po pomiarach
+kategoria: Dom i budowa
+dzial: Mapy i geodezja
+wersja: Dz.U. 2020 poz. 1316
+kiedy: Po zakończeniu zgłoszonych prac.
+gdzie: Organ, do którego zgłoszono prace
+strona: https://eli.gov.pl/eli/DU/2020/1316/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2020/1316/text.pdf#5
+akt: wzorów zgłoszenia prac geodezyjnych, zawiadomienia o przekazaniu wyników
+kotwica: zostały zgłoszone prace geodezyjne
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: numer zgłoszenia; zbiory danych i dokumenty
+==

@@ -1,0 +1,14 @@
+nazwa: EPOM
+krotko: Wniosek o emeryturę pomostową
+kategoria: ZUS i świadczenia
+dzial: Emerytury
+wersja: wzór z zus.pl
+kiedy: Gdy przez lata pracowałeś w szczególnych warunkach lub o szczególnym charakterze i kończysz tę pracę.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-rp-1epom
+link: Pobierz plik\s*"\s*Wniosek\ EPOM
+sposob: zw
+zsieci: 1
+uwaga: Pracodawca prowadzi wykaz takich stanowisk. Zapytaj go, czy jesteś na liście.
+przygotuj: świadectwa pracy; świadectwo pracy w szczególnych warunkach; informacja ERP-6; zaświadczenia o zarobkach
+==

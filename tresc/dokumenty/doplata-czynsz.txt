@@ -1,0 +1,18 @@
+nazwa: Dopłata do czynszu
+krotko: „Mieszkanie na start”: pomoc w pierwszych latach najmu
+kategoria: Dom i budowa
+dzial: Dopłaty do mieszkania
+wersja: Dz.U. 2018 poz. 2521
+kiedy: Gdy wynajmujesz mieszkanie z inwestycji objętej programem w Twojej gminie.
+gdzie: Urząd gminy, na terenie której jest mieszkanie
+strona: https://eli.gov.pl/eli/DU/2018/2521/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2018/2521/text.pdf#2-6
+akt: wzoru wniosku o dopłaty do czynszu
+kotwica: wzórwypełnianajemcaskładającywniosekodopłatyd
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Dołącz oświadczenia o osobach w domu, dochodach i majątku.
+przygotuj: umowa najmu; dane mieszkańców; dochody z poprzedniego roku
+razem: doplata-czynsz-osoby; doplata-czynsz-dochody
+==

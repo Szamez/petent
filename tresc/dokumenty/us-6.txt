@@ -1,0 +1,13 @@
+nazwa: US-6
+krotko: Zaświadczenie W/NOR dla marynarza
+kategoria: ZUS i świadczenia
+dzial: Praca za granicą
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w Polsce i pracujesz na statku pod banderą norweską z rejestru NIS.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-us-6
+link: Pobierz plik\s*"\s*Wniosek\ US\-6
+sposob: zw
+zsieci: 1
+przygotuj: kontrakt; nazwa statku
+==

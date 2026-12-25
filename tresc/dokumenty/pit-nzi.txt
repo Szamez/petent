@@ -1,0 +1,13 @@
+nazwa: PIT/NZI
+krotko: Zapłacony podatek od niezrealizowanych zysków
+kategoria: Podatki
+dzial: PIT: załączniki
+wersja: PIT/NZI(1)
+kiedy: Razem z PIT-36 lub PIT-36L, gdy wliczasz w koszty wartość majątku określoną przy podobnym podatku w innym kraju Unii.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit-nzi[-_]
+sposob: num
+zsieci: 1
+przygotuj: zagraniczna decyzja podatkowa; wycena majątku
+==

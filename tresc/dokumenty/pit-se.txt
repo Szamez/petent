@@ -1,0 +1,13 @@
+nazwa: PIT/SE
+krotko: Dochód ze strefy ekonomicznej
+kategoria: Podatki
+dzial: PIT: załączniki
+wersja: PIT/SE(4)
+kiedy: Razem z PIT, gdy masz zezwolenie na działalność w strefie lub decyzję o wsparciu.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit_se[-_]
+sposob: num
+zsieci: 1
+przygotuj: zezwolenie lub decyzja o wsparciu; księgi
+==

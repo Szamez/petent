@@ -1,0 +1,17 @@
+nazwa: VAT-Z
+krotko: Zgłoszenie końca działalności z VAT
+kategoria: Podatki
+dzial: VAT i akcyza
+wersja: Dz.U. 2026 poz. 1152
+kiedy: W ciągu 7 dni od dnia, w którym przestałeś sprzedawać z VAT.
+gdzie: Urząd skarbowy lub e-Urząd Skarbowy
+strona: https://eli.gov.pl/eli/DU/2026/1152/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1152/text.pdf#10
+akt: wzorów dokumentów związanych z rejestracją w zakresie podatku od towarów i usług
+kotwica: tkigovplvatz
+sposob: num
+zsieci: 1
+uwaga: Zamykasz jednoosobową firmę? Wystarczy wniosek CEIDG o wykreślenie.
+przygotuj: NIP; data ostatniej sprzedaży
+razem: vat-r
+==

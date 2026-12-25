@@ -150,7 +150,7 @@ fun ile(n: Int, a: String, b: String, c: String) = "$n " + if (n == 1) a else if
     }
 }
 @Composable fun Punkty(l: List<String>) = Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { l.forEach { Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { Icon(Icons.Filled.Check, null, Modifier.padding(top = 2.dp).size(18.dp), MaterialTheme.colorScheme.primary); Surowy(t(it).replaceFirstChar { c -> c.uppercase() }, style = MaterialTheme.typography.bodyMedium) } } }
-@Composable fun Kroki(l: List<String>) = Column(verticalArrangement = Arrangement.spacedBy(10.dp)) { l.forEachIndexed { i, k -> Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { Surowy("${i + 1}.", Modifier.width(22.dp), MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.titleSmall); Text(k, style = MaterialTheme.typography.bodyMedium) } } }
+@Composable fun Kroki(l: List<String>, od: Int = 0) = Column(verticalArrangement = Arrangement.spacedBy(10.dp)) { l.forEachIndexed { i, k -> Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { Surowy("${od + i + 1}.", Modifier.width(22.dp), MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.titleSmall); Text(k, style = MaterialTheme.typography.bodyMedium) } } }
 /** Skąd pochodzi wzór albo opis sprawy: kto go wydał i gdzie to sprawdzić u źródła. */
 @Composable fun Zrodlo(tytul: String, wydawca: String, wersja: String, sprawdzono: String, plik: String, adres: String) {
     val www = strona()
@@ -251,8 +251,17 @@ private fun rozmiar(s: String, szer: Int, zwykly: Int) = if (s.none { it in '\u0
 }
 
 @Composable fun EkranKategorii(m: Magazyn, k: String, idz: (String) -> Unit, wroc: () -> Unit) = Scaffold(topBar = { Pasek(k, wroc) }) { p ->
-    LazyColumn(Modifier.padding(p), contentPadding = PaddingValues(20.dp, 8.dp, 20.dp, 32.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) { items(m.dokumenty.filter { it.kategoria == k }, { it.id }) { Numerek(it, it.id in m.szkice) { idz("dok:${it.id}") } } }
+    var dzial by rememberSaveable { mutableStateOf(WSZYSTKO) }
+    LazyColumn(Modifier.padding(p), contentPadding = PaddingValues(20.dp, 8.dp, 20.dp, 32.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        val dok = m.dokumenty.filter { it.kategoria == k }; val dzialy = dok.map { it.dzial }.distinct()
+        if (dzialy.size > 1) item { Rozwijana("Dział", dzial, (listOf(WSZYSTKO) + dzialy.map { it.ifEmpty { NAJCZESTSZE } }).distinct().map { it to it }) { dzial = it } }
+        dok.groupBy { it.dzial.ifEmpty { NAJCZESTSZE } }.filterKeys { dzial == WSZYSTKO || it == dzial }.forEach { (n, l) ->
+            if (dzialy.size > 1) item(key = "n$n") { Naglowek(n, Modifier.padding(top = 8.dp)) }
+            items(l, { it.id }) { Numerek(it, it.id in m.szkice) { idz("dok:${it.id}") } }
+        }
+    }
 }
+private const val WSZYSTKO = "Wszystkie działy"; private const val NAJCZESTSZE = "Najczęstsze"
 
 @Composable fun EkranSzukania(m: Magazyn, idz: (String) -> Unit, wroc: () -> Unit) {
     var w by rememberSaveable { mutableStateOf("") }; val fokus = remember { FocusRequester() }
@@ -276,15 +285,17 @@ private fun rozmiar(s: String, szer: Int, zwykly: Int) = if (s.none { it in '\u0
 @Composable fun ColumnScope.Razem(m: Magazyn, d: Dokument, idz: (String) -> Unit) { val r = m.zNim(d); if (r.isNotEmpty()) { Naglowek("Może się też przydać"); r.forEach { Numerek(it, it.id in m.szkice) { idz("dok:${it.id}") } } } }
 @Composable fun EkranDokumentu(m: Magazyn, id: String, idz: (String) -> Unit, wroc: () -> Unit) {
     val info = m.dokumenty.find { it.id == id } ?: return wroc(); val d = remember(m.wersja, id) { m.dane.dokument(id) }; val www = strona(); val z = LocalZnaki.current; val s = info.stan()
+    val sprawdzono = maxOf(info.sprawdzono, m.dane.druki?.stan(id)?.sprawdzono.orEmpty())
     var usun by remember { mutableStateOf(false) }; val zaczety = id in m.szkice
     if (usun) AlertDialog({ usun = false }, { TextButton({ m.schowek.usun(id); m.odswiezSzkice(); usun = false }) { Text("Usuń dane") } }, dismissButton = { TextButton({ usun = false }) { Text("Zostaw") } }, title = { Text("Usunąć wpisane dane?") }, text = { Text("Formularz będzie znowu pusty. Tego nie da się cofnąć.") })
     Scaffold(topBar = { Pasek("", wroc) }) { p ->
         Column(Modifier.padding(p).verticalScroll(rememberScrollState()).padding(20.dp, 0.dp, 20.dp, 32.dp), Arrangement.spacedBy(14.dp)) {
             val zly = s == Stan.NIEAKTUALNY || s == Stan.WYGASL
             if (zly) {
-                Uwaga(if (s == Stan.WYGASL) "Ten wzór obowiązywał do ${dataPl(info.waznyDo)}. Urząd nie przyjmie już takiego druku." else "Ten wzór jest nieaktualny. Urząd go zmienił, a aplikacja nie zdążyła jeszcze przygotować nowego. Nie korzystaj z niego, bo wrócisz z niczym.", true,
+                Uwaga(if (s == Stan.WYGASL) "Ten wzór obowiązywał do ${dataPl(info.waznyDo)}. Urząd nie przyjmie już takiego druku. Z aplikacji zniknie ${dataPl(info.znika().toString())}, razem z tym, co w nim wpisano." else "Ten wzór jest nieaktualny. Urząd go zmienił, a aplikacja nie zdążyła jeszcze przygotować nowego. Nie korzystaj z niego, bo wrócisz z niczym.", true,
                     if (info.nastepca.isNotEmpty()) "Przejdź do nowego wzoru" else "Pobierz aktualny ze strony urzędu") { if (info.nastepca.isNotEmpty()) idz("dok:${info.nastepca}") else www(d.strona) }
             }
+            m.dane.druki?.stan(id)?.takeIf { it.opis.isNotEmpty() && it.baza == d.plik }?.let { x -> Uwaga((listOf(t(x.opis)) + x.lista.map { "• " + t(it) }).joinToString("\n"), x.dokument == null, if (x.dokument == null) "Pobierz aktualny ze strony urzędu" else null) { www(d.strona) } }
             Surface(Modifier.fillMaxWidth(), NumerekKsztalt(132.dp, 9.dp), if (zly) MaterialTheme.colorScheme.errorContainer else z.numerek, if (zly) MaterialTheme.colorScheme.onErrorContainer else z.naNumerku) {
                 Row(Modifier.height(IntrinsicSize.Min).heightIn(min = 124.dp)) {
                     Box(Modifier.width(132.dp).fillMaxHeight().padding(10.dp), Alignment.Center) { val sk = t(info.skrot.ifEmpty { d.nazwa }); Text(sk, fontFamily = Numerkowy, fontSize = rozmiar(sk, 112, if (sk.length > 8) 26 else 38).sp, lineHeight = 1.08.em, textAlign = TextAlign.Center) }
@@ -296,7 +307,7 @@ private fun rozmiar(s: String, szer: Int, zwykly: Int) = if (s.none { it in '\u0
             }
             if (!zly) Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Surface(shape = CircleShape, color = z.dobrzeTlo) { Icon(if (s == Stan.PRZYSZLY) Icons.Filled.DateRange else Icons.Filled.Check, null, Modifier.padding(4.dp).size(16.dp), z.dobrze) }
-                Text(if (s == Stan.PRZYSZLY) "Ten wzór obowiązuje dopiero od ${dataPl(info.waznyOd)}." else "Wzór aktualny" + if (info.sprawdzono.isNotEmpty()) ", sprawdzony ${dataPl(info.sprawdzono)}" else "", style = MaterialTheme.typography.labelMedium)
+                Text(if (s == Stan.PRZYSZLY) "Ten wzór obowiązuje dopiero od ${dataPl(info.waznyOd)}." else "Wzór aktualny" + if (sprawdzono.isNotEmpty()) ", sprawdzony ${dataPl(sprawdzono)}" else "", style = MaterialTheme.typography.labelMedium)
             }
             Button({ idz("druk:$id") }, Modifier.fillMaxWidth().heightIn(min = 54.dp), colors = if (zly) ButtonDefaults.outlinedButtonColors() else ButtonDefaults.buttonColors(), border = if (zly) ButtonDefaults.outlinedButtonBorder(true) else null) {
                 Text(when { zly -> "Pokaż stary wzór mimo to"; zaczety -> "Dokończ wypełnianie"; d.tryb == "druk" -> "Otwórz i wypełnij"; else -> "Otwórz wzór" }, style = MaterialTheme.typography.titleSmall)
@@ -309,7 +320,7 @@ private fun rozmiar(s: String, szer: Int, zwykly: Int) = if (s.none { it in '\u0
             val sp = m.sprawy.filter { id in it.dokumenty }
             if (sp.isNotEmpty()) { Naglowek("Do jakiej sprawy"); sp.forEach { WierszSprawy(it) { idz("sprawa:${it.id}") } } }
             Razem(m, d, idz)
-            Zrodlo("Skąd jest ten wzór", d.wydawca, d.wersja, info.sprawdzono, d.plik, d.strona)
+            Zrodlo("Skąd jest ten wzór", d.wydawca, d.wersja, sprawdzono, d.plik, d.strona)
         }
     }
 }
@@ -355,9 +366,13 @@ private fun krotkiKoszt(k: String): String { val pl = k.substringBefore('.').sub
             if (s.nieaktualna.isNotEmpty()) Uwaga("Urząd zmienił stronę z tą sprawą. Zanim pójdziesz, porównaj kwoty i terminy ze źródłem.", true, "Otwórz stronę urzędu") { www(s.zrodlo) }
             Text(s.kto, style = MaterialTheme.typography.bodyLarge)
             Ramka { Para("Koszt", s.koszt); Para("Termin", s.termin); Para("Ile się czeka", s.czas) }
-            if (s.kroki.isNotEmpty()) Ramka { Naglowek("Krok po kroku"); Kroki(s.kroki) }
             if (s.przygotuj.isNotEmpty()) Ramka { Naglowek("Co przygotować"); Punkty(s.przygotuj) }
-            val d = s.dokumenty.mapNotNull { x -> m.dokumenty.find { it.id == x } }.filter { it.stan() != Stan.PRZYSZLY }
+            if (s.kroki.isNotEmpty()) Ramka {
+                Naglowek("Krok po kroku"); var nr = 0; val etapy = listOf("Zanim zaczniesz" to s.przed, "Załatwianie" to s.kroki, "Co dalej" to s.po).filter { it.second.isNotEmpty() }
+                etapy.forEach { (n, l) -> if (etapy.size > 1) Text(n, Modifier.padding(top = 4.dp), MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.titleSmall); Kroki(l, nr); nr += l.size }
+            }
+            if (s.problem.isNotEmpty()) Ramka { Naglowek("Gdy coś pójdzie nie tak"); Punkty(s.problem) }
+            val d = s.dokumenty.mapNotNull(m::druk).distinct().filter { it.stan() != Stan.PRZYSZLY }
             if (d.isNotEmpty()) { Naglowek("Dokumenty do wypełnienia"); d.forEach { Numerek(it, it.id in m.szkice) { idz("dok:${it.id}") } } }
             Ramka {
                 Naglowek("Jak to załatwić")

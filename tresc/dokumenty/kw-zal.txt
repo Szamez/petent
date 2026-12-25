@@ -1,0 +1,18 @@
+nazwa: KW-ZAL
+krotko: Wniosek o założenie księgi wieczystej
+kategoria: Dom i budowa
+dzial: Księgi wieczyste
+wersja: Dz.U. 2023 poz. 2179
+kiedy: Gdy działka, dom lub mieszkanie nie ma jeszcze księgi.
+gdzie: Wydział ksiąg wieczystych sądu rejonowego właściwego dla nieruchomości
+strona: https://eli.gov.pl/eli/DU/2023/2179/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/2179/text.pdf#6-9
+akt: urzędowych formularzy pism procesowych w postępowaniu cywilnym
+kotwica: kwzalwnioseko
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Przy sprzedaży u notariusza wniosek składa notariusz.
+przygotuj: dokument o własności; wypis i wyrys z ewidencji gruntów; dowód opłaty
+razem: kw-oznaczenie; kw-zadanie; kw-wnioskodawca; kw-pelnomocnik
+==

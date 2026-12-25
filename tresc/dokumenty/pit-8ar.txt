@@ -1,0 +1,13 @@
+nazwa: PIT-8AR
+krotko: Roczna deklaracja o podatku ryczałtowym
+kategoria: Podatki
+dzial: PIT: dla płatnika i pracodawcy
+wersja: PIT-8AR(14)
+kiedy: Do końca stycznia za poprzedni rok, np. za małe zlecenia do 200 zł, dywidendy i nagrody.
+gdzie: Do urzędu skarbowego tylko przez internet na podatki.gov.pl. Papier dajesz osobie, której dotyczy
+strona: https://www.podatki.gov.pl/podatki-firmowe/pit/formularze-pit/
+link: media/[^ ]*pit-8ar[-_]
+sposob: num
+zsieci: 1
+przygotuj: lista wypłat; dowody wpłat podatku
+==

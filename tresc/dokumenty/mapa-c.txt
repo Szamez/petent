@@ -1,0 +1,17 @@
+nazwa: Dane z centralnego zasobu geodezyjnego (C)
+krotko: Zdjęcia lotnicze i mapy z całego kraju
+kategoria: Dom i budowa
+dzial: Mapy i geodezja
+wersja: Dz.U. 2026 poz. 1068
+kiedy: Gdy potrzebujesz zdjęć lotniczych, ortofotomapy lub danych z zasobu centralnego.
+gdzie: Główny Urząd Geodezji i Kartografii, najłatwiej przez geoportal.gov.pl
+strona: https://eli.gov.pl/eli/DU/2026/1068/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1068/text.pdf#3-9
+akt: wzorów wniosków o udostępnienie materiałów państwowego zasobu geodezyjnego
+kotwica: centralnegozasobugeodezyjnegoikartograficznegowzórzałącznik
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Wiele danych pobierzesz bezpłatnie z geoportal.gov.pl bez wniosku.
+przygotuj: obszar na mapie; rodzaj materiałów; cel
+==

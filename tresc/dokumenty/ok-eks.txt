@@ -1,0 +1,14 @@
+nazwa: OK-EKS
+krotko: Zapytanie komornika do ZUS
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: wzór z zus.pl
+kiedy: Gdy komornik sądowy szuka danych dłużnika.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-eks
+link: Pobierz plik\s*"\s*Wniosek\ OK\-EKS
+sposob: zw
+zsieci: 1
+uwaga: Druk tylko dla komorników.
+przygotuj: sygnatura sprawy; dane dłużnika
+==

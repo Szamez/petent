@@ -1,0 +1,13 @@
+nazwa: PIT/DS
+krotko: Dochód z działów specjalnych produkcji rolnej
+kategoria: Podatki
+dzial: PIT: załączniki
+wersja: PIT/DS(6)
+kiedy: Razem z PIT-36, gdy masz np. szklarnię, pieczarkarnię lub fermę drobiu.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit_ds[-_]
+sposob: num
+zsieci: 1
+przygotuj: księgi albo decyzja o normach szacunkowych
+==

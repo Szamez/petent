@@ -1,0 +1,14 @@
+nazwa: ZAS-38
+krotko: Zaświadczenie, że drugi rodzic nie może opiekować się dzieckiem
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Do zasiłku opiekuńczego, gdy rodzic stale zajmujący się dzieckiem jest chory, rodzi lub leży w szpitalu.
+gdzie: Oddajesz pracodawcy albo w placówce ZUS, zależnie od tego, kto wypłaca zasiłek.
+strona: https://www.zus.pl/-/zaswiadczenie-zas-38
+link: Pobierz plik\s*"\s*Zaświadczenie\ ZAS\-38
+sposob: zw
+zsieci: 1
+uwaga: Wystawia je lekarz.
+przygotuj: dane rodziców i dziecka
+==

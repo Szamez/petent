@@ -1,0 +1,15 @@
+nazwa: KR-PL 5A
+krotko: Opinia lekarska do polskiej renty z Korei
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Razem z KR-PL 5, gdy chodzi o rentę z tytułu niezdolności do pracy.
+gdzie: Instytucja ubezpieczeniowa w kraju, w którym mieszkasz. Ona wyśle wniosek do ZUS.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/korea-poludniowa/-/asset_publisher/ivGYhbcfhA2O/content/opinia-kr-pl-5a
+link: Pobierz plik\s*"\s*Opinia\ KR\-PL\ 5A
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Wypełnia ją lekarz.
+przygotuj: dokumentacja medyczna
+==

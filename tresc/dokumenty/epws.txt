@@ -1,0 +1,13 @@
+nazwa: EPWS
+krotko: Wypłata świadczenia wybranego zamiast pielęgnacyjnego
+kategoria: ZUS i świadczenia
+dzial: Wypłata i zmiana danych
+wersja: wzór z zus.pl
+kiedy: Gdy zamiast świadczenia pielęgnacyjnego z gminy wolisz pobierać swoją emeryturę lub rentę.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-epws
+link: Pobierz plik\s*"\s*Wniosek\ EPWS
+sposob: zw
+zsieci: 1
+przygotuj: numer świadczenia; decyzja gminy o świadczeniu pielęgnacyjnym
+==

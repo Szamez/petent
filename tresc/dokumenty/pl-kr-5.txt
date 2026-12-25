@@ -1,0 +1,14 @@
+nazwa: PL-KR 5
+krotko: Koreańskie świadczenia dla mieszkańca Polski
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w Polsce i pracowałeś w Korei Południowej.
+gdzie: Dowolna placówka ZUS albo poczta.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/korea-poludniowa/-/asset_publisher/ivGYhbcfhA2O/content/wniosek-pl-kr-1
+link: Pobierz plik\s*"\s*Wniosek\ PL\-KR\ 5
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: numer ubezpieczenia w Korei; daty pracy
+==

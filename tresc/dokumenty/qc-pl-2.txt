@@ -1,0 +1,14 @@
+nazwa: QC-PL 2
+krotko: Polska emerytura dla mieszkańca Quebecu
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w Quebecu i pracowałeś w Polsce.
+gdzie: Instytucja ubezpieczeniowa w kraju, w którym mieszkasz. Ona wyśle wniosek do ZUS.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/quebec/-/asset_publisher/ofpVM2EYnYZL/content/wniosek-qc-pl-2
+link: Pobierz plik\s*"\s*Wniosek\ QC\-PL\ 2
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: numer ubezpieczenia; polskie świadectwa pracy
+==

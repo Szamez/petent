@@ -1,0 +1,14 @@
+nazwa: UII
+krotko: Wyjaśnienie danych otrzymanych z ZUS
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: wzór z zus.pl
+kiedy: Gdy instytucja publiczna dostała dane z ZUS przez system wymiany i coś się w nich nie zgadza.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-us-uii-01
+link: Pobierz plik\s*"\s*Wniosek\ UII
+sposob: zw
+zsieci: 1
+uwaga: Druk dla instytucji, np. urzędu pracy lub ośrodka pomocy.
+przygotuj: wydruk otrzymanych danych; NIP i REGON instytucji
+==

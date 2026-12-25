@@ -1,0 +1,17 @@
+nazwa: Świadczenie ratownicze
+krotko: Dodatek dla strażaka OSP i ratownika górskiego w wieku emerytalnym
+kategoria: ZUS i świadczenia
+dzial: Pomoc państwa
+wersja: Dz.U. 2024 poz. 411
+kiedy: Gdy skończysz 60 lat (kobieta) lub 65 lat (mężczyzna) i przez wymagany czas jeździłeś do akcji.
+gdzie: Komenda powiatowa lub miejska Państwowej Straży Pożarnej
+strona: https://eli.gov.pl/eli/DU/2024/411/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/411/text.pdf#3
+akt: wniosku o przyznanie świadczenia ratowniczego
+kotwica: Wniosek o przyznanie świadczenia ratowniczego
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Świadkowie nie są potrzebni, jeśli straż ma dane o Twoich akcjach.
+przygotuj: PESEL; okresy udziału w akcjach; oświadczenia 3 świadków; numer konta
+==

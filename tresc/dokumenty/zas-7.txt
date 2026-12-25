@@ -1,0 +1,14 @@
+nazwa: ZAS-7
+krotko: Zaświadczenie, że choroba wiąże się z wypadkiem lub chorobą zawodową
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Do zasiłku z ubezpieczenia wypadkowego.
+gdzie: Oddajesz pracodawcy albo w placówce ZUS, zależnie od tego, kto wypłaca zasiłek.
+strona: https://www.zus.pl/wzory-formularzy/wnioski-i-zaswiadczenia-lekarskie/zaswiadczenia-lekarskie/-/asset_publisher/PmtpsQcuD607/content/wniosek-zas-7
+link: Pobierz plik\s*"\s*Zaświadczenie\ ZAS\-7
+sposob: zw
+zsieci: 1
+uwaga: Wystawia je lekarz.
+przygotuj: dokumentacja medyczna
+==

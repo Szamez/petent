@@ -1,0 +1,13 @@
+nazwa: PR-3
+krotko: Zwrot kosztów badania trzeźwości po wypadku
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: wzór z zus.pl
+kiedy: Gdy pracownik w chwili wypadku był nietrzeźwy i zapłaciłeś za jego badanie.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-pr-3
+link: Pobierz plik\s*"\s*Wniosek\ PR\-3
+sposob: zw
+zsieci: 1
+przygotuj: rachunek za badanie; protokół powypadkowy
+==

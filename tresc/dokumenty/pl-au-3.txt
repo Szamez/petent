@@ -1,0 +1,14 @@
+nazwa: PL-AU 3
+krotko: Polska emerytura lub renta dla mieszkańca Australii
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w Australii i pracowałeś w Polsce.
+gdzie: Instytucja ubezpieczeniowa w kraju, w którym mieszkasz. Ona wyśle wniosek do ZUS.
+strona: https://www.zus.pl/-/wniosek-o-polska-emeryture-o-polska-rente-z-tytulu-niezdolnosci-do-pracy
+link: Pobierz plik\s*"\s*Wniosek\ PL\-AU\ 3
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: polskie świadectwa pracy; dane banku
+==

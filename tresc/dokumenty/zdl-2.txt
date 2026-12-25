@@ -1,0 +1,13 @@
+nazwa: ZDL-2
+krotko: Zwolnione lasy do DL-1
+kategoria: Podatki
+dzial: Gmina: nieruchomości, grunty i lasy
+wersja: ZDL-2(1)
+kiedy: Razem z DL-1, gdy część lasu jest zwolniona z podatku.
+gdzie: Urząd gminy lub miasta, w którym leży nieruchomość
+strona: https://www.podatki.gov.pl/podatki-lokalne/formularze
+link: media/[^ ]*zdl2[-_]
+sposob: num
+zsieci: 1
+przygotuj: numery działek; podstawa zwolnienia
+==

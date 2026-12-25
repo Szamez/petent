@@ -1,0 +1,15 @@
+nazwa: Zaświadczenie o życiu
+krotko: Zaświadczenie o życiu dla niemieckiej instytucji
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy niemiecka instytucja emerytalna prosi o potwierdzenie, że żyjesz.
+gdzie: Instytucja niemiecka, która wypłaca świadczenie.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/niemcy-swiadczenia-dla-osob-ktore-pracowaly-w-gettach/-/asset_publisher/XTdSs48f62JE/content/formularz-zaswiadczenie-o-zyciu-i-obywatelstwie-lebens-und-staatsangehorigkeitsbescheinigung-
+link: Pobierz plik\s*"\s*Formularz\ Zaświadczenie\ o\ życiu\ i\ obywatelstwie\ \(Lebens\-\ und\ Staatsangehörigkeitsbescheinigung\)
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Potwierdza je np. urząd gminy lub notariusz.
+przygotuj: dokument tożsamości; niemiecki numer ubezpieczenia
+==

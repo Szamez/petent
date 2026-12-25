@@ -1,0 +1,18 @@
+nazwa: Zmiana miejsca głosowania
+krotko: Jednorazowe głosowanie w innej miejscowości
+kategoria: Urząd
+dzial: Wybory
+wersja: Dz.U. 2023 poz. 1495
+kiedy: Gdy w dniu wyborów będziesz poza domem. Złóż wniosek między 44. a 3. dniem przed wyborami.
+gdzie: Dowolny urząd gminy na terenie, na którym będziesz w dniu wyborów, albo przez internet na gov.pl
+strona: https://eli.gov.pl/eli/DU/2023/1495/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/1495/text.pdf#8
+akt: wzorów wniosków o ujęcie w obwodzie głosowania
+kotwica: Wniosek o zmianę miejsca głosowania
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Zmiana dotyczy tylko tych jednych wyborów.
+przygotuj: PESEL; adres pobytu w dniu wyborów
+razem: wybory-obwod
+==

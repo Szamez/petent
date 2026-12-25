@@ -1,0 +1,17 @@
+nazwa: PB-14
+krotko: Wejście na działkę sąsiada w czasie robót
+kategoria: Dom i budowa
+dzial: Prawo budowlane
+wersja: Dz.U. 2026 poz. 224
+kiedy: Gdy bez wejścia do sąsiada nie wykonasz prac, a on się nie zgadza.
+gdzie: Starostwo lub urząd miasta na prawach powiatu
+strona: https://eli.gov.pl/eli/DU/2026/224/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/224/text.pdf#2-4
+akt: niezbędności wejścia do sąsiedniego budynku, lokalu lub na teren sąsiedniej nieruchomości
+kotwica: (PB-14)
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Najpierw poproś sąsiada o zgodę. Po robotach musisz naprawić szkody.
+przygotuj: dane sąsiada; opis i termin prac; dowód, że próbowałeś się dogadać
+==

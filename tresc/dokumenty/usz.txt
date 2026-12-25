@@ -1,0 +1,14 @@
+nazwa: USZ
+krotko: Sprawdzenie, czy dobrze opłacasz składki za zleceniobiorcę
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: wzór z zus.pl
+kiedy: Gdy jako zleceniodawca nie masz pewności, czy składki za zleceniobiorcę są wykazane prawidłowo.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-us-pws-01
+link: Pobierz plik\s*"\s*Wniosek\ USZ
+sposob: zw
+zsieci: 1
+uwaga: Chodzi głównie o osoby, które mają kilka umów naraz.
+przygotuj: NIP firmy; PESEL zleceniobiorcy; umowa zlecenia; okres
+==

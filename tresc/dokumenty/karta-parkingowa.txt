@@ -1,0 +1,17 @@
+nazwa: Karta parkingowa
+krotko: Dla osoby z niepełnosprawnością lub placówki
+kategoria: Auto
+dzial: Rejestracja i licznik
+wersja: Dz.U. 2022 poz. 1611
+kiedy: Gdy masz orzeczenie ze wskazaniem do karty parkingowej.
+gdzie: Powiatowy zespół do spraw orzekania o niepełnosprawności, osobiście
+strona: https://eli.gov.pl/eli/DU/2022/1611/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2022/1611/text.pdf#6-8
+akt: wzoru oraz trybu wydawania i zwrotu kart parkingowych
+kotwica: WYPEŁNIA WNIOSKODAWCA
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Karta jest na osobę, nie na auto. Za dziecko wniosek składa rodzic.
+przygotuj: orzeczenie; zdjęcie 35 × 45 mm; dowód opłaty
+==

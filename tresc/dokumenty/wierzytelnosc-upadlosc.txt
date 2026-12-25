@@ -1,0 +1,17 @@
+nazwa: Zgłoszenie długu syndykowi
+krotko: Gdy Twój dłużnik ogłosił upadłość
+kategoria: Sąd i zaświadczenia
+dzial: Długi i komornik
+wersja: Dz.U. 2020 poz. 1744
+kiedy: W ciągu 30 dni od obwieszczenia o upadłości.
+gdzie: Syndyk. Firma składa przez internet w Krajowym Rejestrze Zadłużonych
+strona: https://eli.gov.pl/eli/DU/2020/1744/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2020/1744/text.pdf#2-4
+akt: wzoru pisemnego zgłoszenia wierzytelności
+kotwica: ZGŁOSZENIE WIERZYTELNOŚCI
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Po terminie też można, ale zapłacisz dodatkową opłatę.
+przygotuj: sygnatura sprawy; umowa lub faktury; wyliczenie odsetek; numer konta
+==

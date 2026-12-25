@@ -1,0 +1,14 @@
+nazwa: Poświadczenie EMR
+krotko: Potwierdzenie, że dalej należy Ci się świadczenie
+kategoria: ZUS i świadczenia
+dzial: Wypłata i zmiana danych
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz za granicą i ZUS prosi o potwierdzenie, że żyjesz.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/poswiadczenie-zus-rp-3
+link: Pobierz plik\s*"\s*Poświadczenie\ EMR
+sposob: zw
+zsieci: 1
+uwaga: Podpis potwierdza np. konsul, notariusz lub miejscowy urząd. Odeślij w terminie z pisma, inaczej ZUS wstrzyma wypłatę.
+przygotuj: dokument tożsamości
+==

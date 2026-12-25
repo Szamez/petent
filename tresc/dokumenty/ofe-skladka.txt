@@ -1,0 +1,17 @@
+nazwa: Składka do OFE albo na subkonto ZUS
+krotko: Wybór, gdzie trafia część składki emerytalnej
+kategoria: Praca
+dzial: PPK i emerytura
+wersja: Dz.U. 2024 poz. 394
+kiedy: W okienku transferowym, od 1 kwietnia do 31 lipca, co 4 lata. Następne jest w 2028 roku.
+gdzie: ZUS, najłatwiej przez konto eZUS
+strona: https://eli.gov.pl/eli/DU/2024/394/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/394/text.pdf#2-3
+akt: oświadczenia członka otwartego funduszu emerytalnego lub osoby, której Zakład
+kotwica: adczenieoprzekazywaniuskładkidootwartegofunduszu
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Jeśli nic nie wyślesz, zostaje tak jak jest.
+przygotuj: PESEL; nazwa funduszu, jeśli wybierasz OFE
+==

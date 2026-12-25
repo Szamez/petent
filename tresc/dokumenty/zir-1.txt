@@ -1,0 +1,13 @@
+nazwa: ZIR-1
+krotko: Opodatkowane grunty do IR-1
+kategoria: Podatki
+dzial: Gmina: nieruchomości, grunty i lasy
+wersja: ZIR-1(1)
+kiedy: Razem z IR-1.
+gdzie: Urząd gminy lub miasta, w którym leży nieruchomość
+strona: https://www.podatki.gov.pl/podatki-lokalne/formularze
+link: media/[^ ]*zir1[-_]
+sposob: num
+zsieci: 1
+przygotuj: numery działek; klasy gruntów; powierzchnie
+==

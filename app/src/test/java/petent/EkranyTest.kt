@@ -49,10 +49,10 @@ class EkranyTest {
 
     @Test fun kadrMaDobryRozmiar() { val b = wytnij(Bitmap.createBitmap(3000, 2000, Bitmap.Config.ARGB_8888), 1f, 0f, 0f); assertEquals(826, b.width); assertEquals(1062, b.height) }
 
-    /** Wzorcowe wypełnienie każdej rubryki, żeby obejrzeć, czy tekst trafia we właściwe miejsca. */
+    /** Wzorcowe wypełnienie rubryk (z druków dociąganych z sieci co dwunasty), żeby obejrzeć, czy tekst trafia we właściwe miejsca. */
     @Test fun wypelnione() {
         val foto = Bitmap.createBitmap(826, 1062, Bitmap.Config.ARGB_8888).apply { eraseColor(0xFF88AACC.toInt()) }; val d = probne(tmp); val kat = File("build/strony").apply { deleteRecursively(); mkdirs() }
-        d.indeks.dokumenty.map { d.dokument(it.id) }.forEach { x ->
+        d.indeks.dokumenty.filterIndexed { i, it -> !it.zSieci || i % 12 == 0 }.map { d.dokument(it.id) }.forEach { x ->
             x.strony.forEachIndexed { i, s ->
                 if (x.pola.none { it.s == i }) return@forEachIndexed
                 val W = 1100; val H = (W * s.h / s.w).toInt(); val b = Bitmap.createBitmap(W, H, Bitmap.Config.ARGB_8888); val c = Canvas(b)

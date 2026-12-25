@@ -1,0 +1,17 @@
+nazwa: KW-PP
+krotko: Załącznik: pełnomocnik lub przedstawiciel
+kategoria: Dom i budowa
+dzial: Księgi wieczyste
+wersja: Dz.U. 2023 poz. 2179
+kiedy: Gdy w sprawie księgi działa za Ciebie pełnomocnik albo rodzic za dziecko.
+gdzie: Razem z KW-ZAL lub KW-WPIS
+strona: https://eli.gov.pl/eli/DU/2023/2179/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/2179/text.pdf#19
+akt: urzędowych formularzy pism procesowych w postępowaniu cywilnym
+kotwica: ałącznikpełnomocnikprzedstawiciel
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: pełnomocnictwo; dane pełnomocnika; dowód opłaty
+razem: kw-zal
+==

@@ -1,0 +1,17 @@
+nazwa: Stały dostęp do rejestru dowodów: pełny
+krotko: Wniosek instytucji o dostęp do danych przez sieć
+kategoria: Meldunek i dowód
+dzial: Dane z rejestrów
+wersja: Dz.U. 2015 poz. 1604
+kiedy: Gdy uprawniona instytucja regularnie potrzebuje danych z rejestru dowodów.
+gdzie: Minister, który prowadzi rejestr
+strona: https://eli.gov.pl/eli/DU/2015/1604/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2015/1604/text.pdf#4
+akt: wzorów wniosków o udostępnienie danych z Rejestru Dowodów Osobistych
+kotwica: sekwniosekoudostępnianiedanychwtrybiepełnej
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Druk dla instytucji, nie dla osób prywatnych.
+przygotuj: podstawa prawna; opis zadań; dane osoby od spraw technicznych
+==

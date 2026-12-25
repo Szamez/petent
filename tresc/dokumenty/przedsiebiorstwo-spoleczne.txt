@@ -1,0 +1,16 @@
+nazwa: Składki przedsiębiorstwa społecznego
+krotko: Wniosek o ich sfinansowanie
+kategoria: Firma
+dzial: Składki za spółdzielnię
+wersja: Dz.U. 2022 poz. 2219
+kiedy: Gdy masz umowę ze starostą o finansowanie składek.
+gdzie: Starosta lub prezydent miasta na prawach powiatu
+strona: https://eli.gov.pl/eli/DU/2022/2219/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2022/2219/text.pdf#2-3
+akt: wzoru wniosku przedsiębiorstwa społecznego o finansowanie składek
+kotwica: Wniosek przedsiębiorstwa społecznego
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: umowa; kwoty opłaconych składek; numer konta
+==

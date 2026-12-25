@@ -1,0 +1,17 @@
+nazwa: PPF: prawo pomocy w sądzie administracyjnym
+krotko: Zwolnienie z kosztów i bezpłatny prawnik
+kategoria: Sąd i zaświadczenia
+dzial: Koszty i pomoc prawna
+wersja: Dz.U. 2024 poz. 1451
+kiedy: Gdy skarżysz decyzję urzędu do WSA lub NSA i nie stać Cię na koszty.
+gdzie: Wojewódzki sąd administracyjny, w którym toczy się sprawa
+strona: https://eli.gov.pl/eli/DU/2024/1451/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/1451/text.pdf#3-7
+akt: formularza wniosku o przyznanie prawa pomocy w postępowaniu przed sądami administracyjnymi
+kotwica: PRZED WYPEŁNIENIEM NALEŻY DOKŁADNIE ZAPOZNAĆ SIĘ Z POUCZENIEM
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Druk dla osób fizycznych. Złóż go razem ze skargą albo po wezwaniu do opłaty, w terminie z wezwania.
+przygotuj: dochody; wydatki; majątek; dane osób w domu
+==

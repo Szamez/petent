@@ -1,0 +1,101 @@
+nazwa: RZ-W
+krotko: Załącznik: kolejni wnioskodawcy
+kategoria: Sąd i zaświadczenia
+dzial: Rejestr zastawów
+wersja: Dz.U. 2008 poz. 1532
+kiedy: Gdy o zmianę lub wykreślenie wnosi kilka osób.
+gdzie: Razem z RZ-2 lub RZ-3
+strona: https://eli.gov.pl/eli/DU/2008/1532/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2008/1532/text.pdf#16-17
+akt: wzorów urzędowych formularzy wniosków o wpis do rejestru zastawów
+kotwica: Załącznik nr 6
+sposob: zw
+zsieci: 1
+linie: zus
+ostrzegaj: 1
+przygotuj: dane tych osób
+razem: rz-2
+==
++ 1 11.45 18.44 38.31 3.13 urzad | Sygnatura akt | Wypełnia sąd. Nic tu nie wpisuj. | | urzad
++ 1 50.32 18.44 38.35 3.13 liczba | Numer pozycji rejestru | Numer, pod którym zastaw jest wpisany. Znajdziesz go w postanowieniu sądu albo na odpisie z rejestru. | | liczba
++ 1 68.43 22.34 20.40 1.25 liczba | Numer kolejnego wnioskodawcy – wnioskodawca 1 | Kolejny numer: 2 dla drugiego wnioskodawcy, 3 dla trzeciego i tak dalej. | | liczba
++ 1 11.45 24.22 77.30 2.99 tekst | Nazwa firmy albo nazwisko i imię – wnioskodawca 1 | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 1 11.45 28.56 31.65 2.19 tekst | Kraj – wnioskodawca 1 | Państwo, np. POLSKA. | | tekst
++ 1 43.51 28.56 45.24 2.19 tekst | Miejscowość – wnioskodawca 1 | Nazwa miejscowości. | | tekst
++ 1 11.45 30.95 53.35 2.22 tekst | Ulica – wnioskodawca 1 | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 65.24 30.95 10.97 2.22 tekst | Numer domu – wnioskodawca 1 | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.61 30.95 12.14 2.22 tekst | Numer lokalu – wnioskodawca 1 | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 27.98 33.40 60.77 2.25 tekst | Poczta – wnioskodawca 1 | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 13.36 34.27 12.55 1.38 k=6 kod | Kod pocztowy – wnioskodawca 1 | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 11.45 37.45 77.30 2.19 tekst | Pełnomocnik albo adres dla doręczeń – pełnomocnik, wnioskodawca 1 | Imię i nazwisko pełnomocnika. Jeśli go nie masz, a listy mają iść pod inny adres, wpisz tylko ten adres niżej. | | tekst
++ 1 11.45 39.93 53.43 2.14 tekst | Ulica – pełnomocnik, wnioskodawca 1 | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 65.28 39.93 11.01 2.14 tekst | Numer domu – pełnomocnik, wnioskodawca 1 | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.69 39.93 12.06 2.14 tekst | Numer lokalu – pełnomocnik, wnioskodawca 1 | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 11.45 42.26 30.24 2.28 tekst | Miejscowość – pełnomocnik, wnioskodawca 1 | Nazwa miejscowości. | | tekst
++ 1 44.13 42.88 12.55 1.66 k=6 kod | Kod pocztowy – pełnomocnik, wnioskodawca 1 | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 58.63 42.26 30.12 2.28 tekst | Poczta – pełnomocnik, wnioskodawca 1 | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 68.43 45.31 20.40 1.23 liczba | Numer kolejnego wnioskodawcy – wnioskodawca 2 | Kolejny numer: 2 dla drugiego wnioskodawcy, 3 dla trzeciego i tak dalej. | | liczba
++ 1 11.45 47.16 77.30 3.02 tekst | Nazwa firmy albo nazwisko i imię – wnioskodawca 2 | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 1 11.45 51.50 31.65 2.22 tekst | Kraj – wnioskodawca 2 | Państwo, np. POLSKA. | | tekst
++ 1 43.51 51.50 45.24 2.22 tekst | Miejscowość – wnioskodawca 2 | Nazwa miejscowości. | | tekst
++ 1 11.45 53.92 53.35 2.22 tekst | Ulica – wnioskodawca 2 | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 65.24 53.92 10.97 2.22 tekst | Numer domu – wnioskodawca 2 | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.61 53.92 12.14 2.22 tekst | Numer lokalu – wnioskodawca 2 | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 13.36 56.96 12.55 1.63 k=6 kod | Kod pocztowy – wnioskodawca 2 | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 27.98 56.37 60.77 2.22 tekst | Poczta – wnioskodawca 2 | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 11.45 60.42 77.30 2.19 tekst | Pełnomocnik albo adres dla doręczeń – pełnomocnik, wnioskodawca 2 | Imię i nazwisko pełnomocnika. Jeśli go nie masz, a listy mają iść pod inny adres, wpisz tylko ten adres niżej. | | tekst
++ 1 11.45 62.92 53.43 2.11 tekst | Ulica – pełnomocnik, wnioskodawca 2 | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 65.28 62.92 11.01 2.11 tekst | Numer domu – pełnomocnik, wnioskodawca 2 | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.69 62.92 12.06 2.11 tekst | Numer lokalu – pełnomocnik, wnioskodawca 2 | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 11.45 65.23 30.24 2.25 tekst | Miejscowość – pełnomocnik, wnioskodawca 2 | Nazwa miejscowości. | | tekst
++ 1 58.63 65.23 30.12 2.25 tekst | Poczta – pełnomocnik, wnioskodawca 2 | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 44.13 65.85 12.55 1.63 k=6 kod | Kod pocztowy – pełnomocnik, wnioskodawca 2 | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 68.43 68.28 20.40 1.23 liczba | Numer kolejnego wnioskodawcy – wnioskodawca 3 | Kolejny numer: 2 dla drugiego wnioskodawcy, 3 dla trzeciego i tak dalej. | | liczba
++ 1 11.45 70.13 77.30 3.11 tekst | Nazwa firmy albo nazwisko i imię – wnioskodawca 3 | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 1 11.45 74.55 31.65 2.22 tekst | Kraj – wnioskodawca 3 | Państwo, np. POLSKA. | | tekst
++ 1 43.51 74.55 45.24 2.22 tekst | Miejscowość – wnioskodawca 3 | Nazwa miejscowości. | | tekst
++ 1 11.45 76.97 53.35 2.22 tekst | Ulica – wnioskodawca 3 | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 65.24 76.97 10.97 2.22 tekst | Numer domu – wnioskodawca 3 | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.61 76.97 12.14 2.22 tekst | Numer lokalu – wnioskodawca 3 | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 27.98 79.40 60.77 2.28 tekst | Poczta – wnioskodawca 3 | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 13.36 80.01 12.55 1.66 k=6 kod | Kod pocztowy – wnioskodawca 3 | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 11.37 11.11 77.34 2.22 tekst | Pełnomocnik albo adres dla doręczeń – pełnomocnik, wnioskodawca 3 | Imię i nazwisko pełnomocnika. Jeśli go nie masz, a listy mają iść pod inny adres, wpisz tylko ten adres niżej. | | tekst
++ 2 11.37 13.62 53.47 2.14 tekst | Ulica – pełnomocnik, wnioskodawca 3 | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 2 65.28 13.62 10.93 2.14 tekst | Numer domu – pełnomocnik, wnioskodawca 3 | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 2 76.65 13.62 12.06 2.14 tekst | Numer lokalu – pełnomocnik, wnioskodawca 3 | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 2 11.37 15.96 30.28 2.28 tekst | Miejscowość – pełnomocnik, wnioskodawca 3 | Nazwa miejscowości. | | tekst
++ 2 58.59 15.96 30.12 2.28 tekst | Poczta – pełnomocnik, wnioskodawca 3 | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 44.09 16.58 12.55 1.66 k=6 kod | Kod pocztowy – pełnomocnik, wnioskodawca 3 | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 68.39 19.01 20.40 1.23 liczba | Numer kolejnego wnioskodawcy – wnioskodawca 4 | Kolejny numer: 2 dla drugiego wnioskodawcy, 3 dla trzeciego i tak dalej. | | liczba
++ 2 11.37 20.86 77.34 3.11 tekst | Nazwa firmy albo nazwisko i imię – wnioskodawca 4 | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 2 11.37 25.28 31.65 2.19 tekst | Kraj – wnioskodawca 4 | Państwo, np. POLSKA. | | tekst
++ 2 43.47 25.28 45.24 2.19 tekst | Miejscowość – wnioskodawca 4 | Nazwa miejscowości. | | tekst
++ 2 11.37 27.70 53.39 2.22 tekst | Ulica – wnioskodawca 4 | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 2 65.20 27.70 10.97 2.22 tekst | Numer domu – wnioskodawca 4 | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 2 76.57 27.70 12.14 2.22 tekst | Numer lokalu – wnioskodawca 4 | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 2 27.94 30.12 60.77 2.28 tekst | Poczta – wnioskodawca 4 | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 13.32 30.74 12.55 1.66 k=6 kod | Kod pocztowy – wnioskodawca 4 | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 11.37 34.17 77.34 2.22 tekst | Pełnomocnik albo adres dla doręczeń – pełnomocnik, wnioskodawca 4 | Imię i nazwisko pełnomocnika. Jeśli go nie masz, a listy mają iść pod inny adres, wpisz tylko ten adres niżej. | | tekst
++ 2 11.37 36.68 53.47 2.11 tekst | Ulica – pełnomocnik, wnioskodawca 4 | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 2 65.28 36.68 10.93 2.11 tekst | Numer domu – pełnomocnik, wnioskodawca 4 | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 2 76.65 36.68 12.06 2.11 tekst | Numer lokalu – pełnomocnik, wnioskodawca 4 | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 2 11.37 39.01 30.24 2.25 tekst | Miejscowość – pełnomocnik, wnioskodawca 4 | Nazwa miejscowości. | | tekst
++ 2 58.55 39.01 30.16 2.25 tekst | Poczta – pełnomocnik, wnioskodawca 4 | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 44.09 39.63 12.55 1.63 k=6 kod | Kod pocztowy – pełnomocnik, wnioskodawca 4 | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 68.39 42.06 20.40 1.23 liczba | Numer kolejnego wnioskodawcy – wnioskodawca 5 | Kolejny numer: 2 dla drugiego wnioskodawcy, 3 dla trzeciego i tak dalej. | | liczba
++ 2 11.37 43.89 77.34 3.11 tekst | Nazwa firmy albo nazwisko i imię – wnioskodawca 5 | Wpisz dokładnie tak, jak w dowodzie albo w rejestrze. | | tekst
++ 2 11.37 48.33 31.65 2.19 tekst | Kraj – wnioskodawca 5 | Państwo, np. POLSKA. | | tekst
++ 2 43.47 48.33 45.24 2.19 tekst | Miejscowość – wnioskodawca 5 | Nazwa miejscowości. | | tekst
++ 2 11.37 50.76 53.39 2.19 tekst | Ulica – wnioskodawca 5 | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 2 65.20 50.76 10.97 2.19 tekst | Numer domu – wnioskodawca 5 | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 2 76.57 50.76 12.14 2.19 tekst | Numer lokalu – wnioskodawca 5 | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 2 27.94 53.18 60.77 2.25 tekst | Poczta – wnioskodawca 5 | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 13.32 53.80 12.55 1.63 k=6 kod | Kod pocztowy – wnioskodawca 5 | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 11.37 57.25 77.34 2.17 tekst | Pełnomocnik albo adres dla doręczeń – pełnomocnik, wnioskodawca 5 | Imię i nazwisko pełnomocnika. Jeśli go nie masz, a listy mają iść pod inny adres, wpisz tylko ten adres niżej. | | tekst
++ 2 11.37 59.73 53.47 2.11 tekst | Ulica – pełnomocnik, wnioskodawca 5 | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 2 65.28 59.73 10.93 2.11 tekst | Numer domu – pełnomocnik, wnioskodawca 5 | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 2 76.65 59.73 12.06 2.11 tekst | Numer lokalu – pełnomocnik, wnioskodawca 5 | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 2 11.37 62.04 30.24 2.28 tekst | Miejscowość – pełnomocnik, wnioskodawca 5 | Nazwa miejscowości. | | tekst
++ 2 58.55 62.04 30.16 2.28 tekst | Poczta – pełnomocnik, wnioskodawca 5 | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 44.09 62.66 12.55 1.66 k=6 kod | Kod pocztowy – pełnomocnik, wnioskodawca 5 | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 12.10 67.14 75.89 5.41 podpis | Podpis wnioskodawcy | Podpisują się wszyscy wnioskodawcy, długopisem, na wydruku. | | podpis

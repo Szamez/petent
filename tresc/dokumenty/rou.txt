@@ -1,0 +1,13 @@
+nazwa: ROU
+krotko: Sytuacja materialna wspólnika spółki
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: wzór z zus.pl
+kiedy: Gdy jesteś wspólnikiem, płacisz składki za siebie i prosisz o ulgę.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zus-rou
+link: Pobierz plik\s*"\s*Oświadczenie\ ROU
+sposob: zw
+zsieci: 1
+przygotuj: PIT; dochody i wydatki; majątek
+==

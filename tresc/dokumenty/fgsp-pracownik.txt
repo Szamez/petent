@@ -1,0 +1,17 @@
+nazwa: Zaległa pensja po upadku firmy
+krotko: Wniosek pracownika do funduszu gwarantowanych świadczeń
+kategoria: Praca
+dzial: Zaległa pensja z funduszu
+wersja: Dz.U. 2026 poz. 1200
+kiedy: Gdy firma upadła lub jest niewypłacalna i nie zapłaciła Ci pensji, a syndyk nie złożył wykazu.
+gdzie: Wojewódzki urząd pracy
+strona: https://eli.gov.pl/eli/DU/2026/1200/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1200/text.pdf#19-22
+akt: wykazów, wniosków i wypłat świadczeń z Funduszu Gwarantowanych Świadczeń Pracowniczych
+kotwica: Zapoznaj się z objaśnieniami do wniosku
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Fundusz płaci za najwyżej 3 miesiące i do ustawowego limitu.
+przygotuj: umowa o pracę; świadectwo pracy; dowód zaległości; numer konta
+==

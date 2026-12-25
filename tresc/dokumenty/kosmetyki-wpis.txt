@@ -1,0 +1,17 @@
+nazwa: Zakład kosmetyczny: wpis
+krotko: Zgłoszenie produkcji kosmetyków do sanepidu
+kategoria: Firma
+dzial: Zezwolenia i wpisy
+wersja: Dz.U. 2019 poz. 435
+kiedy: Zanim zaczniesz produkować kosmetyki, np. mydła lub kremy.
+gdzie: Powiatowa stacja sanitarno-epidemiologiczna właściwa dla zakładu
+strona: https://eli.gov.pl/eli/DU/2019/435/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2019/435/text.pdf#2
+akt: zaświadczenia związanych z wykazem zakładów wytwarzających produkty kosmetyczne
+kotwica: Wniosek o wpis do wykazu zakładów
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Kosmetyk zgłaszasz też w unijnym portalu CPNP.
+przygotuj: adres zakładu; zakres produkcji
+==

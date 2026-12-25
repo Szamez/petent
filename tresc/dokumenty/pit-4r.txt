@@ -1,0 +1,13 @@
+nazwa: PIT-4R
+krotko: Roczna deklaracja o pobranych zaliczkach
+kategoria: Podatki
+dzial: PIT: dla płatnika i pracodawcy
+wersja: PIT-4R(13)
+kiedy: Do końca stycznia za poprzedni rok, gdy zatrudniałeś ludzi.
+gdzie: Do urzędu skarbowego tylko przez internet na podatki.gov.pl. Papier dajesz osobie, której dotyczy
+strona: https://www.podatki.gov.pl/podatki-firmowe/pit/formularze-pit/
+link: media/[^ ]*pit-4r[-_]
+sposob: num
+zsieci: 1
+przygotuj: listy płac; dowody wpłat zaliczek
+==

@@ -1,0 +1,16 @@
+nazwa: Rozliczenie wydania zebranych pieniędzy
+krotko: Na co poszły pieniądze ze zbiórki
+kategoria: Urząd
+dzial: Zbiórki publiczne
+wersja: Dz.U. 2014 poz. 833
+kiedy: Po wydaniu zebranych pieniędzy i darów. Gdy trwa to dłużej niż rok, także co 6 miesięcy.
+gdzie: Ministerstwo właściwe do spraw administracji, najłatwiej przez zbiorki.gov.pl
+strona: https://eli.gov.pl/eli/DU/2014/833/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2014/833/text.pdf#13-15
+akt: wzorów dokumentów dotyczących zbiórek publicznych
+kotwica: Sprawozdanie ze sposobu rozdysponowania
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: numer zbiórki; wydatki; dowody wydatków
+==

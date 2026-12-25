@@ -1,0 +1,14 @@
+nazwa: RSL
+krotko: Świadczenie na remont wynajmowanego lokalu po powodzi
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: wzór z zus.pl
+kiedy: Gdy jesteś właścicielem lokalu, który wynajmowałeś przedsiębiorcy, i lokal zniszczyła powódź.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-rsl
+link: Pobierz plik\s*"\s*Wniosek\ RSL
+sposob: zw
+zsieci: 1
+uwaga: Dotyczy powodzi wskazanych w przepisach. Sprawdź na zus.pl, czy nabór trwa.
+przygotuj: dokument własności; umowa najmu; wycena szkód; rachunki za remont; numer konta
+==

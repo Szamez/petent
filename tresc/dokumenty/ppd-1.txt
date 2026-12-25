@@ -1,0 +1,14 @@
+nazwa: PPD-1
+krotko: Pełnomocnictwo do odbioru pism podatkowych
+kategoria: Podatki
+dzial: Pełnomocnictwa
+wersja: PPD-1(4)
+kiedy: Gdy pisma w Twojej sprawie ma odbierać ktoś inny w Polsce.
+gdzie: Urząd, który prowadzi sprawę
+strona: https://www.podatki.gov.pl/pelnomocnictwa/formularze
+link: media/[^ ]*ppd-1[-_]
+sposob: num
+zsieci: 1
+uwaga: Musi je mieć osoba, która wyjeżdża za granicę w czasie sprawy.
+przygotuj: dane pełnomocnika; adres do doręczeń; dowód opłaty 17 zł
+==

@@ -1,0 +1,13 @@
+nazwa: EZR
+krotko: Zamiana renty uczniowskiej na rentę socjalną
+kategoria: ZUS i świadczenia
+dzial: Renty
+wersja: wzór z zus.pl
+kiedy: Gdy masz rentę uczniowską i chcesz ją zamienić na socjalną.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-ezr
+link: Pobierz plik\s*"\s*Wniosek\ EZR
+sposob: zw
+zsieci: 1
+przygotuj: numer świadczenia; dokumentacja medyczna
+==

@@ -1,0 +1,17 @@
+nazwa: DEK-1-a
+krotko: Wpłata na PFRON: jednostki publiczne
+kategoria: Firma
+dzial: PFRON
+wersja: Dz.U. 2023 poz. 995
+kiedy: Do 20. dnia miesiąca, dla pracodawców z art. 21 ust. 2a, np. urzędów i jednostek samorządu.
+gdzie: PFRON, przez jego system internetowy
+strona: https://eli.gov.pl/eli/DU/2023/995/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/995/text.pdf#6-8
+akt: deklaracji składanych Zarządowi Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych
+kotwica: w art. 21 ust. 2a i 2g ustawy
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: liczba etatów; liczba osób z orzeczeniem
+razem: dek-z
+==

@@ -1,0 +1,13 @@
+nazwa: ERR-W
+krotko: Sposób wypłaty Twojej części renty rodzinnej
+kategoria: ZUS i świadczenia
+dzial: Renty
+wersja: wzór z zus.pl
+kiedy: Gdy jesteś pełnoletni i chcesz sam wskazać, jak ZUS ma wypłacać Twoją rentę.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-rw-1
+link: Pobierz plik\s*"\s*Wniosek\ ERR\-W
+sposob: zw
+zsieci: 1
+przygotuj: numer świadczenia; numer konta
+==

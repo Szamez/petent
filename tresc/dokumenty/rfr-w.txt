@@ -1,0 +1,18 @@
+nazwa: RFR-W
+krotko: Rejestracja fundacji rodzinnej
+kategoria: Firma
+dzial: Fundacja rodzinna
+wersja: Dz.U. 2023 poz. 974
+kiedy: W ciągu 6 miesięcy od złożenia u notariusza oświadczenia o ustanowieniu fundacji lub ogłoszenia testamentu.
+gdzie: Sąd Okręgowy w Piotrkowie Trybunalskim, który prowadzi rejestr fundacji rodzinnych
+strona: https://eli.gov.pl/eli/DU/2023/974/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/974/text.pdf#3-6
+akt: wniosków o wpis do rejestru fundacji rodzinnych
+kotwica: wzórrfrwsygnaturaaktwypełniasądrejestrfundacj
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Fundusz założycielski to co najmniej 100 000 zł.
+przygotuj: akt założycielski lub testament; statut; spis mienia; dowód wniesienia funduszu; dowód opłaty
+razem: rfr-wk; rfr-wb
+==

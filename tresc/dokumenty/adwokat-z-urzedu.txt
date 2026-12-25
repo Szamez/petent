@@ -1,0 +1,18 @@
+nazwa: Majątek i dochody: adwokat z urzędu
+krotko: Oświadczenie do wniosku o bezpłatnego prawnika w sprawie cywilnej
+kategoria: Sąd i zaświadczenia
+dzial: Koszty i pomoc prawna
+wersja: Dz.U. 2015 poz. 526
+kiedy: Gdy nie stać Cię na prawnika w sprawie cywilnej, rodzinnej lub pracowniczej.
+gdzie: Sąd, który prowadzi lub ma prowadzić sprawę
+strona: https://eli.gov.pl/eli/DU/2015/526/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2015/526/text.pdf#3-7
+akt: osoby fizycznej ubiegającej się o ustanowienie adwokata lub radcy prawnego
+kotwica: OŚWIADCZENIE O STANIE RODZINNYM, MAJĄTKU
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Ten sam druk służy, gdy prosisz też o zwolnienie z kosztów sądowych.
+przygotuj: dochody; wydatki; majątek; długi; dane osób w domu
+razem: koszty-sadowe
+==

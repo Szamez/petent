@@ -1,0 +1,14 @@
+nazwa: AU-PL 4
+krotko: Dochody i majątek do australijskiej emerytury
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Razem z AU-PL 3.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zaswiadczenie-au-pl-4
+link: Pobierz plik\s*"\s*Zaświadczenie\ AU\-PL\ 4
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dochody; konta; nieruchomości
+==

@@ -1,0 +1,13 @@
+nazwa: OPL-1P
+krotko: Odwołanie pełnomocnictwa do papierowych deklaracji
+kategoria: Podatki
+dzial: Pełnomocnictwa
+wersja: OPL-1P(1)
+kiedy: Gdy odwołujesz lub zmieniasz pełnomocnictwo z druku UPL-1P.
+gdzie: Urząd, który prowadzi sprawę
+strona: https://www.podatki.gov.pl/pelnomocnictwa/formularze
+link: media/[^ ]*opl-1p[-_]
+sposob: num
+zsieci: 1
+przygotuj: dane pełnomocnika
+==

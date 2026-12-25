@@ -1,0 +1,13 @@
+nazwa: ZCZ
+krotko: Zasiłek chorobowy dla żołnierza po służbie
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Gdy zwolniono Cię z czynnej służby wojskowej i jesteś chory.
+gdzie: Pracodawca albo placówka ZUS, zależnie od tego, kto wypłaca zasiłek.
+strona: https://www.zus.pl/-/wniosek-o-zasi%C5%82ek-chorobowy-dla-%C5%BCo%C5%82nierza-zwolnionego-z-czynnej-s%C5%82u%C5%BCby-wojskowej
+link: Pobierz plik\s*"\s*Wniosek\ ZCZ
+sposob: zw
+zsieci: 1
+przygotuj: zwolnienie lekarskie; dokument o zwolnieniu ze służby; oświadczenie Z-10
+==

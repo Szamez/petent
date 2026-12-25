@@ -1,0 +1,17 @@
+nazwa: Uznanie za obywatela polskiego
+krotko: Droga do obywatelstwa dla cudzoziemca, który mieszka w Polsce na stałe
+kategoria: Meldunek i dowód
+dzial: Obywatelstwo polskie
+wersja: Dz.U. 2012 poz. 916
+kiedy: Gdy masz pobyt stały, status rezydenta UE lub prawo stałego pobytu i mieszkasz w Polsce wymaganą liczbę lat.
+gdzie: Urząd wojewódzki właściwy dla Twojego miejsca zamieszkania
+strona: https://eli.gov.pl/eli/DU/2012/916/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2012/916/text.pdf#2-8
+akt: wzoru formularza wniosku o uznanie za obywatela polskiego
+kotwica: ouznaniezaobywatelapolskiegoadaneoso
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Wymagana liczba lat zależy od podstawy pobytu. Sprawdź ją w urzędzie wojewódzkim przed złożeniem wniosku.
+przygotuj: karta pobytu; paszport; akt urodzenia; certyfikat z języka polskiego; umowa o pracę lub PIT; umowa najmu lub akt własności; zdjęcia
+==

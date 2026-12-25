@@ -1,0 +1,15 @@
+nazwa: Raport lekarski Quebec
+krotko: Raport lekarski do renty z Quebecu
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Razem z PL/QC 5.
+gdzie: Dołączasz do wniosku, który składasz w ZUS.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/quebec/-/asset_publisher/ofpVM2EYnYZL/content/rapport-lekarski-rapport-medical-
+link: Pobierz plik\s*"\s*Rapport\ lekarski\ \(Rapport\ medical\)
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Wypełnia go lekarz.
+przygotuj: dokumentacja medyczna
+==

@@ -1,0 +1,17 @@
+nazwa: VAT-26
+krotko: Auto tylko do firmy, pełne odliczenie VAT
+kategoria: Podatki
+dzial: VAT i akcyza
+wersja: Dz.U. 2021 poz. 1790
+kiedy: Do 25. dnia miesiąca po pierwszym wydatku na auto używane wyłącznie w firmie.
+gdzie: Urząd skarbowy lub e-Urząd Skarbowy
+strona: https://eli.gov.pl/eli/DU/2021/1790/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2021/1790/text.pdf#2-4
+akt: wzoru informacji o pojazdach samochodowych wykorzystywanych wyłącznie do działalności
+kotwica: VAT-26
+sposob: num
+zsieci: 1
+uwaga: Musisz prowadzić ewidencję przebiegu. Jazda prywatna odbiera pełne odliczenie.
+przygotuj: marka i numer rejestracyjny; data pierwszego wydatku; regulamin używania auta
+razem: vat-r
+==

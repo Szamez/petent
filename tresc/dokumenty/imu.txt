@@ -1,0 +1,13 @@
+nazwa: IMU
+krotko: Informacja o pobranej opłacie miejscowej
+kategoria: Podatki
+dzial: Gmina: pojazdy i opłaty
+wersja: IMU(1)
+kiedy: Do 15. dnia miesiąca za poprzedni miesiąc, gdy wynajmujesz noclegi w miejscowości turystycznej.
+gdzie: Urząd gminy lub miasta, w którym wynajmujesz noclegi
+strona: https://www.podatki.gov.pl/podatki-lokalne/formularze
+link: media/[^ ]*imu
+sposob: num
+zsieci: 1
+przygotuj: liczba gości i noclegów; kwota pobranych opłat
+==

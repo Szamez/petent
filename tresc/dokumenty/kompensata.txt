@@ -1,0 +1,17 @@
+nazwa: Kompensata dla ofiary przestępstwa
+krotko: Pieniądze od państwa, gdy sprawca nie zapłacił
+kategoria: Sąd i zaświadczenia
+dzial: Koszty i pomoc prawna
+wersja: Dz.U. 2023 poz. 584
+kiedy: W ciągu 5 lat od ujawnienia się skutków przestępstwa, najpóźniej 7 lat od jego popełnienia.
+gdzie: Prokuratura okręgowa lub rejonowa pomoże złożyć wniosek. Decyduje sąd rejonowy
+strona: https://eli.gov.pl/eli/DU/2023/584/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/584/text.pdf#3-8
+akt: sprawie wniosku o przyznanie kompensaty
+kotwica: FORMULARZ WNIOSKU O PRZYZNANIE KOMPENSATY
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Kompensatę wypłaca się tylko za to, czego nie pokrył sprawca, ubezpieczenie ani pomoc społeczna.
+przygotuj: orzeczenia ze sprawy karnej; dokumenty lekarskie; rachunki; dowody utraconych zarobków
+==

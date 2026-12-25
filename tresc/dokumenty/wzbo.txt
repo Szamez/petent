@@ -1,0 +1,14 @@
+nazwa: WZBO
+krotko: Zaświadczenie, że nie płacisz akcyzy od auta
+kategoria: Podatki
+dzial: VAT i akcyza
+wersja: wzór z podatki.gov.pl
+kiedy: Gdy sprowadzasz auto zwolnione z akcyzy, np. elektryczne, i potrzebujesz dokumentu do rejestracji.
+gdzie: Urząd skarbowy właściwy w sprawach akcyzy, najłatwiej przez puesc.gov.pl
+strona: https://www.podatki.gov.pl/akcyza/wnioski-akcyzowe
+link: media/[^ ]*wniosek-wzbo
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: umowa lub faktura; dowód rejestracyjny; dowód opłaty 17 zł
+==

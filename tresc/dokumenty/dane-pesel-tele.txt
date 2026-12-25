@@ -1,0 +1,17 @@
+nazwa: Stały dostęp do rejestru PESEL
+krotko: Wniosek instytucji o dostęp do danych przez sieć
+kategoria: Meldunek i dowód
+dzial: Dane z rejestrów
+wersja: Dz.U. 2026 poz. 1381
+kiedy: Gdy instytucja regularnie potrzebuje danych z rejestru PESEL lub rejestru mieszkańców.
+gdzie: Organ, który prowadzi rejestr
+strona: https://eli.gov.pl/eli/DU/2026/1381/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1381/text.pdf#6-7
+akt: wzorów wniosków o udostępnienie danych z rejestru mieszkańców i rejestru PESEL
+kotwica: EL/WUDT/1
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Dla urzędów i firm uprawnionych na podstawie przepisów. Osoba prywatna wybiera druk o danych jednej osoby.
+przygotuj: podstawa prawna; opis zadań; dane osoby od spraw technicznych
+==

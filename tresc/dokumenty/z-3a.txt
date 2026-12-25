@@ -1,0 +1,14 @@
+nazwa: Z-3a
+krotko: Zaświadczenie do zasiłku zleceniobiorcy
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: wzór z zus.pl
+kiedy: Gdy zasiłek osoby na zleceniu wypłaca ZUS.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zaswiadczenie-zus-z-3a
+link: Pobierz plik\s*"\s*Zaświadczenie\ Z\-3a
+sposob: zw
+zsieci: 1
+uwaga: Wyślij je do ZUS najpóźniej w 7 dni od otrzymania dokumentów.
+przygotuj: przychód z 12 miesięcy; okres ubezpieczenia
+==

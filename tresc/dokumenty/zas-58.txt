@@ -1,0 +1,14 @@
+nazwa: ZAS-58
+krotko: Wyjaśnienie, decyzja albo skarga w sprawie zasiłku
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Gdy zasiłek nie przyszedł, jest za niski albo chcesz decyzji na piśmie.
+gdzie: Pracodawca albo placówka ZUS, zależnie od tego, kto wypłaca zasiłek.
+strona: https://www.zus.pl/-/skarga-wniosek-zas-58
+link: Pobierz plik\s*"\s*Wniosek\ ZAS\-58
+sposob: zw
+zsieci: 1
+uwaga: Decyzja na piśmie jest potrzebna, żeby odwołać się do sądu.
+przygotuj: numer sprawy; okres zasiłku; opis problemu
+==

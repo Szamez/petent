@@ -1,0 +1,157 @@
+nazwa: ZUS ZSWA
+krotko: Zgłoszenie pracy w szczególnych warunkach
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: załącznik do Dz.U. 2026 poz. 518
+kiedy: Do 31 marca, za poprzedni rok, za osoby wykonujące pracę w szczególnych warunkach lub o szczególnym charakterze.
+gdzie: ZUS, najłatwiej przez konto eZUS. Papier tylko do 5 osób
+strona: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000518
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/518/text.pdf#38-39
+akt: określenia wzorów zgłoszeń do ubezpieczeń społecznych
+kotwica: ZUS ZSWA wzór
+ostrzegaj: 1
+sposob: zw
+linie: zus
+zsieci: 1
+uwaga: Od tych danych zależy prawo pracownika do emerytury pomostowej.
+przygotuj: okresy pracy; kody pracy; PESEL pracowników
+==
++ 1 16.76 22.83 18.92 1.46 k=10 nip | NIP | Dane osoby lub firmy, która opłaca składki. Tylko jeśli płatnik ma NIP. | | nip
++ 1 48.93 22.83 26.44 1.46 k=14 regon | REGON | Dane osoby lub firmy, która opłaca składki. Tylko dla firmy. | | regon
++ 1 16.76 25.12 20.79 1.46 k=11 pesel | PESEL | Dane osoby lub firmy, która opłaca składki. | | pesel
++ 1 54.6 25.12 1.89 1.46 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
++ 1 58.36 25.12 17.05 1.46 k=9 tekst | Seria i numer dokumentu | Tylko jeśli płatnik nie ma numeru PESEL. | | tekst
++ 1 16.76 27.4 58.65 1.46 k=31 tekst | Nazwa skrócona | Tylko dla firmy: nazwa skrócona z CEIDG lub KRS. | | tekst
++ 1 16.76 29.63 58.65 1.46 k=31 tekst | Nazwisko | Tylko osoba fizyczna. | | tekst
++ 1 16.76 31.92 41.66 1.46 k=22 tekst | Imię pierwsze | Tylko osoba fizyczna. | | tekst
++ 1 60.27 31.92 15.14 1.46 k=8 data | Data urodzenia | Dzień, miesiąc, rok. | | data
++ 1 16.76 35.0 1.89 1.46 ptak | Osoba 1: zgłoszenie danych | Wpisz X, jeśli zgłaszasz dane pierwszy raz. | | ptak
++ 1 35.68 35.0 1.91 1.46 ptak | Osoba 1: korekta danych | Wpisz X, jeśli poprawiasz wcześniejsze zgłoszenie. | | ptak
++ 1 16.71 37.59 20.83 1.46 k=11 pesel | Osoba 1: PESEL | Jedenaście cyfr numeru PESEL. | | pesel
++ 1 63.08 37.59 1.89 1.46 tekst | Osoba 1: rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
++ 1 67.83 37.59 17.01 1.46 k=9 tekst | Osoba 1: seria i numer dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. | | tekst
++ 1 16.71 39.87 58.69 1.46 k=31 tekst | Osoba 1: nazwisko | Nazwisko dokładnie tak jak w dokumencie. | | tekst
++ 1 16.71 42.1 41.66 1.46 k=22 tekst | Osoba 1: imię pierwsze | Tylko pierwsze imię. | | tekst
++ 1 60.22 42.1 15.14 1.46 k=8 data | Osoba 1: data urodzenia | Dzień, miesiąc, rok. | | data
++ 1 24.32 45.07 3.76 1.46 k=2 tekst | Osoba 1: kod tytułu: cyfry 1 i 2 | Pierwsze dwie cyfry kodu, np. 01 dla pracownika albo 05 dla osoby z firmą. | | tekst
++ 1 29.99 45.07 3.78 1.46 k=2 tekst | Osoba 1: kod tytułu: cyfry 3 i 4 | Kolejne dwie cyfry kodu, np. 10. | | tekst
++ 1 35.68 45.07 1.87 1.46 tekst | Osoba 1: kod tytułu: emerytura lub renta | 0 bez prawa do emerytury i renty, 1 z prawem do emerytury, 2 z prawem do renty. | | tekst
++ 1 39.44 45.07 1.93 1.46 tekst | Osoba 1: kod tytułu: niepełnosprawność | 0 bez orzeczenia, 1 lekki stopień, 2 umiarkowany, 3 znaczny, 4 orzeczenie przed 16. rokiem życia. | | tekst
++ 1 28.12 48.57 5.65 1.46 k=3 tekst | Osoba 1: kod pracy, wiersz 1 | Trzy znaki z załącznika do ustawy o emeryturach pomostowych. | | tekst
++ 1 35.68 48.57 15.18 1.46 k=8 data | Osoba 1: praca od, wiersz 1 | Pierwszy dzień takiej pracy w roku. | | data
++ 1 52.71 48.57 15.18 1.46 k=8 data | Osoba 1: praca do, wiersz 1 | Ostatni dzień takiej pracy w roku. | | data
++ 1 70.39 48.57 5.67 1.46 k=3 tekst | Osoba 1: wymiar czasu, licznik, wiersz 1 | Pełny etat to 001. | | tekst
++ 1 77.95 48.57 5.67 1.46 k=3 tekst | Osoba 1: wymiar czasu, mianownik, wiersz 1 | Pełny etat to 001, pół etatu 002. | | tekst
++ 1 28.12 51.93 5.65 1.46 k=3 tekst | Osoba 1: kod pracy, wiersz 2 | Trzy znaki z załącznika do ustawy o emeryturach pomostowych. | | tekst
++ 1 35.68 51.93 15.14 1.46 k=8 data | Osoba 1: praca od, wiersz 2 | Pierwszy dzień takiej pracy w roku. | | data
++ 1 52.71 51.93 15.14 1.46 k=8 data | Osoba 1: praca do, wiersz 2 | Ostatni dzień takiej pracy w roku. | | data
++ 1 70.39 51.93 5.67 1.46 k=3 tekst | Osoba 1: wymiar czasu, licznik, wiersz 2 | Pełny etat to 001. | | tekst
++ 1 77.95 51.93 5.67 1.46 k=3 tekst | Osoba 1: wymiar czasu, mianownik, wiersz 2 | Pełny etat to 001, pół etatu 002. | | tekst
++ 1 28.12 55.32 5.65 1.46 k=3 tekst | Osoba 1: kod pracy, wiersz 3 | Trzy znaki z załącznika do ustawy o emeryturach pomostowych. | | tekst
++ 1 35.68 55.32 15.14 1.46 k=8 data | Osoba 1: praca od, wiersz 3 | Pierwszy dzień takiej pracy w roku. | | data
++ 1 52.66 55.32 15.18 1.46 k=8 data | Osoba 1: praca do, wiersz 3 | Ostatni dzień takiej pracy w roku. | | data
++ 1 70.39 55.32 5.67 1.46 k=3 tekst | Osoba 1: wymiar czasu, licznik, wiersz 3 | Pełny etat to 001. | | tekst
++ 1 77.95 55.32 5.67 1.46 k=3 tekst | Osoba 1: wymiar czasu, mianownik, wiersz 3 | Pełny etat to 001, pół etatu 002. | | tekst
++ 1 28.12 58.73 5.65 1.46 k=3 tekst | Osoba 1: kod pracy, wiersz 4 | Trzy znaki z załącznika do ustawy o emeryturach pomostowych. | | tekst
++ 1 35.68 58.73 15.14 1.46 k=8 data | Osoba 1: praca od, wiersz 4 | Pierwszy dzień takiej pracy w roku. | | data
++ 1 52.71 58.73 15.14 1.46 k=8 data | Osoba 1: praca do, wiersz 4 | Ostatni dzień takiej pracy w roku. | | data
++ 1 70.39 58.73 5.67 1.46 k=3 tekst | Osoba 1: wymiar czasu, licznik, wiersz 4 | Pełny etat to 001. | | tekst
++ 1 77.95 58.73 5.67 1.46 k=3 tekst | Osoba 1: wymiar czasu, mianownik, wiersz 4 | Pełny etat to 001, pół etatu 002. | | tekst
++ 1 16.76 61.49 1.89 1.46 ptak | Osoba 2: zgłoszenie danych | Wpisz X, jeśli zgłaszasz dane pierwszy raz. | | ptak
++ 1 35.68 61.49 1.91 1.46 ptak | Osoba 2: korekta danych | Wpisz X, jeśli poprawiasz wcześniejsze zgłoszenie. | | ptak
++ 1 16.71 64.11 20.83 1.46 k=11 pesel | Osoba 2: PESEL | Jedenaście cyfr numeru PESEL. | | pesel
++ 1 63.08 64.11 1.89 1.46 tekst | Osoba 2: rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
++ 1 67.83 64.11 17.01 1.46 k=9 tekst | Osoba 2: seria i numer dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. | | tekst
++ 1 16.71 66.39 58.69 1.46 k=31 tekst | Osoba 2: nazwisko | Nazwisko dokładnie tak jak w dokumencie. | | tekst
++ 1 16.71 68.59 41.66 1.46 k=22 tekst | Osoba 2: imię pierwsze | Tylko pierwsze imię. | | tekst
++ 1 60.22 68.59 15.14 1.46 k=8 data | Osoba 2: data urodzenia | Dzień, miesiąc, rok. | | data
++ 1 24.36 71.38 3.82 1.46 k=2 tekst | Osoba 2: kod tytułu: cyfry 1 i 2 | Pierwsze dwie cyfry kodu, np. 01 dla pracownika albo 05 dla osoby z firmą. | | tekst
++ 1 29.99 71.38 3.86 1.46 k=2 tekst | Osoba 2: kod tytułu: cyfry 3 i 4 | Kolejne dwie cyfry kodu, np. 10. | | tekst
++ 1 35.72 71.38 1.87 1.46 tekst | Osoba 2: kod tytułu: emerytura lub renta | 0 bez prawa do emerytury i renty, 1 z prawem do emerytury, 2 z prawem do renty. | | tekst
++ 1 39.48 71.38 1.89 1.46 tekst | Osoba 2: kod tytułu: niepełnosprawność | 0 bez orzeczenia, 1 lekki stopień, 2 umiarkowany, 3 znaczny, 4 orzeczenie przed 16. rokiem życia. | | tekst
++ 1 28.12 75.03 5.65 1.46 k=3 tekst | Osoba 2: kod pracy, wiersz 1 | Trzy znaki z załącznika do ustawy o emeryturach pomostowych. | | tekst
++ 1 35.68 75.03 15.18 1.46 k=8 data | Osoba 2: praca od, wiersz 1 | Pierwszy dzień takiej pracy w roku. | | data
++ 1 52.71 75.03 15.18 1.46 k=8 data | Osoba 2: praca do, wiersz 1 | Ostatni dzień takiej pracy w roku. | | data
++ 1 70.39 75.03 5.67 1.46 k=3 tekst | Osoba 2: wymiar czasu, licznik, wiersz 1 | Pełny etat to 001. | | tekst
++ 1 77.95 75.03 5.67 1.46 k=3 tekst | Osoba 2: wymiar czasu, mianownik, wiersz 1 | Pełny etat to 001, pół etatu 002. | | tekst
++ 1 28.12 78.36 5.65 1.46 k=3 tekst | Osoba 2: kod pracy, wiersz 2 | Trzy znaki z załącznika do ustawy o emeryturach pomostowych. | | tekst
++ 1 35.68 78.36 15.14 1.46 k=8 data | Osoba 2: praca od, wiersz 2 | Pierwszy dzień takiej pracy w roku. | | data
++ 1 52.71 78.36 15.14 1.46 k=8 data | Osoba 2: praca do, wiersz 2 | Ostatni dzień takiej pracy w roku. | | data
++ 1 70.39 78.36 5.67 1.46 k=3 tekst | Osoba 2: wymiar czasu, licznik, wiersz 2 | Pełny etat to 001. | | tekst
++ 1 77.95 78.36 5.67 1.46 k=3 tekst | Osoba 2: wymiar czasu, mianownik, wiersz 2 | Pełny etat to 001, pół etatu 002. | | tekst
++ 1 28.12 81.83 5.65 1.46 k=3 tekst | Osoba 2: kod pracy, wiersz 3 | Trzy znaki z załącznika do ustawy o emeryturach pomostowych. | | tekst
++ 1 35.68 81.83 15.14 1.46 k=8 data | Osoba 2: praca od, wiersz 3 | Pierwszy dzień takiej pracy w roku. | | data
++ 1 52.66 81.83 15.18 1.46 k=8 data | Osoba 2: praca do, wiersz 3 | Ostatni dzień takiej pracy w roku. | | data
++ 1 70.39 81.83 5.67 1.46 k=3 tekst | Osoba 2: wymiar czasu, licznik, wiersz 3 | Pełny etat to 001. | | tekst
++ 1 77.95 81.83 5.67 1.46 k=3 tekst | Osoba 2: wymiar czasu, mianownik, wiersz 3 | Pełny etat to 001, pół etatu 002. | | tekst
++ 1 28.12 85.22 5.65 1.46 k=3 tekst | Osoba 2: kod pracy, wiersz 4 | Trzy znaki z załącznika do ustawy o emeryturach pomostowych. | | tekst
++ 1 35.68 85.22 15.14 1.46 k=8 data | Osoba 2: praca od, wiersz 4 | Pierwszy dzień takiej pracy w roku. | | data
++ 1 52.71 85.22 15.14 1.46 k=8 data | Osoba 2: praca do, wiersz 4 | Ostatni dzień takiej pracy w roku. | | data
++ 1 70.39 85.22 5.67 1.46 k=3 tekst | Osoba 2: wymiar czasu, licznik, wiersz 4 | Pełny etat to 001. | | tekst
++ 1 77.95 85.22 5.67 1.46 k=3 tekst | Osoba 2: wymiar czasu, mianownik, wiersz 4 | Pełny etat to 001, pół etatu 002. | | tekst
++ 2 16.88 15.11 1.89 1.46 ptak | Osoba 3: zgłoszenie danych | Wpisz X, jeśli zgłaszasz dane pierwszy raz. | | ptak
++ 2 35.72 15.11 1.91 1.46 ptak | Osoba 3: korekta danych | Wpisz X, jeśli poprawiasz wcześniejsze zgłoszenie. | | ptak
++ 2 16.84 17.69 20.75 1.46 k=11 pesel | Osoba 3: PESEL | Jedenaście cyfr numeru PESEL. | | pesel
++ 2 63.0 17.69 1.85 1.46 tekst | Osoba 3: rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
++ 2 67.74 17.69 16.9 1.46 k=9 tekst | Osoba 3: seria i numer dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. | | tekst
++ 2 16.84 19.98 58.42 1.46 k=31 tekst | Osoba 3: nazwisko | Nazwisko dokładnie tak jak w dokumencie. | | tekst
++ 2 16.84 22.18 41.45 1.46 k=22 tekst | Osoba 3: imię pierwsze | Tylko pierwsze imię. | | tekst
++ 2 60.16 22.18 15.06 1.46 k=8 data | Osoba 3: data urodzenia | Dzień, miesiąc, rok. | | data
++ 2 24.4 25.15 3.8 1.46 k=2 tekst | Osoba 3: kod tytułu: cyfry 1 i 2 | Pierwsze dwie cyfry kodu, np. 01 dla pracownika albo 05 dla osoby z firmą. | | tekst
++ 2 30.07 25.15 3.74 1.46 k=2 tekst | Osoba 3: kod tytułu: cyfry 3 i 4 | Kolejne dwie cyfry kodu, np. 10. | | tekst
++ 2 35.72 25.15 1.87 1.46 tekst | Osoba 3: kod tytułu: emerytura lub renta | 0 bez prawa do emerytury i renty, 1 z prawem do emerytury, 2 z prawem do renty. | | tekst
++ 2 39.46 25.15 1.91 1.46 tekst | Osoba 3: kod tytułu: niepełnosprawność | 0 bez orzeczenia, 1 lekki stopień, 2 umiarkowany, 3 znaczny, 4 orzeczenie przed 16. rokiem życia. | | tekst
++ 2 28.18 28.65 5.63 1.46 k=3 tekst | Osoba 3: kod pracy, wiersz 1 | Trzy znaki z załącznika do ustawy o emeryturach pomostowych. | | tekst
++ 2 35.72 28.65 15.1 1.46 k=8 data | Osoba 3: praca od, wiersz 1 | Pierwszy dzień takiej pracy w roku. | | data
++ 2 52.66 28.65 15.12 1.46 k=8 data | Osoba 3: praca do, wiersz 1 | Ostatni dzień takiej pracy w roku. | | data
++ 2 70.26 28.65 5.65 1.46 k=3 tekst | Osoba 3: wymiar czasu, licznik, wiersz 1 | Pełny etat to 001. | | tekst
++ 2 77.78 28.65 5.65 1.46 k=3 tekst | Osoba 3: wymiar czasu, mianownik, wiersz 1 | Pełny etat to 001, pół etatu 002. | | tekst
++ 2 28.18 31.97 5.63 1.46 k=3 tekst | Osoba 3: kod pracy, wiersz 2 | Trzy znaki z załącznika do ustawy o emeryturach pomostowych. | | tekst
++ 2 35.72 31.97 15.06 1.46 k=8 data | Osoba 3: praca od, wiersz 2 | Pierwszy dzień takiej pracy w roku. | | data
++ 2 52.66 31.97 15.08 1.46 k=8 data | Osoba 3: praca do, wiersz 2 | Ostatni dzień takiej pracy w roku. | | data
++ 2 70.26 31.97 5.65 1.46 k=3 tekst | Osoba 3: wymiar czasu, licznik, wiersz 2 | Pełny etat to 001. | | tekst
++ 2 77.78 31.97 5.65 1.46 k=3 tekst | Osoba 3: wymiar czasu, mianownik, wiersz 2 | Pełny etat to 001, pół etatu 002. | | tekst
++ 2 28.18 35.33 5.63 1.46 k=3 tekst | Osoba 3: kod pracy, wiersz 3 | Trzy znaki z załącznika do ustawy o emeryturach pomostowych. | | tekst
++ 2 35.72 35.33 15.06 1.46 k=8 data | Osoba 3: praca od, wiersz 3 | Pierwszy dzień takiej pracy w roku. | | data
++ 2 52.62 35.33 15.12 1.46 k=8 data | Osoba 3: praca do, wiersz 3 | Ostatni dzień takiej pracy w roku. | | data
++ 2 70.26 35.33 5.65 1.46 k=3 tekst | Osoba 3: wymiar czasu, licznik, wiersz 3 | Pełny etat to 001. | | tekst
++ 2 77.78 35.33 5.65 1.46 k=3 tekst | Osoba 3: wymiar czasu, mianownik, wiersz 3 | Pełny etat to 001, pół etatu 002. | | tekst
++ 2 28.18 38.72 5.63 1.46 k=3 tekst | Osoba 3: kod pracy, wiersz 4 | Trzy znaki z załącznika do ustawy o emeryturach pomostowych. | | tekst
++ 2 35.72 38.72 15.06 1.46 k=8 data | Osoba 3: praca od, wiersz 4 | Pierwszy dzień takiej pracy w roku. | | data
++ 2 52.66 38.72 15.08 1.46 k=8 data | Osoba 3: praca do, wiersz 4 | Ostatni dzień takiej pracy w roku. | | data
++ 2 70.26 38.72 5.65 1.46 k=3 tekst | Osoba 3: wymiar czasu, licznik, wiersz 4 | Pełny etat to 001. | | tekst
++ 2 77.78 38.72 5.65 1.46 k=3 tekst | Osoba 3: wymiar czasu, mianownik, wiersz 4 | Pełny etat to 001, pół etatu 002. | | tekst
++ 2 16.88 41.63 1.89 1.46 ptak | Osoba 4: zgłoszenie danych | Wpisz X, jeśli zgłaszasz dane pierwszy raz. | | ptak
++ 2 35.72 41.63 1.91 1.46 ptak | Osoba 4: korekta danych | Wpisz X, jeśli poprawiasz wcześniejsze zgłoszenie. | | ptak
++ 2 16.84 44.21 20.75 1.46 k=11 pesel | Osoba 4: PESEL | Jedenaście cyfr numeru PESEL. | | pesel
++ 2 63.0 44.21 1.85 1.46 tekst | Osoba 4: rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
++ 2 67.74 44.21 16.9 1.46 k=9 tekst | Osoba 4: seria i numer dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. | | tekst
++ 2 16.84 46.47 58.42 1.46 k=31 tekst | Osoba 4: nazwisko | Nazwisko dokładnie tak jak w dokumencie. | | tekst
++ 2 16.84 48.69 41.45 1.46 k=22 tekst | Osoba 4: imię pierwsze | Tylko pierwsze imię. | | tekst
++ 2 60.16 48.69 15.06 1.46 k=8 data | Osoba 4: data urodzenia | Dzień, miesiąc, rok. | | data
++ 2 24.4 51.78 3.8 1.46 k=2 tekst | Osoba 4: kod tytułu: cyfry 1 i 2 | Pierwsze dwie cyfry kodu, np. 01 dla pracownika albo 05 dla osoby z firmą. | | tekst
++ 2 30.07 51.78 3.74 1.46 k=2 tekst | Osoba 4: kod tytułu: cyfry 3 i 4 | Kolejne dwie cyfry kodu, np. 10. | | tekst
++ 2 35.72 51.78 1.87 1.46 tekst | Osoba 4: kod tytułu: emerytura lub renta | 0 bez prawa do emerytury i renty, 1 z prawem do emerytury, 2 z prawem do renty. | | tekst
++ 2 39.46 51.78 1.91 1.46 tekst | Osoba 4: kod tytułu: niepełnosprawność | 0 bez orzeczenia, 1 lekki stopień, 2 umiarkowany, 3 znaczny, 4 orzeczenie przed 16. rokiem życia. | | tekst
++ 2 28.18 55.29 5.63 1.46 k=3 tekst | Osoba 4: kod pracy, wiersz 1 | Trzy znaki z załącznika do ustawy o emeryturach pomostowych. | | tekst
++ 2 35.72 55.29 15.1 1.46 k=8 data | Osoba 4: praca od, wiersz 1 | Pierwszy dzień takiej pracy w roku. | | data
++ 2 52.66 55.29 15.12 1.46 k=8 data | Osoba 4: praca do, wiersz 1 | Ostatni dzień takiej pracy w roku. | | data
++ 2 70.26 55.29 5.65 1.46 k=3 tekst | Osoba 4: wymiar czasu, licznik, wiersz 1 | Pełny etat to 001. | | tekst
++ 2 77.78 55.29 5.65 1.46 k=3 tekst | Osoba 4: wymiar czasu, mianownik, wiersz 1 | Pełny etat to 001, pół etatu 002. | | tekst
++ 2 28.18 58.58 5.63 1.46 k=3 tekst | Osoba 4: kod pracy, wiersz 2 | Trzy znaki z załącznika do ustawy o emeryturach pomostowych. | | tekst
++ 2 35.72 58.58 15.06 1.46 k=8 data | Osoba 4: praca od, wiersz 2 | Pierwszy dzień takiej pracy w roku. | | data
++ 2 52.66 58.58 15.08 1.46 k=8 data | Osoba 4: praca do, wiersz 2 | Ostatni dzień takiej pracy w roku. | | data
++ 2 70.26 58.58 5.65 1.46 k=3 tekst | Osoba 4: wymiar czasu, licznik, wiersz 2 | Pełny etat to 001. | | tekst
++ 2 77.78 58.58 5.65 1.46 k=3 tekst | Osoba 4: wymiar czasu, mianownik, wiersz 2 | Pełny etat to 001, pół etatu 002. | | tekst
++ 2 28.18 61.97 5.63 1.46 k=3 tekst | Osoba 4: kod pracy, wiersz 3 | Trzy znaki z załącznika do ustawy o emeryturach pomostowych. | | tekst
++ 2 35.72 61.97 15.06 1.46 k=8 data | Osoba 4: praca od, wiersz 3 | Pierwszy dzień takiej pracy w roku. | | data
++ 2 52.62 61.97 15.12 1.46 k=8 data | Osoba 4: praca do, wiersz 3 | Ostatni dzień takiej pracy w roku. | | data
++ 2 70.26 61.97 5.65 1.46 k=3 tekst | Osoba 4: wymiar czasu, licznik, wiersz 3 | Pełny etat to 001. | | tekst
++ 2 77.78 61.97 5.65 1.46 k=3 tekst | Osoba 4: wymiar czasu, mianownik, wiersz 3 | Pełny etat to 001, pół etatu 002. | | tekst
++ 2 28.18 65.41 5.63 1.46 k=3 tekst | Osoba 4: kod pracy, wiersz 4 | Trzy znaki z załącznika do ustawy o emeryturach pomostowych. | | tekst
++ 2 35.72 65.41 15.06 1.46 k=8 data | Osoba 4: praca od, wiersz 4 | Pierwszy dzień takiej pracy w roku. | | data
++ 2 52.66 65.41 15.08 1.46 k=8 data | Osoba 4: praca do, wiersz 4 | Ostatni dzień takiej pracy w roku. | | data
++ 2 70.26 65.41 5.65 1.46 k=3 tekst | Osoba 4: wymiar czasu, licznik, wiersz 4 | Pełny etat to 001. | | tekst
++ 2 77.78 65.41 5.65 1.46 k=3 tekst | Osoba 4: wymiar czasu, mianownik, wiersz 4 | Pełny etat to 001, pół etatu 002. | | tekst
++ 2 16.88 69.3 15.12 1.46 k=8 data | Data wypełnienia | Dzień, w którym podpisujesz dokument. | | data
++ 2 17.32 74.67 34 5.5 podpis | Podpis płatnika | Podpisz długopisem po wydrukowaniu. | długopis | podpis

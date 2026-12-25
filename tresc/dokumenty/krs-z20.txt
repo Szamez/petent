@@ -1,0 +1,18 @@
+nazwa: KRS-Z20
+krotko: Zmiana danych stowarzyszenia w KRS
+kategoria: Firma
+dzial: KRS: stowarzyszenia i fundacje
+wersja: Dz.U. 2021 poz. 1173
+kiedy: W ciągu 7 dni od zmiany nazwy, adresu, statutu lub zarządu.
+gdzie: Sąd rejonowy, wydział gospodarczy Krajowego Rejestru Sądowego, na papierze lub przez Portal Rejestrów Sądowych
+strona: https://eli.gov.pl/eli/DU/2021/1173/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2021/1173/text.pdf#13-17
+akt: wniosków o wpis do Krajowego Rejestru Sądowego oraz sposobu i miejsca ich udostępniania
+kotwica: ktwypełniasądkrajowyrejestrsądowywniosekozmia
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Organizacja, która prowadzi też działalność gospodarczą, składa wnioski tylko przez Portal Rejestrów Sądowych.
+przygotuj: uchwała o zmianie; nowy tekst statutu; dowód opłaty
+razem: krs-zk
+==

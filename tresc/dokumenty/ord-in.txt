@@ -1,0 +1,17 @@
+nazwa: ORD-IN
+krotko: Pytanie do skarbówki o Twój podatek
+kategoria: Podatki
+dzial: Interpretacje i oświadczenia
+wersja: Dz.U. 2026 poz. 1045
+kiedy: Gdy nie wiesz, jak rozliczyć swoją sytuację, i chcesz wiążącej odpowiedzi.
+gdzie: Dyrektor Krajowej Informacji Skarbowej, najłatwiej przez e-Urząd Skarbowy
+strona: https://eli.gov.pl/eli/DU/2026/1045/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1045/text.pdf#2-8
+akt: wzoru wniosku o wydanie interpretacji indywidualnej
+kotwica: ORD-IN
+sposob: num
+zsieci: 1
+uwaga: Opłata to 40 zł za każdy stan faktyczny. Zastosowanie się do interpretacji Cię chroni.
+przygotuj: opis sytuacji; Twoje stanowisko; przepisy; dowód opłaty 40 zł
+razem: ord-in-a
+==

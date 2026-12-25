@@ -1,0 +1,17 @@
+nazwa: Zasiłek powodziowy
+krotko: Szybka pomoc po powodzi, do 2000 zł na druku
+kategoria: ZUS i świadczenia
+dzial: Pomoc państwa
+wersja: Dz.U. 2011 poz. 1477
+kiedy: Zaraz po powodzi, która zniszczyła Twój dom, mieszkanie lub rzeczy.
+gdzie: Urząd gminy, na terenie której powstała szkoda
+strona: https://eli.gov.pl/eli/DU/2011/1477/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2011/1477/text.pdf#2-4
+akt: wzoru formularza wniosku o zasiłek powodziowy
+kotwica: wniosekozasiłekiorgangm
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Zasiłek dostaniesz tylko w jednej gminie. Obok niego możesz prosić o pomoc z ośrodka pomocy społecznej.
+przygotuj: PESEL; opis szkód; data szkody; numer konta
+==

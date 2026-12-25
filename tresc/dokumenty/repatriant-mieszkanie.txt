@@ -1,0 +1,17 @@
+nazwa: Repatriant: dopłata do mieszkania
+krotko: Pomoc na czynsz, akademik lub zakup mieszkania
+kategoria: Meldunek i dowód
+dzial: Karta Polaka i repatriacja
+wersja: Dz.U. 2018 poz. 1203
+kiedy: Gdy przyjechałeś z wizą repatriacyjną i wynajmujesz albo kupujesz mieszkanie.
+gdzie: Pełnomocnik Rządu do Spraw Repatriacji
+strona: https://eli.gov.pl/eli/DU/2018/1203/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2018/1203/text.pdf#2-9
+akt: repatriantowi pomocy finansowej na zaspokojenie potrzeb mieszkaniowych
+kotwica: nazaspokojeniepotrzebmieszkaniowychprzedwyp
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Od przyjazdu masz na to ograniczoną liczbę lat. Szczegóły są w pouczeniu na końcu druku.
+przygotuj: dowód osobisty; decyzja wojewody o obywatelstwie; umowa najmu lub zakupu; numer konta
+==

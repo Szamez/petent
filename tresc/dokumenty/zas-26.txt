@@ -1,0 +1,13 @@
+nazwa: ZAS-26
+krotko: Zasiłek macierzyński za dziecko przyjęte na wychowanie
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Gdy adoptujesz dziecko lub przyjmujesz je na wychowanie.
+gdzie: Pracodawca albo placówka ZUS, zależnie od tego, kto wypłaca zasiłek.
+strona: https://www.zus.pl/-/oswiadczenie-zas-26
+link: Pobierz plik\s*"\s*Oświadczenie\ ZAS\-26
+sposob: zw
+zsieci: 1
+przygotuj: dokument z sądu; data przyjęcia dziecka
+==

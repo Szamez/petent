@@ -1,0 +1,14 @@
+nazwa: ERP-9
+krotko: Oświadczenie o braku dokumentów z pracy
+kategoria: ZUS i świadczenia
+dzial: Emerytury
+wersja: wzór z zus.pl
+kiedy: Gdy nie możesz udokumentować pracy sprzed 15 listopada 1991 r. albo dokumenty zniszczyła powódź w 1997 lub 2010 r.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/oswiadczenie-zus-rp-9
+link: Pobierz plik\s*"\s*Oświadczenie\ ERP\-9
+sposob: zw
+zsieci: 1
+uwaga: Złóż je razem z zeznaniami świadków na druku ERP-8.
+przygotuj: nazwa i adres firmy; daty pracy; zeznania świadków na ERP-8
+==

@@ -1,0 +1,16 @@
+nazwa: Dane z wojewódzkiego zasobu geodezyjnego (W)
+krotko: Mapy topograficzne z województwa
+kategoria: Dom i budowa
+dzial: Mapy i geodezja
+wersja: Dz.U. 2026 poz. 1068
+kiedy: Gdy potrzebujesz mapy topograficznej lub danych z zasobu województwa.
+gdzie: Marszałek województwa
+strona: https://eli.gov.pl/eli/DU/2026/1068/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1068/text.pdf#10-11
+akt: wzorów wniosków o udostępnienie materiałów państwowego zasobu geodezyjnego
+kotwica: wojewódzkiegozasobugeodezyjnegoikartograficznegowzórpolewypeł
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: obszar na mapie; skala; cel
+==

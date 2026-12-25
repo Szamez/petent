@@ -1,0 +1,18 @@
+nazwa: PB-18
+krotko: Zmiana sposobu użytkowania
+kategoria: Dom i budowa
+dzial: Prawo budowlane
+wersja: Dz.U. 2026 poz. 243
+kiedy: Zanim zaczniesz używać budynku inaczej, np. zmienisz mieszkanie w biuro lub garaż w sklep.
+gdzie: Starostwo lub urząd miasta na prawach powiatu. Także na e-budownictwo.gunb.gov.pl
+strona: https://eli.gov.pl/eli/DU/2026/243/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/243/text.pdf#2-4
+akt: zgłoszenia zmiany sposobu użytkowania obiektu budowlanego
+kotwica: (PB-18)
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Zmiana bez zgłoszenia oznacza wstrzymanie użytkowania i opłatę.
+przygotuj: opis zmiany; rysunek; oświadczenie PB-5; zaświadczenie o zgodności z planem
+razem: pb-5
+==

@@ -1,0 +1,17 @@
+nazwa: Dopłata do czynszu: zobowiązanie
+krotko: Zobowiązanie najemcy (załącznik nr 5)
+kategoria: Dom i budowa
+dzial: Dopłaty do mieszkania
+wersja: Dz.U. 2018 poz. 2521
+kiedy: Gdy w dniu wniosku masz inne mieszkanie lub dom, którego musisz się pozbyć.
+gdzie: Urząd gminy
+strona: https://eli.gov.pl/eli/DU/2018/2521/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2018/2521/text.pdf#16-17
+akt: wzoru wniosku o dopłaty do czynszu
+kotwica: załączniknr5wzórimię
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dane drugiego mieszkania
+razem: doplata-czynsz
+==

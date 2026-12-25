@@ -1,0 +1,17 @@
+nazwa: Upadłość konsumencka
+krotko: Wniosek osoby, która nie może spłacić długów
+kategoria: Sąd i zaświadczenia
+dzial: Długi i komornik
+wersja: Dz.U. 2021 poz. 392
+kiedy: Gdy nie masz firmy i od co najmniej 3 miesięcy nie płacisz długów w terminie.
+gdzie: Sąd rejonowy, wydział gospodarczy do spraw upadłości, albo przez internet w Krajowym Rejestrze Zadłużonych
+strona: https://eli.gov.pl/eli/DU/2021/392/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2021/392/text.pdf#3-10
+akt: wniosku o ogłoszenie upadłości osoby fizycznej nieprowadzącej działalności gospodarczej
+kotwica: WNIOSEK DŁUŻNIKA O OGŁOSZENIE UPADŁOŚCI
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Prawnik składa wniosek tylko przez internet. Ty możesz też na papierze.
+przygotuj: spis majątku; lista wierzycieli i kwot; dochody i wydatki; opis, skąd wzięły się długi
+==

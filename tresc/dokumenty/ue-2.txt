@@ -1,0 +1,13 @@
+nazwa: UE-2
+krotko: Składka emerytalna za opiekę nad dzieckiem
+kategoria: ZUS i świadczenia
+dzial: Konto i pełnomocnictwa
+wersja: wzór z zus.pl
+kiedy: Gdy zajmujesz się dzieckiem, a przysługuje Ci tylko składka emerytalna z budżetu.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/oswiadczenie-ue-2
+link: Pobierz plik\s*"\s*Oświadczenie\ UE\-2
+sposob: zw
+zsieci: 1
+przygotuj: akt urodzenia dziecka
+==

@@ -1,0 +1,13 @@
+nazwa: PIT/PM
+krotko: Majątek czasowo wywieziony za granicę
+kategoria: Podatki
+dzial: PIT: załączniki
+wersja: PIT/PM(1)
+kiedy: Razem z PIT, gdy czasowo przeniosłeś majątek poza Polskę.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit_pm[-_]
+sposob: num
+zsieci: 1
+przygotuj: wycena majątku; daty wywozu i powrotu
+==

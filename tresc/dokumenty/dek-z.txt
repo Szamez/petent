@@ -1,0 +1,16 @@
+nazwa: DEK-Z
+krotko: Dane pracodawcy dla PFRON
+kategoria: Firma
+dzial: PFRON
+wersja: Dz.U. 2023 poz. 995
+kiedy: Razem z pierwszą deklaracją i po każdej zmianie danych.
+gdzie: PFRON, przez jego system internetowy
+strona: https://eli.gov.pl/eli/DU/2023/995/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/995/text.pdf#27-30
+akt: deklaracji składanych Zarządowi Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych
+kotwica: deklaracja ewidencyjna
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: NIP i REGON; adres; numer w PFRON
+==

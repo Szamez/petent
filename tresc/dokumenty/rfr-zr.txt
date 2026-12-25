@@ -1,0 +1,17 @@
+nazwa: RFR-ZR
+krotko: Załącznik: likwidator, zarządca, syndyk
+kategoria: Firma
+dzial: Fundacja rodzinna
+wersja: Dz.U. 2023 poz. 974
+kiedy: Gdy wpisujesz taką osobę do rejestru.
+gdzie: Razem z RFR-Z61, RFR-Z63, RFR-Z67 lub RFR-Z68
+strona: https://eli.gov.pl/eli/DU/2023/974/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/974/text.pdf#52-53
+akt: wniosków o wpis do rejestru fundacji rodzinnych
+kotwica: rfrzr12załącz
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dane tej osoby
+razem: rfr-z61
+==

@@ -1,0 +1,17 @@
+nazwa: „Za życiem”: 4000 zł
+krotko: Jednorazowe świadczenie na dziecko z ciężką chorobą
+kategoria: ZUS i świadczenia
+dzial: Pomoc państwa
+wersja: Dz.U. 2023 poz. 211
+kiedy: W ciągu 12 miesięcy od urodzenia dziecka, u którego lekarz stwierdził ciężką i nieodwracalną chorobę lub wadę.
+gdzie: Urząd gminy lub ośrodek pomocy społecznej, przez internet na empatia.mpips.gov.pl
+strona: https://eli.gov.pl/eli/DU/2023/211/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/211/text.pdf#2-5
+akt: jednorazowego świadczenia z tytułu urodzenia się dziecka, u którego zdiagnozowano
+kotwica: jednorazowegoświadczeniaadreswni
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Dochód nie ma znaczenia.
+przygotuj: zaświadczenie lekarza specjalisty; zaświadczenie o opiece od 10. tygodnia ciąży; PESEL dziecka; numer konta
+==

@@ -1,0 +1,17 @@
+nazwa: Potwierdzenie obywatelstwa polskiego
+krotko: Wniosek o potwierdzenie, że masz lub straciłeś polskie obywatelstwo
+kategoria: Meldunek i dowód
+dzial: Obywatelstwo polskie
+wersja: Dz.U. 2012 poz. 925
+kiedy: Gdy masz polskich przodków albo urząd chce dowodu, że jesteś obywatelem Polski.
+gdzie: Wojewoda właściwy dla miejsca zamieszkania w Polsce tej osoby, a gdy go nie było, wojewoda mazowiecki. Z zagranicy przez konsula
+strona: https://eli.gov.pl/eli/DU/2012/925/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2012/925/text.pdf#2-13
+akt: wzoru formularza wniosku o potwierdzenie posiadania lub utraty obywatelstwa polskiego
+kotwica: wniosekopotwierdzenieposiadanialubutratyobywatelstwa
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Jeśli czegoś nie wiesz, wpisz „NIEZNANE”. Pustych rubryk nie zostawiaj.
+przygotuj: akty urodzenia i małżeństwa; dokumenty przodków; paszport lub dowód
+==

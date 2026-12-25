@@ -1,0 +1,16 @@
+nazwa: ORD-HZ
+krotko: Oświadczenie o majątku w czasie kontroli
+kategoria: Podatki
+dzial: Interpretacje i oświadczenia
+wersja: Dz.U. 2017 poz. 354
+kiedy: Gdy wezwie Cię do tego urząd w czasie kontroli lub postępowania podatkowego.
+gdzie: Urząd skarbowy lub celno-skarbowy, który prowadzi sprawę
+strona: https://eli.gov.pl/eli/DU/2017/354/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2017/354/text.pdf#2-5
+akt: oświadczenia o nieruchomościach oraz prawach majątkowych, które mogą być przedmiotem hipoteki
+kotwica: ORD-HZ
+sposob: num
+zsieci: 1
+uwaga: Możesz odmówić, ale urząd może wtedy sam szukać majątku.
+przygotuj: nieruchomości i księgi wieczyste; pojazdy; udziały i inne prawa
+==

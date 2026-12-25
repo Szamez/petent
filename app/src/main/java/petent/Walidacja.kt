@@ -53,6 +53,7 @@ fun blad(p: Pole, w: String): String? {
 /** Tekst rozkładany po jednym znaku w kratce. */
 fun znakiDoKratek(p: Pole, w: String): String = when (p.typ) {
     "kod" -> if (p.k.size >= 6) w else cyfry(w)
+    "kwota" -> (w.substringBefore(',') + w.substringAfter(',', "").padEnd(2, '0')).padStart(p.k.size)      // kratki na złote i grosze, od prawej
     "tekst", "tel" -> if (p.typ == "tel") w.filter { it.isDigit() || it == '+' } else w.uppercase()
     else -> w
 }

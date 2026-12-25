@@ -1,0 +1,17 @@
+nazwa: Wypis i wyrys z ewidencji gruntów (EGiB)
+krotko: Dokument o działce do notariusza, sądu lub banku
+kategoria: Dom i budowa
+dzial: Mapy i geodezja
+wersja: Dz.U. 2026 poz. 1068
+kiedy: Gdy sprzedajesz działkę, zakładasz księgę wieczystą lub dzielisz spadek.
+gdzie: Starostwo, wydział geodezji
+strona: https://eli.gov.pl/eli/DU/2026/1068/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1068/text.pdf#20-21
+akt: wzorów wniosków o udostępnienie materiałów państwowego zasobu geodezyjnego
+kotwica: operatuewidencyjnegoformular
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Pełny wypis z danymi właścicieli dostanie właściciel albo osoba z interesem prawnym.
+przygotuj: numer działki i obręb; dokument o interesie prawnym, jeśli nie jesteś właścicielem
+==

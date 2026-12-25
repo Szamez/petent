@@ -1,0 +1,17 @@
+nazwa: Nakaz dla sprawcy przemocy domowej
+krotko: Opuszczenie mieszkania, zakaz zbliżania się i kontaktu
+kategoria: Sąd i zaświadczenia
+dzial: Rodzina, spadek i ochrona
+wersja: Dz.U. 2023 poz. 1576
+kiedy: Gdy ktoś bliski stosuje wobec Ciebie przemoc. W zagrożeniu zadzwoń najpierw pod 112, policja może wydać nakaz od razu.
+gdzie: Sąd rejonowy, wydział rodzinny, właściwy dla Twojego miejsca zamieszkania
+strona: https://eli.gov.pl/eli/DU/2023/1576/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/1576/text.pdf#2-12
+akt: osoba doznająca przemocy domowej, miejsca pracy lub innego miejsca
+kotwica: nioseko1zobowiązanieosobystosującejprzemocdomowądoopuszczenia
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Wniosek jest bezpłatny. Nakaz policji działa 14 dni, dlatego w tym czasie poproś sąd o jego przedłużenie.
+przygotuj: opis zdarzeń z datami; świadkowie; zaświadczenia lekarskie; Niebieska Karta, jeśli jest
+==

@@ -1,0 +1,17 @@
+nazwa: Zgłoszenie prac geodezyjnych
+krotko: Składa geodeta przed pomiarami
+kategoria: Dom i budowa
+dzial: Mapy i geodezja
+wersja: Dz.U. 2020 poz. 1316
+kiedy: Zanim geodeta zacznie pracę, której wynik trafi do zasobu geodezyjnego.
+gdzie: Starosta, a przy pracach krajowych Główny Geodeta Kraju
+strona: https://eli.gov.pl/eli/DU/2020/1316/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2020/1316/text.pdf#2-4
+akt: wzorów zgłoszenia prac geodezyjnych, zawiadomienia o przekazaniu wyników
+kotwica: wykonawcy prac geodezyjnych
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Druk dla geodetów. Właściciel działki nic nie zgłasza.
+przygotuj: dane wykonawcy; cel i obszar prac; termin
+==

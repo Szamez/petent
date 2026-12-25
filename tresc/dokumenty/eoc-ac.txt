@@ -1,0 +1,13 @@
+nazwa: EOC/AC
+krotko: Zwrot części składki OC i AC dla inwalidy wojennego
+kategoria: ZUS i świadczenia
+dzial: Dodatki i legitymacje
+wersja: wzór z zus.pl
+kiedy: Gdy jako inwalida wojenny lub wojskowy zapłaciłeś ubezpieczenie auta.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-er-oca-01
+link: Pobierz plik\s*"\s*Wniosek\ EOC/AC
+sposob: zw
+zsieci: 1
+przygotuj: dowód opłacenia składki; polisa; dowód rejestracyjny
+==

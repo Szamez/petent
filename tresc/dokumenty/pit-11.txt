@@ -1,0 +1,14 @@
+nazwa: PIT-11
+krotko: Informacja o zarobkach i zaliczkach dla pracownika
+kategoria: Podatki
+dzial: PIT: dla płatnika i pracodawcy
+wersja: PIT-11(29)
+kiedy: Do końca lutego dla pracownika. Do urzędu elektronicznie do końca stycznia.
+gdzie: Do urzędu skarbowego tylko przez internet na podatki.gov.pl. Papier dajesz osobie, której dotyczy
+strona: https://www.podatki.gov.pl/podatki-firmowe/pit/formularze-pit/
+link: media/[^ ]*pit-11[-_]
+sposob: num
+zsieci: 1
+uwaga: Pracownik rozlicza z niego PIT-37.
+przygotuj: lista płac; dane pracownika; składki ZUS
+==

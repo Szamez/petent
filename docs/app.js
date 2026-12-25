@@ -35,9 +35,10 @@ const D = {
   dokument: (id, ix) => D.json(`dokumenty/${id}.json`, ix),
   async urzedy() { return D.urz ??= (await D.json('urzedy.json')).map(L.naUrzad); },
   async przyjmij(ix) {
-    if (ix.format !== 1 || !ix.dokumenty?.length) throw new Error('Zły indeks');
+    if (![1, 2].includes(ix.format) || !ix.dokumenty?.length) throw new Error('Zły indeks');
     const [s, z, j] = await Promise.all([D.json('sprawy.json', ix), D.json('zmiany.json', ix), slownik(J.kod, ix)]);
-    if (!s.length) throw new Error('Brak spraw'); Object.assign(D, {ix, sprawy: s, zmiany: z, urz: null}); J = j;
+    if (!s.length) throw new Error('Brak spraw'); ix.dokumenty.filter(d => L.zniknal(d)).forEach(d => usunSzkic(d.id)); ix.dokumenty = ix.dokumenty.filter(d => !L.zniknal(d));
+    Object.assign(D, {ix, sprawy: s, zmiany: z, urz: null}); J = j;
   },
   async start() {
     const c = await D.schowek(), z = await c?.match(D.adres('indeks'));
@@ -127,11 +128,12 @@ const teksty = (...x) => L.doSzukania(x.join(' ') + ' ' + x.map(y => t(y)).join(
 const gora = (tytul, jezyk) => h('div.tytul', null, h('h1', null, tytul), jezyk && wyborJezyka(), h('a.okragly', {href: '#szukaj', 'aria-label': 'Szukaj'}, ik('szukaj')), h('a.okragly', {href: '#o', 'aria-label': 'O aplikacji'}, ik('info')));
 const instalacja = () => naTelefonie() && h('div.uwaga', null, h('b', null, 'Zainstaluj Petenta na iPhonie'), h('span', null, 'W Safari dotknij przycisku udostępniania (kwadrat ze strzałką w górę), a potem „Do ekranu początkowego”. Petent będzie działał jak zwykła aplikacja, a zaczęte formularze nie znikną po kilku dniach.'), h('button.obrys', {onclick: e => { P.zapisz('bezInstalacji', true); e.currentTarget.parentNode.remove(); }}, 'Rozumiem'));
 /** Druki, które często składa się razem z tym. */
-const zNim = d => (d.razem ?? []).map(x => D.ix.dokumenty.find(y => y.id === x)).filter(x => x && L.stan(x) === 'AKTUALNY');
+const druk = id => { const d = D.ix.dokumenty.find(x => x.id === id); return d && L.stan(d) === 'WYGASL' && d.nastepca ? D.ix.dokumenty.find(x => x.id === d.nastepca) : d; };
+const zNim = d => [...new Set((d.razem ?? []).map(druk))].filter(x => x && L.stan(x) === 'AKTUALNY');
 const razem = d => { const r = zNim(d); return r.length > 0 && [naglowek('Może się też przydać'), r.map(numerek)]; };
 /** Skąd pochodzi wzór albo opis sprawy: kto go wydał i gdzie to sprawdzić u źródła. */
 const zrodlo = (tytul, wydawca, wersja, sprawdzono, plik, adres) => ramka(naglowek(tytul), wydawca && h('div', null, h('small', null, 'Źródło'), h('div', null, surowy(wydawca))), para('Wersja', wersja), para('Ostatnio porównane ze źródłem', sprawdzono && L.dataPl(sprawdzono)), plik && link(plik, 'Otwórz oryginalny druk', 'obrys'), link(adres, 'Otwórz stronę urzędu', 'obrys'));
-const pamiec = {szukaj: '', sprawy: '', kat: 'Popularne', urzad: '', rodzaj: 'gmina'};
+const pamiec = {szukaj: '', sprawy: '', kat: 'Popularne', urzad: '', rodzaj: 'gmina', dzial: {}};
 const EKRANY = {
   start: () => {
     const kat = Map.groupBy ? Map.groupBy(D.ix.dokumenty, d => d.kategoria) : D.ix.dokumenty.reduce((m, d) => m.set(d.kategoria, [...(m.get(d.kategoria) ?? []), d]), new Map()), z = zaczete().map(id => D.ix.dokumenty.find(d => d.id === id)).filter(Boolean);
@@ -139,7 +141,11 @@ const EKRANY = {
       stareDane(), z.length > 0 && [naglowek('Zaczęte'), z.map(numerek)], naglowek('Wybierz rodzaj dokumentu'),
       [...new Set([...Object.keys(L.KATEGORIE), ...kat.keys()])].filter(k => kat.has(k)).map(k => h('a.ramka.wiersz', {href: '#kat:' + encodeURIComponent(k)}, h('span.reszta', null, h('span.duzy', null, k), h('small', null, L.KATEGORIE[k] ?? '')), h('span.ile', null, surowy('' + kat.get(k).length)), ik('dalej'))));
   },
-  kat: k => [pasek(k), strona(D.ix.dokumenty.filter(d => d.kategoria === k).map(numerek))],
+  kat: k => {
+    const W = 'Wszystkie działy', dok = D.ix.dokumenty.filter(d => d.kategoria === k), dz = [...new Set(dok.map(d => d.dzial || 'Najczęstsze'))], l = h('div.lista'), stary = pamiec.dzial[k], start = dz.includes(stary) ? stary : W;
+    const pokaz = x => { pamiec.dzial[k] = x; l.replaceChildren(...dz.filter(n => x === W || n === x).flatMap(n => [dz.length > 1 && naglowek(n), ...dok.filter(d => (d.dzial || 'Najczęstsze') === n).map(numerek)].filter(Boolean))); };
+    pokaz(start); return [pasek(k), strona(dz.length > 1 && rozwijana('Dział', start, [W, ...dz].map(n => [n, n]), pokaz), l)];
+  },
   szukaj: () => {
     const wyniki = h('div.lista'), pokaz = w => {
       pamiec.szukaj = w; if (!w.trim()) return wyniki.replaceChildren();
@@ -151,7 +157,7 @@ const EKRANY = {
   dok: async id => {
     const i = D.ix.dokumenty.find(d => d.id === id); if (!i) return EKRANY.start(); const d = await D.dokument(id), s = L.stan(i), zly = s === 'NIEAKTUALNY' || s === 'WYGASL', zacz = zaczete().includes(id), sp = D.sprawy.filter(x => x.dokumenty?.includes(id));
     return [pasek(''), strona(
-      zly && uwaga(s === 'WYGASL' ? `Ten wzór obowiązywał do ${L.dataPl(i.waznyDo)}. Urząd nie przyjmie już takiego druku.` : 'Ten wzór jest nieaktualny. Urząd go zmienił, a aplikacja nie zdążyła jeszcze przygotować nowego. Nie korzystaj z niego, bo wrócisz z niczym.', true, i.nastepca ? h('a.obrys', {href: '#dok:' + i.nastepca}, 'Przejdź do nowego wzoru') : link(d.strona, 'Pobierz aktualny ze strony urzędu', 'obrys')),
+      zly && uwaga(s === 'WYGASL' ? `Ten wzór obowiązywał do ${L.dataPl(i.waznyDo)}. Urząd nie przyjmie już takiego druku. Z aplikacji zniknie ${L.dataPl(L.znika(i))}, razem z tym, co w nim wpisano.` : 'Ten wzór jest nieaktualny. Urząd go zmienił, a aplikacja nie zdążyła jeszcze przygotować nowego. Nie korzystaj z niego, bo wrócisz z niczym.', true, i.nastepca ? h('a.obrys', {href: '#dok:' + i.nastepca}, 'Przejdź do nowego wzoru') : link(d.strona, 'Pobierz aktualny ze strony urzędu', 'obrys')),
       h('div.numerek.wielki' + (zly ? '.zly' : ''), null, odcinek(i, 112, 26, 38), h('span.opis', null, L.uprosc(i.skrot || '') !== L.uprosc(d.nazwa) && h('h1.duzy', null, d.nazwa), h('span', null, d.krotko))),
       !zly && h('div.aktualny', null, ik('ok'), h('span', null, s === 'PRZYSZLY' ? `Ten wzór obowiązuje dopiero od ${L.dataPl(i.waznyOd)}.` : 'Wzór aktualny' + (i.sprawdzono ? `, sprawdzony ${L.dataPl(i.sprawdzono)}` : ''))),
       h('a.' + (zly ? 'obrys' : 'glowny'), {href: '#druk:' + id}, zly ? 'Pokaż stary wzór mimo to' : zacz ? 'Dokończ wypełnianie' : d.tryb === 'druk' || !d.tryb ? 'Otwórz i wypełnij' : 'Otwórz wzór'),
@@ -169,10 +175,11 @@ const EKRANY = {
     pokaz(); return strona(gora('Petent', true), instalacja(), stareDane(), ost && [naglowek('Zaczęte'), numerek(ost)], szukajka(pamiec.sprawy, w => { pamiec.sprawy = w; pokaz(); }, 'Co chcesz załatwić?'), kat, l);
   },
   sprawa: id => {
-    const s = D.sprawy.find(x => x.id === id); if (!s) return EKRANY.sprawy(); const d = (s.dokumenty ?? []).map(x => D.ix.dokumenty.find(y => y.id === x)).filter(x => x && L.stan(x) !== 'PRZYSZLY'), e = s.email;
+    const s = D.sprawy.find(x => x.id === id); if (!s) return EKRANY.sprawy(); const d = [...new Set((s.dokumenty ?? []).map(druk))].filter(x => x && L.stan(x) !== 'PRZYSZLY'), e = s.email;
     const droga = (n, tak, opis, akcja) => h('div.droga', null, h('span.znak' + (tak ? '.tak' : ''), {role: 'img', 'aria-label': tak ? 'Tak' : 'Nie'}, ik(tak ? 'ok' : 'zamknij')), h('div', null, h('b', null, n), opis, akcja)), tekst = x => x && h('p', null, x);
+    let nr = 1; const etapy = [['Zanim zaczniesz', s.przed], ['Załatwianie', s.kroki], ['Co dalej', s.po]].filter(x => x[1]?.length).map(([n, l]) => { const od = nr; nr += l.length; return [n, l, od]; });
     return [pasek(''), strona(h('h1', null, s.nazwa), s.nieaktualna && uwaga('Urząd zmienił stronę z tą sprawą. Zanim pójdziesz, porównaj kwoty i terminy ze źródłem.', true, link(s.zrodlo, 'Otwórz stronę urzędu', 'obrys')), h('p', null, s.kto ?? ''),
-      ramka(para('Koszt', s.koszt), para('Termin', s.termin), para('Ile się czeka', s.czas)), s.kroki?.length > 0 && ramka(naglowek('Krok po kroku'), h('ol.kroki', null, s.kroki.map(k => h('li', null, k)))), s.przygotuj?.length > 0 && ramka(naglowek('Co przygotować'), punkty(s.przygotuj)), d.length > 0 && [naglowek('Dokumenty do wypełnienia'), d.map(numerek)],
+      ramka(para('Koszt', s.koszt), para('Termin', s.termin), para('Ile się czeka', s.czas)), s.przygotuj?.length > 0 && ramka(naglowek('Co przygotować'), punkty(s.przygotuj)), s.kroki?.length > 0 && ramka(naglowek('Krok po kroku'), etapy.map(([n, l, od]) => [etapy.length > 1 && h('b.etap', null, n), h('ol.kroki', {start: od}, l.map(k => h('li', null, k)))])), s.problem?.length > 0 && ramka(naglowek('Gdy coś pójdzie nie tak'), punkty(s.problem)), d.length > 0 && [naglowek('Dokumenty do wypełnienia'), d.map(numerek)],
       ramka(naglowek('Jak to załatwić'), droga('Przez internet', !!s.online, tekst(s.online ? s.onlineOpis : 'Tej sprawy nie załatwisz online.'), s.online && link(s.online, 'Otwórz stronę')),
         s.mobywatel && droga('W aplikacji mObywatel', true, [h('p', null, surowy(t('Wybierz kolejno: {0}.', s.mobywatel.gdzie))), tekst(s.mobywatel.opis)], link(MOBYWATEL, 'Otwórz mObywatel')),
         e?.rodzaj === 'tak' ? droga('E-mailem', true, [h('p', null, surowy(e.adres)), tekst(e.opis)], link('mailto:' + e.adres, 'Napisz wiadomość')) : e?.rodzaj === 'opis' ? droga('E-mailem', true, tekst(e.opis)) : e?.rodzaj === 'pytania' ? droga('E-mailem', false, h('p', null, surowy(t('Tylko pytania: {0}. Wniosku tak nie złożysz.', e.adres))), link('mailto:' + e.adres, 'Zadaj pytanie')) : droga('E-mailem', false, tekst('Zwykły e-mail nie wystarczy, urząd zostawi taki wniosek bez rozpoznania.')),

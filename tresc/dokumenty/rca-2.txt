@@ -1,0 +1,41 @@
+nazwa: ZUS RCA cz. II
+krotko: Roczne dane do składek w Małym ZUS Plus
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: załącznik do Dz.U. 2026 poz. 518
+kiedy: Gdy płacisz niższe składki w Małym ZUS Plus i rozliczasz też inne osoby. Składasz razem z ZUS RCA za styczeń albo za pierwszy miesiąc ulgi.
+gdzie: ZUS, najłatwiej przez konto eZUS. Papier tylko do 5 osób
+strona: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000518
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/518/text.pdf#24-24
+akt: określenia wzorów zgłoszeń do ubezpieczeń społecznych
+kotwica: ZUS RCA cz. II wzór
+ostrzegaj: 1
+sposob: zw
+linie: zus
+zsieci: 1
+uwaga: Rozliczasz tylko siebie? Weź ZUS DRA cz. II.
+przygotuj: przychód i dochód z poprzedniego roku
+==
++ 1 14.07 19.49 4.03 1.59 k=2 tekst | Numer raportu | Pierwszy dokument ma numer 01, korekty od 02. | | tekst
++ 1 33.72 19.49 8.19 1.59 k=4 rok | Rok ustalenia podstawy | Rok, na który ustalasz niższe składki. | | rok
++ 1 63.16 19.49 24.63 1.59 k=12 tekst | Numer decyzji pokontrolnej | Tylko jeśli poprawiasz dokument po kontroli ZUS. | | tekst
++ 1 13.99 27.12 20.56 1.59 k=10 nip | NIP | Dane osoby lub firmy, która opłaca składki. Tylko jeśli płatnik ma NIP. | | nip
++ 1 48.91 27.12 28.66 1.59 k=14 regon | REGON | Dane osoby lub firmy, która opłaca składki. Tylko dla firmy. | | regon
++ 1 13.99 29.74 22.62 1.59 k=11 pesel | PESEL | Dane osoby lub firmy, która opłaca składki. | | pesel
++ 1 55.06 29.74 2.06 1.59 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
++ 1 59.13 29.74 18.52 1.59 k=9 tekst | Seria i numer dokumentu | Tylko jeśli płatnik nie ma numeru PESEL. | | tekst
++ 1 13.99 32.35 63.67 1.59 k=31 tekst | Nazwa skrócona | Tylko dla firmy: nazwa skrócona z CEIDG lub KRS. | | tekst
++ 1 13.99 34.87 63.67 1.59 k=31 tekst | Nazwisko | Tylko osoba fizyczna. | | tekst
++ 1 13.99 37.34 45.15 1.59 k=22 tekst | Imię pierwsze | Tylko osoba fizyczna. | | tekst
++ 1 61.23 37.34 16.42 1.59 k=8 data | Data urodzenia | Dzień, miesiąc, rok. | | data
++ 1 14.07 44.14 20.49 1.59 k=10 kwota | Przychód za ubiegły rok | Suma przychodów z części IV za poprzedni rok. | | kwota
++ 1 52.29 44.14 20.49 1.59 k=10 kwota | Dochód za ubiegły rok | Suma dochodów z części IV za poprzedni rok. | | kwota
++ 1 14.03 47.97 20.52 1.59 k=10 kwota | Podstawa wymiaru składek | Kwota, od której liczysz składki emerytalną i rentową. Kalkulator jest na zus.pl. | | kwota
++ 1 14.17 53.85 16.41 1.59 k=8 kwota | Karta podatkowa: przychód | Wypełnij, jeśli w ubiegłym roku płaciłeś kartę podatkową. | | kwota
++ 1 38.95 53.85 16.41 1.59 k=8 kwota | Karta podatkowa: dochód | Wpisz połowę kwoty przychodu. | | kwota
++ 1 14.11 58.13 16.42 1.59 k=8 kwota | Ryczałt: przychód | Wypełnij, jeśli w ubiegłym roku płaciłeś ryczałt. | | kwota
++ 1 38.87 58.13 16.4 1.59 k=8 kwota | Ryczałt: dochód | Wpisz połowę kwoty przychodu. | | kwota
++ 1 14.22 62.61 16.35 1.59 k=8 kwota | Skala lub podatek liniowy: przychód | Wypełnij, jeśli w ubiegłym roku rozliczałeś się na zasadach ogólnych. | | kwota
++ 1 38.99 62.61 16.4 1.59 k=8 kwota | Skala lub podatek liniowy: dochód | Przychód pomniejszony o koszty. | | kwota
++ 1 14.07 67.48 16.38 1.59 k=8 data | Data wypełnienia | Dzień, w którym podpisujesz dokument. | | data
++ 1 14.59 73.3 34 5.5 podpis | Podpis płatnika | Podpisz długopisem po wydrukowaniu. | długopis | podpis

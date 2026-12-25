@@ -1,0 +1,16 @@
+nazwa: ORD-OG
+krotko: Prośba o interpretację ogólną przepisu
+kategoria: Podatki
+dzial: Interpretacje i oświadczenia
+wersja: Dz.U. 2026 poz. 1037
+kiedy: Gdy urzędy różnie rozumieją ten sam przepis w takich samych sprawach.
+gdzie: Minister finansów przez dyrektora Krajowej Informacji Skarbowej
+strona: https://eli.gov.pl/eli/DU/2026/1037/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1037/text.pdf#2-6
+akt: wzoru wniosku o wydanie interpretacji ogólnej
+kotwica: ORD-OG
+sposob: num
+zsieci: 1
+przygotuj: przepis; co najmniej 2 sprzeczne rozstrzygnięcia; dowód opłaty
+razem: ord-og-a
+==

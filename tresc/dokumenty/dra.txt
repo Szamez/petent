@@ -1,0 +1,51 @@
+nazwa: DRA
+krotko: Deklaracja rozliczeniowa do ZUS
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: wzór z zus.pl
+kiedy: Co miesiąc: do 15. dnia osoby prawne, do 20. dnia pozostali płatnicy, w tym jednoosobowe firmy.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/dra-deklaracja-rozliczeniowa
+link: Pobierz plik\s*"\s*Formularz\ ZUS\ DRA
+sposob: zw
+zsieci: 1
+linie: zus
+uwaga: Papier tylko, gdy rozliczasz do 5 osób. Najwygodniej przez eZUS.
+przygotuj: podstawy i kwoty składek; NIP
+==
+1:01.16 | Składka emerytalna: suma | Suma składek ze wszystkich raportów RCA. | raporty RCA | kwota
+1:02.17 | Składka rentowa: suma | Suma składek ze wszystkich raportów RCA. | raporty RCA | kwota
+1:03.18 | Składka emerytalna i rentowa razem: suma | Suma składek ze wszystkich raportów RCA. | raporty RCA | kwota
+1:04.19 | Składka emerytalna: ubezpieczeni | Część potrącona z wynagrodzeń. | raporty RCA | kwota
+1:05.20 | Składka rentowa: ubezpieczeni | Część potrącona z wynagrodzeń. | raporty RCA | kwota
+1:06.21 | Składka emerytalna i rentowa razem: ubezpieczeni | Część potrącona z wynagrodzeń. | raporty RCA | kwota
+1:07.22 | Składka emerytalna: płatnik | Część, którą płaci firma. | raporty RCA | kwota
+1:08.23 | Składka rentowa: płatnik | Część, którą płaci firma. | raporty RCA | kwota
+1:09.24 | Składka emerytalna i rentowa razem: płatnik | Część, którą płaci firma. | raporty RCA | kwota
+1:10.25 | Składka emerytalna: budżet państwa | Część opłacana przez budżet państwa. | raporty RCA | kwota
+1:11.26 | Składka rentowa: budżet państwa | Część opłacana przez budżet państwa. | raporty RCA | kwota
+1:12.27 | Składka emerytalna i rentowa razem: budżet państwa | Część opłacana przez budżet państwa. | raporty RCA | kwota
+1:16.28 | Składka emerytalna: Fundusz Kościelny | Tylko za osoby duchowne. | raporty RCA | kwota
+1:17.29 | Składka rentowa: Fundusz Kościelny | Tylko za osoby duchowne. | raporty RCA | kwota
+1:18.30 | Składka emerytalna i rentowa razem: Fundusz Kościelny | Tylko za osoby duchowne. | raporty RCA | kwota
+1:19.31 | Składka chorobowa: suma | Suma składek ze wszystkich raportów RCA. | raporty RCA | kwota
+1:20.32 | Składka wypadkowa: suma | Suma składek ze wszystkich raportów RCA. | raporty RCA | kwota
+1:21.33 | Składka chorobowa i wypadkowa razem: suma | Suma składek ze wszystkich raportów RCA. | raporty RCA | kwota
+1:22.34 | Składka chorobowa: ubezpieczeni | Część potrącona z wynagrodzeń. | raporty RCA | kwota
+1:23.35 | Składka wypadkowa: ubezpieczeni | Część potrącona z wynagrodzeń. | raporty RCA | kwota
+1:24.36 | Składka chorobowa i wypadkowa razem: ubezpieczeni | Część potrącona z wynagrodzeń. | raporty RCA | kwota
+1:25.37 | Składka chorobowa: płatnik | Część, którą płaci firma. | raporty RCA | kwota
+1:26.38 | Składka wypadkowa: płatnik | Część, którą płaci firma. | raporty RCA | kwota
+1:27.39 | Składka chorobowa i wypadkowa razem: płatnik | Część, którą płaci firma. | raporty RCA | kwota
+1:28.40 | Składka chorobowa: budżet państwa | Część opłacana przez budżet państwa. | raporty RCA | kwota
+1:29.41 | Składka wypadkowa: budżet państwa | Część opłacana przez budżet państwa. | raporty RCA | kwota
+1:30.42 | Składka chorobowa i wypadkowa razem: budżet państwa | Część opłacana przez budżet państwa. | raporty RCA | kwota
+1:35.43 | Składka wypadkowa: Fundusz Kościelny | Tylko za osoby duchowne. | raporty RCA | kwota
+1:36.44 | Składka chorobowa i wypadkowa razem: Fundusz Kościelny | Tylko za osoby duchowne. | raporty RCA | kwota
+2:01.15 | Kod tytułu: cyfry 1 i 2 | Pierwsze dwie cyfry kodu, np. 05 dla osoby z firmą. | tabela kodów | tekst
+2:01.16 | Kod tytułu: cyfry 3 i 4 | Kolejne dwie cyfry kodu, np. 10 przy zwykłych składkach, 70 przy preferencyjnych. | tabela kodów | tekst
+2:01.17 | Kod tytułu: emerytura lub renta | 0 bez prawa do emerytury i renty, 1 z prawem do emerytury, 2 z prawem do renty. | | tekst
+2:01.18 | Kod tytułu: niepełnosprawność | 0 bez orzeczenia, 1 lekki stopień, 2 umiarkowany, 3 znaczny, 4 orzeczenie przed 16. rokiem życia. | orzeczenie | tekst
+1:01.1 | Kod terminu | Wpisz 6, jeśli rozliczasz się do 20. dnia miesiąca (większość firm, także jednoosobowe). 3 to termin do 15. dnia dla osób prawnych, 1 do 5. dnia dla jednostek budżetowych, 5 to rozliczenie sędziów, prokuratorów i funkcjonariuszy. | | tekst
+1:02.2 | Numer deklaracji | Pierwsza deklaracja za dany miesiąc ma numer 01, korekty od 02. | | tekst
+1:02.3 | Miesiąc i rok deklaracji | Np. 032026. | | tekst

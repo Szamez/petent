@@ -1,0 +1,14 @@
+nazwa: EZP
+krotko: Zmiana adresu, konta lub nazwiska emeryta i rencisty
+kategoria: ZUS i świadczenia
+dzial: Wypłata i zmiana danych
+wersja: wzór z zus.pl
+kiedy: Gdy przeprowadzasz się, zmieniasz bank, nazwisko albo sposób wypłaty i mieszkasz w Polsce.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-er-wzd-01
+link: Pobierz plik\s*"\s*Wniosek\ EZP
+sposob: zw
+zsieci: 1
+uwaga: Zmianę konta zgłoś z wyprzedzeniem, bo najbliższa wypłata może jeszcze pójść po staremu.
+przygotuj: numer świadczenia; nowy numer konta lub adres
+==

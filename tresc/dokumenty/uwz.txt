@@ -1,0 +1,14 @@
+nazwa: UWZ
+krotko: Zaświadczenie o ubezpieczeniu zdrowotnym
+kategoria: ZUS i świadczenia
+dzial: Konto i pełnomocnictwa
+wersja: wzór z zus.pl
+kiedy: Gdy chcesz sprawdzić, czy pracodawca zgłosił Ciebie lub rodzinę do ubezpieczenia zdrowotnego.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/wzory-formularzy/pracujacy/wnioski-ubezpieczonego/-/asset_publisher/dbNnBHYXLZ4w/content/wniosek-ewz-2
+link: Pobierz plik\s*"\s*Wniosek\ UWZ
+sposob: zw
+zsieci: 1
+uwaga: To samo sprawdzisz od razu na Internetowym Koncie Pacjenta.
+przygotuj: numer PESEL; nazwa lub NIP pracodawcy
+==

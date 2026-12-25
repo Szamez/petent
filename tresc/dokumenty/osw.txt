@@ -1,0 +1,25 @@
+nazwa: OSW
+krotko: Oświadczenie o zamiarze przekazania raportów informacyjnych
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: wzór z zus.pl
+kiedy: Zanim zaczniesz wysyłać raporty RIA, żeby skrócić przechowywanie akt do 10 lat.
+gdzie: Dowolna placówka ZUS albo poczta.
+strona: https://www.zus.pl/wzory-formularzy/firmy/dokumenty-zgloszeniowe-i-rozliczeniowe/-/asset_publisher/7uG0nTlZ0aFc/content/oswiadczenie-zus-osw
+link: Pobierz plik\s*"\s*Oświadczenie\ ZUS\ OSW
+sposob: zw
+zsieci: 1
+linie: zus
+przygotuj: NIP
+==
+1:03.4 | Rodzaj dokumentu | Tylko jeśli płatnik nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
+1:03.5 | Seria i numer dokumentu | Tylko jeśli płatnik nie ma numeru PESEL. | dowód osobisty lub paszport | tekst
+1:x.6 | Nazwa skrócona | Nazwa firmy ze zgłoszenia do ZUS. | | tekst
+1:x.7 | Nazwisko | Tylko osoba fizyczna. | | tekst
+1:x.8 | Imię pierwsze | Tylko osoba fizyczna. | | tekst
+1:x.9 | Data urodzenia | Dzień, miesiąc, rok. | | data
+1:x.10 | Zamierzam przekazać raporty informacyjne | Wpisz X, jeśli chcesz wysłać raporty RIA za wszystkich ubezpieczonych. | | ptak
+1:x.11 | Odwołuję oświadczenie | Wpisz X tylko wtedy, gdy rezygnujesz. Możesz to zrobić, zanim wyślesz pierwszy raport. | | ptak
+1:x.12 | Data wypełnienia | Dzień, miesiąc, rok. | | data
++ 1 7.2 42 40 6.8 podpis | Podpis płatnika składek | Podpisz długopisem po wydrukowaniu. Możesz też upoważnić inną osobę. | | podpis
++ 1 52.6 42 40 6.8 urzad | Pieczątka płatnika | Miejsce na pieczątkę firmy, jeśli ją masz. | | urzad

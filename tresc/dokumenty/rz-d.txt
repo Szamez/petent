@@ -1,0 +1,104 @@
+nazwa: RZ-D
+krotko: Załącznik: kolejny zastawnik, zastawca lub dłużnik
+kategoria: Sąd i zaświadczenia
+dzial: Rejestr zastawów
+wersja: Dz.U. 2008 poz. 1532
+kiedy: Gdy stron umowy jest więcej, niż mieści się w RZ-1.
+gdzie: Razem z RZ-1
+strona: https://eli.gov.pl/eli/DU/2008/1532/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2008/1532/text.pdf#12-13
+akt: wzorów urzędowych formularzy wniosków o wpis do rejestru zastawów
+kotwica: Załącznik nr 4
+sposob: zw
+zsieci: 1
+linie: zus
+ostrzegaj: 1
+przygotuj: dane tych osób
+razem: rz-1
+==
++ 1 11.49 16.64 77.46 2.91 urzad | Sygnatura akt | Wypełnia sąd. Nic tu nie wpisuj. | | urzad
++ 1 45.04 22.83 1.61 1.11 ptak | Uzupełnienie dotyczy: rubryka „Zastawnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 65.85 22.83 1.61 1.11 ptak | Uzupełnienie dotyczy: rubryka „Zastawca” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 86.69 22.83 1.61 1.11 ptak | Uzupełnienie dotyczy: rubryka „Dłużnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 11.49 26.13 27.62 1.42 liczba | Numer podmiotu w rubryce – podmiot 1 | Pierwsza osoba lub firma ma numer 1, następne 2, 3 i tak dalej. | | liczba
++ 1 60.40 26.22 1.57 1.14 ptak | Skarb Państwa – podmiot 1 | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 86.09 26.22 1.61 1.14 ptak | Inny podmiot – podmiot 1 | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 11.49 27.87 36.37 2.56 tekst | Nazwa firmy albo nazwisko – podmiot 1 | Firma wpisuje pełną nazwę. Osoba wpisuje nazwisko, a przy nazwisku dwuczłonowym tylko pierwszy człon. | | tekst
++ 1 47.86 27.87 41.09 2.56 tekst | Drugi człon nazwiska – podmiot 1 | Tylko przy nazwisku dwuczłonowym. W innym przypadku przekreśl to miejsce. | | tekst
++ 1 11.49 30.52 36.41 1.93 tekst | Pierwsze imię – podmiot 1 | Tylko osoba, firma przekreśla to miejsce. Wpisz nad napisem. | | tekst
++ 1 47.90 30.52 41.05 1.93 tekst | Drugie imię – podmiot 1 | Jeśli nie masz drugiego imienia, przekreśl to miejsce. Wpisz nad napisem. | | tekst
++ 1 31.25 33.71 25.52 1.48 k=14 regon | REGON – podmiot 1 | Numer REGON firmy, 9 cyfr (jednostki lokalne 14). Osoba przekreśla to miejsce. | numer REGON | regon
++ 1 68.55 33.71 20.80 1.48 k=11 pesel | PESEL – podmiot 1 | Jedenaście cyfr numeru PESEL, po jednej w kratce. Firma przekreśla to miejsce. | numer PESEL | pesel
++ 1 11.49 36.85 30.73 2.22 tekst | Kraj – podmiot 1 | Państwo, np. POLSKA. | | tekst
++ 1 42.66 36.85 46.29 2.22 tekst | Miejscowość – podmiot 1 | Nazwa miejscowości. | | tekst
++ 1 11.49 39.27 38.39 2.19 tekst | Gmina – podmiot 1 | Gmina lub dzielnica. W mieście zwykle nazwa miasta. | | tekst
++ 1 50.32 39.27 38.63 2.19 tekst | Województwo – podmiot 1 | Województwo, np. MAŁOPOLSKIE. | | tekst
++ 1 11.49 41.69 53.27 2.22 tekst | Ulica – podmiot 1 | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 65.16 41.69 11.01 2.22 tekst | Numer domu – podmiot 1 | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.57 41.72 12.38 2.17 tekst | Numer lokalu – podmiot 1 | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 27.94 44.12 61.01 2.28 tekst | Poczta – podmiot 1 | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 13.44 44.73 12.55 1.66 k=6 kod | Kod pocztowy – podmiot 1 | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 11.49 48.19 77.46 2.08 tekst | Pełnomocnik albo adres dla doręczeń – pełnomocnik, podmiot 1 | Imię i nazwisko pełnomocnika. Jeśli go nie masz, a listy mają iść pod inny adres, wpisz tylko ten adres niżej. | | tekst
++ 1 11.49 50.56 53.35 2.11 tekst | Ulica – pełnomocnik, podmiot 1 | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 65.28 50.56 11.01 2.11 tekst | Numer domu – pełnomocnik, podmiot 1 | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.73 50.56 12.22 2.11 tekst | Numer lokalu – pełnomocnik, podmiot 1 | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 11.49 52.89 30.12 2.25 tekst | Miejscowość – pełnomocnik, podmiot 1 | Nazwa miejscowości. | | tekst
++ 1 58.59 52.89 30.36 2.25 tekst | Poczta – pełnomocnik, podmiot 1 | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 44.01 53.48 12.55 1.66 k=6 kod | Kod pocztowy – pełnomocnik, podmiot 1 | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 1 45.04 61.39 1.61 1.14 ptak | Uzupełnienie dotyczy: rubryka „Zastawnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 65.85 61.39 1.61 1.14 ptak | Uzupełnienie dotyczy: rubryka „Zastawca” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 86.69 61.39 1.61 1.14 ptak | Uzupełnienie dotyczy: rubryka „Dłużnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 11.49 64.69 27.62 1.45 liczba | Numer podmiotu w rubryce – podmiot 2 | Pierwsza osoba lub firma ma numer 1, następne 2, 3 i tak dalej. | | liczba
++ 1 60.73 64.80 1.57 1.11 ptak | Skarb Państwa – podmiot 2 | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 86.09 64.80 1.61 1.11 ptak | Inny podmiot – podmiot 2 | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 1 11.49 66.46 37.50 2.56 tekst | Nazwa firmy albo nazwisko – podmiot 2 | Firma wpisuje pełną nazwę. Osoba wpisuje nazwisko, a przy nazwisku dwuczłonowym tylko pierwszy człon. | | tekst
++ 1 48.99 66.46 39.96 2.56 tekst | Drugi człon nazwiska – podmiot 2 | Tylko przy nazwisku dwuczłonowym. W innym przypadku przekreśl to miejsce. | | tekst
++ 1 11.49 69.11 37.54 1.90 tekst | Pierwsze imię – podmiot 2 | Tylko osoba, firma przekreśla to miejsce. Wpisz nad napisem. | | tekst
++ 1 49.03 69.11 39.92 1.90 tekst | Drugie imię – podmiot 2 | Jeśli nie masz drugiego imienia, przekreśl to miejsce. Wpisz nad napisem. | | tekst
++ 1 31.25 72.27 25.52 1.48 k=14 regon | REGON – podmiot 2 | Numer REGON firmy, 9 cyfr (jednostki lokalne 14). Osoba przekreśla to miejsce. | numer REGON | regon
++ 1 68.55 72.27 20.80 1.48 k=11 pesel | PESEL – podmiot 2 | Jedenaście cyfr numeru PESEL, po jednej w kratce. Firma przekreśla to miejsce. | numer PESEL | pesel
++ 1 11.49 75.41 30.73 2.22 tekst | Kraj – podmiot 2 | Państwo, np. POLSKA. | | tekst
++ 1 42.66 75.41 46.29 2.22 tekst | Miejscowość – podmiot 2 | Nazwa miejscowości. | | tekst
++ 1 11.49 77.86 38.39 2.19 tekst | Gmina – podmiot 2 | Gmina lub dzielnica. W mieście zwykle nazwa miasta. | | tekst
++ 1 50.32 77.86 38.63 2.19 tekst | Województwo – podmiot 2 | Województwo, np. MAŁOPOLSKIE. | | tekst
++ 1 11.49 80.25 53.51 2.22 tekst | Ulica – podmiot 2 | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 1 65.40 80.25 11.05 2.22 tekst | Numer domu – podmiot 2 | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 1 76.81 80.25 12.14 2.22 tekst | Numer lokalu – podmiot 2 | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 1 28.02 82.70 60.93 2.28 tekst | Poczta – podmiot 2 | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 1 13.44 83.32 12.55 1.66 k=6 kod | Kod pocztowy – podmiot 2 | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 11.45 11.11 77.26 2.11 tekst | Pełnomocnik albo adres dla doręczeń – pełnomocnik, podmiot 2 | Imię i nazwisko pełnomocnika. Jeśli go nie masz, a listy mają iść pod inny adres, wpisz tylko ten adres niżej. | | tekst
++ 2 11.45 13.42 53.43 2.11 tekst | Ulica – pełnomocnik, podmiot 2 | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 2 65.28 13.42 11.01 2.11 tekst | Numer domu – pełnomocnik, podmiot 2 | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 2 76.69 13.42 12.02 2.11 tekst | Numer lokalu – pełnomocnik, podmiot 2 | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 2 11.45 15.73 30.28 2.28 tekst | Miejscowość – pełnomocnik, podmiot 2 | Nazwa miejscowości. | | tekst
++ 2 58.63 15.73 30.08 2.28 tekst | Poczta – pełnomocnik, podmiot 2 | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 44.09 16.35 12.55 1.66 k=6 kod | Kod pocztowy – pełnomocnik, podmiot 2 | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 44.92 23.45 1.57 1.14 ptak | Uzupełnienie dotyczy: rubryka „Zastawnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 65.65 23.45 1.61 1.14 ptak | Uzupełnienie dotyczy: rubryka „Zastawca” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 86.45 23.45 1.57 1.14 ptak | Uzupełnienie dotyczy: rubryka „Dłużnik” | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 11.45 26.76 27.54 1.42 liczba | Numer podmiotu w rubryce – podmiot 3 | Pierwsza osoba lub firma ma numer 1, następne 2, 3 i tak dalej. | | liczba
++ 2 60.85 26.85 1.61 1.14 ptak | Skarb Państwa – podmiot 3 | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 85.85 26.85 1.61 1.14 ptak | Inny podmiot – podmiot 3 | Postaw znak X, jeśli to dotyczy tej sprawy. | | ptak
++ 2 11.45 28.50 37.38 2.56 tekst | Nazwa firmy albo nazwisko – podmiot 3 | Firma wpisuje pełną nazwę. Osoba wpisuje nazwisko, a przy nazwisku dwuczłonowym tylko pierwszy człon. | | tekst
++ 2 48.83 28.50 39.88 2.56 tekst | Drugi człon nazwiska – podmiot 3 | Tylko przy nazwisku dwuczłonowym. W innym przypadku przekreśl to miejsce. | | tekst
++ 2 11.45 31.15 37.42 1.90 tekst | Pierwsze imię – podmiot 3 | Tylko osoba, firma przekreśla to miejsce. Wpisz nad napisem. | | tekst
++ 2 48.87 31.15 39.84 1.90 tekst | Drugie imię – podmiot 3 | Jeśli nie masz drugiego imienia, przekreśl to miejsce. Wpisz nad napisem. | | tekst
++ 2 31.17 34.31 25.46 1.48 k=14 regon | REGON – podmiot 3 | Numer REGON firmy, 9 cyfr (jednostki lokalne 14). Osoba przekreśla to miejsce. | numer REGON | regon
++ 2 68.39 34.37 20.67 1.48 k=11 pesel | PESEL – podmiot 3 | Jedenaście cyfr numeru PESEL, po jednej w kratce. Firma przekreśla to miejsce. | numer PESEL | pesel
++ 2 11.45 37.45 30.65 2.19 tekst | Kraj – podmiot 3 | Państwo, np. POLSKA. | | tekst
++ 2 42.50 37.45 46.21 2.19 tekst | Miejscowość – podmiot 3 | Nazwa miejscowości. | | tekst
++ 2 11.45 39.87 38.27 2.22 tekst | Gmina – podmiot 3 | Gmina lub dzielnica. W mieście zwykle nazwa miasta. | | tekst
++ 2 50.16 39.87 38.55 2.22 tekst | Województwo – podmiot 3 | Województwo, np. MAŁOPOLSKIE. | | tekst
++ 2 11.45 42.29 53.35 2.19 tekst | Ulica – podmiot 3 | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 2 65.24 42.29 11.01 2.19 tekst | Numer domu – podmiot 3 | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 2 76.65 42.29 12.06 2.19 tekst | Numer lokalu – podmiot 3 | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 2 13.40 45.30 12.55 1.66 k=6 kod | Kod pocztowy – podmiot 3 | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 27.94 44.71 60.77 2.25 tekst | Poczta – podmiot 3 | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 11.45 48.76 77.26 2.11 tekst | Pełnomocnik albo adres dla doręczeń – pełnomocnik, podmiot 3 | Imię i nazwisko pełnomocnika. Jeśli go nie masz, a listy mają iść pod inny adres, wpisz tylko ten adres niżej. | | tekst
++ 2 11.45 51.15 53.35 2.05 tekst | Ulica – pełnomocnik, podmiot 3 | Nazwa ulicy bez skrótu „ul.”. Jeśli miejscowość nie ma ulic, zostaw puste. | | tekst
++ 2 65.24 51.15 10.97 2.05 tekst | Numer domu – pełnomocnik, podmiot 3 | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
++ 2 76.65 51.15 12.06 2.05 tekst | Numer lokalu – pełnomocnik, podmiot 3 | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
++ 2 11.45 53.43 30.16 2.25 tekst | Miejscowość – pełnomocnik, podmiot 3 | Nazwa miejscowości. | | tekst
++ 2 58.55 53.43 30.16 2.25 tekst | Poczta – pełnomocnik, podmiot 3 | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
++ 2 43.96 54.08 12.55 1.60 k=6 kod | Kod pocztowy – pełnomocnik, podmiot 3 | Pięć cyfr kodu pocztowego, np. 30-001. | adres | kod
++ 2 12.18 61.76 75.89 5.41 podpis | Podpis wnioskodawcy | Podpisują się wszyscy wnioskodawcy, długopisem, na wydruku. | | podpis

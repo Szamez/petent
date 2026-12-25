@@ -1,0 +1,13 @@
+nazwa: FNOO
+krotko: Sytuacja firmy z pełną księgowością do długu z sądu
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: wzór z zus.pl
+kiedy: Razem z FNW, gdy firma prowadzi pełne księgi.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/o%C5%9Bwiadczenie-fnoo
+link: Pobierz plik\s*"\s*Oświadczenie\ FNOO
+sposob: zw
+zsieci: 1
+przygotuj: bilans; rachunek zysków i strat
+==

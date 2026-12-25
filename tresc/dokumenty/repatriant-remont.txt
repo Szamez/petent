@@ -1,0 +1,16 @@
+nazwa: Repatriant: zwrot kosztów remontu
+krotko: Pomoc na remont, przeróbkę lub wyposażenie mieszkania
+kategoria: Meldunek i dowód
+dzial: Karta Polaka i repatriacja
+wersja: Dz.U. 2018 poz. 1204
+kiedy: Gdy poniosłeś koszty remontu lub wyposażenia mieszkania i masz na to dowody.
+gdzie: Starosta właściwy dla miejsca, w którym się osiedliłeś
+strona: https://eli.gov.pl/eli/DU/2018/1204/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2018/1204/text.pdf#2-7
+akt: pomocy finansowej z tytułu remontu, adaptacji lub wyposażenia lokalu mieszkalnego
+kotwica: rpozwzórwniosekoprzyznaniepomocyfinansowejześ
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dowód osobisty; rachunki i faktury; decyzja wojewody o obywatelstwie; umowa lub akt własności mieszkania
+==

@@ -1,0 +1,13 @@
+nazwa: PIT-28/B
+krotko: Przychody ze spółki na ryczałcie
+kategoria: Podatki
+dzial: PIT: załączniki
+wersja: PIT-28/B(20)
+kiedy: Razem z PIT-28, gdy prowadzisz działalność w spółce cywilnej lub jawnej na ryczałcie.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit-28b[-_]
+sposob: num
+zsieci: 1
+przygotuj: ewidencja przychodów spółki; Twój udział w spółce
+==

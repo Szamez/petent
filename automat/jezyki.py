@@ -48,7 +48,7 @@ def teksty():
         for k, v in s.items():
             if k in ("id", "zrodlo", "online", "urzad", "sprawdzono", "dokumenty", "nieaktualna", "wydawca"): continue
             if isinstance(v, str): yield v
-        yield from s.get("przygotuj", []); yield from s.get("kroki", []); yield (s.get("email") or {}).get("opis", ""); yield (s.get("mobywatel") or {}).get("opis", "")
+        yield from s.get("przygotuj", []); yield from s.get("kroki", [])+s.get("przed", [])+s.get("po", [])+s.get("problem", []); yield (s.get("email") or {}).get("opis", ""); yield (s.get("mobywatel") or {}).get("opis", "")
     for z in json.loads((D/"zmiany.json").read_text()): yield z["tytul"]; yield z["tresc"]; yield from z.get("lista", [])
 def zbuduj():
     (D/"jezyki").mkdir(exist_ok=True); T = [t for t in dict.fromkeys(teksty()) if t and male(t)]; brak = []

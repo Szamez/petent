@@ -38,7 +38,9 @@ const val KANAL = "zmiany"
 
 class Sprawdzanie(ctx: Context, p: WorkerParameters) : Worker(ctx, p) {
     override fun doWork(): Result = try {
-        val a = applicationContext as Aplikacja; val nowe = a.dane.aktualizuj(); a.jezyk(Jezyk.teraz.kod); if (nowe.isNotEmpty()) powiadom(applicationContext, nowe); Result.success()
+        // Druki z gov.pl telefon sprawdza niezależnie od tego, czy serwer z danymi odpowiada.
+        val a = applicationContext as Aplikacja; var blad = false; val nowe = try { a.dane.aktualizuj() } catch (_: Exception) { blad = true; emptyList() } + a.dane.druki!!.sprawdz(a.dane)
+        a.jezyk(Jezyk.teraz.kod); if (nowe.isNotEmpty()) powiadom(applicationContext, nowe); if (blad && runAttemptCount < 3) Result.retry() else Result.success()
     } catch (_: Exception) { if (runAttemptCount < 3) Result.retry() else Result.success() }
 }
 

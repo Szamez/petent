@@ -1,0 +1,14 @@
+nazwa: ZPNW
+krotko: Zgłoszenie planowanego nabycia wyrobów akcyzowych
+kategoria: Podatki
+dzial: VAT i akcyza
+wersja: wzór z podatki.gov.pl
+kiedy: Zanim sprowadzisz z Unii na potrzeby firmy wyroby akcyzowe spoza załącznika nr 2 do ustawy.
+gdzie: Urząd skarbowy właściwy w sprawach akcyzy, najłatwiej przez puesc.gov.pl
+strona: https://www.podatki.gov.pl/akcyza/wnioski-akcyzowe
+link: media/[^ ]*zpnw-formularz
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dane firmy; rodzaj i ilość wyrobów; numer zabezpieczenia
+==

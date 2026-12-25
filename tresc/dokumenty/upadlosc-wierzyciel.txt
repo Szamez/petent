@@ -1,0 +1,16 @@
+nazwa: Upadłość konsumencka: wniosek wierzyciela
+krotko: Gdy ktoś jest Ci winien pieniądze i jest niewypłacalny
+kategoria: Sąd i zaświadczenia
+dzial: Długi i komornik
+wersja: Dz.U. 2021 poz. 392
+kiedy: Gdy dłużnik prowadził firmę, a od wykreślenia z rejestru nie minął rok, albo jest niewypłacalny jako konsument.
+gdzie: Sąd rejonowy, wydział gospodarczy do spraw upadłości
+strona: https://eli.gov.pl/eli/DU/2021/392/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2021/392/text.pdf#11-16
+akt: wniosku o ogłoszenie upadłości osoby fizycznej nieprowadzącej działalności gospodarczej
+kotwica: WNIOSEK WIERZYCIELA O OGŁOSZENIE UPADŁOŚCI
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dane dłużnika; dowód długu; dowód niewypłacalności
+==

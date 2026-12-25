@@ -1,0 +1,17 @@
+nazwa: Stały dostęp do rejestru dowodów: ograniczony
+krotko: Wniosek firmy o sprawdzanie dowodów przez sieć
+kategoria: Meldunek i dowód
+dzial: Dane z rejestrów
+wersja: Dz.U. 2015 poz. 1604
+kiedy: Gdy firma chce sprawdzać, czy dowód klienta jest ważny.
+gdzie: Minister, który prowadzi rejestr
+strona: https://eli.gov.pl/eli/DU/2015/1604/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2015/1604/text.pdf#5
+akt: wzorów wniosków o udostępnienie danych z Rejestru Dowodów Osobistych
+kotwica: sekwniosekoudostępnianiedanychwtrybieograniczonej
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Druk dla instytucji i firm, nie dla osób prywatnych.
+przygotuj: podstawa prawna; opis działalności; dane osoby od spraw technicznych
+==

@@ -1,0 +1,17 @@
+nazwa: PB-11
+krotko: Przeniesienie praw ze zgłoszenia budowy
+kategoria: Dom i budowa
+dzial: Prawo budowlane
+wersja: Dz.U. 2026 poz. 248
+kiedy: Gdy przejmujesz budowę prowadzoną na zgłoszenie bez sprzeciwu urzędu.
+gdzie: Urząd, w którym złożono zgłoszenie
+strona: https://eli.gov.pl/eli/DU/2026/248/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/248/text.pdf#6-7
+akt: wniosków o przeniesienie decyzji o pozwoleniu na budowę
+kotwica: (PB-11)
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: zgoda dotychczasowego inwestora; oświadczenie PB-5; data zgłoszenia
+razem: pb-5
+==

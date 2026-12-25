@@ -1,0 +1,14 @@
+nazwa: RUP
+krotko: Umorzenie składek po powodzi
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: wzór z zus.pl
+kiedy: Gdy Twoja firma ucierpiała w powodzi.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-rup
+link: Pobierz plik\s*"\s*Wniosek\ RUP
+sposob: zw
+zsieci: 1
+uwaga: Dotyczy powodzi wskazanych w przepisach. Sprawdź na zus.pl, czy nabór trwa.
+przygotuj: dowód szkód; NIP
+==

@@ -1,0 +1,14 @@
+nazwa: US-36
+krotko: Porozumienie wyjątkowe w sprawie składek
+kategoria: ZUS i świadczenia
+dzial: Praca za granicą
+wersja: wzór z zus.pl
+kiedy: Gdy pracujesz w innym kraju Unii dłużej, niż pozwala A1, i chcesz zostać w polskim ZUS.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-us-1
+link: Pobierz plik\s*"\s*Wniosek\ US\-36
+sposob: zw
+zsieci: 1
+uwaga: Rozpatruje go Oddział ZUS w Kielcach.
+przygotuj: umowa; daty pracy; dane zagranicznego pracodawcy
+==

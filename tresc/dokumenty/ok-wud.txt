@@ -1,0 +1,14 @@
+nazwa: OK-WUD
+krotko: Udostępnienie danych z ZUS uprawnionej instytucji
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: wzór z zus.pl
+kiedy: Gdy instytucja ma podstawę prawną, żeby pytać ZUS o dane.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-ok-wud-01
+link: Pobierz plik\s*"\s*Wniosek\ OK\-WUD
+sposob: zw
+zsieci: 1
+uwaga: Osoba prywatna o swoje dane pyta na US-7.
+przygotuj: podstawa prawna; dane osoby
+==

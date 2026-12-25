@@ -1,0 +1,14 @@
+nazwa: RSI
+krotko: Świadczenie interwencyjne po powodzi
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: wzór z zus.pl
+kiedy: Gdy jako przedsiębiorca chcesz wsparcia, żeby dalej prowadzić firmę po powodzi.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-rsi
+link: Pobierz plik\s*"\s*Wniosek\ RSI
+sposob: zw
+zsieci: 1
+uwaga: Dotyczy powodzi wskazanych w przepisach. Sprawdź na zus.pl, czy nabór trwa.
+przygotuj: dowód szkód; NIP; numer konta
+==

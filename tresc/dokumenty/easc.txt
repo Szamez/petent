@@ -1,0 +1,14 @@
+nazwa: EASC
+krotko: Dane do pobrania aktów stanu cywilnego przez ZUS
+kategoria: ZUS i świadczenia
+dzial: Emerytury
+wersja: wzór z zus.pl
+kiedy: Gdy ZUS ma sam ściągnąć Twój akt urodzenia, małżeństwa lub zgonu bliskiego.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/o%C5%9Bwiadczenie-easc
+link: Pobierz plik\s*"\s*Oświadczenie\ EASC
+sposob: zw
+zsieci: 1
+uwaga: Dzięki temu nie musisz kupować odpisów.
+przygotuj: daty i miejsca zdarzeń; nazwa urzędu stanu cywilnego
+==

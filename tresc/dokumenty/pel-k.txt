@@ -1,0 +1,13 @@
+nazwa: PEL-K
+krotko: Upoważnienie na czas kontroli ZUS
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: wzór z zus.pl
+kiedy: Gdy w czasie kontroli firmę ma reprezentować ktoś inny.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/pel-k-upowaznienie-do-reprezentowania-platnika-skladek-podczas-kontroli-zus
+link: Pobierz plik\s*"\s*PEL\-K\ Upoważnienie\ do\ reprezentowania\ płatnika\ składek\ podczas\ kontroli\ ZUS
+sposob: zw
+zsieci: 1
+przygotuj: dane upoważnionej osoby; NIP
+==

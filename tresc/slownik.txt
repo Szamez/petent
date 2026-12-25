@@ -12,7 +12,7 @@ nazwa, seria i numer dokumentu|rodzaj, seria i numer dokumentu | Rodzaj dokument
 nie posiadam|nie posiada$ | Zaznacz, jeśli nie masz tego numeru lub danych. Wtedy rubrykę obok zostaw pustą. | | ptak
 \bpesel\b | Jedenaście cyfr numeru PESEL, po jednej w kratce. | numer PESEL | pesel
 \bregon\b | Numer REGON, 9 cyfr (jednostki lokalne 14). Znajdziesz go w CEIDG. | numer REGON | regon
-\bnip\b.*płatnika|^nip | Dziesięć cyfr NIP, bez kresek. NIP pracodawcy jest na umowie i na PIT-11. | numer NIP | nip
+\bnip\b.*płatnika|^nip|numer nip | Dziesięć cyfr NIP, bez kresek. NIP pracodawcy jest na umowie i na PIT-11. | numer NIP | nip
 nkp | Numer konta płatnika w ZUS oraz adres jego siedziby. Jeśli go nie znasz, wpisz sam adres. | adres firmy | tekst
 nazwisko rodowe matki | Nazwisko, które Twoja mama nosiła przed pierwszym ślubem. | | tekst
 nazwisko rodowe | Nazwisko z aktu urodzenia, czyli sprzed ewentualnego ślubu. | | tekst
@@ -101,6 +101,244 @@ w którym z tych państw | Nazwa kraju, w którym ostatnio miałeś ubezpieczeni
 za okres|^okres | Od kiedy do kiedy, np. 01.2015 – 12.2020. | | tekst
 liczb. dni|^za$|\bza$ | Liczba dni opieki w tym roku. | | liczba
 stopień pokrewieństwa | Kim jest dla Ciebie ta osoba, np. „syn”. | | tekst
+^(zł|w kwocie|albo w kwocie|w łącznej kwocie|zł ?,? ?gr)\b|^kwota|kwota miesięcznej raty | Kwota w złotych i groszach. | | tekst
+netto | Kwota na rękę, po odjęciu składek i podatku. | odcinek wypłaty | tekst
+brutto | Kwota przed odjęciem składek i podatku. | odcinek wypłaty | tekst
+^(do|bis)$|^do( \(|_) | Ostatni dzień okresu, o który pyta druk. | | tekst
+^(od|tj\. od|from)$ | Pierwszy dzień okresu, o który pyta druk. | | tekst
+^miesi[ąa]c | Miesiąc, którego to dotyczy, np. 03. | | tekst
+miesiąc.*rok|mm ?/ ?rr|monat ?/ ?jahr|day/dzień|(year|année) ?/ ?rok | Data w kolejności, którą widać na druku. | | tekst
+(międzynarodowy identyfikator|bic|swift|kod identyfikacyjny banku) | Kod banku. Znajdziesz go w aplikacji banku albo na wyciągu. Potrzebny przy koncie za granicą. | wyciąg z konta | tekst
+nazw[aę].*bank|adres.*bank | Nazwa i adres banku, który prowadzi Twoje konto. | wyciąg z konta | tekst
+^nr rachunku|^iban|account number | Numer konta z aplikacji banku albo z wyciągu, razem z literami kraju przy koncie za granicą. | numer rachunku | tekst
+numer świadczenia|znak świadczenia|numer emerytury|numer renty | Numer z decyzji ZUS albo z odcinka wypłaty. | decyzja ZUS | tekst
+numer sprawy|znak sprawy|aktenzeichen|^znak$|sygnatur | Przepisz numer z pisma, które dostałeś. Nie masz pisma? Zostaw puste. | pismo z urzędu | tekst
+księgi wieczystej | Numer w postaci KR1P/00012345/6. Jest w akcie notarialnym. | akt notarialny | tekst
+pozostało do spłaty|kwota zadłużenia | Ile zostało Ci jeszcze do oddania na dziś. | harmonogram spłaty | tekst
+wskaż formę spłaty | Np. „raty miesięczne”. | umowa kredytu | tekst
+spłacam miesięcznie|wysokość raty | Ile płacisz co miesiąc. | harmonogram spłaty | tekst
+na co zaciągnąłeś | Np. „mieszkanie”, „samochód”, „remont”. | | tekst
+rok prod | Rok z dowodu rejestracyjnego. | dowód rejestracyjny | tekst
+marka.?model|^marka | Marka i model, np. „Opel Astra”. | dowód rejestracyjny | tekst
+powierzchni | Powierzchnia z podaną jednostką, np. „54 m²” albo „1,2 ha”. | akt notarialny | tekst
+tytuł prawny | Np. „własność”, „najem”, „spółdzielcze prawo”. | akt notarialny lub umowa | tekst
+wartość (szacunkowa|rynkowa) | Ile ta rzecz jest dziś warta. Wystarczy rozsądny szacunek. | | tekst
+rodzaj nieruchomości | Np. „mieszkanie”, „dom”, „działka”. | | tekst
+adres nieruchomości | Pełny adres: ulica, numer, kod i miejscowość. | | tekst
+źródł.? dochodu|^źródło$ | Skąd masz te pieniądze, np. „umowa o pracę” albo „emerytura”. | | tekst
+wysokość dochodu|^dochód|^przychód|przychód za rok|wysokość przychodu | Kwota w złotych za okres, o który pyta druk. | odcinki wypłat lub PIT | tekst
+nazwę? (instytucji|podmiotu)|name of (the )?institution | Pełna nazwa instytucji, tak jak na piśmie od niej. | pismo z instytucji | tekst
+adres instytucji | Adres z pisma tej instytucji. | pismo z instytucji | tekst
+numer identyfi ?kacyjny|numer ubezpieczenia|versicherungsnummer|social (security|insurance) number|identyfikator$ | Twój numer ubezpieczenia w kraju, o który pyta druk. | dokumenty z zagranicy | tekst
+pracodawc|arbeitgeber|arbeitsstelle|employer|miejsce zatrudnienia | Nazwa i adres firmy, w której pracowałeś. | świadectwo pracy | tekst
+art der arbeit|rodzaj pracy|stanowisk | Jaka to była praca, np. „kierowca” albo „spawacz”. | świadectwo pracy | tekst
+nazwa lub rodzaj działalności | Czym zajmuje się firma, np. „usługi budowlane”. | | tekst
+przedmiot umowy | Czego dotyczy umowa, np. „naprawa dachu”. | umowa | tekst
+umowa obowiązuje od | Data z umowy. | umowa | tekst
+przekazuję następującą liczbę|liczb.*załącznik | Ile załączników dokładasz do tego dokumentu. Policz je przed wyjściem z domu. | | tekst
+do wniosku (dołączam)?|dołączam | Wymień dokumenty, które dokładasz. | | tekst
+odbioru \(np | Placówka ZUS, w której odbierzesz pismo. | | tekst
+dane aktualne na | Dzień, na który podajesz te dane. | | tekst
+kolejne imiona | Drugie i dalsze imiona. Masz jedno? Zostaw puste. | | tekst
+stan cywilny | Np. „panna”, „kawaler”, „żonaty”, „wdowa”. | | tekst
+stan lub kraj|province|prowincja|country code | Kraj albo stan z adresu. Przy telefonie: numer kierunkowy kraju. | | tekst
+name des ghettos|art der verfolgung|aufenthaltsort | Nazwa i miejsce z czasu prześladowań. Pytania po niemiecku mają na druku polskie tłumaczenie. | | tekst
+geboren in|wohnort|postleitzahl|straße | Adres lub miejsce, o które pyta druk po niemiecku. Obok jest polskie tłumaczenie. | | tekst
+wartość pomocy|równowartość pomocy | Przepisz kwotę z zaświadczenia o pomocy de minimis. | zaświadczenie o pomocy | tekst
+data (przyjazdu|wyjazdu)|date d.arrivée | Dzień wjazdu lub wyjazdu, tak jak w paszporcie. | paszport | tekst
+miejsce (przyjazdu|wyjazdu) | Miejscowość, port lub lotnisko. | paszport | tekst
+wymiar (zajęć|czasu) | Np. „pełny etat” albo „1/2 etatu”. | umowa o pracę | tekst
+^na okres|w okresie od | Od kiedy do kiedy, np. 01.03.2026 – 30.06.2026. | | tekst
+uzasadn|dodatkowe informacje|proszę o wydanie | Napisz krótko i własnymi słowami. | | tekst
+^z dnia|wydan.*dnia | Data z dokumentu, o którym mowa w tym wierszu. | | tekst
+identyfikator (raportu|deklaracji) | Numer kolejny, miesiąc i rok, np. 01 03 2026. Pierwszy dokument za dany miesiąc ma numer 01, korekty od 02. | | tekst
+kod tytułu | Sześć cyfr z tabeli ZUS. Np. 04 11 0 0 dla zleceniobiorcy, 05 10 0 0 dla osoby prowadzącej firmę. | tabela kodów na zus.pl | tekst
+rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
+^typ$ | P oznacza PESEL, 1 dowód osobisty, 2 paszport. | | tekst
+rok wypłaty | Rok, w którym pieniądze zostały wypłacone. | listy płac | tekst
+podstawa wymiaru | Kwota, od której liczysz tę składkę. | lista płac | kwota
+kwota (należnej|należnych) sk | Składka za ten miesiąc, w złotych i groszach. | lista płac | kwota
+liczba (ubezpieczonych|pracowników|stanowisk) | Sama liczba. | | tekst
+^(od|de la|from|du)\b.*(rok|year|année|anul) | Pierwszy dzień tego okresu. Najpierw rok, potem miesiąc i dzień. | | tekst
+^(do|pînă la|până la|to|au)\b.*(rok|year|année|anul) | Ostatni dzień tego okresu. Najpierw rok, potem miesiąc i dzień. | | tekst
+^w okresie | Okres, którego dotyczy ten wiersz: od kiedy do kiedy. | | tekst
+kolejno, co|co pan/|wychowywanie dzieci|raising children | Co wtedy robiłeś, np. „praca na etacie”, „studia”, „wojsko”, „opieka nad dzieckiem”. Zacznij od ukończenia 15 lat. | świadectwa pracy, dyplomy | tekst
+dołączone dowody|załączone dokumenty | Dokument, który potwierdza ten okres, np. „świadectwo pracy”. | | tekst
+wykonywanej pracy|gdzie .*praca | Kraj, w którym wtedy pracowałeś. | | tekst
+wykonywanego zawodu | Zawód lub stanowisko, np. „murarz”. | świadectwo pracy | tekst
+stosunek pokrew|^pokrewieństwa | Kim jest dla zmarłego ta osoba, np. „syn”. | | tekst
+szkoły lub uczelni|nazwa szkoły | Pełna nazwa szkoły, jeśli ta osoba się uczy. | zaświadczenie ze szkoły | tekst
+niezdoln.* do pracy | Wpisz „tak” albo „nie”. | orzeczenie | tekst
+^adres|adres zamieszkania | Ulica, numer, kod, miejscowość i kraj. | | tekst
+miejsce (zgonu|śmierci) | Miejscowość z aktu zgonu. | akt zgonu | tekst
+data (śmierci|zgonu) | Data z aktu zgonu. | akt zgonu | tekst
+liczba dni | Sama liczba dni. | | tekst
+^rok | Rok, cztery cyfry. | | tekst
+^kwartał | Kwartał, którego dotyczy wiersz, np. „I 2026”. | | tekst
+wynagrodzenie zasadnicze|premie i inne|podstaw[ęa] wymiaru | Kwota z listy płac, w złotych i groszach. | lista płac | tekst
+procent potr | Suma składek potrąconych pracownikowi, w procentach. | lista płac | tekst
+obowiązany przepracować | Ile dni lub godzin wynikało z grafiku. | ewidencja czasu pracy | tekst
+^przepracował | Ile dni lub godzin faktycznie przepracował. | ewidencja czasu pracy | tekst
+przyczyna nieprzepracowania | Np. „choroba” albo „urlop bezpłatny”. | ewidencja czasu pracy | tekst
+nazwa (firmy|przedsiębiorstwa)|pracował jako | Dane z umowy lub świadectwa pracy. | świadectwo pracy | tekst
+nazwa leku|jaką dawkę|częstotliwość | Przepisz z recepty lub opakowania. | recepta | tekst
+przeznaczenie środków | Na co poszły lub pójdą te pieniądze. | | tekst
+^nr działki|numer działki | Numer działki z wypisu z ewidencji gruntów. | wypis z ewidencji gruntów | tekst
+^położenie|adres, w tym | Adres nieruchomości, razem z dzielnicą. | akt notarialny | tekst
+obrębu | Numer obrębu, a gdy trzeba także arkusza mapy. | wypis z ewidencji gruntów | tekst
+forma władania | Np. „własność”, „użytkowanie wieczyste”, „posiadanie zależne”. | akt notarialny | tekst
+podstawa prawna (zwolnienia|ulgi) | Przepis ustawy albo uchwały gminy, który daje zwolnienie lub ulgę. | uchwała gminy | tekst
+(rodzaj|klasa) użytku | Oznaczenie z ewidencji, np. „R” i „IVa”. | wypis z ewidencji gruntów | tekst
+stawka podatku | Stawka z uchwały gminy na ten rok. | uchwała gminy | tekst
+nazwa budowli|nr inwentarzowy | Dane z ewidencji środków trwałych. | ewidencja środków trwałych | tekst
+nr załącznika|numer załącznika|kolejny nr egz | Numer kolejny. Masz jeden egzemplarz? Wpisz 1. | | tekst
+nazwa dłużnika|nazwa wierzyciela | Pełna nazwa albo imię i nazwisko z faktury. | faktura | tekst
+kod kraju|kod państwa | Dwuliterowy kod kraju, np. PL albo DE. | | tekst
+nazwa wyrobu|opis wyrobów|kod cn | Nazwa wyrobu i jego kod CN. Kod znajdziesz na fakturze lub w wyszukiwarce ISZTAR. | faktura | tekst
+szacunkowa ilość | Ilość, jakiej spodziewasz się w miesiącu, z jednostką miary. | | tekst
+udział podatnika|udział w | Twój udział w procentach. | umowa spółki | tekst
+wartość rynkowa | Ile to jest warte według dzisiejszych cen. | wycena | tekst
+^naczelnik|urzędu skarbowego$ | Nazwa urzędu skarbowego, do którego składasz druk. | | tekst
+organ podatkowy|organu podatkowego|organ, do którego | Nazwa i adres urzędu, do którego składasz druk. | | tekst
+^faks | Zostaw puste, jeśli nie używasz faksu. | | tekst
+numer identyfikacji podatkowej | Dziesięć cyfr NIP, bez kresek. | numer NIP | nip
+liczba pojazdów | Ile takich pojazdów masz. | dowody rejestracyjne | tekst
+dokumentu potwierdzającego tożsamość|numer i seria dokumentu | Tylko dla osoby bez numeru PESEL. Rodzaj, seria i numer dokumentu. | paszport | tekst
+numer wpisu na listę | Numer z listy adwokatów, radców lub doradców podatkowych. Wypełnia pełnomocnik. | | tekst
+# druki z Dziennika Ustaw: obywatelstwo, cudzoziemcy, sądy, KRS, PFRON, geodezja
+^imię( \(imiona\)| pierwsze|, imiona)?$|^imiona$|^imię \(imiona\) | Imię dokładnie tak jak w dokumencie tożsamości. Przy dwóch wpisz oba. | | tekst
+^imię drugie|^drugie imię|^drugi człon nazwiska | Wpisz, jeśli je masz. Jeśli nie, zostaw puste. | | tekst
+^(numer|nr) mieszkania|^mieszkania$ | Numer mieszkania. W domu jednorodzinnym zostaw puste. | | tekst
+^domu$|^nr$ | Numer budynku, z literą jeśli jest, np. 12A. | | tekst
+^poczta | Miejscowość urzędu pocztowego, czyli ta przy kodzie pocztowym. | | tekst
+^kraj$|^państwo$|^kraj ?/ | Państwo, np. POLSKA. | | tekst
+^pocztowy$|^kod$ | Pięć cyfr kodu pocztowego, np. 30-001. | | kod
+^(nr |numer )?(faksu|faks)\b | Możesz zostawić puste, jeśli nie masz faksu. | | tekst
+^tel\.?$|^telefon$ | Numer telefonu. Zwykle nieobowiązkowy, ale urząd szybciej wyjaśni wątpliwości. | | tel
+strony internetowej|^strona www|^www$ | Adres strony www, jeśli ją macie. Jeśli nie, zostaw puste. | | tekst
+adres.*(do korespondencji|korespondencyjny)|do doręczeń | Wypełnij tylko, jeśli listy mają przychodzić pod inny adres niż zamieszkania lub siedziby. | | tekst
+^adres$|^adres (zamieszkania|siedziby|miejsca)|^miejsce zamieszkania | Ulica, numer domu i mieszkania, kod pocztowy i miejscowość. | | tekst
+^adres.*na terytorium rzeczypospolitej | Adres w Polsce: ulica, numer, kod pocztowy i miejscowość. | | tekst
+^seria$|^numer$|^seria i numer$ | Przepisz z dokumentu tożsamości, np. z paszportu. | paszport lub dowód | tekst
+^typ dokumentu|^rodzaj dokumentu|^nazwa dokumentu$|dokument potwierdzający tożsamość | Nazwa dokumentu, np. PASZPORT albo DOWÓD OSOBISTY. | paszport lub dowód | tekst
+dokument.*tożsamoś | Rodzaj, seria i numer dokumentu, np. dowodu lub paszportu. | paszport lub dowód | tekst
+^płeć|sex | Wpisz M dla mężczyzny albo K dla kobiety. | | tekst
+^narodowość | Narodowość, do której się poczuwasz. To nie to samo co obywatelstwo. | | tekst
+^rok$|^mois|^miesiąc$|^dzień$|^dnia$ | Część daty: rok, miesiąc albo dzień. | | tekst
+data przybycia|data wjazdu | Dzień przyjazdu do Polski. Znajdziesz go w stemplu lub na bilecie. | paszport | data
+^d ata|^data$|^data (ustanowienia|zawarcia|zgonu|rozwiązania|powstania|sporządzenia|wypadku|wszczęcia|wydania decyzji|orzeczenia|upływu|dokonania|umowy|zdarzenia|złożenia) | Data w kolejności dzień, miesiąc, rok. | | data
+liczba wpisanych osób | Ile osób, np. dzieci, jest wpisanych do paszportu. Zwykle 0. | paszport | liczba
+^wojewoda$|wójt.?/ ?burmistrz|^nazwa organu|^organ do|^do$|organu, do którego | Nazwa urzędu, do którego składasz wniosek, np. WOJEWODA MAZOWIECKI. | | tekst
+fotografi|zdjęci | Tu przyklej aktualne zdjęcie w podanym rozmiarze. | zdjęcie | foto
+życiorys | Opisz po kolei: gdzie dana osoba mieszkała, pracowała i co ważnego się zdarzyło. Podaj lata. Jeśli czegoś nie wiesz, napisz „NIEZNANE”. | dokumenty rodzinne | tekst
+utraty obywatelstwa|utratę obywatelstwa | Napisz, kiedy i dlaczego obywatelstwo zostało utracone, np. przez przyjęcie obcego. | dokumenty o utracie obywatelstwa | tekst
+obywatelstw.*(nabyci|obc)|posiadane obce|obywatelstwa wraz | Wpisz inne obywatelstwa i datę, od której je masz. Nie masz? Wpisz „NIE DOTYCZY”. | | tekst
+^obywatelstw|^inne posiadane obywatelstwa | Obywatelstwo, np. POLSKIE. Jeśli jest ich kilka, wpisz wszystkie. | | tekst
+wydana decyzja|wydane decyzje|jaki organ i w jakiej dacie | Odpowiedz TAK lub NIE. Jeśli tak, dopisz urząd, datę i numer decyzji. | wcześniejsze decyzje | tekst
+ubiegała? się o zezwolenie|o zgodę na zrzeczenie | Odpowiedz TAK lub NIE. Jeśli tak, dopisz kiedy i w jakim urzędzie. | | tekst
+miejsca zamieszkania osoby|dotychczasowe pobyty|poprzednie pobyty|okres pobytu|miejsce pobytu | Wypisz po kolei miejsca i daty od–do, np. LWÓW 1935–1946. | | tekst
+cel pobytu | Po co przyjechałeś, np. PRACA, STUDIA albo ODWIEDZINY. | | tekst
+rodzaj(stwa)? dowod|z datą zmiany | Podaj też datę zmiany, jeśli ją znasz. | | tekst
+stopień pokrewieństwa|^pokrewieństwo|rodzaj pokrewieństwa|degree of kin|stosunku łączącego | Kim ta osoba jest dla Ciebie, np. ŻONA, SYN, MATKA. | | tekst
+imiona rodziców|^babka|^dziadek|^matki$|^ojca$ | Imię i nazwisko tej osoby. Jeśli nie wiesz, wpisz „NIEZNANE”. | akty urodzenia i małżeństwa | tekst
+źródł.*utrzymania|sytuacj.*materialn|prowadzenie własnej działalności|umowa o pracę|umowy zlecenia | Napisz, z czego się utrzymujesz, gdzie pracujesz i od kiedy. | umowa o pracę; PIT | tekst
+osiągnięci|nagrody|działalnoś.*społeczn|działalności politycznej | Opisz krótko swoje osiągnięcia lub działalność społeczną. Nie masz czego wpisać? Wpisz „NIE DOTYCZY”. | dyplomy i zaświadczenia | tekst
+przynależnoś|organizacj.*(nazwa|jakich)|nazwa organizacji|sprawowana funkcja|okres działalności | Nazwa organizacji, Twoja rola i lata. Nie dotyczy? Wpisz „NIE DOTYCZY”. | | tekst
+^stan prawny|tytuł prawny | Na jakiej podstawie z tego korzystasz, np. WŁASNOŚĆ albo NAJEM. | umowa lub akt własności | tekst
+kwalifikacj|umiejętnoś|znajomoś.*język|wykształceni | Szkoły, zawody, kursy i języki, które znasz. | dyplomy | tekst
+oczekiwania co do warunków | Napisz, jakiego mieszkania, pracy lub pomocy się spodziewasz. | | tekst
+zakres udzielonej pomocy|udzielonej pomocy | Kto Ci już pomógł, ile dostałeś i jaka jest data oraz numer decyzji. Nie dostałeś nic? Wpisz „NIE DOTYCZY”. | decyzje o pomocy | tekst
+podstawa objęcia świadczeniem | Wpisz: MAŁŻONEK, SYN WNIOSKODAWCY, CÓRKA WNIOSKODAWCY, SYN MAŁŻONKA albo CÓRKA MAŁŻONKA. | | tekst
+zapraszam wyżej | Dzień, od którego zapraszasz gościa. | | data
+kto, kogo i czego się obawia|czego się obawia | Opisz własnymi słowami, kto i czego się boi oraz dlaczego. Podaj daty i miejsca. | | tekst
+jednostka podziału administracyjnego – rodzaj|rodzaj jednostki | Rodzaj regionu, np. OBWÓD albo REJON. | | tekst
+jednostka podziału administracyjnego | Nazwa regionu, np. LWOWSKI. | | tekst
+karty polaka | Seria i numer Karty Polaka. | Karta Polaka | tekst
+załącza wnioskodawca|^załączniki|załączniki do wniosku|nazwa (załączonego )?(dokumentu|załącznika)|lista załączonych|^dokumenty? załączon|do wniosku dołączam | Wypisz po kolei dokumenty, które dołączasz. | komplet załączników | tekst
+liczba (egzemplarzy|załączników|kopii)|^egzemplarzy|ilość załączników | Ile sztuk dołączasz. | | liczba
+^papierowa|^elektroniczna | Wstaw X przy formie, w jakiej dołączasz ten dokument. | | ptak
+podstawa prawna | Podaj przepis: artykuł, ustęp i nazwę ustawy. Jeśli go nie znasz, zapytaj urząd. | | tekst
+opis wykonywanych zadań|opis zadań|opis działalności | Opisz krótko, czym zajmuje się instytucja lub firma i po co jej te dane. | | tekst
+uzasadnieni|wyjaśnienia|inne informacje|dodatkowe informacje|^uwagi|opis stanu faktycznego|treść żądania|treść6?\)?$ | Napisz własnymi słowami i po kolei: co się stało, o co prosisz i dlaczego. | | tekst
+fakt podlegający stwierdzeniu | Napisz, co ten dowód ma pokazać, np. ŻE DŁUG JEST NIEZAPŁACONY. | | tekst
+^dowód$|opis dowodu|^dowody | Co potwierdza Twoje słowa: umowa, faktura, pismo albo świadek z adresem. | dowody | tekst
+świadkowie|świadka | Imię, nazwisko i adres świadka. | dane świadków | tekst
+nazwa i siedziba sądu|nazwa sądu|^sąd | Nazwa sądu, miasto i wydział, np. SĄD REJONOWY W GDYNI, I WYDZIAŁ CYWILNY. | | tekst
+sygnatur | Numer sprawy z pisma z sądu lub od komornika. | pismo z sądu | tekst
+wysokość wierzytelności|kwota wierzytelności|wartość wierzytelności | Ile wynosi dług razem z odsetkami. | umowa lub wezwanie do zapłaty | kwota
+waluta | Waluta, np. PLN. | | tekst
+termin.*zapłaty | Dzień, w którym dług miał być zapłacony. | umowa lub faktura | data
+tytuł wierzytelności|^wierzytelności|określenie wierzytelności | Skąd wziął się dług, np. KREDYT GOTÓWKOWY Z 5.03.2024. | umowa | tekst
+(nazwa|nazwisko).*wierzyciel|adres wierzyciel|dane wierzyciel | Kto ma dostać pieniądze: nazwa lub imię i nazwisko oraz adres. | umowa lub wezwanie do zapłaty | tekst
+składnik.*majątku|szacunkowa w|obciążenia | Co masz, gdzie to jest i ile jest mniej więcej warte. Dopisz hipotekę lub zastaw, jeśli jest. | umowy i dokumenty własności | tekst
+czynności prawnej | Np. SPRZEDAŻ AUTA albo DAROWIZNA MIESZKANIA. | umowa | tekst
+rodzaj kosztów|wartość kosztów|^koszty | Wypisz miesięczne wydatki i kwoty, np. CZYNSZ 900 ZŁ. | rachunki | tekst
+tytuł uzyskania przychodu|z jakiego tytułu|źródło (uzyskanego|utraconego)|tytuł przychodu | Skąd są pieniądze, np. PENSJA, EMERYTURA, ALIMENTY. | PIT lub odcinek wypłaty | tekst
+nazwa banku|siedziby banku | Nazwa banku, w którym jest konto. | | tekst
+numer rachunku|posiadacza rachunku | Dwadzieścia sześć cyfr numeru konta. Przepisz je z aplikacji banku. | numer konta | konto
+^(łączna )?kwota|wysokość (roczn|dochod|składek)|wartość (przychodu|)|dochód miesięczny|łączna kwota|dochod.*(kwota|netto)|wynagrodzeni|koszty administracyjne|pozostałe koszty|ogółem.*pln|^pln|łącznej kwocie | Kwota w złotych. | dokumenty z kwotami | kwota
+słownie | Ta sama kwota zapisana słowami. | | tekst
+liczba miesięcy|liczba dni|łączna liczba | Podaj samą liczbę. | | liczba
+okres.*(dopłat|od)|^od$|^do$|okresy | Podaj daty od–do. | | tekst
+status w gospodarstwie | Wpisz, kim ta osoba jest w domu, np. NAJEMCA albo OSOBA UCZĄCA SIĘ. Możliwe wpisy są w objaśnieniach na druku. | | tekst
+mieszkania, w związku|poprzednio.*lokal|lokal | Adres i powierzchnia mieszkania, którego to dotyczy. | umowa najmu | tekst
+szkód|opis szkod | Wypisz, co zostało zniszczone, i podaj wartość. | zdjęcia i rachunki | tekst
+okoliczności.*wypadku|opis.*wypadku|przyczyn.*wypadku|umiejscowienia urazu|rodzaj.*urazu | Opisz po kolei: co się robiło, co się stało i jaki jest uraz. Trzymaj się faktów. | dokumentacja lekarska | tekst
+nie uznano za wypadek|uzasadnienie nieuznania|rażącego niedbalstwa|o tym fakcie|sporządzenie karty wypadku w wymaganym|terminie 14 dni | Wypełnia ten, kto sporządza kartę, i tylko gdy to miało miejsce. | | tekst
+wskazać powody|proszę podać (przyczyny|jakie)|jeżeli tak, (podać|proszę|to)|^podać|należy wskazać|wskazać jak|^inne \(|^innych|^inny$|^inne$ | Dopisz szczegóły, jeśli to Ciebie dotyczy. Jeśli nie, zostaw puste. | | tekst
+wspomagającą|zdolność ograniczona|jak często | Napisz, kto lub co Ci pomaga i jak często. Przykład: BALKONIK, CODZIENNIE. | orzeczenie i dokumentacja lekarska | tekst
+interwencj|nakaz.*zakaz|określone w nakazie | Podaj daty i kto interweniował, np. POLICJA 12.03.2026. | Niebieska Karta lub notatki policji | tekst
+ewidencyjn(ej|y|a|ych)|^obręb|^arkusz|numer działki|identyfikator działki | Numer z wypisu z ewidencji gruntów albo z geoportalu. | wypis z ewidencji gruntów | tekst
+^obszar|powierzchni | Powierzchnia z wypisu z ewidencji gruntów. Podaj jednostkę, np. m² albo ha. | wypis z ewidencji gruntów | tekst
+^minimaln|^maksymaln|wysokość zabudowy|udział powierzchni|projektowan|istniejąc|do parkowania|liczba miejsc | Wartość z projektu lub koncepcji budynku. Pomoże ją podać architekt. | projekt lub szkic | tekst
+przyłącze|sieci|infrastruktur | Napisz, czy przyłącze już jest, czy ma powstać. | warunki przyłączenia | tekst
+nazwa aktu planowania | Nazwa planu z ogłoszenia gminy. | ogłoszenie gminy | tekst
+wykonawc|kierownik.*prac|geodet | Dane geodety lub firmy, która robi pomiar. | | tekst
+oznaczenie wniosku nadane | Twój własny numer pisma. Możesz zostawić puste. | | tekst
+numer.*(księgi|kw)\b | Numer księgi wieczystej, np. WA1M/00012345/6. | akt notarialny | tekst
+nazwa ?/ ?firma|^nazwa$|nazwa (podmiotu|fundacji|stowarzyszenia|pełna|organizacji|zakładu|instytucji|firmy)|pełna nazwa|^firma$|nowa nazwa | Pełna nazwa ze statutu, umowy lub rejestru. | | tekst
+nazwa skrócona | Krótsza nazwa ze statutu lub rejestru. Możesz zostawić puste, jeśli jej nie ma. | | tekst
+^siedziba | Miejscowość, w której podmiot ma siedzibę. | statut | tekst
+numer w krajowym rejestrze|numer krs|w rejestrze albo w ewidencji|nazwa rejestru|sądu prowadzącego rejestr | Numer i nazwa rejestru, np. KRS 0000123456. | odpis z KRS | tekst
+numer wpisu w rejestrze | Numer wpisu z odpisu z rejestru. | odpis z KRS | tekst
+cel działania | Przepisz cel ze statutu. | statut | tekst
+utworzony na czas | Zaznacz „nieoznaczony”, jeśli statut nie podaje daty końca. | statut | tekst
+data sporządzenia statutu|statut | Data uchwalenia statutu lub jego zmiany. | statut | tekst
+funkcja|stanowisko | Rola tej osoby, np. PREZES ZARZĄDU. | uchwała o wyborze | tekst
+sposób reprezentacji | Przepisz ze statutu, kto i jak podpisuje dokumenty, np. DWÓCH CZŁONKÓW ZARZĄDU ŁĄCZNIE. | statut | tekst
+kod pkd|przedmiot.*działalności|rodzaj.*działalności|opis rodzaju działalności | Kod i nazwa rodzaju działalności z listy PKD 2025. Znajdziesz ją na biznes.gov.pl. | | tekst
+tytułu wykonawczego|organu wystawiającego tytuł | Numer lub nazwa z tytułu wykonawczego. | tytuł wykonawczy | tekst
+numer zbiórki | Numer nadany po zgłoszeniu zbiórki. Przy pierwszym zgłoszeniu zostaw puste. | | tekst
+nazwa zbiórki|cel zbiórki | Krótka nazwa, pod którą będziesz zbierać, np. NA OPERACJĘ KUBY. | | tekst
+darów rzeczowych | Co zebrano i ile, np. KOCE 40 SZTUK. | | tekst
+niepełnosprawn.*(znaczn|umiarkowan|lekk|stopni|ogółem)|ogółem.*(zatrudni|osoby)|w etatach|wskaźnik|zatrudnieni | Średnia liczba z miesiąca w przeliczeniu na pełne etaty. | lista pracowników i orzeczenia | tekst
+obniżeni|do zapłaty|do wpłaty|zaokrągl | Wynik działania opisanego na druku. | poprzednie rubryki | kwota
+sprawozdani|uchwał | Data i rodzaj dokumentu, który składasz. | uchwała | tekst
+nazwa numeru identyfikacyjnego | Tylko dla osób i firm z zagranicy: nazwa ich numeru podatkowego. | | tekst
+numer rejestracyjny|n ?u ?m ?e ?r ?r ?e ?j ?e ?s ?t ?r | Numer rejestracyjny auta, np. WX 12345. | dowód rejestracyjny | tekst
+numer decyzji|rodzaj decyzji | Przepisz z decyzji. | decyzja urzędu | tekst
+^pytani | Zadaj konkretne pytanie, na które można odpowiedzieć „tak” lub „nie”. | | tekst
+stanowisko.*w sprawie|własne stanowisko | Napisz, jak Twoim zdaniem należy rozliczyć tę sytuację i dlaczego. | | tekst
+numer pesel|^pesel | Jedenaście cyfr numeru PESEL. | | pesel
+
+[kwadrat]
+w placówce zus|osobiście|odbiorę|odbierze | Zaznacz, jeśli po pismo lub pieniądze chcesz przyjść sam albo wysłać kogoś z upoważnieniem.
+^pocztą|na adres | Zaznacz, jeśli wszystko ma przyjść listem na podany adres.
+platformie usług elektronicznych|pue|ezus | Zaznacz, jeśli chcesz odebrać pismo na swoim koncie eZUS.
+skrytka pocztowa|przegródka|poste restante | Zaznacz tylko wtedy, gdy odbierasz listy w ten sposób na poczcie.
+rachunek bankowy|na rachunek | Zaznacz, jeśli pieniądze mają iść na konto. Numer wpisz w rubryce obok.
+^nie dotyczy | Zaznacz, jeśli ta część druku Cię nie dotyczy, i przejdź dalej.
+^nie posiadam|^brak | Zaznacz, jeśli tego nie masz. Rubryki obok zostaw wtedy puste.
+^(tak )?w kwocie|^kwota | Zaznacz i wpisz obok kwotę.
+^inn[aey] | Zaznacz, jeśli nie pasuje nic z listy, i dopisz obok, o co chodzi.
+^korekta | Zaznacz, jeśli poprawiasz wcześniej złożony dokument.
+^wniosek$|^złożenie | Zaznacz, jeśli składasz ten dokument pierwszy raz.
+^zamieszkania|do korespondencji | Zaznacz, którego adresu to dotyczy.
+^(nein|no|non) ?/? ?nie | Zaznacz, jeśli Twoja odpowiedź brzmi „nie”.
+^(ja|yes|oui) ?/? ?tak | Zaznacz, jeśli Twoja odpowiedź brzmi „tak”.
+podatek liniowy|karta podatkowa|ryczałt od przychod|zasady ogólne|skala podatkowa | Zaznacz, jeśli tak rozliczasz podatek z firmy. Masz to we wpisie w CEIDG.
+księg|ewidencj|rachunkow | Zaznacz, jeśli taką księgowość prowadzi Twoja firma.
+
 [wiersz]
 należn[ay] zaliczka | Zaliczka na podatek, która przypadała za ten miesiąc lub kwartał. | podsumowanie zaliczek z całego roku
 należny podatek | Podatek przypadający za ten miesiąc lub kwartał. | podsumowanie zaliczek z całego roku

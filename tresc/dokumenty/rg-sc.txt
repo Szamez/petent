@@ -1,0 +1,17 @@
+nazwa: RG-SC
+krotko: Załącznik: wspólnicy spółki cywilnej
+kategoria: Firma
+dzial: REGON
+wersja: Dz.U. 2026 poz. 1676
+kiedy: Gdy zakładasz spółkę cywilną albo zmieniają się wspólnicy.
+gdzie: Razem z RG-OP
+strona: https://eli.gov.pl/eli/DU/2026/1676/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1676/text.pdf#12
+akt: prowadzenia i aktualizacji rejestru REGON
+kotwica: rgscinformac
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dane, REGON i PESEL wspólników
+razem: rg-op
+==

@@ -1,0 +1,13 @@
+nazwa: UM-UA 1
+krotko: Zaświadczenie o ubezpieczeniu do pracy na Ukrainie
+kategoria: ZUS i świadczenia
+dzial: Praca za granicą
+wersja: wzór z zus.pl
+kiedy: Gdy jedziesz do pracy na Ukrainę i dalej płacisz składki w Polsce.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zaswiadczenie-o-ubezpieczeniu
+link: Pobierz plik\s*"\s*Wniosek\ UM\-UA\ 1
+sposob: zw
+zsieci: 1
+przygotuj: umowa; daty i miejsce pracy
+==

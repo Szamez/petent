@@ -1,0 +1,14 @@
+nazwa: PIT-40A/11A
+krotko: Roczne rozliczenie z ZUS lub KRUS
+kategoria: Podatki
+dzial: PIT: dla płatnika i pracodawcy
+wersja: PIT-40A/11A(21)
+kiedy: Wystawia go organ rentowy do końca lutego.
+gdzie: Dostajesz go od ZUS, KRUS lub innego organu rentowego
+strona: https://www.podatki.gov.pl/podatki-firmowe/pit/formularze-pit/
+link: media/[^ ]*pit-40a11a[-_]
+sposob: num
+zsieci: 1
+uwaga: Sam go nie wypełniasz. Zobaczysz tu, co znaczą poszczególne rubryki.
+przygotuj: numer świadczenia
+==

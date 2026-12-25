@@ -1,0 +1,15 @@
+nazwa: ETR-U
+krotko: Przeniesienie emerytury z Ukrainy do Polski
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy przeprowadziłeś się do Polski i masz ukraińską emeryturę lub rentę.
+gdzie: Dowolna placówka ZUS albo poczta.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/ukraina/-/asset_publisher/E9OmX36Mnwqn/content/wniosek-etr-u
+link: Pobierz plik\s*"\s*Wniosek\ ETR\-U
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: O przeniesieniu decyduje Fundusz Emerytalny Ukrainy.
+przygotuj: numer ukraińskiego świadczenia; dokument pobytu; numer konta
+==

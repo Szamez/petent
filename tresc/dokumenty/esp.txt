@@ -1,0 +1,14 @@
+nazwa: ESP
+krotko: Wniosek o świadczenie przedemerytalne
+kategoria: ZUS i świadczenia
+dzial: Emerytury
+wersja: wzór z zus.pl
+kiedy: Gdy straciłeś pracę niewiele lat przed emeryturą i masz długi staż.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-rp-5
+link: Pobierz plik\s*"\s*Wniosek\ ESP
+sposob: zw
+zsieci: 1
+uwaga: Masz 30 dni od dnia, w którym urząd pracy wydał zaświadczenie. Po terminie ZUS odmówi.
+przygotuj: zaświadczenie z urzędu pracy o 180 dniach pobierania zasiłku; świadectwa pracy; informacja ERP-6
+==

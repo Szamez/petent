@@ -1,0 +1,16 @@
+nazwa: Stosunki majątkowe małżonków dla ZUS
+krotko: Potrzebne do podziału subkonta
+kategoria: Praca
+dzial: PPK i emerytura
+wersja: Dz.U. 2014 poz. 146
+kiedy: Gdy wskazujesz osoby uprawnione do pieniędzy z subkonta albo zmienił się ustrój majątkowy w małżeństwie.
+gdzie: ZUS
+strona: https://eli.gov.pl/eli/DU/2014/146/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2014/146/text.pdf#2-3
+akt: oświadczenia o stosunkach majątkowych istniejących między ubezpieczonym
+kotwica: eczonegoostosunkachmajątkowych
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: PESEL obojga małżonków; umowa majątkowa lub wyrok, jeśli jest
+==

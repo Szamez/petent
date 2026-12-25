@@ -1,0 +1,17 @@
+nazwa: Świadczenie dla posiadacza Karty Polaka
+krotko: Pieniądze na start w Polsce
+kategoria: Meldunek i dowód
+dzial: Karta Polaka i repatriacja
+wersja: Dz.U. 2016 poz. 2274
+kiedy: Gdy masz Kartę Polaka i złożyłeś wniosek o pobyt stały. Pieniądze są na zagospodarowanie i bieżące utrzymanie.
+gdzie: Ten sam wojewoda, który prowadzi sprawę pobytu stałego
+strona: https://eli.gov.pl/eli/DU/2016/2274/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2016/2274/text.pdf#2-6
+akt: wniosku o przyznanie świadczenia pieniężnego posiadaczowi Karty Polaka
+kotwica: rpozwzórwniosekoprzyznanieświadczeniapieniężn
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Świadczenie może objąć też męża lub żonę i małoletnie dzieci. Wpisz ich w części E.
+przygotuj: Karta Polaka; potwierdzenie złożenia wniosku o pobyt stały; akty stanu cywilnego bliskich
+==

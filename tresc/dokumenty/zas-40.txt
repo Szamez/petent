@@ -1,0 +1,14 @@
+nazwa: ZAS-40
+krotko: Zaświadczenie, że matka dziecka jest w szpitalu
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Gdy zasiłek macierzyński ma na ten czas przejąć ojciec lub ktoś z rodziny.
+gdzie: Oddajesz pracodawcy albo w placówce ZUS, zależnie od tego, kto wypłaca zasiłek.
+strona: https://www.zus.pl/-/zaswiadczenie-zas-40
+link: Pobierz plik\s*"\s*Zaświadczenie\ ZAS\-40
+sposob: zw
+zsieci: 1
+uwaga: Wystawia je lekarz.
+przygotuj: daty pobytu w szpitalu
+==

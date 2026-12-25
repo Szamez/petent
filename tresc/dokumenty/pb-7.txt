@@ -1,0 +1,18 @@
+nazwa: PB-7
+krotko: Wniosek o zmianę pozwolenia na budowę
+kategoria: Dom i budowa
+dzial: Prawo budowlane
+wersja: Dz.U. 2026 poz. 242
+kiedy: Gdy chcesz istotnie zmienić zatwierdzony projekt, zanim wykonasz zmienione roboty.
+gdzie: Urząd, który wydał pozwolenie. Także na e-budownictwo.gunb.gov.pl
+strona: https://eli.gov.pl/eli/DU/2026/242/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/242/text.pdf#2-3
+akt: wzoru formularza wniosku o zmianę pozwolenia na budowę
+kotwica: (PB-7)
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Budowa z istotną zmianą bez nowej decyzji grozi wstrzymaniem robót.
+przygotuj: numer i data pozwolenia; zmieniony projekt; oświadczenie PB-5
+razem: pb-1
+==

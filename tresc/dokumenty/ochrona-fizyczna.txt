@@ -1,0 +1,16 @@
+nazwa: Kwalifikowany pracownik ochrony
+krotko: Wpis na listę ochrony fizycznej
+kategoria: Firma
+dzial: Zezwolenia i wpisy
+wersja: Dz.U. 2013 poz. 1628
+kiedy: Gdy chcesz pracować w ochronie z uprawnieniami, np. z bronią.
+gdzie: Komenda wojewódzka Policji, w Warszawie Komenda Stołeczna
+strona: https://eli.gov.pl/eli/DU/2013/1628/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2013/1628/text.pdf#2-3
+akt: wzoru wniosku o wpis na listę kwalifikowanych pracowników ochrony fizycznej
+kotwica: kwalifikowanychpracownikówochronyfizycznejzałączni
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dokument tożsamości; orzeczenie lekarskie; dyplom lub zaświadczenie o kursie; dowód opłaty
+==

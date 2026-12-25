@@ -1,0 +1,14 @@
+nazwa: ROX
+krotko: Oświadczenie o sytuacji materialnej osoby prywatnej
+kategoria: ZUS i świadczenia
+dzial: Długi wobec ZUS
+wersja: wzór z zus.pl
+kiedy: Razem z wnioskiem o raty, odroczenie lub umorzenie, gdy nie prowadzisz firmy.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zus-rox
+link: Pobierz plik\s*"\s*Oświadczenie\ ROX
+sposob: zw
+zsieci: 1
+uwaga: Zastąpiło dawne oświadczenia RON i ROW.
+przygotuj: dochody rodziny; majątek; rachunki i długi
+==

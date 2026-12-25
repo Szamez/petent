@@ -1,0 +1,17 @@
+nazwa: RFR-ZM
+krotko: Załącznik: zmiana działalności
+kategoria: Firma
+dzial: Fundacja rodzinna
+wersja: Dz.U. 2023 poz. 974
+kiedy: Gdy zmienia się przedmiot działalności gospodarczej.
+gdzie: Razem z RFR-Z
+strona: https://eli.gov.pl/eli/DU/2023/974/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2023/974/text.pdf#54-55
+akt: wniosków o wpis do rejestru fundacji rodzinnych
+kotwica: rfrzm12załącz
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: kody PKD
+razem: rfr-z
+==

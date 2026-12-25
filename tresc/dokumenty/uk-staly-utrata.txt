@@ -1,0 +1,16 @@
+nazwa: Obywatel UK: utrata dokumentu stałego pobytu
+krotko: Zgłoszenie zgubienia lub zniszczenia dokumentu albo karty
+kategoria: Meldunek i dowód
+dzial: Obywatele Wielkiej Brytanii i ich rodziny
+wersja: Dz.U. 2020 poz. 2443
+kiedy: Gdy dokument zginął, został skradziony lub zniszczony.
+gdzie: Urząd wojewódzki, który wydał dokument
+strona: https://eli.gov.pl/eli/DU/2020/2443/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2020/2443/text.pdf#34-35
+akt: dotyczących prawa stałego pobytu na terytorium Rzeczypospolitej Polskiej obywateli Zjednoczonego Królestwa
+kotwica: rólestwawielkiejbrytaniiiirlandiipółnocnejalb
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: paszport; okoliczności utraty
+==

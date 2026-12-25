@@ -1,0 +1,17 @@
+nazwa: KRS-Z42
+krotko: Zmiana wierzyciela w KRS
+kategoria: Firma
+dzial: KRS: stowarzyszenia i fundacje
+wersja: Dz.U. 2024 poz. 65
+kiedy: Gdy wpisany w rejestrze dług ma nowego wierzyciela.
+gdzie: Sąd rejonowy, wydział gospodarczy Krajowego Rejestru Sądowego, na papierze lub przez Portal Rejestrów Sądowych
+strona: https://eli.gov.pl/eli/DU/2024/65/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/65/text.pdf#16-19
+akt: wniosków o wpis do Krajowego Rejestru Sądowego oraz sposobu i miejsca ich udostępniania
+kotwica: ozmianęwpisuwkrajowymrejestrzesądowymwierzyci
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: umowa przelewu długu lub inny dokument; dowód opłaty
+razem: krs-zp
+==

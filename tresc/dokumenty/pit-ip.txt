@@ -1,0 +1,13 @@
+nazwa: PIT/IP
+krotko: Ulga IP Box
+kategoria: Podatki
+dzial: PIT: załączniki
+wersja: PIT/IP(5)
+kiedy: Razem z PIT, gdy dochód z patentu lub programu komputerowego chcesz rozliczyć stawką 5%.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-osobiste/pit/formularze-pit/
+link: media/[^ ]*pit_ip[-_]
+sposob: num
+zsieci: 1
+przygotuj: ewidencja przychodów i kosztów każdego prawa
+==

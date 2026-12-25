@@ -14,8 +14,8 @@ android {
         applicationId = "io.github.szamez.petent"
         minSdk = 26
         targetSdk = 37
-        versionCode = 15
-        versionName = "1.7.0"
+        versionCode = 16
+        versionName = "1.8.0"
         ndk { abiFilters += (findProperty("abi") as String? ?: "arm64-v8a,armeabi-v7a").split(",") }   // -Pabi=x86 do próby na emulatorze
     }
     signingConfigs {
@@ -36,7 +36,9 @@ android {
     androidResources { noCompress += "webp" }
 }
 // Dane z repozytorium trafiają do APK, więc aplikacja działa od razu i bez internetu.
-val kopiujDane by tasks.registering(Sync::class) { from(rootProject.file("dane")) { exclude("stan.json") }; into(layout.buildDirectory.dir("dane/dane")) }
+// Obrazy rzadszych druków zostają w sieci: telefon pobiera je przy pierwszym otwarciu.
+val zSieci: Set<String> by lazy { ((groovy.json.JsonSlurper().parse(rootProject.file("dane/indeks.json")) as Map<*, *>)["dokumenty"] as List<*>).map { it as Map<*, *> }.filter { it["zSieci"] == true }.map { it["id"] as String }.toSet() }
+val kopiujDane by tasks.registering(Sync::class) { from(rootProject.file("dane")) { exclude("stan.json"); exclude { it.name.endsWith(".webp") && it.name.replace(Regex("-\\d+-[0-9a-f]{8}\\.webp$"), "") in zSieci } }; into(layout.buildDirectory.dir("dane/dane")) }
 tasks.named("preBuild") { dependsOn(kopiujDane) }
 
 dependencies {

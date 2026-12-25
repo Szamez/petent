@@ -1,0 +1,17 @@
+nazwa: Weryfikacja danych w rejestrze PESEL
+krotko: Wniosek firmy o sprawdzanie zgodności danych przez sieć
+kategoria: Meldunek i dowód
+dzial: Dane z rejestrów
+wersja: Dz.U. 2026 poz. 1381
+kiedy: Gdy firma ma interes w tym, by sprawdzać, czy dane klientów zgadzają się z rejestrem.
+gdzie: Minister właściwy do spraw informatyzacji
+strona: https://eli.gov.pl/eli/DU/2026/1381/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1381/text.pdf#8-9
+akt: wzorów wniosków o udostępnienie danych z rejestru mieszkańców i rejestru PESEL
+kotwica: EL/WUDT/2
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Rejestr odpowiada tylko, czy dane się zgadzają.
+przygotuj: opis działalności; zakres danych; dane osoby od spraw technicznych
+==

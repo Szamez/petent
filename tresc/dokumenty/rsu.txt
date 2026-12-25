@@ -1,0 +1,13 @@
+nazwa: RSU
+krotko: Umorzenie zaległych składek
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: wzór z zus.pl
+kiedy: Gdy nie masz żadnej możliwości spłaty.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zus-rsu
+link: Pobierz plik\s*"\s*Wniosek\ RSU
+sposob: zw
+zsieci: 1
+przygotuj: decyzja lub informacja o zadłużeniu; oświadczenie o sytuacji; dowody
+==

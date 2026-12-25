@@ -1,0 +1,14 @@
+nazwa: Skład podatkowy
+krotko: Zezwolenie na prowadzenie składu podatkowego
+kategoria: Podatki
+dzial: VAT i akcyza
+wersja: wzór z podatki.gov.pl
+kiedy: Gdy firma chce produkować lub przechowywać wyroby akcyzowe bez zapłaconej akcyzy.
+gdzie: Urząd skarbowy właściwy w sprawach akcyzy, najłatwiej przez puesc.gov.pl
+strona: https://www.podatki.gov.pl/akcyza/wnioski-akcyzowe
+link: media/[^ ]*wniosek-o-wydanie-zezwolenia-na-prowadzenie-sk
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dane firmy; plan składu; zabezpieczenie akcyzowe
+==

@@ -1,0 +1,14 @@
+nazwa: EMRG-1
+krotko: Potwierdzenie prawa do emerytury za granicą, wersja włoska
+kategoria: ZUS i świadczenia
+dzial: Wypłata i zmiana danych
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz we Włoszech i dostajesz polską emeryturę lub rentę.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/emrg-5
+link: Pobierz plik\s*"\s*EMRG\-1
+sposob: zw
+zsieci: 1
+uwaga: Jeśli mieszkasz w innym kraju, weź wersję w jego języku ze strony ZUS.
+przygotuj: dokument tożsamości
+==

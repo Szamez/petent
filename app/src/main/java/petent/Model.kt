@@ -20,6 +20,8 @@ val JSON = Json { ignoreUnknownKeys = true; coerceInputValues = true }
     val g: Float? = null, val prz: Float? = null, val dol: Boolean = false, val gx: Float? = null, val yb: Float? = null, val kr: Boolean = false,
     /** male: bez zamiany na wielkie litery. licz: kwota, którą aplikacja wylicza z innych rubryk. */
     val male: Boolean = false, val licz: Licz? = null,
+    /** Ile wykropkowanych linii ma to miejsce. Każdy wiersz wpisu staje wtedy na swojej linii. */
+    val ln: Int = 0,
 )
 /** Suma iloczynów s podzielona przez sumę iloczynów p. Czynnik to liczba, id rubryki albo warunek „id=wartość” (1 lub 0). sl: kwota z tej rubryki słownie. */
 @Serializable data class Licz(val s: List<List<String>> = emptyList(), val p: List<List<String>> = emptyList(), val sl: String = "")
@@ -30,6 +32,8 @@ val JSON = Json { ignoreUnknownKeys = true; coerceInputValues = true }
     val waznyOd: String = "", val waznyDo: String = "", val nastepca: String = "", val nieaktualny: String = "", val kreskuj: Boolean = false,
     val plik: String = "", val wydawca: String = "", val razem: List<String> = emptyList(),
     val strony: List<Strona>, val pola: List<Pole>,
+    /** Po czym poznać odnośnik do druku na stronie urzędu. Tylko dla druków, które sprawdza też telefon. */
+    val link: String = "",
 ) {
     /** Wzór Petenta dla drugiej strony (klienta, szefa, najemcy), a nie dla urzędu. */
     fun prywatny() = wydawca.startsWith("Petent") && kategoria in listOf("Firma", "Praca", "Umowy", "Zakupy i długi")
@@ -37,8 +41,12 @@ val JSON = Json { ignoreUnknownKeys = true; coerceInputValues = true }
 @Serializable data class DokInfo(
     val id: String, val nazwa: String, val krotko: String, val kategoria: String, val skrot: String = "", val tryb: String = "druk", val waznyOd: String = "",
     val waznyDo: String = "", val nastepca: String = "", val nieaktualny: String = "", val sprawdzono: String = "",
+    /** dzial: grupa w dużej kategorii. zSieci: obrazy stron nie siedzą w APK, telefon pobiera je przy pierwszym otwarciu. */
+    val dzial: String = "", val zSieci: Boolean = false, val link: Boolean = false,
 )
-@Serializable data class Indeks(val format: Int = 1, val sprawdzono: String = "", val dokumenty: List<DokInfo> = emptyList(), val pliki: Map<String, Plik> = emptyMap())
+@Serializable data class Indeks(val format: Int = 1, val sprawdzono: String = "", val dokumenty: List<DokInfo> = emptyList(), val pliki: Map<String, Plik> = emptyMap()) {
+    val zSieci: Set<String> by lazy { dokumenty.filter { it.zSieci }.map { it.id }.toSet() }
+}
 /** W JSON zapisane jako [suma, rozmiar]. */
 @Serializable(with = PlikSer::class) data class Plik(val suma: String, val rozmiar: Long)
 
@@ -54,7 +62,7 @@ object PlikSer : KSerializer<Plik> {
 @Serializable data class Mobywatel(val gdzie: String = "", val opis: String = "")
 @Serializable data class Sprawa(
     val id: String, val nazwa: String, val kategoria: String, val popularna: Boolean = false, val urzad: String = "", val kto: String = "",
-    val kroki: List<String> = emptyList(), val przygotuj: List<String> = emptyList(), val dokumenty: List<String> = emptyList(), val koszt: String = "", val czas: String = "", val termin: String = "",
+    val przed: List<String> = emptyList(), val kroki: List<String> = emptyList(), val po: List<String> = emptyList(), val problem: List<String> = emptyList(), val przygotuj: List<String> = emptyList(), val dokumenty: List<String> = emptyList(), val koszt: String = "", val czas: String = "", val termin: String = "",
     val gdzie: String = "", val online: String = "", val onlineOpis: String = "", val osobiscie: String = "", val uwaga: String = "",
     val email: Mail? = null, val mobywatel: Mobywatel? = null, val zrodlo: String = "", val wydawca: String = "", val nieaktualna: String = "", val sprawdzono: String = "",
 )

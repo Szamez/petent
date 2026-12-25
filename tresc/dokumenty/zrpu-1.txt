@@ -1,0 +1,13 @@
+nazwa: ZRPU-1
+krotko: Pozostali podatnicy do RPU-1
+kategoria: Podatki
+dzial: Gmina: nieruchomości, grunty i lasy
+wersja: ZRPU-1(1)
+kiedy: Razem z RPU-1, gdy grunt ma kilku podatników.
+gdzie: Urząd gminy lub miasta, w którym leży nieruchomość
+strona: https://www.podatki.gov.pl/podatki-lokalne/formularze
+link: media/[^ ]*zrpu-1[-_]
+sposob: num
+zsieci: 1
+przygotuj: dane pozostałych osób
+==

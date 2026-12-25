@@ -1,0 +1,14 @@
+nazwa: ZAS-2
+krotko: Zaświadczenie o ciąży
+kategoria: ZUS i świadczenia
+dzial: Zasiłki
+wersja: wzór z zus.pl
+kiedy: Do zasiłku, gdy trzeba potwierdzić ciążę lub przewidywaną datę porodu.
+gdzie: Oddajesz pracodawcy albo w placówce ZUS, zależnie od tego, kto wypłaca zasiłek.
+strona: https://www.zus.pl/-/zaswiadczenie-zas-2-1
+link: Pobierz plik\s*"\s*Zaświadczenie\ ZAS\-2
+sposob: zw
+zsieci: 1
+uwaga: Wystawia je lekarz na prośbę pacjentki.
+przygotuj: dowód osobisty
+==

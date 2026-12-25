@@ -1,0 +1,17 @@
+nazwa: Mapa zasadnicza i dane z powiatu (P)
+krotko: Mapa do projektu, warunków zabudowy lub własnych potrzeb
+kategoria: Dom i budowa
+dzial: Mapy i geodezja
+wersja: Dz.U. 2026 poz. 1068
+kiedy: Gdy potrzebujesz mapy zasadniczej, mapy ewidencyjnej lub danych o działkach.
+gdzie: Starostwo, wydział geodezji, albo geoportal powiatu
+strona: https://eli.gov.pl/eli/DU/2026/1068/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/1068/text.pdf#12-19
+akt: wzorów wniosków o udostępnienie materiałów państwowego zasobu geodezyjnego
+kotwica: powiatowegozasobugeodezyjnegoikartograficznegopolewypełniaa
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Wypełnij stronę P i tylko ten formularz szczegółowy, który dotyczy Twojej mapy.
+przygotuj: numer działki i obręb; skala mapy; cel
+==

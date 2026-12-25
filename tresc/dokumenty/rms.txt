@@ -1,0 +1,78 @@
+nazwa: RMS
+krotko: Dopłata składek marynarza za lata 2021-2025
+kategoria: ZUS i świadczenia
+dzial: Konto i pełnomocnictwa
+wersja: wzór z zus.pl
+kiedy: Gdy jesteś marynarzem i chcesz opłacić składki emerytalne i rentowe za wybrane miesiące od 1 stycznia 2021 do 31 grudnia 2025.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-rms
+link: Pobierz plik\s*"\s*Wniosek\ RMS
+sposob: zw
+zsieci: 1
+przygotuj: lista miesięcy; zaświadczenie o statusie marynarza z urzędu morskiego
+==
+2:0 | 2021: cały rok | Zaznacz, jeśli chcesz opłacić składki za cały 2021 rok. | | ptak
+2:1 | 2021: styczeń | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:2 | 2021: luty | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:3 | 2021: marzec | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:4 | 2021: kwiecień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:5 | 2021: maj | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:6 | 2021: czerwiec | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:7 | 2021: lipiec | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:8 | 2021: sierpień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:9 | 2021: wrzesień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:10 | 2021: październik | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:11 | 2021: listopad | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:12 | 2021: grudzień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:13 | 2022: cały rok | Zaznacz, jeśli chcesz opłacić składki za cały 2022 rok. | | ptak
+2:14 | 2022: styczeń | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:15 | 2022: luty | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:16 | 2022: marzec | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:17 | 2022: kwiecień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:18 | 2022: maj | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:19 | 2022: czerwiec | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:20 | 2022: lipiec | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:21 | 2022: sierpień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:22 | 2022: wrzesień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:23 | 2022: październik | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:24 | 2022: listopad | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:25 | 2022: grudzień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:26 | 2023: cały rok | Zaznacz, jeśli chcesz opłacić składki za cały 2023 rok. | | ptak
+2:27 | 2023: styczeń | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:28 | 2023: luty | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:29 | 2023: marzec | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:30 | 2023: kwiecień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:31 | 2023: maj | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:32 | 2023: czerwiec | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:33 | 2023: lipiec | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:34 | 2023: sierpień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:35 | 2023: wrzesień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:36 | 2023: październik | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:37 | 2023: listopad | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:38 | 2023: grudzień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:39 | 2024: cały rok | Zaznacz, jeśli chcesz opłacić składki za cały 2024 rok. | | ptak
+2:40 | 2024: styczeń | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:41 | 2024: luty | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:42 | 2024: marzec | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:43 | 2024: kwiecień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:44 | 2024: maj | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:45 | 2024: czerwiec | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:46 | 2024: lipiec | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:47 | 2024: sierpień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:48 | 2024: wrzesień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:49 | 2024: październik | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:50 | 2024: listopad | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:51 | 2024: grudzień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:52 | 2025: cały rok | Zaznacz, jeśli chcesz opłacić składki za cały 2025 rok. | | ptak
+2:53 | 2025: styczeń | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:54 | 2025: luty | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:55 | 2025: marzec | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:56 | 2025: kwiecień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:57 | 2025: maj | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:58 | 2025: czerwiec | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:59 | 2025: lipiec | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:60 | 2025: sierpień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:61 | 2025: wrzesień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:62 | 2025: październik | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:63 | 2025: listopad | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak
+2:64 | 2025: grudzień | Zaznacz, jeśli chcesz opłacić składki za ten miesiąc. | | ptak

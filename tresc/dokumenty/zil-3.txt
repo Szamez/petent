@@ -1,0 +1,13 @@
+nazwa: ZIL-3
+krotko: Współwłaściciele lasu do IL-1
+kategoria: Podatki
+dzial: Gmina: nieruchomości, grunty i lasy
+wersja: ZIL-3(1)
+kiedy: Razem z IL-1, gdy las ma kilku właścicieli.
+gdzie: Urząd gminy lub miasta, w którym leży nieruchomość
+strona: https://www.podatki.gov.pl/podatki-lokalne/formularze
+link: media/[^ ]*zil3[-_]
+sposob: num
+zsieci: 1
+przygotuj: dane współwłaścicieli
+==

@@ -1,0 +1,13 @@
+nazwa: UM-CAN01
+krotko: Zaświadczenie o ubezpieczeniu do pracy w Kanadzie
+kategoria: ZUS i świadczenia
+dzial: Praca za granicą
+wersja: wzór z zus.pl
+kiedy: Gdy jedziesz do pracy w Kanadzie i dalej płacisz składki w Polsce.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zaswiadczenie-pl-can01
+link: Pobierz plik\s*"\s*Wniosek\ UM\-CAN01
+sposob: zw
+zsieci: 1
+przygotuj: umowa; daty i miejsce pracy
+==

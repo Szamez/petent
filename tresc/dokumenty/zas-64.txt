@@ -1,0 +1,13 @@
+nazwa: ZAS-64
+krotko: Ustalenie okresu zasiłkowego pracownika
+kategoria: Firma
+dzial: ZUS: pracownicy
+wersja: wzór z zus.pl
+kiedy: Gdy nie wiesz, czy pracownik nie wykorzystał już całego okresu zasiłku.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zas-64
+link: Pobierz plik\s*"\s*Wniosek\ ZAS\-64
+sposob: zw
+zsieci: 1
+przygotuj: daty zwolnień; dane pracownika
+==

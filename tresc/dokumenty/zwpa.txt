@@ -1,0 +1,33 @@
+nazwa: ZUS ZWPA
+krotko: Wyrejestrowanie płatnika składek
+kategoria: Firma
+dzial: ZUS: składki i ulgi
+wersja: załącznik do Dz.U. 2026 poz. 518
+kiedy: W ciągu 7 dni, gdy nie masz już za kogo opłacać składek.
+gdzie: ZUS, najłatwiej przez konto eZUS. Papier tylko do 5 osób
+strona: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000518
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2026/518/text.pdf#17-17
+akt: określenia wzorów zgłoszeń do ubezpieczeń społecznych
+kotwica: ZUS ZWPA wzór
+ostrzegaj: 1
+sposob: zw
+linie: zus
+zsieci: 1
+uwaga: Zamykasz jednoosobową firmę? Wystarczy wniosek CEIDG.
+przygotuj: NIP; data końca; kod przyczyny
+==
++ 1 13.78 17.41 2.04 1.59 ptak | Wyrejestrowanie płatnika | Wpisz X, jeśli przestajesz być płatnikiem składek. | | ptak
++ 1 38.55 17.41 2.1 1.59 ptak | Korekta wyrejestrowania | Wpisz X, jeśli poprawiasz wcześniejsze wyrejestrowanie. | | ptak
++ 1 13.78 24.33 20.66 1.59 k=10 nip | NIP | Dane osoby lub firmy, która opłaca składki. Tylko jeśli płatnik ma NIP. | | nip
++ 1 48.88 24.33 28.87 1.59 k=14 regon | REGON | Dane osoby lub firmy, która opłaca składki. Tylko dla firmy. | | regon
++ 1 13.78 26.8 22.72 1.59 k=11 pesel | PESEL | Dane osoby lub firmy, która opłaca składki. | | pesel
++ 1 55.1 26.8 2.04 1.59 tekst | Rodzaj dokumentu | Tylko jeśli ta osoba nie ma numeru PESEL. Wpisz 1, jeśli to dowód osobisty, albo 2, jeśli to paszport. | | tekst
++ 1 59.22 26.8 18.58 1.59 k=9 tekst | Seria i numer dokumentu | Tylko jeśli płatnik nie ma numeru PESEL. | | tekst
++ 1 13.78 29.26 64.02 1.59 k=31 tekst | Nazwa skrócona | Tylko dla firmy: nazwa skrócona z CEIDG lub KRS. | | tekst
++ 1 13.78 31.73 64.02 1.59 k=31 tekst | Nazwisko | Tylko osoba fizyczna. | | tekst
++ 1 13.78 34.19 45.44 1.59 k=22 tekst | Imię pierwsze | Tylko osoba fizyczna. | | tekst
++ 1 61.27 34.19 16.53 1.59 k=8 data | Data urodzenia | Dzień, miesiąc, rok. | | data
++ 1 13.75 37.9 6.22 1.59 k=3 tekst | Kod przyczyny | Trzy cyfry z tabeli ZUS, np. 111 to zakończenie działalności. | | tekst
++ 1 34.44 37.9 16.55 1.59 k=8 data | Data wyrejestrowania | Pierwszy dzień, w którym nie jesteś już płatnikiem. | | data
++ 1 13.78 41.64 16.55 1.59 k=8 data | Data wypełnienia | Dzień, w którym podpisujesz dokument. | | data
++ 1 15.55 52.63 34 5.5 podpis | Podpis płatnika | Podpisz długopisem po wydrukowaniu. | długopis | podpis

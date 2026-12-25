@@ -1,0 +1,17 @@
+nazwa: ZAW-NR
+krotko: Przelew na konto spoza białej listy
+kategoria: Podatki
+dzial: VAT i akcyza
+wersja: Dz.U. 2020 poz. 1188
+kiedy: W ciągu 7 dni od przelewu powyżej 15 000 zł na konto, którego nie ma na białej liście VAT.
+gdzie: Urząd skarbowy
+strona: https://eli.gov.pl/eli/DU/2020/1188/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2020/1188/text.pdf#2-3
+akt: zawiadomienia o zapłacie należności na rachunek inny niż zawarty na dzień
+kotwica: zawnrzawiadom
+sposob: num
+zsieci: 1
+uwaga: Dzięki zawiadomieniu wydatek zostaje kosztem i nie odpowiadasz za VAT sprzedawcy.
+przygotuj: numer faktury; data i kwota przelewu; numer konta sprzedawcy
+razem: vat-r
+==

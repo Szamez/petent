@@ -1,0 +1,16 @@
+nazwa: Certyfikat F-gazowy dla firmy
+krotko: Dla firm od klimatyzacji, chłodnictwa i gaśnic
+kategoria: Firma
+dzial: Zezwolenia i wpisy
+wersja: Dz.U. 2017 poz. 2421
+kiedy: Zanim firma zacznie montować lub serwisować klimatyzacje, pompy ciepła lub instalacje gaśnicze z F-gazami.
+gdzie: Jednostka certyfikująca, np. Urząd Dozoru Technicznego
+strona: https://eli.gov.pl/eli/DU/2017/2421/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2017/2421/text.pdf#3-4
+akt: wzoru wniosku o wydanie certyfikatu dla przedsiębiorców
+kotwica: WNIOSEK O WYDANIE CERTYFIKATU
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: NIP; dane firmy; certyfikaty pracowników; procedury
+==

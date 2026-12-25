@@ -1,0 +1,17 @@
+nazwa: Wiza w celu repatriacji
+krotko: Wniosek osoby polskiego pochodzenia o przyjazd na stałe
+kategoria: Meldunek i dowód
+dzial: Karta Polaka i repatriacja
+wersja: Dz.U. 2017 poz. 994
+kiedy: Gdy mieszkasz na Wschodzie, masz polskie pochodzenie i chcesz osiedlić się w Polsce.
+gdzie: Konsul Rzeczypospolitej Polskiej
+strona: https://eli.gov.pl/eli/DU/2017/994/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2017/994/text.pdf#2-13
+akt: wzoru formularza wniosku o wydanie wizy krajowej w celu repatriacji
+kotwica: wizykrajowejwcelurepatriacjiзаявкана
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Formularz jest bezpłatny. Po przyjeździe z taką wizą dostajesz polskie obywatelstwo z mocy ustawy.
+przygotuj: dokument tożsamości; dokumenty o polskim pochodzeniu; akty stanu cywilnego; zdjęcia 35 × 45 mm
+==

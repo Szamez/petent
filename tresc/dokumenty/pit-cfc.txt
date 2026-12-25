@@ -1,0 +1,13 @@
+nazwa: PIT-CFC
+krotko: Dochody z zagranicznej spółki kontrolowanej
+kategoria: Podatki
+dzial: PIT: inne zeznania i wnioski
+wersja: PIT-CFC(5)
+kiedy: Do końca dziewiątego miesiąca po zakończeniu roku podatkowego.
+gdzie: Urząd skarbowy właściwy dla Twojego miejsca zamieszkania albo przez internet na podatki.gov.pl
+strona: https://www.podatki.gov.pl/podatki-firmowe/pit/formularze-pit/
+link: media/[^ ]*pit-cfc[-_]
+sposob: num
+zsieci: 1
+przygotuj: sprawozdania zagranicznej spółki; Twój udział
+==

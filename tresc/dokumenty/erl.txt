@@ -1,0 +1,13 @@
+nazwa: ERL
+krotko: Legitymacja emeryta-rencisty
+kategoria: ZUS i świadczenia
+dzial: Dodatki i legitymacje
+wersja: wzór z zus.pl
+kiedy: Gdy legitymacja się zniszczyła, zgubiłeś ją, zmieniły się Twoje dane albo masz tylko mLegitymację i chcesz plastikową.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-erl
+link: Pobierz plik\s*"\s*Wniosek\ ERL
+sposob: zw
+zsieci: 1
+przygotuj: numer świadczenia
+==

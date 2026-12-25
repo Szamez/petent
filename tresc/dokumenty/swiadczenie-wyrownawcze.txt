@@ -1,0 +1,18 @@
+nazwa: Świadczenie wyrównawcze dla energetyki
+krotko: Wniosek firmy, która sprzedaje energię lub ciepło
+kategoria: ZUS i świadczenia
+dzial: Pomoc państwa
+wersja: Dz.U. 2024 poz. 382
+kiedy: Gdy firmie energetycznej przysługuje wyrównanie na podstawie ustawy.
+gdzie: Podmiot wskazany w ustawie
+strona: https://eli.gov.pl/eli/DU/2024/382/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2024/382/text.pdf#2-6
+akt: wzoru wniosku o wypłatę świadczenia wyrównawczego
+kotwica: WNIOSEK
+sposob: zw
+zsieci: 1
+linie: etykiety
+obrot: 180
+uwaga: Druk wyłącznie dla przedsiębiorstw energetycznych.
+przygotuj: dane instalacji; ilość energii; obliczenie kwoty
+==

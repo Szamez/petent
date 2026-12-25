@@ -1,0 +1,14 @@
+nazwa: ENS
+krotko: Niewypłacone świadczenia po zmarłym
+kategoria: ZUS i świadczenia
+dzial: Wypłata i zmiana danych
+wersja: wzór z zus.pl
+kiedy: Gdy zmarły nie zdążył dostać emerytury, renty lub wyrównania.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/wniosek-zus-rp-18
+link: Pobierz plik\s*"\s*Wniosek\ ENS
+sposob: zw
+zsieci: 1
+uwaga: Prawo wygasa po 12 miesiącach od dnia śmierci, chyba że wcześniej złożysz wniosek.
+przygotuj: akt zgonu; dokument pokrewieństwa; numer konta
+==

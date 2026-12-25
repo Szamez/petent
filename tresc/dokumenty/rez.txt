@@ -1,0 +1,13 @@
+nazwa: REZ
+krotko: Odblokowanie konta lub wstrzymanie egzekucji
+kategoria: ZUS i świadczenia
+dzial: Długi wobec ZUS
+wersja: wzór z zus.pl
+kiedy: Gdy ZUS prowadzi egzekucję i zajął Ci konto albo pensję.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/zus-rez
+link: Pobierz plik\s*"\s*Wniosek\ REZ
+sposob: zw
+zsieci: 1
+przygotuj: numer tytułu wykonawczego; dowody trudnej sytuacji
+==

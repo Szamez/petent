@@ -1,0 +1,16 @@
+nazwa: VAT-11
+krotko: Sprzedaż nowego auta do innego kraju Unii
+kategoria: Podatki
+dzial: VAT i akcyza
+wersja: Dz.U. 2025 poz. 231
+kiedy: Gdy jako osoba bez VAT sprzedajesz nowy pojazd do Unii i chcesz odzyskać podatek.
+gdzie: Urząd skarbowy
+strona: https://eli.gov.pl/eli/DU/2025/231/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2025/231/text.pdf#3
+akt: transakcji wewnątrzwspólnotowych w zakresie nowych środków transportu
+kotwica: tkigovplvat11
+sposob: num
+zsieci: 1
+przygotuj: faktura zakupu i sprzedaży; dane kupującego; data dostawy
+razem: vat-10
+==

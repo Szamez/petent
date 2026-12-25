@@ -1,0 +1,14 @@
+nazwa: PL-MK 9
+krotko: Macedońska emerytura lub renta dla mieszkańca Polski
+kategoria: ZUS i świadczenia
+dzial: Emerytury i renty z zagranicy
+wersja: wzór z zus.pl
+kiedy: Gdy mieszkasz w Polsce i pracowałeś w Macedonii Północnej.
+gdzie: Dowolna placówka ZUS albo poczta.
+strona: https://www.zus.pl/wzory-formularzy/umowy-miedzynarodowe-i-ue/macedonia/-/asset_publisher/fzqSHIjNBFVw/content/wniosek-pl-mk-9
+link: Pobierz plik\s*"\s*Wniosek\ PL\-MK\ 9
+sposob: zw
+zsieci: 1
+linie: etykiety
+przygotuj: dokumenty o pracy; numer ubezpieczenia
+==

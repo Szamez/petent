@@ -161,7 +161,9 @@ fun opisWartosci(p: Pole, w: String): String = when {
 
 /** Strona formularza: przybliżanie dwoma palcami, przesuwanie, dotknięcie rubryki. */
 @Composable private fun Kartka(m: Magazyn, d: Dokument, ix: Indeks, nr: Int, w: Map<String, String>, foto: Bitmap?, wybrane: Pole?, mod: Modifier, klik: (Pole?) -> Unit) {
-    val s = d.strony[nr]; val obraz by produceState<Pair<Int, Bitmap>?>(null, nr) { value = withContext(Dispatchers.IO) { try { nr to m.dane.obraz(s.plik, ix) } catch (_: Exception) { null } } }
+    val s = d.strony[nr]; var proba by remember { mutableIntStateOf(0) }; var brak by remember { mutableStateOf(false) }
+    val obraz by produceState<Pair<Int, Bitmap>?>(null, nr, proba) { value = withContext(Dispatchers.IO) { try { nr to m.dane.obraz(s.plik, ix) } catch (_: Exception) { null } }; brak = value == null }
+    LaunchedEffect(d.id, proba) { withContext(Dispatchers.IO) { try { m.dane.pobierzStrony(d, ix) } catch (_: Exception) { } } }
     var skala by remember(nr) { mutableFloatStateOf(1f) }; var ox by remember(nr) { mutableFloatStateOf(0f) }; var oy by remember(nr) { mutableFloatStateOf(0f) }
     BoxWithConstraints(mod.fillMaxSize().clipToBounds().background(MaterialTheme.colorScheme.surfaceVariant)) {
         val W = constraints.maxWidth.toFloat(); val okno = constraints.maxHeight.toFloat(); val H = W * s.h / s.w
@@ -174,7 +176,9 @@ fun opisWartosci(p: Pole, w: String): String = when {
             animate(0f, 1f) { t, _ -> skala = z0 + (z1 - z0) * t; ox = x0 + (x1 - x0) * t; oy = y0 + (y1 - y0) * t }
         }
         val b = obraz?.takeIf { it.first == nr }?.second
-        if (b == null) Box(Modifier.fillMaxSize(), Alignment.Center) { CircularProgressIndicator() }
+        if (b == null) Box(Modifier.fillMaxSize().padding(24.dp), Alignment.Center) {
+            if (brak) Uwaga("Ten druk pobiera się przy pierwszym otwarciu. Połącz się z internetem i spróbuj jeszcze raz.", true, "Spróbuj jeszcze raz") { brak = false; proba++ } else CircularProgressIndicator()
+        }
         else {
             val ib = remember(b) { b.asImageBitmap() }; val tu = remember(d, nr) { d.pola.filter { it.s == nr } }; val zolty = Color(0xFFFFCE3A); val niebieski = Color(0xFF1E3A8A); val czerwony = Color(0xFFB3261E)
             Canvas(Modifier.fillMaxSize().semantics { contentDescription = t("Strona {0} formularza {1}. Rubryki przeczytasz i wypełnisz na liście rubryk.", "${nr + 1}", t(d.nazwa)) }

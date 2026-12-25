@@ -1,0 +1,17 @@
+nazwa: VAT-12
+krotko: Miesięczny ryczałt VAT taksówkarza
+kategoria: Podatki
+dzial: VAT i akcyza
+wersja: Dz.U. 2018 poz. 837
+kiedy: Do 25. dnia miesiąca za poprzedni miesiąc.
+gdzie: Urząd skarbowy lub e-Urząd Skarbowy
+strona: https://eli.gov.pl/eli/DU/2018/837/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2018/837/text.pdf#2
+akt: skróconej deklaracji dla podatku od towarów i usług w zakresie usług taksówek
+kotwica: ymfgovplvat12
+sposob: num
+zsieci: 1
+uwaga: Tylko dla taksówkarzy, którzy wybrali ryczałt.
+przygotuj: przychód z kursów w miesiącu
+razem: vat-r
+==

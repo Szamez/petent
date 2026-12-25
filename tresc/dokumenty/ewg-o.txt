@@ -1,0 +1,14 @@
+nazwa: EWG-O
+krotko: Zgoda małżonka na wskazanie osoby spoza rodziny
+kategoria: ZUS i świadczenia
+dzial: Wypłata i zmiana danych
+wersja: wzór z zus.pl
+kiedy: Razem z EWG-W, gdy wypłatę gwarantowaną ma dostać ktoś spoza rodziny.
+gdzie: Dowolna placówka ZUS, poczta albo konto eZUS na zus.pl
+strona: https://www.zus.pl/-/oswiadczenie-wspolmalzonka-o-wyrazeniu-zgody-na-wskazanie-osoby-uposazon-1
+link: Pobierz plik\s*"\s*Oświadczenie\ EWG\-O
+sposob: zw
+zsieci: 1
+uwaga: Podpisuje je małżonek.
+przygotuj: dane małżonka
+==

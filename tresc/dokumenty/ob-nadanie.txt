@@ -1,0 +1,17 @@
+nazwa: Nadanie obywatelstwa przez Prezydenta
+krotko: Prośba do Prezydenta o polskie obywatelstwo
+kategoria: Meldunek i dowód
+dzial: Obywatelstwo polskie
+wersja: Dz.U. 2012 poz. 927
+kiedy: Gdy nie spełniasz warunków uznania za obywatela, a chcesz dostać polskie obywatelstwo.
+gdzie: Urząd wojewódzki, a za granicą konsul. Wniosek trafia do Prezydenta
+strona: https://eli.gov.pl/eli/DU/2012/927/ogl
+wzor: https://api.sejm.gov.pl/eli/acts/DU/2012/927/text.pdf#3-16
+akt: wymogów dotyczących fotografii dołączanej do wniosku oraz wzorów aktu nadania obywatelstwa polskiego
+kotwica: Miejsce na wklejenie fotografii
+sposob: zw
+zsieci: 1
+linie: etykiety
+uwaga: Prezydent nie musi uzasadniać odmowy i nie ma terminu na decyzję. Gdy pytanie Cię nie dotyczy, wpisz „NIE DOTYCZY”.
+przygotuj: dokument tożsamości; karta pobytu; akty stanu cywilnego; zdjęcie; dokumenty o dochodach i osiągnięciach
+==
