@@ -1,6 +1,7 @@
 """Tłumaczenia: z krótkiego słownika zdań (tresc/jezyki.txt) składa pełne teksty dla aplikacji w dane/jezyki/*.json.
 Czego nie ma w słowniku, to aplikacja pokazuje po polsku. Liczby w słowniku zastępuje „#”, a daty „@”."""
 import json, re, sys
+from itertools import cycle
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent; D = R/"dane"; JEZYKI = ("en", "de", "uk", "ru")
 ZDANIA = re.compile(r'(?<=[.!?…”]) (?=[A-ZĄĆĘŁŃÓŚŹŻ„])'); LICZBA = re.compile(r"\d+(?:[.,]\d+)*")
@@ -17,10 +18,10 @@ def jedno(z, j):
     n = LICZBA.findall(z); k = LICZBA.sub("#", z)
     for a, b in ((k, ""), (k[:-1], ".") if k.endswith(".") else (k+".", None)):
         if a in S:
-            t = S[a][j]; t = t.rstrip(".") if b is None else t.rstrip(".")+b if b else t; i = iter(n); return re.sub("#", lambda _: next(i, ""), t)
+            t = S[a][j]; t = t.rstrip(".") if b is None else t.rstrip(".")+b if b else t; i = cycle(n or [""]); return re.sub("#", lambda _: next(i, ""), t)
     duza = z[:1].isupper(); y = LICZBA.sub("#", (z[:1].lower() if duza else z[:1].upper())+z[1:]); y = y if y in S else y.rstrip(".")      # to samo zaczęte małą albo wielką literą
     if y in S and y != k.rstrip("."):
-        i = iter(n); x = re.sub("#", lambda _: next(i, ""), S[y][j].rstrip(".")); x = (x[:1].upper() if duza else x[:1] if j == 1 else x[:1].lower())+x[1:]      # niemieckie rzeczowniki zostają wielką
+        i = cycle(n or [""]); x = re.sub("#", lambda _: next(i, ""), S[y][j].rstrip(".")); x = (x[:1].upper() if duza else x[:1] if j == 1 else x[:1].lower())+x[1:]      # niemieckie rzeczowniki zostają wielką
         return x+("." if z.endswith(".") else "")
     if not male(z): return z
     m = PRZED.match(z)
@@ -57,11 +58,11 @@ def teksty():
 def zbuduj():
     (D/"jezyki").mkdir(exist_ok=True); T = [t for t in dict.fromkeys(teksty()) if t and male(t)]; brak = []
     for j, n in enumerate(JEZYKI):
-        w = {k: v[j] for k, v in S.items()}
+        w = {k: v[j] for k, v in S.items() if v[j].count("#") == k.count("#")}      # przykład powtórzony w nawiasie ma dwa razy więcej liczb, telefon dostaje go gotowego
         for t in T:
             x = przeloz(t, j)
             if x is None: brak += [t] if j == 0 else []
-            elif LICZBA.sub("#", t) not in S: w[t] = x
+            elif LICZBA.sub("#", t) not in w: w[t] = x
         s = json.dumps(dict(sorted(w.items())), ensure_ascii=False, separators=(",", ":")); f = D/"jezyki"/f"{n}.json"
         if not f.exists() or f.read_text() != s: f.write_text(s)
     return brak
