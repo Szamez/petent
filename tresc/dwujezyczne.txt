@@ -1,0 +1,1718 @@
+# Nazwy rubryk z druków dwujęzycznych: „tekst z druku → sama polska część”. Używa tego automat/etykiety.py.
+% % Day/Dzień Month/Miesiąc Year/Rok Pani/Pana Udział / / udział partnera/ki → Dzień Miesiąc Rok Pani/Pana Udział / udział partnera/ki
+% 1 What you gave away or sold for less than its value Your share (e.g. money,… → Co zostało darowane lub sprzedane poniżej wartości, Twój udział
+% 1 What you gave away or sold for less than its value Your share Partner’s… → Co zostało darowane lub sprzedane poniżej wartości, udział Twój i partnera
+% Jeżeli potrzebuje Pani/Pan więcej miejsca, proszę dołączyć Your share… → Jeżeli potrzebuje Pani/Pan więcej miejsca, proszę dołączyć
+% Lent by you Lent by % Udzielona przez your partner → Udzielona przez
+% Lent by you Udzielona przez → Udzielona przez
+% Pan partner/ka Your share Pani/Pana → Pan Pani/Pana
+% Pan partner/ka Your share Partner’s share % Pani/Pana Udział → Pan % Pani/Pana Udział
+% Wysokość aktualnej Currency Lent by you Lent by % inwestycji Waluta Udzielona… → Wysokość aktualnej % inwestycji Waluta Udzielona…
+% Wysokość aktualnej Currency Lent by you inwestycji Waluta Udzielona przez → Wysokość aktualnej inwestycji Waluta Udzielona przez
+% Your share AND Pani/Pana ORAZ → Pani/Pana ORAZ
+% Your share If you need more space, attach a separate sheet with details.… → Twój udział. Jeśli brakuje miejsca, dołącz oddzielną kartkę
+% Your share Pani/Pana → Pani/Pana
+% Your share Pani/Pana Country (if share is NOT Number of shares or other → Pani/Pana
+% Your share Partner’s share % Pani/Pana Udział → Pani/Pana Udział
+% Your share Partner’s share % Pani/Pana Udział Country (if share is NOT Number… → Pani/Pana Udział
+% Your share Partner’s share AND Pani/Pana % Udział ORAZ → Pani/Pana % Udział ORAZ
+% Your share Partner’s share If you need more space, attach a separate sheet… → Udział Twój i partnera. Jeśli brakuje miejsca, dołącz oddzielną kartkę
+% partnera/ki → Partnera/ki
+% udział → Udział
+% which you live. Your share NIE podawać w tym miejscu pojazdu, łodzi,… → NIE podawać w tym miejscu pojazdu, łodzi,…
+% which you live. Your share Partner’s share % NIE podawać w tym miejscu… → NIE podawać w tym miejscu…
+( ) /Data urodzenia (lub koreański Numer Rejestracyjny Zamieszkania) → ( ) Data urodzenia (lub koreański Numer Rejestracyjny Zamieszkania)
+( ) Area code Numer kierunkowy → Numer kierunkowy
+(BIC/SWIFT)/Kod identyfikacyjny banku (BIC/SWIFT) → Kod identyfikacyjny banku (BIC/SWIFT)
+(IBAN)(4)/ Numer rachunku bankowego (IBAN) → Numer rachunku bankowego (IBAN)
+(IBAN)/ Numer rachunku bankowego (IBAN) → Numer rachunku bankowego (IBAN)
+(Tag / Monat / Jahr) → Dzień / miesiąc / rok
+(Tag / Monat / Jahr) (dzień / miesiąc / rok) → (dzień / miesiąc / rok)
+- Data urodzenia – / Dane osoby zmarłej → Data urodzenia / Dane osoby zmarłej
+.., dn. / дата → Dn.
+.., дата / dn. → Dn.
+.kg, BMI → Kg, BMI
+/ * Numer konta / → Numer konta
+/ / Nazwisko /Imiona /Ostatnie Data urodzenia i imiona lub koreański Numer… → Nazwisko Imiona Ostatnie Data urodzenia i imiona lub koreański Numer…
+/ / Ostatni adres zamieszkania na Ukrainie → Ostatni adres zamieszkania na Ukrainie
+/ 0 = nie panuje nad oddawaniem moczu lub jest cewnikowany i przez to… → 0 = nie panuje nad oddawaniem moczu lub jest cewnikowany i przez to…
+/ Adres → Adres
+/ Adres e-mail → Adres e-mail
+/ Adres firmy → Adres firmy
+/ Adres zamieszkania w Polsce → Adres zamieszkania w Polsce
+/ Adres, / na który przekazywane będą Państwo czeki → Adres, / na który przekazywane będą Państwo czeki
+/ Ciśnienie tętnicze → Ciśnienie tętnicze
+/ Data → Data
+/ Data początkowa uprawnień do emerytury → Data początkowa uprawnień do emerytury
+/ Diagnoza → Diagnoza
+/ Imiona /Ostatnie → Imiona Ostatnie
+/ Imiona /Ostatnie – / Adres → Imiona Ostatnie / Adres
+/ Imiona /Ostatnie – / Podpis → Imiona Ostatnie / Podpis
+/ Imiona /Ostatnie – / Stopień pokrewieństwa z osobą ubezpieczoną → Imiona Ostatnie / Stopień pokrewieństwa z osobą ubezpieczoną
+/ Imię i nazwisko lekarza → Imię i nazwisko lekarza
+/ Inne dokumenty → Inne dokumenty
+/ Inne… → Inne…
+/ Instytucja w miejscu zamieszkania, potwierdzająca dane osobowo-adres → Instytucja w miejscu zamieszkania, potwierdzająca dane osobowo-adres
+/ Koreański Krajowy Numer Emerytalny → Koreański Krajowy Numer Emerytalny
+/ Nazwa czynności → Nazwa czynności
+/ Nazwa firmy → Nazwa firmy
+/ Nazwa szpitala → Nazwa szpitala
+/ Nazwisko i data urodzenia przedstawiciela firmy → Nazwisko i data urodzenia przedstawiciela firmy
+/ Nazwisko i imiona → Nazwisko i imiona
+/ Nerwy czaszkowe badanie orientacyjne : - bez wyraźnych deficytów, - zmiany → Nerwy czaszkowe badanie orientacyjne / bez wyraźnych deficytów, - zmiany
+/ Numer konta → Numer konta
+/ Numer rejestracyjny firmy lub REGON → Numer rejestracyjny firmy lub REGON
+/ Numer skrytki pocztowej / nie jest akceptowany Właściciel konta → Numer skrytki pocztowej / nie jest akceptowany Właściciel konta
+/ Numer telefonu wraz z numerem kierunkowym → Numer telefonu wraz z numerem kierunkowym
+/ Okres → Okres
+/ Okres małżeństwa ( /M /D /R ~ /M /D /R) → Okres małżeństwa ( M D R ~ M D R)
+/ Rok urodzenia – wiek 61 → Rok urodzenia – wiek 61
+/ Serce: – akcja serca miarowa, tony dźwięczne o prawidłowej akcentacji, -… → Serce: – akcja serca miarowa, tony dźwięczne o prawidłowej akcentacji, -…
+/ Tak / Nie → Tak / Nie
+/ Tak / Nie – / Stopień pokrewieństwa z osobą ubezpieczoną → Tak / Nie / Stopień pokrewieństwa z osobą ubezpieczoną
+/ Wynik kwalifikacji → Wynik kwalifikacji
+/ Wyniki → Wyniki
+/ Wypłata bezpośrednia (tylko do banku koreańskiego): 수표 → Wypłata bezpośrednia (tylko do banku koreańskiego)
+/ Właściciel konta → Właściciel konta
+/ e-mail → Adres e-mail
+/ g Adres e-mail → G Adres e-mail
+/ jeśli tak → Jeśli tak
+/ kod banku BIC → Kod banku BIC
+/ na Ukrainie → Na Ukrainie
+/ nie → Nie
+/ tak nein → Tak
+/Adres firmy → Adres firmy
+/Choroba /Uraz /Inna → Choroba Uraz Inna
+/Imiona /Ostatnie → Imiona Ostatnie
+/Imiona /Ostatnie / → Imiona Ostatnie
+/Imiona /Ostatnie – / Adres → Imiona Ostatnie / Adres
+/Imiona /Ostatnie – / Podpis → Imiona Ostatnie / Podpis
+/Kod pocztowy → Kod pocztowy
+/Mężczyzna /Kobieta → Mężczyzna Kobieta
+/Nazwisko → Nazwisko
+/Nazwisko i imiona → Nazwisko i imiona
+/Ostatnie badanie lekarskie → Ostatnie badanie lekarskie
+/Ostatnie badanie lekarskie – / Diagnoza → Ostatnie badanie lekarskie / Diagnoza
+/Ostatnie badanie lekarskie – / Lokalizacja → Ostatnie badanie lekarskie / Lokalizacja
+/Ostatnie badanie lekarskie – / Okres → Ostatnie badanie lekarskie / Okres
+/Pierwsze badanie lekarskie → Pierwsze badanie lekarskie
+/Tak Jeżeli “Tak”, należy podać kwotę otrzymanej rekompensaty odszkodowania → Tak Jeżeli “Tak”, należy podać kwotę otrzymanej rekompensaty odszkodowania
+/miesiąc /dzień /rok / Data → Miesiąc dzień rok
+1. / Spożywanie posiłków 0 = , / 0 = nie jest w stanie samodzielnie jeść, 5 = ,… → 1. / Spożywanie posiłków 0 = / 0 = nie jest w stanie samodzielnie jeść, 5 = ,…
+1. ’ / Imię i Nazwisko → 1. / Imię i Nazwisko
+1. ’ : / Imię i Nazwisko → 1. / Imię i Nazwisko
+1.11 Numer identyfikacyjny w Polsce / Polish Identification Number → 1.11 Numer identyfikacyjny w Polsce
+1.8 Osoba zmarła do dnia śmierci: / Jusqu’ au jour du décès la personne décédée → 1.8 Osoba zmarła do dnia śmierci
+1.9 Numer identyfikacyjny w Polsce / Numărul de identificare din Polonia → 1.9 Numer identyfikacyjny w Polsce
+10 consecutive proposal from → 10 kolejnych lat kalendarzowych od
+10. : - , - : / Obrzęki: - nieobecne, - obecne podać lokalizację → 10. / Obrzęki: - nieobecne, - obecne podać lokalizację
+10. : / Nałogi → 10. / Nałogi
+12.3 Rente aus eigener Versicherung Emerytura z własnego… → Emerytura z własnego…
+1er enfant → Pierwsze dziecko
+1er enfant / Pierwsze dziecko → Pierwsze dziecko
+2.10 – / , / Czy osoba zmarła miała na utrzymaniu niezdolnych do pracy męża/ż → 2.10 / Czy osoba zmarła miała na utrzymaniu niezdolnych do pracy męża/ż
+2.3 Osoba ubezpieczona miała ustalony kapitał początkowy Insured individual had established initial capital → 2.3 Osoba ubezpieczona miała ustalony kapitał początkowy
+2.3 Osoba ubezpieczona miała ustalony kapitał początkowy Insured individual had… → 2.3 Osoba ubezpieczona miała ustalony kapitał początkowy
+20 calendar years immediately preceding the year of filing the application, I… → 20 lat kalendarzowych bezpośrednio przed rokiem zgłoszenia wniosku
+20 lat kalendarzowych poprzedzających bezpośrednio rok zgłoszenia wniosku baza… → 20 lat kalendarzowych poprzedzających bezpośrednio rok zgłoszenia wniosku
+2e enfant → Drugie dziecko
+2e enfant / Drugie dziecko → Drugie dziecko
+3. / : / Płeć K/M → 3. / Płeć K/M
+3. : / Zgłaszane obecnie dolegliwości → 3. / Zgłaszane obecnie dolegliwości
+3.2 – Entschädigungsbehörde / Aktenzeichen → Urząd odszkodowawczy / numer sprawy
+3e enfant → Trzecie dziecko
+3e enfant / Trzecie dziecko → Trzecie dziecko
+4. , : / Dotychczasowe leczenie → 4. / Dotychczasowe leczenie
+4.3 – ( , / 18 ) Stan (odbywanie studiów wyższych, uznany za osobę niepełnos → 4.3 – ( / 18 ) Stan (odbywanie studiów wyższych, uznany za osobę niepełnos
+4.6 Zgłaszałem/am wniosek o ustalenie kapitału początkowego I am filing an application to establish initial capital → 4.6 Zgłaszałem/am wniosek o ustalenie kapitału początkowego
+4.6 Zgłaszałem/am wniosek o ustalenie kapitału początkowego I am filing an application to… → 4.6 Zgłaszałem/am wniosek o ustalenie kapitału początkowego
+4e enfant → Czwarte dziecko
+5. : / Aktualnie stosowane leki → 5. / Aktualnie stosowane leki
+6) wykonywanej wychowywanie dzieci zawodu lub pracy Veuillez od → 6) wykonywanej wychowywanie dzieci zawodu lub pracy od
+6. , / Wykształcenie, zawód wyuczony → 6. / Wykształcenie, zawód wyuczony
+6. , : / Wykształcenie, zawód wyuczony → 6. / Wykształcenie, zawód wyuczony
+6. : / Wypadki wraz z ich odległymi następstwami → 6. / Wypadki wraz z ich odległymi następstwami
+6.5 Numer rachunku bankowego / Bank account number → 6.5 Numer rachunku bankowego
+60세 도달/ Osiągnięcie wieku 60 lat → Osiągnięcie wieku 60 lat
+7. , / Zawód wykonywany → 7. / Zawód wykonywany
+7. , : / Zawód wykonywany → 7. / Zawód wykonywany
+7. / Wchodzenie i schodzenie po schodach 0 = , / 0 = nie jest samodzielny, 5 =… → 7. / Wchodzenie i schodzenie po schodach 0 = / 0 = nie jest samodzielny, 5 =…
+8. : / Przebyte zabiegi operacyjne → 8. / Przebyte zabiegi operacyjne
+9. : - , - , : / Sinica: - nieobecna, - obecna centralna, obwodowa → 9. / Sinica: - nieobecna, - obecna centralna, obwodowa
+9. : / Wywiad rodzinny → 9. / Wywiad rodzinny
+= potrzebuje pomocy przy wykonywaniu czynności osobistych / → = potrzebuje pomocy przy wykonywaniu czynności osobistych
+= potrzebuje pomocy w krojeniu, smarowaniu masłem itp. / → = potrzebuje pomocy w krojeniu, smarowaniu masłem itp.
+= potrzebuje pomocy, ale część czynności może wykonać bez pomocy / → = potrzebuje pomocy, ale część czynności może wykonać bez pomocy
+= przypadkowe zdarzenia bezwiednego oddawania moczu / → = przypadkowe zdarzenia bezwiednego oddawania moczu
+= przypadkowe zdarzenia bezwiednego oddawania stolca / → = przypadkowe zdarzenia bezwiednego oddawania stolca
+= spacery z pomocą jednej osoby >50m / → = spacery z pomocą jednej osoby >50m
+= większa pomoc (w jedną, dwie osoby, fizyczna), może siedzieć / → = większa pomoc (w jedną, dwie osoby, fizyczna), może siedzieć
+A /Nazwisko i imiona → A Nazwisko i imiona
+A : / Adres → A / Adres
+A Business details form (Mod F) → Formularz dotyczący firmy (Mod F)
+A Compensation and damages → Formularz dotyczący odszkodowań
+A M lieu → Miejsce
+A Private Company form (Mod PC) → Formularz dotyczący spółki prywatnej (Mod PC)
+A Private Trust form (Mod PT) → Formularz dotyczący funduszu powierniczego (Mod PT)
+A Real estate details form (Mod R) → Formularz dotyczący nieruchomości (Mod R)
+A) Ort, Kreis, Gebiet → Miejscowość, powiat, region
+A) geboren am (Tag / Monat / Jahr) → Data urodzenia (dzień / miesiąc / rok)
+A) geboren am a) urodzone dnia (Tag / Monat / Jahr) → A) urodzone dnia
+A) geboren am urodzone dnia (Tag / Monat / Jahr) → Urodzone dnia
+A. : - , - : / ocieplenie: - prawidłowe, - nieprawidłowości → A. / ocieplenie: - prawidłowe, - nieprawidłowości
+A. ocieplenie: - prawidłowe, - nieprawidłowości : / → A. ocieplenie: - prawidłowe, - nieprawidłowości
+ASX* code (if known) (jeżeli akcje NIE są notowane notowane na ASX*) papierów… → (jeżeli akcje NIE są notowane notowane na ASX*) papierów…
+AUS140_PL.1011 1 of 19 → Rubryka na stronie 1 z 19
+AUS140_PL.1011 10 of 19 → Rubryka na stronie 10 z 19
+AUS140_PL.1011 11 of 19 → Rubryka na stronie 11 z 19
+AUS140_PL.1011 12 of 19 → Rubryka na stronie 12 z 19
+AUS140_PL.1011 13 of 19 → Rubryka na stronie 13 z 19
+AUS140_PL.1011 14 of 19 → Rubryka na stronie 14 z 19
+AUS140_PL.1011 15 of 19 → Rubryka na stronie 15 z 19
+AUS140_PL.1011 16 of 19 → Rubryka na stronie 16 z 19
+AUS140_PL.1011 17 of 19 → Rubryka na stronie 17 z 19
+AUS140_PL.1011 18 of 19 → Rubryka na stronie 18 z 19
+AUS140_PL.1011 19 of 19 → Rubryka na stronie 19 z 19
+AUS140_PL.1011 2 of 19 → Rubryka na stronie 2 z 19
+AUS140_PL.1011 3 of 19 → Rubryka na stronie 3 z 19
+AUS140_PL.1011 4 of 19 → Rubryka na stronie 4 z 19
+AUS140_PL.1011 5 of 19 → Rubryka na stronie 5 z 19
+AUS140_PL.1011 6 of 19 → Rubryka na stronie 6 z 19
+AUS140_PL.1011 7 of 19 → Rubryka na stronie 7 z 19
+AUS140_PL.1011 8 of 19 → Rubryka na stronie 8 z 19
+AUS140_PL.1011 9 of 19 → Rubryka na stronie 9 z 19
+AUS168PL.1604 1 of 5 → Rubryka na stronie 1 z 5
+AUS168PL.1604 2 of 5 → Rubryka na stronie 2 z 5
+AUS168PL.1604 3 of 5 → Rubryka na stronie 3 z 5
+AUS168PL.1604 4 of 5 → Rubryka na stronie 4 z 5
+AUS168PL.1604 5 of 5 → Rubryka na stronie 5 z 5
+Accident de muncă sau boală profesională → Wypadek przy pracy lub choroba zawodowa
+Accommodation → Zakwaterowanie
+Account balance Saldo konta → Saldo konta
+Account number Numer konta → Numer konta
+Actuellement, possédez-vous une Czy prowadzi Pan(i) obecnie firmę? → Czy prowadzi Pan(i) obecnie firmę?
+Additional Information Informacje dodatkowe 11 → Informacje dodatkowe 11
+Address → Adres
+Address Adres Postal Code Kod pocztowy → Adres Kod pocztowy
+Address of bank → Adres banku
+Address of institution numer sprawy → Numer sprawy
+Address of residence in Australia → Adres zamieszkania w Australii
+Address of residence in United States → Adres zamieszkania w Stanach Zjednoczonych
+Address of residence in the United States → Adres zamieszkania w Stanach Zjednoczonych
+Address/Adres → Adres
+Adres / Adresa → Adres
+Adres do korespondencji (의사 성명) 본인은 한국 → Adres do korespondencji
+Adres instytucji / adresa instituţiei → Adres instytucji
+Adres instytucji/ address of the institution → Adres instytucji
+Adres instytucji/ adresa instituţiei → Adres instytucji
+Adres zamieszkania w Kanadzie/ Current address in Canada → Adres zamieszkania w Kanadzie
+Adres zamieszkania w Mołdawii / Adresa curentă în Moldova → Adres zamieszkania w Mołdawii
+Adres/Address → Adres
+Adresa curentă în Polonia /Adres zamieszkania w Polsce → Adres zamieszkania w Polsce
+Adresa curentă în Polonia/ Adres zamieszkania w Polsce → Adres zamieszkania w Polsce
+Adresa deplină a băncii /Pełny adres banku → Pełny adres banku
+Adresa deplină a băncii/ Pełny adres banku → Pełny adres banku
+Adresa instituţiei /adres instytucji → Adres instytucji
+Adresa instituţiei/ adres instytucji → Adres instytucji
+Adresa/Adres → Adres
+Adresse → Adres
+Adresse ( numéro, rue, appartement ) → Adres (numer, ulica, mieszkanie)
+Adresse Adres → Adres
+Adresse Adres code postal Kod pocztowy → Adres Kod pocztowy
+Adresse au moment du décès Adres w chwili śmierci → Adres w chwili śmierci
+Aktenzeichen → Numer sprawy
+Aktenzeichen Zahlende Stelle → Numer sprawy, instytucja wypłacająca
+Aktualnie stosowane leki: / → Aktualnie stosowane leki
+Allocated annuity → Renta kapitałowa
+Allocated pension → Emerytura kapitałowa
+Als Anlagen sind beigefügt → Załączniki
+Als Anlagen sind beigefügt: Dołączono załączniki → Dołączono załączniki
+Als Anlagen sind beigefügt: Kopie des polnischen Rentenbescheides, mit → Załączniki: kopia polskiej decyzji rentowej
+Amount owing Obciążenie długiem → Obciążenie długiem
+Amount you received for Suma the otrzymana item za dany Currency → Otrzymana za dany
+An award for a period of disability, sick pay from social insurance or rehabilitation… → Świadczenie za okres niezdolności do pracy, zasiłek chorobowy lub świadczenie rehabilitacyjne
+Anexez la această solicitare → Załączam do wniosku
+Anexez la formular → Załączam do formularza
+Angaben zu Kindern Dane dotyczące dzieci → Dane dotyczące dzieci
+Angaben zur Ghetto-Arbeit Dane dotyczące pracy w getcie → Dane dotyczące pracy w getcie
+Angaben zur Person Dane osobowe → Dane osobowe
+Anglais Angielski → Angielski
+Anglais Angielski année → Angielski
+Anglais Angielski décédée? → Angielski
+Anniversaire (à l’exclusion de ceux placés dans les familles de remplacement ou d’accueil), veuillez indiquer → Jeśli dziecko nie ukończyło 18 lat, podaj
+Année → Rok
+Année Mois Jour → Rok Miesiąc Dzień
+Année Mois Jour Rok Miesiąc Dzień → Rok Miesiąc Dzień
+Année mois → Rok miesiąc
+Année mois jour Date de l’examen → Data badania (rok, miesiąc, dzień)
+Année mois jour Signature du médecin Date → Podpis lekarza, data (rok, miesiąc, dzień)
+Anspruch auf die Hinterbliebenenrente erstmalig prawa do renty rodzinnej po raz… → Prawa do renty rodzinnej po raz…
+Any other names you have been known as → Inne używane imiona i nazwiska
+Any other names your partner had → Inne imiona i nazwiska partnera/ki
+Any other names your partner had been known as → Inne imiona i nazwiska używane przez partnera/kę
+Arbeitsentgelt → Wynagrodzenie
+Arbeitsstelle / Arbeitgeber → Miejsce pracy / pracodawca
+Are you (and/or your partner) involved in any type of → Czy Pani/Pan (lub partner/ka) uczestniczy w jakimkolwiek
+Arrival/Przyjazd – Place of arrival or departure/ Miejsce przylotu lub wylotu → Przyjazd / Miejsce przylotu lub wylotu
+Arrival/Przyjazd – Ship or Airline/ Statek lub linia lotnicza → Przyjazd / Statek lub linia lotnicza
+Art der Arbeit → Rodzaj pracy
+Art der Selbständigkeit → Rodzaj działalności na własny rachunek
+Art der Verfolgung → Rodzaj prześladowania
+Art der Verfolgung Rodzaj prześladowania nein / nie → Rodzaj prześladowania nie
+Attach a copy of the latest balance sheet, profit and loss statements, tax… → Dołącz ostatni bilans, rachunek zysków i strat oraz zeznanie podatkowe
+Au Veuillez indiquer toutes les périodes Veuillez rok/miesiąc/dzień… → Rok/miesiąc/dzień…
+Au domicile → W domu
+Aufenthaltsort → Miejsce pobytu
+Aufenthaltsort Miejsce pobytu nein / nie → Miejsce pobytu nie
+Australia to identify individual financial products. → Oznaczenie produktu finansowego w Australii
+Australia) where you → Australia), gdzie
+Autre → Inne
+Autre téléphone Inny numer telefonu → Inny numer telefonu
+Autre téléphone Poste → Inny numer telefonu, numer wewnętrzny
+Autre établissement : (centre de réadaptation, clinique de physiothérapie,… → Inna placówka (ośrodek rehabilitacji, gabinet fizjoterapii)
+Autre établissement : Date approximative → Inna placówka, przybliżona data
+Autres renseignements → Inne informacje
+Avez-vous ou attendez-vous un enfant de la personne Czy ma Pan(i) lub oczekuje… → Czy ma Pan(i) lub oczekuje…
+Avez-vous pris un enfant invalide à votre charge? b) Zaczął(-ęła) Pan(i)… → B) Zaczął(-ęła) Pan(i)…
+Aviez-vous un enfant invalide à votre charge? b) Opiekował(a) się Pan(i)… → B) Opiekował(a) się Pan(i)…
+B /Płeć → B Płeć
+B) Ort, Kreis, Gebiet → Miejscowość, powiat, region
+B) geboren am (Tag / Monat / Jahr) → Data urodzenia (dzień / miesiąc / rok)
+B) 사망장소/Miejsce zgonu → Miejsce zgonu
+B. Tożsamość ustalono na podstawie dowodu osobistego/paszportu seria Identité… → B. Tożsamość ustalono na podstawie dowodu osobistego/paszportu seria
+B. Tożsamość ustalono na podstawie/ Identity document dowodu… → B. Tożsamość ustalono na podstawie dowodu…
+Bank account details → Dane rachunku bankowego
+Bank accounts → Rachunki bankowe
+Basis for from → Podstawa od
+Basis of to → Podstawa do
+Baza medie de contribuţie, în conformitate cu legislaţia din Polonia în timpul… → Średnia podstawa wymiaru składek według prawa polskiego
+Baza medie de contribuţii de asigurări sociale, pentru stabilirea pensiei de… → Średnia podstawa wymiaru składek na ubezpieczenia społeczne
+Be as accurate as possible, even if Arrival/Przyjazd you can only remember the… → Przyjazd
+Beantragt am (Tag / Monat / Jahr) → Data złożenia wniosku (dzień / miesiąc / rok)
+Beantragt am (Tag / Monat / Jahr) – ja / tak → Tak
+Beantragt am Wniosek złożono dnia (Tag / Monat / Jahr) → Wniosek złożono dnia
+Behalf, military service, periods without working, raising children → Praca na własny rachunek, służba wojskowa, okresy bez pracy, wychowywanie dzieci
+Bitte fügen Sie alle vorhandenen Unterlagen bei! Proszę… → Proszę…
+Blade/pale → Blade
+Blade/창백 → Blade
+Boală obişnuită/ ogólnym stanem zdrowia → Ogólnym stanem zdrowia
+Bonds and debentures → Obligacje i skrypty dłużne
+Business details form (Mod F). If the majątku Waluta business owns real estate… → Majątku Waluta
+C /Nazwisko rodowe → C Nazwisko rodowe
+C /Płeć → C Płeć
+C) Avez-vous pris un enfant de moins de 18 ans à votre charge? Zaczął(-ęła)… → Zaczął(-ęła)…
+C) Aviez-vous un enfant de moins de 18 ans à votre charge? Opiekował(a) się… → Opiekował(a) się…
+C) Date of last visit Data ostatniej wizyty Year Month Day Rok Miesiąc Dzień → Data ostatniej wizyty Rok Miesiąc Dzień
+C) Ort, Kreis, Gebiet → Miejscowość, powiat, region
+CAISSE D’ASSURANCE SOCIALE AGRICOLE Nr akt/Dossier n°. → Nr akt
+Cachet Pieczęć → Pieczęć
+Call Centrelink International Services. → Zadzwoń do Centrelink International Services
+Canadian Social Insurance Number Numer ubezpieczenia społecznego w Kan → Numer ubezpieczenia społecznego w Kan
+Canadian Social Insurance Number Numer ubezpieczenia społecznego w Kanadzie → Numer ubezpieczenia społecznego w Kanadzie
+Care by the others? → Czy potrzebna jest opieka innych osób?
+Cash holdings → Gotówka
+Centrelink Customer Reference Number (CRN) → Numer klienta Centrelink (CRN)
+Centrelink Reference Number → Numer Centrelink
+Centrelink Reference Number (if known) → Numer Centrelink (jeśli jest znany)
+Centrelink recognises both opposite-sex and same-sex relationships. This… → Centrelink uznaje związki osób różnej i tej samej płci
+Cet enfant est-il l’enfant biologique ou adoptif de la personne Czy jest to… → Czy jest to…
+Checklist → Lista kontrolna
+Chorowity/unhealthy → Chorowity
+Chorowity/병약 → Chorowity
+City Miasto → Miasto
+Claimed → Złożono wniosek
+Code postal → Kod pocztowy
+Code postal Kod pocztowy → Kod pocztowy
+Codul de identificare (BIC/SWIFT)/Kod identyfikacyjny banku (BIC/SWIFT) → Kod identyfikacyjny banku (BIC/SWIFT)
+Codul personal de asigurare socială (CPAS) – Numărul de înregistrare d → Indywidualny kod ubezpieczenia społecznego w Mołdawii (CPAS)
+Codul personal de asigurare socială (CPAS)- Numărul personal de identificare… → Indywidualny kod ubezpieczenia społecznego w Mołdawii (CPAS)
+Codul personal de asigurare socială społecznego w Mołdawii (CPAS) → Społecznego w Mołdawii (CPAS)
+Collégial Licencjat → Licencjat
+Communauté conjugale jusqu’au jour du décès de mon conjoint → Wspólność małżeńska istniała do śmierci małżonka
+Compagnie d’assurance. Indiquez le nom → Towarzystwo ubezpieczeniowe, podaj nazwę
+Continued → Ciąg dalszy
+Copy of the latest Balance Sheet → Kopia ostatniego bilansu
+Country Kraj → Kraj
+Country Kraj – Country Kraj → Kraj – Kraj
+Country Kraj – Day/Dzień Month/Miesiąc Year/Rok / / → Kraj – Dzień Miesiąc Rok
+Currency 1 Name of institution Waluta → Waluta
+Currency 2 Name of institution Waluta → Waluta
+Currency Owned by → Waluta, własność
+Currency Waluta → Waluta
+Current amount invested → Wysokość aktualnej inwestycji
+Current amount invested Wysokość aktualnej Currency → Wysokość aktualnej
+Current market value → Obecna wartość rynkowa
+Czy Pani/Pan (lub Pani/Pana partner/ka) ma Name of organisation/company… → Czy Pani/Pan (lub Pani/Pana partner/ka) ma
+Czy Pani/Pan (lub Pani/Pana partner/ka) posiada Type of share/investment (e.g.… → Czy Pani/Pan (lub Pani/Pana partner/ka) posiada
+Czy była to darowizna na rzecz funduszu Suma otrzymana za dany Currency… → Czy była to darowizna na rzecz funduszu Suma otrzymana za dany
+Czy dziecko ma prawo do renty po zmarłych rodzicach? Does child have right to pension through deceased parents → Czy dziecko ma prawo do renty po zmarłych rodzicach?
+Czy dziecko ma prawo do renty po zmarłych rodzicach? Does child have right to pension… → Czy dziecko ma prawo do renty po zmarłych rodzicach?
+Czy dziecko ma prawo do renty po zmarłych rodzicach? ☐☐ Does child have right to pension through deceased parents → Czy dziecko ma prawo do renty po zmarłych rodzicach?
+Czy dziecko ma prawo do renty po zmarłych rodzicach? ☐☐ Does child have right to pension… → Czy dziecko ma prawo do renty po zmarłych rodzicach? ☐☐
+Czy mogą zapewnić mu utrzymanie? Are they able to care for him → Czy mogą zapewnić mu utrzymanie?
+Czy mogą zapewnić mu utrzymanie? Are they able to care for the child → Czy mogą zapewnić mu utrzymanie?
+Czy po prześladowaniach osoba ubezpieczona przebywała w Niemczech? ja / tak → Czy po prześladowaniach osoba ubezpieczona przebywała w Niemczech? / tak
+Czy posiada Pan(i) aktualne prawo jazdy? Tak No Si oui, indiquez la ou les… → Czy posiada Pan(i) aktualne prawo jazdy? Tak No
+Czy rodzice dziecka Ŝyją? Are parents of child alive → Czy rodzice dziecka żyją?
+Czy rodzice dziecka Ŝyją? Are parents of child living → Czy rodzice dziecka żyją?
+Część wypełnia właściwa instytucja w Polsce année → Część wypełnia właściwa instytucja w Polsce
+Célibataire Kawaler → Kawaler
+Căsătorit(ă)/żonaty/zamężna → Żonaty/zamężna
+Căsătorit(ă)/żonaty/zamężna małżeńskiego → Żonaty/zamężna
+D'un autre accessoire, précisez : za Renseignements pomocą innego sprzętu, sur… → Za pomocą innego sprzętu
+D'un fauteuil roulant na wózku inwalidzkim → Na wózku inwalidzkim
+D'une canne laski → Laski
+D. Wyniki Wzrost → Wyniki Wzrost
+DE RETRAITE POLONAISE DE PENSION AU TITRE D’INAPTITUDE AU TRAVAIL POLONAISE → Wniosek o polską emeryturę lub rentę z tytułu niezdolności do pracy
+Da/ tak → Tak
+Da/ tak să indicaţi/ → Tak
+Da/tak → Tak
+Dane dodatkowe osoby zmarłej / Renseignements complémentaires concernant l’assuré/e décédé/e → Dane dodatkowe osoby zmarłej
+Data exactă de cînd aţi dobîndit custodia copilului → Dokładna data przyjęcia dziecka na wychowanie
+Data naşterii Data urodzenia → Data urodzenia
+Data naşterii/ Data urodzenia → Data urodzenia
+Data otrzymania wniosku année → Data otrzymania wniosku
+Data przyjazdu do Kanady Data wyjazdu z Kanady année → Data przyjazdu do Kanady Data wyjazdu z Kanady
+Data solicitării → Data złożenia wniosku
+Data survenirii decesului/ Data zgonu → Data zgonu
+Data urodzenia / Data naşterii → Data urodzenia
+Data urodzenia Data naşterii → Data urodzenia
+Data urodzenia Data zawarcia związku małżeńskiego année → Data urodzenia Data zawarcia związku małżeńskiego
+Data urodzenia Data zgonu Data zawarcia związku małżeńskiego année → Data urodzenia Data zgonu Data zawarcia związku małżeńskiego
+Data urodzenia Date de naissance → Data urodzenia
+Data urodzenia Date of birth → Data urodzenia
+Data urodzenia Miejsce urodzenia (miasto, prowincja lub stan, państwo) année → Data urodzenia Miejsce urodzenia (miasto, prowincja lub stan, państwo)
+Data urodzenia RRRRMMDD : / PPPPMM → Data urodzenia RRRRMMDD / PPPPMM
+Data urodzenia This form Day/Dzień Month/Miesiąc Year/Rok → Data urodzenia Dzień Miesiąc Rok
+Data urodzenia année → Data urodzenia
+Data urodzenia – / WNIOSKODAWCA → Data urodzenia / WNIOSKODAWCA
+Data urodzenia(RRRR/MM/DD)/Date of birth (YYYY/MM/DD). → Data urodzenia (RRRR/MM/DD)
+Data urodzenia/ Data naşterii → Data urodzenia
+Data urodzenia/ Date of birth → Data urodzenia
+Data urodzenia/ Date of birth (RRRR/MM/DD). → Data urodzenia
+Data urodzenia/ Date of birth Miejsce urodzenia/ Place of birth → Data urodzenia Miejsce urodzenia
+Data uzyskania rozwodu Data rozpoczęcia prawnej separacji année → Data uzyskania rozwodu Data rozpoczęcia prawnej separacji
+Data zawarcia związku małŜeńskiego → Data zawarcia związku małżeńskiego
+Data zawarcia związku małżeńskiego / Data înregistrării căsătoriei → Data zawarcia związku małżeńskiego
+Data zgonu / Data survenirii → Data zgonu
+Data zgonu / Data survenirii decesului → Data zgonu
+Data zgonu Miejsce zgonu (miasto, prowincja lub stan, państwo) année → Data zgonu Miejsce zgonu (miasto, prowincja lub stan, państwo)
+Data zgonu – / Stan cywilny ■ ( ) ■ ( ) żonaty/ zamężna wolny (a) → Data zgonu / Stan cywilny ■ ( ) ■ ( ) żonaty/ zamężna wolny (a)
+Data złoŜenia wniosku → Data złożenia wniosku
+Data înregistrării căsătoriei / Data zawarcia związku małżeńskiego → Data zawarcia związku małżeńskiego
+Data: / → Data
+Date Data → Data
+Date approximative → Przybliżona data
+Date approximative Przybliżona data année → Przybliżona
+Date boarder or lodger → Data rozpoczęcia najmu przez lokatora
+Date de naissance - Data urodzenia Année Mois Jour Rok Miesiąc Dzień → Data urodzenia Rok Miesiąc Dzień
+Date de naissance* année mois jour → Data urodzenia (rok, miesiąc, dzień)
+Date du début de votre emploi actuel ou celle du dernier emploi occupé : Data… → Data rozpoczęcia obecnej lub ostatniej pracy
+Date of Birth - Data urodzenia Year Month Day Rok Miesiąc Dzień → Data urodzenia Rok Miesiąc Dzień
+Date of birth Date relationship ended No → Data urodzenia, data zakończenia związku, nie
+Date of death No → Data zgonu, nie
+Date of grant Data Day/Dzień przyznania Month/Miesiąc Year/Rok → Dzień przyznania Miesiąc Rok
+Date stamp Datownik → Datownik
+Date you plan to stop working Data planowanego zakończenia pracy → Data planowanego zakończenia pracy
+Datę naleŜy wpisać podając rok, miesiąc, dzień np. → Datę należy wpisać podając rok, miesiąc, dzień np.
+Dauerhafter Wohnsitz in Polen ab 1991 Stały pobyt w Polsce od 1991 r. → 1991 Stały pobyt w Polsce od 1991 r.
+Day Dzień Month Miesiąc Year Rok → Dzień Miesiąc Rok
+Day Month Year Dzień Miesiąc Rok Date/Data → Dzień Miesiąc Rok
+Day/Dzień Month/Miesiąc Year/Rok / / → Dzień Miesiąc Rok
+Day/Dzień Month/Miesiąc Year/Rok Day/Dzień Month/Miesiąc Year/Rok Yes / / / / → Dzień Miesiąc Rok Dzień Miesiąc Rok
+Day/Dzień Month/Miesiąc Year/Rok Name of company / / → Dzień Miesiąc Rok
+Day/Dzień Month/Miesiąc Year/Rok Yes / / → Dzień Miesiąc Rok
+De béquilles précisez o kulach → O kulach
+De la/ od (Anul-luna-ziua) (rok–miesiąc–dzień) → Od (rok–miesiąc–dzień)
+De la/ od (Anul-luna-ziua) ubezpieczona robiła od ukończenia 15 rodzaj Państwo… → Od ubezpieczona robiła od ukończenia 15 rodzaj Państwo…
+De la/ od dołączone (Anul-luna-ziua) (Anul-luna-ziua) Podać kolejno, co Pan/ i… → Od dołączone Podać kolejno, co Pan/ i…
+Death of insured was result of accident during farm work or agricultural occupational disease → Śmierć była skutkiem wypadku przy pracy rolniczej lub rolniczej choroby zawodowej
+Death of insured was result of accident during farm work or agricultural occupational… → Śmierć była skutkiem wypadku przy pracy rolniczej lub rolniczej choroby zawodowej
+Death of insured was the result of an accident during farm work or agricultural occupational disease → Śmierć była skutkiem wypadku przy pracy rolniczej lub rolniczej choroby zawodowej
+Death of insured was the result of an accident during farm work or agricultural… → Śmierć była skutkiem wypadku przy pracy rolniczej lub rolniczej choroby zawodowej
+Decedent was the main source of my support → Osoba zmarła była głównym źródłem mojego utrzymania
+Degree of blood relationship or affinity of deceased in relation to applicant → Stopień pokrewieństwa lub powinowactwa osoby zmarłej w stosunku do wnioskodawcy
+Degree of blood relationship or affinity of decedent in relation to applicant → Stopień pokrewieństwa lub powinowactwa osoby zmarłej w stosunku do wnioskodawcy
+Demande de prestation de décès → Wniosek o świadczenie z tytułu śmierci
+Demande de prestations pour invalidité → Wniosek o świadczenie z tytułu niezdolności do pracy
+Demande de rente d'orphelin → Wniosek o rentę sierocą
+Demande de rente de conjoint survivant → Wniosek o rentę dla pozostałego przy życiu małżonka
+Denumirea deplină a băncii /Pełna nazwa banku → Pełna nazwa banku
+Denumirea deplină a băncii/ Pełna nazwa banku → Pełna nazwa banku
+Denumirea instituţiei/ nazwa instytucji wypłacającej świadczenie → Nazwa instytucji wypłacającej świadczenie
+Denumirea instituţiei/ nazwę instytucji → Nazwę instytucji
+Denumirea instituţiei/ nazwę instytucji wypłacającej świadczenie → Nazwę instytucji wypłacającej świadczenie
+Departure/Wyjazd – Place of arrival or departure/ Miejsce przylotu lub wylotu → Wyjazd / Miejsce przylotu lub wylotu
+Departure/Wyjazd – Ship or Airline/ Statek lub linia lotnicza → Wyjazd / Statek lub linia lotnicza
+Dependent children → Dzieci na utrzymaniu
+Depuis quelle date votre état de santé vous rend-il incapable de travailler… → Od kiedy stan zdrowia uniemożliwia pracę
+Dernier diplôme obtenu ou dernière année d'étude complétée → Ostatni dyplom lub ostatni ukończony rok nauki
+Des au → Do
+Des enfants mineurs → Małoletnie dzieci
+Details → Szczegóły
+Diagnostic → Diagnoza
+Did you leave your former home more than two years ago? → Czy poprzedni dom został opuszczony ponad dwa lata temu?
+Divorcé Rozwodnik → Rozwodnik
+Divorţat(ă)/ rozwiedziony/a → Rozwiedziony/a
+Do (rok–miesiąc–dzień ) to (year-month-day) → Do (rok–miesiąc–dzień )
+Do NOT include a vehicle, boat, caravan or trailer in → Nie wpisuj tu pojazdu, łodzi ani przyczepy
+Do NOT include real estate inside or outside Australia, Current value of… → Nie wpisuj tu nieruchomości. Obecna wartość
+Do you (and/or your partner) → Czy Pani/Pan (lub partner/ka)
+Do you (and/or your partner) own any motor vehicles, Rok produkcji Wartość… → Rok produkcji Wartość…
+Do you (and/or your partner) own any shares, options or → Czy Pani/Pan (lub partner/ka) ma udziały lub opcje
+Dobre/good → Dobre
+Dobre/양호 → Dobre
+Documents which show details → Dokumenty zawierające szczegóły
+Documents which show details of → Dokumenty zawierające szczegóły
+Dokumenty z informacjami o dodatkowych Latest schedule of information for… → Dokumenty z informacjami o dodatkowych
+Dokła → Dokładnie określić rodzaj wykonywanego zawodu lub pracy
+Dokładnie określić rodzaj wykonywanego zawodu lub pracy (np. ślusarz, → Dokładnie określić rodzaj wykonywanego zawodu lub pracy (np. ślusarz
+Dokładnie określić rodzaj wykonywanego zawodu lub pracy Please specify → Dokładnie określić rodzaj wykonywanego zawodu lub pracy
+Dokładnie określić rodzaj wykonywanego zawodu lub pracy Rugăm să indic → Dokładnie określić rodzaj wykonywanego zawodu lub pracy
+Dokładnie określić rodzaj wykonywanego zawodu lub pracy Specify precis → Dokładnie określić rodzaj wykonywanego zawodu lub pracy
+Dokładnie określić rodzaj wykonywanego zawodu lub pracy Specify precis, dalszy… → Dokładnie określić rodzaj wykonywanego zawodu lub pracy dalszy…
+Dokładnie określić rodzaj wykonywanego zawodu lub pracy Veuillez préci → Dokładnie określić rodzaj wykonywanego zawodu lub pracy
+Dotychczasowe leczenie: / → Dotychczasowe leczenie
+Début de la rente de retraite → Początek wypłaty emerytury
+Déclaration de la personne qui fait la présente demande → Oświadczenie wnioskodawcy
+Déclaration du médecin Nom de famille → Oświadczenie lekarza, nazwisko
+Déclaration du médecin Nom de famille Prénom Numéro de permis → Oświadczenie lekarza, nazwisko, imię, numer uprawnień
+Décrivez brièvement votre travail → Opisz krótko swoją pracę
+E / d / Adres /Kod pocztowy Adres e-mail → E / d / Adres Kod pocztowy Adres e-mail
+E /Adres → E Adres
+Eine Kopie des Rentenbescheides → Kopia decyzji rentowej
+Emerytura lat za wysługę → Emerytura za wysługę lat
+Emerytury pensie pentru limita de vîrstă → Emerytury
+Emerytury pensie pentru limită de vîrstă → Emerytury
+Employment • details of schools that children → Zatrudnienie, dane szkół dzieci
+En attente d'une réponse. Date de la demande Oczekuję na odpowiedź. Data… → Oczekuję na odpowiedź. Data…
+En attente d'une réponse. Date de la demande de Oczekuję na odpowiedź. Data… → Oczekuję na odpowiedź. Data…
+Ensure I receive the correct entitlement. Oświadczenie → Oświadczenie
+Entschädigungsbehörde / Aktenzeichen – ↓ ja tak ↓ → Tak ↓
+Entschädigungsbehörde, Jewish Claims Conference, Bundesmini- sterium für… → Urząd odszkodowawczy, Jewish Claims Conference, ministerstwo
+Epouse/époux jest → Jest
+Erklärung der Antragstellerin / des Antragstellers Oświadczenie… → Oświadczenie…
+Eu solicit calcularea pensiei în temeiul noilor norme → Proszę o obliczenie emerytury według nowych zasad
+F K de famille → Płeć, nazwisko
+Falls nein: Sterbedatum (Tag / Monat / Jahr) → Jeśli nie, data zgonu (dzień / miesiąc / rok)
+Falls nein: Sterbedatum Jeżeli nie, proszę podać datę zgo- (Tag / Monat / Jahr) → Jeżeli nie, proszę podać datę
+Falls nein: Sterbedatum Jeżeli nie, proszę podać datę zgo- (Tag / Monat / Jahr)… → Jeżeli nie, proszę podać datę
+Familienstand nicht verheiratet (ledig, verwitwet oder geschieden) ver – männlich weiblich męska żeńska → Męska żeńska
+Famille K → Płeć, nazwisko
+Famille K nadane → K nadane
+Family Name Nazwisko Given Name and Initial Imię i inicjał → Nazwisko Imię i inicjał
+Family Physician Lekarz rodzinny → Lekarz rodzinny
+Family name at birth → Nazwisko rodowe
+Family name at birth Nazwisko rodowe → Nazwisko rodowe
+Family pension → Renta rodzinna
+Female → Kobieta
+Female Kobieta → Kobieta
+Feminin/ kobieta → Kobieta
+Feminin/kobieta → Kobieta
+For example → Na przykład
+Formularz dotyczący firm prywatnych Private Company (Mod PC) (Jeżeli… → Formularz dotyczący firm prywatnych (Jeżeli…
+Français Francuski → Francuski
+Français Francuski d'arrivée au → Francuski
+Français votre Francuski lien avec la → Francuski
+From → Od
+From inside and outside Australia → Z Australii i spoza Australii
+From to → Od do
+Frühere Namen → Poprzednie nazwiska
+Full-time → Pełny etat
+Funduszy inwestycyjnych, odroczonych rent → Funduszy inwestycyjnych, odroczonych
+G /Miejsce urodzenia → G Miejsce urodzenia
+G) 전자우편주소/ Adres e-mail → Adres e-mail
+G. Podsumowanie/ Conclusion → G. Podsumowanie
+G. Podsumowanie/ Summary → G. Podsumowanie
+G. Podsumowanie/Summary → G. Podsumowanie
+G. Podsumowanie/요약 → G. Podsumowanie
+Geboren in → Miejsce urodzenia
+Geburtsdatum (Tag / Monat / Jahr) → Data urodzenia (dzień / miesiąc / rok)
+Geburtsort (Kreis, Land) → Miejsce urodzenia (powiat, kraj)
+Geburtstag (Tag / Monat / Jahr) → Data urodzenia (dzień / miesiąc / rok)
+Geburtstag (Tag / Monat / Jahr) – männlich weiblich męska żeńska → Męska żeńska
+Gerichts- und Behördenakten, die im Zusammenhang wszystkich akt sądowych i… → Wszystkich akt sądowych i…
+Geschlecht → Płeć
+Gifting → Darowizny
+Give details below Podać szczegółowe dane poniżej → Podać szczegółowe dane poniżej
+Give details in the next column Szczegóły wpisać w następnej kolumnie → Szczegóły wpisać w następnej kolumnie
+Give details of all your (and/or your partner’s) bank Nazwa instytucji… → Nazwa instytucji…
+Give details on the next page Podać szczegóły na następnej stronie. → Podać szczegóły na następnej stronie.
+Given name(s) → Imiona
+Given name(s) Imiona → Imiona
+Go to 14 Przejdź do 14 → Przejdź do 14
+Go to 16 Przejdź do 16 → Przejdź do 16
+Go to 19 Przejdź do 19 → Przejdź do 19
+Go to 20 Przejdź do 20 → Przejdź do 20
+Go to 22 Przejdź do 22 → Przejdź do 22
+Go to 4 Przejdź do 4 → Przejdź do 4
+Go to 44 Przejdź do 44 → Przejdź do 44
+Go to 5 skip to the question number shown. You do not need → Przejdź do 5
+Go to 5 skip to the question number shown. You do not need to → Przejdź do 5
+Go to 56 Przejdź do 56 → Przejdź do 56
+Go to 56 Przejdź do 56 43 Have home, you or the previously land on told which… → Przejdź do 56 43
+Go to next question Przejdź do następnego pytania → Przejdź do następnego pytania
+Gruczoł tarczowy: prawidłowy, - nieprawidłowości (opisać jakie): / Щитоподібна… → Gruczoł tarczowy: prawidłowy, - nieprawidłowości (opisać jakie)
+Głowa: - prawidłowa budowa, - nieprawidłowości / Голова: - нормальної будови, -… → Głowa: - prawidłowa budowa, - nieprawidłowości
+H / /Imiona /Ostatnie / W przypadku osoby i nieletniej należy podać Podpis… → H / Imiona Ostatnie / W przypadku osoby i nieletniej należy podać Podpis…
+Haben Sie sich um die Arbeit inner → Czy starał(a) się Pan(i) o pracę w
+Hat die / der Versicherte Kinder er- Czy osoba ubezpieczona zogen, die vor dem… → Czy osoba ubezpieczona
+Hat die Versicherte den Unterhalt der Familie überwiegend bestritten? → Czy ubezpieczona głównie utrzymywała rodzinę?
+Hat die Witwe / der Witwer nach Czy wdowiec / wdowa zawarł/a no- dem Tod des /… → Czy wdowiec / wdowa zawarł/a nodem
+Height 2 a) How long have you known the patient? Od kiedy zna Pan/i pacjenta… → Od kiedy zna Pan/i pacjenta…
+Height Wzrost 1 → Wzrost 1
+Hospitalizacje (załączona dokumentacja medyczna): / Госпіталізації (з… → Hospitalizacje (załączona dokumentacja medyczna)
+Household contents → Wyposażenie domu
+How many hours do you work? Ile godzin Pan/i pracuje? → Ile godzin Pan/i pracuje?
+Husband → Mąż
+Héritier Spadkobierca Apportez les précisions suivantes → Spadkobierca
+I am I am not właścicielem, współwłaścicielem lub posiadaczem gospodarstwa… → Właścicielem, współwłaścicielem lub posiadaczem gospodarstwa…
+I am attending school → Uczę się
+I am collecting retirement / pension – pre-retirement benefits – social pension → Pobieram emeryturę, rentę, świadczenie przedemerytalne lub rentę socjalną
+I am continuing to perform occupational activity → Nadal pracuję
+I am filing for a transfer of amounts accumulated in an OFE account – through the ZUS – for income from the state budget → Składam wniosek o przekazanie środków z OFE przez ZUS na dochody budżetu państwa
+I am filing for a transfer of amounts accumulated in an OFE account – through the ZUS –… → ZUS –…
+I am filing for a transfer of resources accumulated in an OFE account – through the ZUS – for income from the state budget → Składam wniosek o przekazanie środków z OFE przez ZUS na dochody budżetu państwa
+I am filing for a transfer of resources accumulated in an OFE account – through the ZUS –… → ZUS –…
+I am raising the child of the deceased person under the age of 16, or 18 if child is attending school → Wychowuję dziecko osoby zmarłej w wieku do 16 lat lub do 18 lat, jeśli się uczy
+I am raising the child of the deceased person under the age of 16, or 18 if child is… → Wychowuję dziecko osoby zmarłej w wieku do 16 lat lub do 18 lat, jeśli się uczy
+I am raising the child of the decedent under the age of 16, or 18 if child is attending school → Wychowuję dziecko osoby zmarłej w wieku do 16 lat lub do 18 lat, jeśli się uczy
+I am raising the child of the decedent under the age of 16, or 18 if child is attending… → Wychowuję dziecko osoby zmarłej w wieku do 16 lat lub do 18 lat, jeśli się uczy
+I am receiving old age pension or disability pension or pre-retirement benefit or social pension → Pobieram emeryturę, rentę, świadczenie przedemerytalne lub rentę socjalną
+I am receiving old age pension or disability pension or pre-retirement benefit or social… → Pobieram emeryturę, rentę, świadczenie przedemerytalne lub rentę socjalną
+I am still employed → Nadal pracuję
+I authorise → Upoważniam
+I declare that → Oświadczam, że
+I declare that: • the information I have given on this form is correct. → Oświadczam, że podane informacje są prawdziwe
+I have covered the cost of burial – w całości * in total * – w części *;… → W całości * * – w części *;…
+I have covered the cost of funeral – w całości * in total * – w części *;… → W całości * * – w części *;…
+I have previously notified the insurance agency in Poland about old age pension – disability pension → Zgłaszałem/am wcześniej w Polsce wniosek o emeryturę
+I have previously notified the insurance agency in Poland about old age pension –… → Zgłaszałem/am wcześniej w Polsce wniosek o emeryturę
+I have previously notified the insurance agency in Poland about retirement-annuity because of inability to work → Zgłaszałem/am wcześniej w Polsce wniosek o emeryturę
+I have previously notified the insurance agency in Poland about retirement-annuity… → Zgłaszałem/am wcześniej w Polsce wniosek o emeryturę
+I have requested farmer's annuity because of inability to work caused by an accident during farm work or farm-related occupational → Zgłosiłem/am wniosek o rentę rolniczą z powodu wypadku przy pracy rolniczej
+I have requested farmer's annuity because of inability to work caused by an accident… → Zgłosiłem/am wniosek o rentę rolniczą z powodu wypadku przy pracy rolniczej
+I have requested farmer's disability pension caused by an accident during farm work or farm-related occupational disease → Zgłosiłem/am wniosek o rentę rolniczą z powodu wypadku przy pracy rolniczej
+I have requested farmer's disability pension caused by an accident during farm work or… → Zgłosiłem/am wniosek o rentę rolniczą z powodu wypadku przy pracy rolniczej
+I understand that → Rozumiem, że
+I ’ : / Imię i → I / Imię i
+I ’ :/ Imię i nazwisko → I / Imię i nazwisko
+I. : / Schorzenia onkologiczne → I. / Schorzenia onkologiczne
+I. Schorzenia onkologiczne / → I. Schorzenia onkologiczne
+I. Schorzenia onkologiczne: / → I. Schorzenia onkologiczne
+ICD : / Rozpoznanie dodatkowo ICD → ICD / Rozpoznanie dodatkowo ICD
+Ich habe mich zu folgenden Zeiten dauerhaft im Ausland aufgehalten: a) – nein / nie → A) – nie
+Ich wurde zu allen angegebenen Arbeiten gegen meinen Willen gezwungen und hätte sie nicht → Do wszystkich podanych prac zmuszono mnie wbrew mojej woli
+Identity was established on the basis of identity card/passport → Tożsamość ustalono na podstawie dowodu osobistego lub paszportu
+Identity was established on the basis of identity card/passport number. → Tożsamość ustalono na podstawie dowodu osobistego lub paszportu, numer
+If no, enter whether right to alimony had been established at time of spouse's death → Jeśli nie, podaj, czy w chwili śmierci małżonka było ustalone prawo do alimentów
+If yes, please enter nazwę instytucji wypłacającej świadczenie → Nazwę instytucji wypłacającej świadczenie
+If yes, submit → Jeśli tak, podaj
+If yes, submit nazwę instytucji → Nazwę instytucji
+If you are granted an Australian Age Pension you will have to open a suitable… → Po przyznaniu australijskiej emerytury trzeba otworzyć odpowiedni rachunek
+If you need more space, attach a separate sheet with details. → Jeśli brakuje miejsca, dołącz oddzielną kartkę
+Ihren dauerhaften Wohnsitz unun- ja / tak dał/a Pan/i swoje stałe miejsce za-… → Ununja / tak dał/a Pan/i swoje stałe miejsce za-…
+Ihren dauerhaften Wohnsitz unun- ja tak dał/a Pan/i swoje stałe miejsce za-… → Ununja tak dał/a Pan/i swoje stałe miejsce za-…
+Ihren dauerhaften Wohnsitz unun- ja terbrochen in Polen → Czy stałe miejsce zamieszkania było nieprzerwanie w Polsce, tak
+Imiona / Prenume → Imiona
+Imiona/ Given names → Imiona
+Imiona/ Prenume → Imiona
+Imię i Nazwisko / ’ → Imię i Nazwisko
+Imię i Nazwisko: / ’ → Imię i Nazwisko
+Imię i nazwisko/ → Imię i nazwisko
+Imię i nazwisko/ Name and given names. → Imię i nazwisko
+Imię i nazwisko/ 이름. → Imię i nazwisko
+Imię i nazwisko: / Iм’я та прізвище → Imię i nazwisko
+Imię matki / Numele mamei → Imię matki
+Imię matki/ Mother’s given name → Imię matki
+Imię matki/ Numele mamei → Imię matki
+Imię ojca / Numele tatălui → Imię ojca
+Imię ojca/ Father’s given name → Imię ojca
+Important → Ważne
+Important (suite) → Ważne (ciąg dalszy)
+In part *; other costs were covered by nazwisko i imię given name and surname → Nazwisko i imię
+Include forgiven loans and shares in private companies. Day/Dzień Month/Miesiąc… → Dzień Miesiąc…
+Include income from: • gratuities → Uwzględnij dochód z napiwków
+Include: • payments for retirement or old age → Uwzględnij świadczenia emerytalne
+Indiquez le numéro de dossier (CNESST) : Proszę wpisać numer sprawy (CNESST) → Proszę wpisać numer sprawy
+Indiquez le numéro de dossier : Proszę wpisać numer sprawy → Proszę wpisać numer sprawy
+Indiquez le numéro du dossier (SAAQ) : Proszę wpisać numer sprawy (SAAQ) → Proszę wpisać numer sprawy
+Indywidualny kod ubezpieczenia społecznego w Mołdawii (CPAS) / Codul personal… → Indywidualny kod ubezpieczenia społecznego w Mołdawii (CPAS)
+Informacje dotyczące męża/ żony11 / Renseignements concernant l’époux/se de l’assuré/e11 → Informacje dotyczące męża/ żony11
+Informacje dotyczące męża/ żony8 / Renseignements concernant l’époux/se de l’assuré/e8 → Informacje dotyczące męża/ żony8
+Initiales → Inicjały
+Initials → Inicjały
+Inne nieprawidłowości/other irregularities → Inne nieprawidłowości
+Inne nieprawidłowości/기타 비정상 → Inne nieprawidłowości
+Inne uŜywane nazwiska → Inne używane nazwiska
+Inne uŜywane nazwiska/ Other family names used → Inne używane nazwiska
+Inne używane nazwiska/ → Inne używane nazwiska
+Inne zmiany/other changes → Inne zmiany
+Inne zmiany/기타 변형 → Inne zmiany
+Insured had established right to Polish old age pension – disability pension – pre-retirement benefit → Osoba ubezpieczona miała ustalone prawo do polskiej emerytury lub renty
+Insured had established right to Polish old age pension – disability pension –… → Osoba ubezpieczona miała ustalone prawo do polskiej emerytury lub renty
+Insured had established right to Polish retirement – pension because of disability – pre-retirement certification → Osoba ubezpieczona miała ustalone prawo do polskiej emerytury lub renty
+Insured had established right to Polish retirement – pension because of disability –… → Osoba ubezpieczona miała ustalone prawo do polskiej emerytury lub renty
+Is individual completely incapable of work and independent living or completely… → Czy osoba jest całkowicie niezdolna do pracy i samodzielnej egzystencji
+Is the land on which your principal home stands on more → Czy działka, na której stoi główny dom, ma więcej niż
+Is your partner using this form or a separate form for a → Czy partner/ka używa tego czy oddzielnego formularza
+Ist sie / er täglich in das Ghetto Czy osoba ta wracała codzien- ja / tak nein… → Czy osoba ta wracała codzienja / tak
+Ist sie / er täglich in das Ghetto Czy osoba ta wracała codzien- zurückgekehrt? → Czy osoba ta wracała
+It is important that you include the complete number (including country and… → Podaj pełny numer, razem z numerem kraju i kierunkowym
+Iм’я та прізвище:/ Imię i nazwisko → Imię i nazwisko
+J. I : / Inne → J. I / Inne
+Ja / tak → Tak
+Ja tak nein nie → Tak nie
+Ja tak… → Tak…
+Jahr __ / __ / → Rok
+Jama ustna, śluzówki: - prawidłowa, - nieprawidłowości (opisać jakie) / Ротова… → Jama ustna, śluzówki: - prawidłowa, - nieprawidłowości (opisać jakie)
+Je joins à ma demande → Załączam do wniosku
+Je n'ai pas encore reçu de réponse. Nie otrzymałem(-am) jeszcze odpowiedzi. → Nie otrzymałem(-am) jeszcze odpowiedzi.
+Je ne sais pas Nie wiem → Nie wiem
+Jest is → Jest
+Jest nie jest 해당 비해당 właścicielem, współwłaścicielem lub posiadaczem… → Jest nie jest właścicielem, współwłaścicielem lub posiadaczem…
+Jest/ este nie jest/ nu este właścicielem, współwłaścicielem lub posiadaczem… → Jest nie jest właścicielem, współwłaścicielem lub posiadaczem…
+Jest/ este współwłaścicielem → Jest współwłaścicielem
+Jest/ is współwłaścicielem → Jest współwłaścicielem
+Jestem I am → Jestem
+Jestem Nie jestem 본인 해당 본인 비해당 właścicielem, współwłaścicielem lub posiadaczem… → Jestem Nie jestem właścicielem, współwłaścicielem lub posiadaczem…
+Jestem Nie jestem 해당 비해당 właścicielem, współwłaścicielem lub posiadaczem… → Jestem Nie jestem właścicielem, współwłaścicielem lub posiadaczem…
+Jestem je suis → Jestem
+Jestem sunt → Jestem
+Jestem/ Eu sunt → Jestem
+Jestem/ Eu sunt Nie jestem/ Eu nu sunt właścicielem, współwłaścicielem lub… → Jestem Nie jestem właścicielem, współwłaścicielem lub…
+Jestem/ I am → Jestem
+Jestem/ I am Nie jestem/ I am not właścicielem, współwłaścicielem lub… → Jestem Nie jestem właścicielem, współwłaścicielem lub…
+Jestem/ Sunt → Jestem
+Jestem/ Sunt Nie jestem/ Nu sunt właścicielem, współwłaścicielem lub… → Jestem Nie jestem właścicielem, współwłaścicielem lub…
+Jeśli TAK, naleŜy podać oddział ZUS → Jeśli TAK, należy podać oddział ZUS
+Jeśli dziecko urodziło année → Jeśli dziecko urodziło
+Jeśli tak, naleŜy podać oddział ZUS → Jeśli tak, należy podać oddział ZUS
+Jeśli tak, naleŜy podać, w jaki sposób → Jeśli tak, należy podać, w jaki sposób
+Jeśli tak, należy podać, w jaki sposób/ dacă da, cum → Jeśli tak, należy podać, w jaki sposób
+Jeśli tak, podać:/ Dans l’affirmative, veuillez indiquer → Jeśli tak, podać
+Jeżeli TAK, należy odpowiedzieć na poniższe pytania: / Si OUI, veuillez répondre aux questions ci-dessous → Jeżeli TAK, należy odpowiedzieć na poniższe pytania
+Jeżeli go Pan/i → Jeżeli Pan/i
+Jeżeli wymagane w pytaniu 1 Documents which show details of payments → Jeżeli wymagane w pytaniu 1
+K) 전자우편주소/ Adres e-mail → Adres e-mail
+KASA Oddział/Filiale → KASA Oddział
+Ko WC / Korzystanie z toalety WC 0 = , / 0 = zależny, 5 = , / 5 = częściowo… → Ko WC / Korzystanie z toalety WC 0 = / 0 = zależny, 5 = / 5 = częściowo…
+Kobieta / feminin → Kobieta
+Kobieta female → Kobieta
+Kobieta/ female → Kobieta
+Kod identyfikacyjny banku (BIC/SWIFT)/ Bank identification code (BIC/SWIFT) → Kod identyfikacyjny banku (BIC/SWIFT)
+Kod identyfikacyjny banku (BIC/SWIFT)/ Codul de identificare (BIC/SWIFT) → Kod identyfikacyjny banku (BIC/SWIFT)
+Kod identyfikacyjny banku (BIC/SWIFT)/ codul de identificare (BIC/SWIFT) → Kod identyfikacyjny banku (BIC/SWIFT)
+Kontakt telefoniczny w ciągu dnia (da- ne dobrowolne) → Kontakt telefoniczny w ciągu dnia (dane dobrowolne)
+Kopie des polnischen Rentenbescheides, mit dem Kopia polskiej decyzji rentowej… → Kopia polskiej decyzji rentowej…
+Kopie des polnischen Rentenbescheides, mit dem der Anspruch auf die der… → Kopia polskiej decyzji rentowej
+Kopie des polnischen Rentenbescheids, mit dem der Anspruch auf die Rente… → Kopia polskiej decyzji rentowej
+Kończyny / → Kończyny
+L'un de vous a-t-il adopté un enfant de l'autre ou avez-vous adopté un enfant… → Czy jedno z Was przysposobiło dziecko drugiego lub oboje przysposobiliście dziecko
+La (les) date(s) d'admission Data/y przyjęcia Année Mois Jour Rok Miesiąc Dzień → Przyjęcia Rok Miesiąc Dzień
+La (les) raison(s) de l'admission Powód/y przyjęcia → Powód/y przyjęcia
+La CNESST a accepté ma demande. CNESST przyjął mój wniosek. → Przyjął mój wniosek.
+La CNESST a refusé ma demande. CNESST odrzucił mój wniosek. → Odrzucił mój wniosek.
+La M naissance, si différent → Nazwisko w chwili urodzenia, jeśli inne
+La M przy naissance, urodzeniu, si différent jeśli różne → Przy urodzeniu, jeśli różne
+La base de l’assiette des cotisations conformément aux prescriptions de la… → Podstawa wymiaru składek według prawa polskiego
+La base de l’assiette des d’assurance de fait, soit du → Podstawa wymiaru składek z faktycznego okresu ubezpieczenia
+La base moyenne de l’assiette des cotisations d’assurance sociale ou… → Średnia podstawa wymiaru składek na ubezpieczenia społeczne
+Land → Kraj
+Last address of residence in Poland → Ostatni adres zamieszkania w Polsce
+Latest bank account statements → Ostatnie wyciągi z rachunków bankowych
+Latest insurance policy documents → Ostatnie dokumenty polisy ubezpieczeniowej
+Latest statements for bonds and debentures → Ostatnie wyciągi dotyczące obligacji i skryptów dłużnych
+Latest statements for shares listed → Ostatnie wyciągi dotyczące akcji notowanych na giełdzie
+Latest statements which show details of → Ostatnie wyciągi zawierające szczegóły
+Latest statements which show details of approved deposit and funds,… → Ostatnie wyciągi dotyczące lokat i funduszy
+Le mois qui suit votre 60e anniversaire miesiąc następujący po Pana(-i) 6 → Miesiąc następujący po Pana(-i) 6
+Lebt der frühere Ehegatte noch? → Czy były małżonek żyje?
+Lekarz rodzinny Specjalista Nom de l'hôpital ou de la clinique médicale Nazwa… → Lekarz rodzinny Specjalista Nazwa…
+Lien de parenté9 de naissance d’identifi cation totalement inapte au travail et… → Stopień pokrewieństwa, data urodzenia, całkowita niezdolność do pracy
+Lieu de l’examen Miejsce wykonania badania → Miejsce wykonania badania
+Lieu de naissance (province ou État, pays) Miejsce urodzenia (prowincja lub… → Miejsce urodzenia (prowincja lub…
+Liquidateur de la succession (exécuteur testamentaire nommé dans le testament… → Wykonawca testamentu
+Listed on the ASX*) → Notowane na ASX
+Locul naşterii/ Miejsce urodzenia → Miejsce urodzenia
+Locul survenirii decesului/ Miejsce zgonu → Miejsce zgonu
+Lodging Suma pobierana za Currency → Suma pobierana za
+Lovetta – w załączeniu, napięcie mięśniowe, niezborność): / Нервова система: -… → Lovetta – w załączeniu, napięcie mięśniowe, niezborność
+L’assuré/e décédé/e. → Osoba zmarła
+M , / Mycie, kąpiel całego ciała 0 = , / 0 = zależny, 5 = / 5 = niezależny. → M / Mycie, kąpiel całego ciała 0 = / 0 = zależny, 5 = / 5 = niezależny.
+M M à la naissance, si différent → Nazwisko w chwili urodzenia, jeśli inne
+Ma has → Ma
+Ma/ a prawa do emerytury–renty/ → Ma/ a prawa do emerytury–renty
+Ma/ are prawa do emerytury–renty/ → Ma/ are prawa do emerytury–renty
+Ma/ his prawa do emerytury–renty/ → Prawa do emerytury–renty
+Make → Marka
+Male → Mężczyzna
+Marital status → Stan cywilny
+Marié Żonaty → Żonaty
+Masculin /mężczyzna → Mężczyzna
+Masculin/ mężczyzna cywilny → Mężczyzna cywilny
+MałŜonek my spouse is the owner, co-owner, or in possession of a farm of → Małżonek
+MałŜonek my spouse is the owner, co-owner, or in possession of a farm with… → Małżonek
+Miejsce urodzenia / Locul naşterii → Miejsce urodzenia
+Miejsce urodzenia/ Locul naşterii → Miejsce urodzenia
+Miejsce zgonu / Locul survenirii decesului → Miejsce zgonu
+Military service, periods without working raising children → Służba wojskowa, okresy bez pracy, wychowywanie dzieci
+Miss Pani → Pani
+MmHg Tętno → Tętno
+MmHg Tętno/ → Tętno
+Mod(iA)PL.1012 10 of 30 → Rubryka na stronie 10 z 30
+Mod(iA)PL.1012 11 of 30 → Rubryka na stronie 11 z 30
+Mod(iA)PL.1012 12 of 30 → Rubryka na stronie 12 z 30
+Mod(iA)PL.1012 13 of 30 → Rubryka na stronie 13 z 30
+Mod(iA)PL.1012 14 of 30 → Rubryka na stronie 14 z 30
+Mod(iA)PL.1012 15 of 30 → Rubryka na stronie 15 z 30
+Mod(iA)PL.1012 16 of 30 → Rubryka na stronie 16 z 30
+Mod(iA)PL.1012 17 of 30 → Rubryka na stronie 17 z 30
+Mod(iA)PL.1012 18 of 30 → Rubryka na stronie 18 z 30
+Mod(iA)PL.1012 19 of 30 → Rubryka na stronie 19 z 30
+Mod(iA)PL.1012 20 of 30 → Rubryka na stronie 20 z 30
+Mod(iA)PL.1012 21 of 30 → Rubryka na stronie 21 z 30
+Mod(iA)PL.1012 22 of 30 → Rubryka na stronie 22 z 30
+Mod(iA)PL.1012 23 of 30 → Rubryka na stronie 23 z 30
+Mod(iA)PL.1012 24 of 30 → Rubryka na stronie 24 z 30
+Mod(iA)PL.1012 25 of 30 → Rubryka na stronie 25 z 30
+Mod(iA)PL.1012 26 of 30 → Rubryka na stronie 26 z 30
+Mod(iA)PL.1012 27 of 30 → Rubryka na stronie 27 z 30
+Mod(iA)PL.1012 28 of 30 → Rubryka na stronie 28 z 30
+Mod(iA)PL.1012 29 of 30 → Rubryka na stronie 29 z 30
+Mod(iA)PL.1012 4 of 30 → Rubryka na stronie 4 z 30
+Mod(iA)PL.1012 5 of 30 → Rubryka na stronie 5 z 30
+Mod(iA)PL.1012 6 of 30 → Rubryka na stronie 6 z 30
+Mod(iA)PL.1012 7 of 30 → Rubryka na stronie 7 z 30
+Mod(iA)PL.1012 8 of 30 → Rubryka na stronie 8 z 30
+Mod(iA)PL.1012 9 of 30 → Rubryka na stronie 9 z 30
+Monat / Jahr – Monat / Jahr → Miesiąc / rok – miesiąc / rok
+Monat / Jahr – Monat / Jahr / – / miesiąc / rok – miesiąc / rok nein / nie → Miesiąc / rok – miesiąc / rok nie
+Most recent address of residence in Poland → Ostatni adres zamieszkania w Polsce
+Most recent payslip(s) → Ostatni odcinek wypłaty
+Mrs Pani → Pani
+Ms Pani → Pani
+Must attach. Latest statements for shares NOT listed on a → Dołącz ostatnie wyciągi dotyczące akcji nienotowanych na giełdzie
+My spouse is the owner, co-owner, or in possession of a farm of hectares 2 → Małżonek jest właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego
+My spouse is the owner, co-owner, or in possession of a farm with square footage of… → Małżonek jest właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego
+Männlich męska → Męska
+Männlich weiblich męska żeńska → Męska żeńska
+Médecin de famille Lekarz rodzinny → Lekarz rodzinny
+Médical → Medyczny
+MęŜczyzna → Mężczyzna
+MęŜczyzna male → Mężczyzna
+MęŜczyzna/ male civil → Mężczyzna
+Mężczyzna / masculin civilă → Mężczyzna
+NIE wymieniać nieruchomości w Australii lub za granicą, Currency Pani/Pana… → NIE wymieniać nieruchomości w Australii lub za granicą, Pani/Pana…
+Nadal wykonuję działalność zawodową I am continuing to perform occupational activity → Nadal wykonuję działalność zawodową
+Nadal wykonuję działalność zawodową I am still employed → Nadal wykonuję działalność zawodową
+Nadal wykonywała had continued → Nadal wykonywała
+Nadal wykonywała pracę zarobkową desfăşura o activitate remunerată → Nadal wykonywała pracę zarobkową
+Nadal wykonywała was employed → Nadal wykonywała
+Nadmiernie/in excess → Nadmiernie
+Nadmiernie/과도 → Nadmiernie
+Naissance K → Płeć, data urodzenia
+Name / Anschrift der zahlenden → Nazwa / adres instytucji wypłacającej
+Name / Anschrift der zahlenden Stelle → Nazwa / adres instytucji wypłacającej
+Name / Anschrift der zahlenden Stelle Aktenzeichen Eine Kopie des Rent – Nazwa / adres instytucji wypłacającej Znak sprawy Należy dołączyć kopi → Rent – Nazwa / adres instytucji wypłacającej Znak sprawy Należy dołączyć kopi
+Name / Anschrift der zahlenden Stelle – ja / tak → Tak
+Name des Ghettos → Nazwa getta
+Name of company → Nazwa firmy
+Name of company Day/Dzień Month/Miesiąc Year/Rok Nazwa firmy / / → Dzień Miesiąc Rok Nazwa firmy
+Name of company Nazwa firmy → Nazwa firmy
+Name of employer → Nazwa pracodawcy
+Name of institution 19 Give details of all your (and/or your partner’s) bank… → Nazwa instytucji. Podaj szczegóły wszystkich rachunków bankowych
+Name of institution Nazwa instytucji → Nazwa instytucji
+Name of institution adres instytucji → Adres instytucji
+Name of institution paying benefits adres instytucji → Adres instytucji
+Name of institution paying benefits numer świadczenia → Numer świadczenia
+Name of the Hospital(s)/Institution(s) Nazwa szpitala/i lub zakładu/ów → Nazwa szpitala/i lub zakładu/ów
+Name payment was made in → Nazwisko, na które wypłacono świadczenie
+Name payments are made in → Nazwisko, na które wypłacane są świadczenia
+Name und Anschrift des Arbeit- gebers → Nazwa i adres pracodawcy
+Name/Imię i nazwisko → Imię i nazwisko
+Narządy płciowe: - prawidłowe, -nieprawidłowości (podać jakie): / Статеві… → Narządy płciowe: - prawidłowe, -nieprawidłowości (podać jakie)
+National Pension Service) upoważniam (imię i nazwisko lekarza → Upoważniam (imię i nazwisko lekarza
+Nazwa / adres instytucji wypłacają- cej → Nazwa / adres instytucji wypłacającej
+Nazwa czynności / → Nazwa czynności
+Nazwa firmy rights, convertible notes, warrants or other securities LISTED on… → Nazwa firmy
+Nazwa pracodawcy Nazwa stanowiska Powód odejścia année → Nazwa pracodawcy Nazwa stanowiska Powód odejścia
+Nazwa szkoły lub uczelni Denumirea şcolii, colegiului sau a universită → Nazwa szkoły lub uczelni
+Nazwa szkoły lub uczelni Name of school or college → Nazwa szkoły lub uczelni
+Nazwiska i imiona Daty urodzenia année → Nazwiska i imiona Daty urodzenia
+Nazwisko / Nume → Nazwisko
+Nazwisko Jest i imiona → Nazwisko i imiona
+Nazwisko i imię Data Moldova (IDNP) /Indywidualny kod urodzenia → Nazwisko i imię (IDNP) Indywidualny kod urodzenia
+Nazwisko i imię Data Moldova (IDNP) /Indywidualny kod urodzenia ubezpieczenia… → Nazwisko i imię (IDNP) Indywidualny kod urodzenia ubezpieczenia…
+Nazwisko i imię Given name and surname → Nazwisko i imię
+Nazwisko i imię Nom et prénom → Nazwisko i imię
+Nazwisko i imię Numele, Prenumele → Nazwisko i imię
+Nazwisko i imię Surname and given name → Nazwisko i imię
+Nazwisko nadane przy urodzeniu Imię Data urodzenia année → Nazwisko nadane przy urodzeniu Imię Data urodzenia
+Nazwisko posiadacza(y) konta Account number Numer konta → Nazwisko posiadacza(y) konta Numer konta
+Nazwisko rodowe / Nume la naştere → Nazwisko rodowe
+Nazwisko rodowe/ Family name at birth → Nazwisko rodowe
+Nazwisko/ Family name → Nazwisko
+Nazwisko/ Nume → Nazwisko
+Nazwę instytucji / denumirea instituţiei → Nazwę instytucji
+Nazwę instytucji wypłacającej świadczenie/ denumirea instituţiei → Nazwę instytucji wypłacającej świadczenie
+Nazwę instytucji wypłacającej świadczenie/ name of the institution → Nazwę instytucji wypłacającej świadczenie
+Nazwę instytucji/ name of the institution → Nazwę instytucji
+Nałogi: / → Nałogi
+Ne complétez pas si → Nie wypełniaj, jeśli
+Nein / nie → Nie
+Nein / nie we małżeństwo po śmierci osoby → Nie we małżeństwo po śmierci osoby
+Nein nie → Nie
+Nen. → Podaj
+Nicht bekannt → Nie wiadomo
+Nicht bekannt / nie wiem → Nie wiem
+Nie / nu → Nie
+Nie jest is not → Nie jest
+Nie jest/ is not lub posiadaczem gospodarstwa rolnego o powierzchni → Nie jest lub posiadaczem gospodarstwa rolnego o powierzchni
+Nie jest/ nu este posiadaczem gospodarstwa rolnego o powierzchni → Nie jest posiadaczem gospodarstwa rolnego o powierzchni
+Nie jestem I am not → Nie jestem
+Nie jestem je ne suis pas → Nie jestem
+Nie jestem nu sunt → Nie jestem
+Nie jestem/ Eu nu sunt → Nie jestem
+Nie jestem/ Eu nu sunt posiadaczem gospodarstwa rolnego o powierzchni → Nie jestem posiadaczem gospodarstwa rolnego o powierzchni
+Nie jestem/ I am not → Nie jestem
+Nie jestem/ I am not lub posiadaczem gospodarstwa rolnego o powierzchni → Nie jestem lub posiadaczem gospodarstwa rolnego o powierzchni
+Nie jestem/ Nu sunt → Nie jestem
+Nie ma does not have → Nie ma
+Nie ma/ his not → Nie ma
+Nie ma/ nu are beneficiar de pensie pentru limită de vîrstă → Nie ma
+Nie podlega is not eligible → Nie podlega
+Nie podlega/ is not subject to rolników/ compulsory social security scheme for… → Nie podlega rolników
+Nie podlega/ nu este subiect la asigurarea faculatativă pentru fermieri → Nie podlega
+Nie sądową lub inny decontare dokument urzędowy → Nie ugodę sądową lub inny dokument urzędowy
+Nie wykonywała juŜ pracy zarobkowej had not continued gainful employment → Nie wykonywała już pracy zarobkowej
+Nie wykonywała juŜ pracy zarobkowej was not employed → Nie wykonywała już pracy zarobkowej
+Nie wykonywała już pracy zarobkowej nu desfăşura o activitate remunerată → Nie wykonywała już pracy zarobkowej
+Nie yes no w związku z wypadkiem przy pracy rolniczej w dniu → Nie w związku z wypadkiem przy pracy rolniczej w dniu
+Nie/ no → Nie
+Nie/ no dniu → Nie dniu
+Nie/ no do pracy spowodowanej wypadkiem przy pracy rolniczej lub rolniczą… → Nie do pracy spowodowanej wypadkiem przy pracy rolniczej lub rolniczą…
+Nie/ no w związku z wypadkiem przy pracy rolniczej w dniu → Nie w związku z wypadkiem przy pracy rolniczej w dniu
+Nie/ nu → Nie
+Nie/ nu indicaţi următoarele → Nie
+Nie/ nu sądową sau lub de inny decontare dokument sau alt urzędowy document… → Nie ugodę sądową lub inny dokument urzędowy
+Nie/ nu współmałżonka było ustalone prawo do alimentów → Nie współmałżonka było ustalone prawo do alimentów
+Nie/ nu zawodowa → Nie zawodowa
+Nie/no → Nie
+Nie/아니오 → Nie
+Nie/아니요 → Nie
+Niedołężne/indolen → Niedołężne
+Niedołężne/indolent → Niedołężne
+Niedołężne/더딤 → Niedołężne
+Niepowiększone/normal występujących w formularzu → Niepowiększone
+Niepowiększone/normal występujących w formularzu/Please → Niepowiększone
+Niepowiększone/standard → Niepowiększone
+Niepowiększone/정상 → Niepowiększone
+Nieprawidłowa/abnormal → Nieprawidłowa
+Nieprawidłowa/irregular → Nieprawidłowa
+Nieprawidłowa/비정상 → Nieprawidłowa
+Niezmieniona/unchanged → Niezmieniona
+Niezmieniona/불변 → Niezmieniona
+Niezmienione/unchanged → Niezmienione
+Niezmienione/불변 → Niezmienione
+No Go to 56 Nie Przejdź do 56 → Nie Przejdź do 56
+No Nie → Nie
+Nom de famille Nazwisko → Nazwisko
+Nom de famille Nazwisko Prénom et initiale Imię i inicjał → Nazwisko Imię i inicjał
+Nom de famille Prénom Nazwisko Imię → Nazwisko Imię
+Nom de famille de la mère à la naissance Prénom Nazwisko matki nadane przy… → Nazwisko matki nadane przy…
+Nom de famille de la personne décédée Nazwisko matki osoby zmarłej, nadane przy… → Nazwisko matki osoby zmarłej, nadane przy…
+Nom de famille de votre père Nazwisko ojca → Nazwisko ojca
+Nom de famille du père Prénom Nazwisko ojca Imię → Nazwisko ojca Imię
+Nom de famille à la naissance, si différent → Nazwisko w chwili urodzenia, jeśli inne
+Nom de famille à la naissance, si différent Nazwisko nadane przy urodzeniu,… → Nazwisko nadane przy urodzeniu,…
+Nom de l'employeur Nazwa pracodawcy → Nazwa pracodawcy
+Nom de l'organisme (s'il y a lieu) Nazwa instytucji → Nazwa instytucji
+Nom de la Nazwa firmy → Nazwa firmy
+Nom de la compagnie → Nazwa firmy
+Nom de l’employeur → Nazwa pracodawcy
+Nom de l’examen Nazwa badania → Nazwa badania
+Nom de l’établissement Nazwa zakładu → Nazwa zakładu
+Nom du dernier employeur → Nazwa ostatniego pracodawcy
+Nom du médecin Nazwisko lekarza → Nazwisko lekarza
+Nom du médecin au complet Pełne nazwisko lekarza → Pełne nazwisko lekarza
+Nom du médicament Nazwa leku → Nazwa leku
+Non → Nie
+Non Nie → Nie
+Non Nie ce qui suit. → Nie
+Non Nie ou son arrivée au Canada jusqu’à son 7e anniversaire, chaque enfant… → Nie
+Non Nie quel numéro d'assurance sociale → Nie
+Non No → No
+Non jour No → No
+Non la Nie date de réclamation : année → Nie
+Non la Nie partie 6. → Nie
+Non à Nie la partie 2. → Nie
+Non à la Nie partie 2. → Nie
+Non. Passez à la section 10. → Nie. Przejdź do części 10
+Non. Pourquoi? → Nie. Dlaczego?
+Non. Son incapacité mentale à gérer ses affaires est-elle permanente? (Si c’est… → Nie. Czy niezdolność do prowadzenia swoich spraw jest trwała?
+Note: If you are claiming Polish Arrival/Przyjazd Survivor Pension, please… → Przyjazd
+Note: Income includes any payment in kind, such as → Dochód obejmuje także świadczenia w naturze
+Nous étions conjoints de fait1. Indiquez depuis quelle date : Byliśmy… → Byliśmy…
+Nous étions divorcés ou notre union civile a été dissoute. Indiquez depuis… → Rozwód lub rozwiązanie związku cywilnego, podaj datę
+Nous étions mariés ou en union civile. Indiquez la date du mariage (ou de… → Małżeństwo lub związek cywilny, podaj datę zawarcia
+Nous étions séparés légalement. Indiquez depuis quelle date : Pozostawaliśmy w… → Pozostawaliśmy w…
+Nr akt/ Patient’s No. → Nr akt
+Nr ubezpieczenia/ Insurance No → Nr ubezpieczenia
+Nu/ nie → Nie
+Nu/nie → Nie
+Nume / Nazwisko → Nazwisko
+Nume la naştere/ Nazwisko rodowe → Nazwisko rodowe
+Nume la naştere/Nazwisko rodowe → Nazwisko rodowe
+Nume/ Nazwisko → Nazwisko
+Nume/Nazwisko → Nazwisko
+Numele tatălui/ Imię ojca → Imię ojca
+Numele, Prenumele Nazwisko i imię → Nazwisko i imię
+Numer identyfi kacyjny w Polsce 8 Numéro d’identifi cation en Pologne → Numer identyfi kacyjny w Polsce 8
+Numer identyfikacyjny w Polsce / Numărul de identificare din Polonia → Numer identyfikacyjny w Polsce
+Numer identyfikacyjny w Polsce Identification number in Poland → Numer identyfikacyjny w Polsce
+Numer identyfikacyjny w Polsce Numărul de identificare din Polonia → Numer identyfikacyjny w Polsce
+Numer identyfikacyjny у Польщi/ w Polsce → Numer identyfikacyjny / w Polsce
+Numer rachunku bankowego (16)/ Numărul contului bancar → Numer rachunku bankowego (16)
+Numer rachunku bankowego (22)/ Numărul contului bancar → Numer rachunku bankowego (22)
+Numer sprawy / numărul dosarului → Numer sprawy
+Numer sprawy/ file number → Numer sprawy
+Numer ubezpieczenia (SSN) w USA U.S. Social Security Number (SSN) → Numer ubezpieczenia (SSN) w USA U.S.
+Numer ubezpieczenia w Kanadzie/ Canadian Social Insurance Number → Numer ubezpieczenia w Kanadzie
+Numer świadczenia/ numărul dosarului → Numer świadczenia
+Numer świadczenia/ pension number → Numer świadczenia
+Numer świadczenia/ pension number or file number → Numer świadczenia
+Numéro d'assurance sociale au Canada Numer ubezpieczenia społecznego w → Numer ubezpieczenia społecznego w
+Numéro d'assurance sociale au Canada Numer ubezpieczenia społecznego w Kanadzie → Numer ubezpieczenia społecznego w Kanadzie
+Numéro d'identification PESEL Numer PESEL → PESEL Numer PESEL
+Numéro d’assurance maladie → Numer ubezpieczenia zdrowotnego
+Numéro d’assurance sociale au Canada (si vous en avez un) : Numer ubezpieczenia… → Numer ubezpieczenia…
+Numéro d’assurance sociale au Canada Numer ubezpieczenia społecznego w Kanadzie → Numer ubezpieczenia społecznego w Kanadzie
+Numărul contului bancar (IBAN)(4)/ Numer rachunku bankowego (IBAN) → Numer rachunku bankowego (IBAN)
+Numărul contului bancar (IBAN)/ Numer rachunku bankowego (IBAN) → Numer rachunku bankowego (IBAN)
+Numărul de identificare din Polonia(2)/ Numer identyfikacyjny w → Numer identyfikacyjny w
+Numărul de identificare din Polonia(2)/ Numer identyfikacyjny w Polsce → Numer identyfikacyjny w Polsce
+Numărul dosarului/ numer sprawy → Numer sprawy
+Numărul dosarului/ numer świadczenia → Numer świadczenia
+Numărul dosarului/numer sprawy → Numer sprawy
+N° de téléphone Numer telefonu → Numer telefonu
+N’était soumise à l’assurance à ces régimes → Nie podlegała tym ubezpieczeniom
+OBSERVAŢII/ UWAGI Rugăm să indicaţi data în modul următor anul, luna, ziua, Ex → UWAGI
+Obecna cena rynkowa Currency majątku → Obecna cena rynkowa majątku
+Obecna wartość rynkowa Currency emerytalnych, którymi się zarządza samemu (Self… → Obecna wartość rynkowa emerytalnych, którymi się zarządza samemu
+Obecna wartość rynkowa Currency inwestycji → Obecna wartość rynkowa inwestycji
+Objectif kg RR → Wyniki badania, waga w kg, ciśnienie
+Obrzęki: - nieobecne, - obecne podać lokalizację : / → Obrzęki: - nieobecne, - obecne podać lokalizację
+Observations ou commentaires → Uwagi lub komentarze
+Od (rok–miesiąc–dzień ) from (year-month-day) → Od (rok–miesiąc–dzień )
+Od do pracy rok/miesiąc/dzień rok/miesiąc/dzień du au cotisées et non-cotisées… → Od do pracy rok/miesiąc/dzień rok/miesiąc/dzień
+Odchylenia od stanu prawidłowego/ → Odchylenia od stanu prawidłowego
+Odchylenia od stanu prawidłowego/ /deviation → Odchylenia od stanu prawidłowego
+Oddział/ → Oddział
+Oddział/Branch → Oddział
+Odpis skrócony aktu zgonu abridged extract of death certificate → Odpis skrócony aktu zgonu
+Of Polish law for submitted, i.e., from → 10 kolejnych lat kalendarzowych od
+Of the → Z
+Ogólnym stanem zdrowia starea generală de sănătate → Ogólnym stanem zdrowia
+Ogólnym stanem zdrowia загальним станом здоров’я wypadkiem przy pracy rolniczej… → Ogólnym stanem zdrowia wypadkiem przy pracy rolniczej…
+Omnipraticien → Lekarz ogólny
+On date of death deceased person – podlegała → Podlegała
+On date of death, decedent – podlegała → Podlegała
+Opiekuna prawnego małoletnich dzieci legal guardian for minor children → Opiekuna prawnego małoletnich dzieci
+Opiekuna prawnego małoletnich dzieci the legal guardian for minor children → Opiekuna prawnego małoletnich dzieci
+Opiekuna prawnego małoletnich dzieci tutore legal al copiilor → Opiekuna prawnego małoletnich dzieci
+Opis majątku details (Mod F). Jeżeli przedsiębiorstwo to posiada jakieś… → Opis majątku Jeżeli przedsiębiorstwo to posiada jakieś…
+Ordinary annuity → Zwykła renta
+Organisme de charité reconnu qui a payé les frais funéraires Uznana Veuillez… → Uznana
+Ort, Datum → Miejscowość, data
+Ort, Kreis, Gebiet, Land Zeitraum von – bis Monat / Jahr – Monat / Jah → Miejscowość, powiat, region, kraj, okres od – do
+Ort, Kreis, Gebiet, Land Zeitraum von – bis Monat / Jahr – Monat / Jahr → Miejscowość, powiat, region, kraj, okres od – do
+Ostatni adres zamieszkania w Polsce / Ultima adresă de domiciliu din Polonia → Ostatni adres zamieszkania w Polsce
+Ostatni adres zamieszkania w Polsce/ Last home address in Poland → Ostatni adres zamieszkania w Polsce
+Ostatnie dokumenty dotyczące polisy Documents which show details of other… → Ostatnie dokumenty dotyczące polisy
+Other (give details below) → Inne (podaj szczegóły poniżej)
+Other Inne → Inne
+Other information → Inne informacje
+Other investments → Inne inwestycje
+Other payments → Inne płatności
+Other pension-type payments from outside Australia → Inne świadczenia emerytalne spoza Australii
+Oui → Tak
+Oui Dans l'affirmative, veuillez indiquer : Tak Jeżeli tak, proszę podać → Tak Jeżeli tak, proszę podać
+Oui Dans l'affirmative, veuillez indiquer la dose et la fréquence. Tak Jeżeli… → Tak Jeżeli…
+Oui Dans l'affirmative, veuillez préciser : Tak Jeżeli tak, proszę podać jakie → Tak Jeżeli tak, proszę podać jakie
+Oui Tak → Tak
+Oui Tak Canada → Tak
+Oui Tak avez-vous → Tak
+Oui Tak indiquez → Tak
+Oui Tak inscrivez → Tak
+Oui Tak mois → Tak
+Oui Tak passez → Tak
+Oui Tak qu’au → Tak
+Oui Tak sa naissance → Tak
+Oui Tak succession → Tak
+Oui non, Tak passez → Tak
+Oui oui, Tak inscrivez → Tak
+Oui oui, Tak remplissez → Tak
+Oui. Indiquez la dose et la fréquence. → Tak. Podaj dawkę i częstotliwość
+Oui. Indiquez, si vous le connaissez, le nom de la personne qui administre… → Tak. Podaj, jeśli znasz, kto prowadzi sprawy tej osoby
+Oui. Passez à la section 10. → Tak. Przejdź do części 10
+Oui. Pour quelle raison et quelle durée? → Tak. Z jakiego powodu i na jak długo?
+Oui. Précisez. → Tak. Podaj szczegóły
+Oświadczam, Ŝe:/ Je déclare que → Oświadczam, że
+Oświadczenia wnioskodawcy / Déclaration du demandeur → Oświadczenia wnioskodawcy
+P / Poruszanie się po powierzchniach płaskich 0 = , <50 , , , / 0 = nie porusza… → P / Poruszanie się po powierzchniach płaskich 0 = , <50 / 0 = nie porusza…
+PPPPMM : / Data urodzenia RRRRMMDD → PPPPMM / Data urodzenia RRRRMMDD
+Pan partner/ka If you (and/or your partner) will be claiming more than two → Pan
+Pana(-i) data urodzenia de naissance Miasto Prowincja lub stan Państwo année → Pana(-i) data urodzenia Miasto Prowincja lub stan Państwo
+Participez-vous encore aux activités de l’entreprise de quelque façon Czy w… → Czy w…
+Partie à faire remplir par l'institution compétente de la Pologne → Część wypełnia właściwa instytucja w Polsce
+Partie à faire remplir par l'institution compétente de la… → Część wypełnia właściwa instytucja w Polsce
+Partnered Go to 15 Your illness (living together in an opposite-sex or Przejdź… → Przejdź…
+Pays → Kraj
+Pays Państwo → Państwo
+Państwo wykonywanej pracy Country where the profession or activity occ → Państwo wykonywanej pracy
+Państwo wykonywanej pracy Location where work was performed → Państwo wykonywanej pracy
+Państwo wykonywanej pracy Pays de votre activité → Państwo wykonywanej pracy
+Państwo wykonywanej pracy Pays où a été exercée l’activité → Państwo wykonywanej pracy
+Państwo wykonywanej pracy State where work was performed → Państwo wykonywanej pracy
+Państwo wykonywanej pracy profes → Państwo wykonywanej pracy
+Państwo wykonywanej pracy Ţara în care ocupaţia sau activitatea profes → Państwo wykonywanej pracy
+Pensia de invaliditate cauzată de boală obişnuită/ renta z tytułu niezdolności… → Renta z tytułu niezdolności…
+Pensia de invaliditate cauzată de un accident de muncă sau o boală profesională… → Renta z tytułu niezdolności do pracy spowodowanej wypadkiem przy pracy lub chorobą zawodową
+Pensia de invaliditate cauzată de un accident de muncă sau o boală… → Renta z tytułu niezdolności do pracy spowodowanej wypadkiem przy pracy lub chorobą zawodową
+Pentru creşterea copilului → Za wychowanie dziecka
+Period of Australian residence Day Month Year Statek lub linia lotnicza… → Statek lub linia lotnicza…
+Person permitted to enquire → Osoba upoważniona do uzyskiwania informacji
+Personal details → Dane osobowe
+Personal details Family name → Dane osobowe, nazwisko
+Personal details Family name Nazwisko Dane osobowe → Nazwisko Dane osobowe
+Personne qui a payé les frais funéraires Osoba, Veuillez która joindre pokryła… → Osoba, która pokryła…
+Pełna nazwa banku/ Denumirea deplină a băncii → Pełna nazwa banku
+Pełna nazwa banku/ Full name of the bank → Pełna nazwa banku
+Pełny adres banku/ Adresa deplină a băncii → Pełny adres banku
+Pełny adres banku/ Full address of the bank → Pełny adres banku
+Physician's Full Name Pełne nazwisko lekarza → Pełne nazwisko lekarza
+Place of birth Miejsce urodzenia → Miejsce urodzenia
+Please attach an ophthalmologist report confirming that you (and/or your… → Dołącz zaświadczenie okulisty
+Please attach documents which indicate the type of fringe benefit and its value. → Dołącz dokumenty pokazujące rodzaj i wartość świadczenia dodatkowego
+Please attach documents which show → Dołącz dokumenty, które pokazują
+Please attach the latest statement for each account. Account balance Saldo… → Saldo…
+Please attach the most recent document showing payment details for each of the → Dołącz najnowszy dokument ze szczegółami płatności
+Please give details on the next page. If you are not sure of the details please… → Podaj szczegóły na następnej stronie
+Please give the following details about your deceased → Podaj następujące dane osoby zmarłej
+Please list all important personal → Wymień wszystkie ważne wydarzenia osobiste
+Please list all important personal events that occurred during your → Wymień wszystkie ważne wydarzenia osobiste z czasu pobytu
+Please list all important personal events that occurred during your residence… → Wymień wszystkie ważne wydarzenia osobiste z czasu pobytu
+Please list all other countries where you have citizenship or nationality. → Wymień wszystkie inne kraje, których masz obywatelstwo
+Please list details of every arrival in and departure from Australia… → Podaj każdy przyjazd do Australii i wyjazd z niej
+Please provide details of Family name → Podaj dane, nazwisko
+Please read this before answering the following questions → Przeczytaj to przed odpowiedzią na następne pytania
+Please read this before answering the following questions: na → Na
+Please read this before answering the question: No → Przeczytaj to przed odpowiedzią na pytanie: Nie
+Please write the date in the following order: year, month, day. Example → Datę wpisz w kolejności: rok, miesiąc, dzień
+Pobieram polską emeryturę–rentę I am collecting a Polish pension-annuity → Pobieram polską emeryturę–rentę
+Pobieram polską emeryturę–rentę I am receiving a Polish pension–annuity → Pobieram polską emeryturę–rentę
+Podaj charakter zawodu lub pracy Veuillez préciser la nature de la pro → Podaj charakter zawodu lub pracy
+Podać kolejno, co Pan/ i robił/ a od ukończenia 15 lat życia: studia, → Podać kolejno, co Pan/ i robił/ a od ukończenia 15 lat życia: studia
+Podać kolejno, co zmarła osoba ubezpieczona robiła od ukończenia 15 la → Podać kolejno, co zmarła osoba ubezpieczona robiła od ukończenia 15
+Podać kolejno, co zmarła osoba работа Państwo докази од до ubezpieczona robiła… → Podać kolejno, co zmarła osoba Państwo ubezpieczona robiła…
+Podlega is eligible → Podlega
+Podlega/ este subiect la ubezpieczeniu społecznemu rolników/ → Podlega ubezpieczeniu społecznemu rolników
+Podlega/ is subject to → Podlega
+Poids → Waga
+Pokrewień- całkowicie urodzenia identyfikacyjny stwa Nazwa szkoły niezdolne do… → Stopień pokrewieństwa, data urodzenia, całkowita niezdolność do pracy
+Pokrewieńcałkowicie urodzenia identyfikacyjny stwa Nazwa szkoły niezdolne do… → Stopień pokrewieństwa, data urodzenia, całkowita niezdolność do pracy
+Pokrewieństwa Nom et prénom Date Numéro Veuillez indiquer si l’enfant est de… → Pokrewieństwa
+Policy number Surrender value → Numer polisy, wartość wykupu
+Polish law during 20 calendar years occurring before submission of request… → 20 lat kalendarzowych bezpośrednio przed rokiem zgłoszenia wniosku
+Polish law during the 20 calendar years occurring before submission of request… → 20 lat kalendarzowych bezpośrednio przed rokiem zgłoszenia wniosku
+Polish law for a period of 10 request is submitted, i.e., from → 10 kolejnych lat kalendarzowych od
+Polish law for period submitted, i.e., from → 10 kolejnych lat kalendarzowych od
+Polsce Pologne Numer NIP w → Numer NIP w Polsce
+Polsce Pologne Numer identyfi kacyjny w → Numer identyfikacyjny w Polsce
+Poruszania się w mieszkaniu/movement at home → Poruszania się w mieszkaniu
+Poruszania się w mieszkaniu/집안 이동 → Poruszania się w mieszkaniu
+Postal Code Kod pocztowy → Kod pocztowy
+Postawa: - prawidłowa, - nieprawidłowa (opisać nieprawidłowości) / Постава: -… → Postawa: - prawidłowa, - nieprawidłowa (opisać nieprawidłowości)
+Postcode Kod pocztowy → Kod pocztowy
+Postcode Kod pocztowy – ( ) Area code Numer kierunkowy → Kod pocztowy – ( ) Numer kierunkowy
+Poste → Numer wewnętrzny
+Poste Poczta → Poczta
+Powiększone/enlarged → Powiększone
+Powiększone/확장 → Powiększone
+Powolne/slow → Powolne
+Powolne/느림 → Powolne
+Pozostawanie bez pracy, zawodu lub pracy pracy dowody od/ From do/ To… → Pozostawanie bez pracy, zawodu lub pracy pracy dowody od do…
+PołoŜonego w Polsce, w Kanadzie lub w innym państwie owner, co-owner or holder… → Położonego w Polsce, w Kanadzie lub w innym państwie
+Położonego w Polsce, w Mołdawii lub w innym państwie proprietar, co-proprietar… → Położonego w Polsce, w Mołdawii lub w innym państwie
+Prawidłowa /normal → Prawidłowa
+Prawidłowa/normal → Prawidłowa
+Prawidłowa/regular → Prawidłowa
+Prawidłowa/정상 → Prawidłowa
+Prawidłowe/normal → Prawidłowe
+Prawidłowe/normaux → Prawidłowe
+Prawidłowe/regular → Prawidłowe
+Prawidłowe/정상 → Prawidłowe
+Prawidłowy/normal → Prawidłowy
+Prawidłowy/regular → Prawidłowy
+Prawidłowy/정상 → Prawidłowy
+Prenume/ Imiona → Imiona
+Primaire Podstawowe → Podstawowe
+Private trust/private company/business → Fundusz powierniczy, spółka prywatna lub firma
+Profession (s'il y a lieu) Zawód → Zawód
+Professionnel mandaté pour régler la succession Osoba zatrudniona w celu… → Osoba zatrudniona w celu…
+Profit and Loss Statements, Tax Returns and your (and/or your partner’s) latest… → Rachunek zysków i strat oraz zeznanie podatkowe
+Pronostic → Rokowanie
+Prosimy dołączyć dokumenty z How often paid przeznaczona jest na dzieci –… → Prosimy dołączyć dokumenty z przeznaczona jest na dzieci –…
+Prosimy dołączyć najnowsze dokumenty z Wysokość świadczenia Currency of payment… → Prosimy dołączyć najnowsze dokumenty z Wysokość świadczenia
+Proszę dołączyć wszystkie posia- dane dokumenty! → Proszę dołączyć wszystkie posiadane dokumenty!
+Province → Prowincja
+Province or Territory Prowincja lub terytorium → Prowincja lub terytorium
+Province ou territoire Prowincja lub terytorium → Prowincja lub terytorium
+Province ou État Prowincja lub stan → Prowincja lub stan
+Przebyte zabiegi operacyjne: / → Przebyte zabiegi operacyjne
+Przebywałem/am za granicą w po- danych poniżej okresach → Przebywałem/am za granicą w podanych poniżej okresach
+Przybliżona data Powód année → Przybliżona data Powód
+Przyjmowania pokarmów/eating → Przyjmowania pokarmów
+Przyjmowania pokarmów/식사 → Przyjmowania pokarmów
+Prénom → Imię
+Prénom Imię → Imię
+Prénom de son père Imię ojca → Imię ojca
+Prénom de votre mère Imię matki → Imię matki
+Prénom de votre père Imię ojca → Imię ojca
+Prénom à la naissance, si différent → Imię w chwili urodzenia, jeśli inne
+Prénom à la naissance, si différent Imię nadane przy urodzeniu, jeśli różne → Imię nadane przy urodzeniu, jeśli różne
+Pytania, by upewnić się czy wymagane są dodatkowe Documents which show details… → Pytania, by upewnić się czy wymagane są dodatkowe
+Pânăla → Do
+Période Podaj kolejno – od ukończenia 15 lat charakter życia – wszystkie… → Podaj kolejno – od ukończenia 15 lat charakter życia – wszystkie…
+Pînă la/ do (Anul-luna-ziua) (rok–miesiąc–dzień) → Do (rok–miesiąc–dzień)
+Płci będących w związku, w tym w związku de facto) Partner’s employment → Płci będących w związku, w tym w związku
+Płeć K/M : / / → Płeć K/M
+Quand le prenez-vous? Częstotliwość przyjmowania → Częstotliwość przyjmowania
+Quel est votre salaire brut par semaine? Jakie jest Pana(-i) tygodniowe… → Jakie jest Pana(-i) tygodniowe…
+Quel était votre lien avec la personne Jaki był Pana(-i) związek z osobą zmarłą? → Jaki był Pana(-i) związek z osobą zmarłą?
+Quelle dose prenez-vous? Jaką dawkę przyjmuje Pan(i)? → Jaką dawkę przyjmuje Pan(i)?
+Raison Powód → Powód
+Raison du départ Powód odejścia → Powód odejścia
+Rapport médical: F → Raport medyczny
+Real Estate details (Mod R) dla każdej z Obecna cena rynkowa Currency… → R) dla każdej z Obecna cena rynkowa
+Received by: Otrzymywany przez: Panią/Pana → Otrzymywany przez: Panią/Pana
+Relaţia cu persoana decedată / Stopień pokrewieństwa ze zmarłym → Stopień pokrewieństwa ze zmarłym
+Relaţia cu persoana decedată / Stosunek pokrewieństwa → Stosunek pokrewieństwa
+Renseignements généraux sur la personne décédée → Dane osoby zmarłej
+Renseignements généraux sur la personne qui fait la présente demande → Dane wnioskodawcy
+Renseignements généraux sur la personne qui fait la… → Dane wnioskodawcy
+Renseignements supplémentaires Informacje dodatkowe 11 → Informacje dodatkowe 11
+Renseignements sur l’identité du requérant Sexe* Nom de famille → Dane wnioskodawcy, płeć, nazwisko
+Renta niezdolności pracy z tytułu do → Renta z tytułu niezdolności do pracy
+Renta z tytułu niezdolności pracy do → Renta z tytułu niezdolności do pracy
+Rentenbezug in Polen Pobieranie emerytury/renty w Polsce → Pobieranie emerytury/renty w Polsce
+Renty z tytułu niezdolności do pracy spowodowanej: pensie pentru incapacitate… → Renty z tytułu niezdolności do pracy spowodowanej
+Request for Information → Prośba o informacje
+Residence → Miejsce zamieszkania
+Residence details → Dane o zamieszkaniu
+Residential address Adres zamieszkania → Adres zamieszkania
+Residential aged care home (nursing home or hostel) which → Dom opieki, który
+Retirement village → Osiedle dla emerytów
+Rodzaj inwestycji or do you receive income from, any other investments not… → Rodzaj inwestycji
+Rodzaj produktu/opcji (np. zrównoważony, nastawiony na No Go to next question… → Rodzaj produktu/opcji (np. zrównoważony, nastawiony na
+Rodzaj świadczenia: renta z tytułu niezdolności do pracy, renta inwalidzka, renta socjalna. / Type de prestation → Rodzaj świadczenia: renta z tytułu niezdolności do pracy, renta inwalidzka, renta socjalna.
+Rok mois → Rok
+Rollover immediate annuity → Renta natychmiastowa z przeniesionych środków
+Rolniczą chorobą zawodową boală profesională agricolă → Rolniczą chorobą zawodową
+Rozpoznanie dodatkowo ICD : / ICD → Rozpoznanie dodatkowo ICD / ICD
+Rozwiedziony/ a → Rozwiedziony/a
+Rozwiedziony/a divorced → Rozwiedziony/a
+Rozwiedziony/a divorcé/e → Rozwiedziony/a
+Rozwiedziony/a divorţat(ă) → Rozwiedziony/a
+Rozwiedziony/a divărţat(ă) → Rozwiedziony/a
+Rozwinięta prawidłowo/developed correctly → Rozwinięta prawidłowo
+Rozwinięta prawidłowo/en → Rozwinięta prawidłowo
+Rozwinięta prawidłowo/en norme → Rozwinięta prawidłowo
+Rozwinięta prawidłowo/정상 발달 → Rozwinięta prawidłowo
+Rugăm să indicaţi data în modul următor anul, luna, ziua: Ex → Datę wpisz w kolejności: rok, miesiąc, dzień
+Rugăm să indicaţi data în modul următor: anul, luna, ziua, Ex → Datę wpisz w kolejności: rok, miesiąc, dzień
+Rugăm să indicaţi tipul activităţii profesionale sau a ocupaţiei Dokła → Dokładnie określić rodzaj wykonywanego zawodu lub pracy
+Rugăm să numiţi documentele anexate Wymienić dołączone dowody → Wymienić dołączone dowody
+S'il s'agit d'un médecin spécialiste, indiquez sa spécialité → Jeśli to lekarz specjalista, podaj jego specjalizację
+SAAQ Compagnie d’assurance. Indiquez le nom année mois Hôpital. Indiquez le nom… → SAAQ, towarzystwo ubezpieczeniowe lub szpital, podaj nazwę
+SECTION A - To be completed by Applicant CZĘŚĆ A - Wypełnia wnioskodawca → CZĘŚĆ A - Wypełnia wnioskodawca
+SECTION B - Doit être remplie par le médecin CZĘŚĆ B - Wypełnia lekarz → CZĘŚĆ B - Wypełnia lekarz
+SECTION B - To be completed by Physician CZĘŚĆ B - Wypełnia lekarz → CZĘŚĆ B - Wypełnia lekarz
+Secondaire Średnie → Średnie
+Semnătura funcţionarului → Podpis urzędnika
+Semnătura solicitantului → Podpis wnioskodawcy
+Separate form → Oddzielny formularz
+Service, periods without working raising children → Służba wojskowa, okresy bez pracy, wychowywanie dzieci
+Services. → Usługi
+Sexe Nom de famille du professionnel ou du représentant Nazwisko wykonawcy lub… → Nazwisko wykonawcy lub…
+Shares → Akcje
+Sheet with details. Jeżeli oddzielną ma Pan/i kartkę więcej z dodatkowymi niż… → Jeżeli oddzielną ma Pan/i kartkę więcej z dodatkowymi niż…
+Si l’assuré/e décédé/e est né/e après le 31 décembre 1948, votre demande de… → Jeśli osoba zmarła urodziła się po 31 grudnia 1948 r
+Si non, combien d'heures par semaine travaillez-vous? → Jeśli nie, ile godzin tygodniowo pracujesz?
+Si non, si l’enfant résidait avec la personne décédée au moment du décès,… → Jeśli nie, podaj, czy dziecko mieszkało z osobą zmarłą w chwili śmierci
+Si oui, combien d'heures par semaine travaillez-vous? → Jeśli tak, ile godzin tygodniowo pracujesz?
+Si oui, indiquez la date de réclamation → Jeśli tak, podaj datę zgłoszenia roszczenia
+Si oui, indiquez la date de votre dernière journée de présence au travail → Jeśli tak, podaj datę ostatniego dnia w pracy
+Si oui, indiquez le nom de l’entreprise → Jeśli tak, podaj nazwę firmy
+Si oui, indiquez le numéro du dossier → Jeśli tak, podaj numer sprawy
+Si oui, inscrivez la date à laquelle l’entreprise a été vendue, dissoute ou… → Jeśli tak, podaj datę sprzedaży lub rozwiązania firmy
+Si oui, inscrivez sous quel numéro d'assurance sociale → Jeśli tak, podaj numer ubezpieczenia społecznego
+Si oui, pour un enfant adoptif, inscrivez la date d'adoption → Jeśli tak, podaj datę przysposobienia dziecka
+Signature : Date : Podpis: Data → Podpis
+Signature Podpis → Podpis
+Signature Podpis X → Podpis X
+Sind Sie täglich in das Ghetto Czy wracał/a Pan/Pani codziennie do… → Czy wracał/a Pan/Pani codziennie do…
+Sine/blue → Sine
+Sine/검푸른 → Sine
+Singur(ă)/wolny/a → Wolny/a
+Singur(ă)/wolny/a căsătoriei / Data zawarcia związku → Data zawarcia związku
+Sinica: - nieobecna, - obecna centralna, obwodowa : / → Sinica: - nieobecna, - obecna centralna, obwodowa
+Się w mieszkaniu/집안 → Się w mieszkaniu
+Skala depresji Becka / Шкала депресії Бека (Beck) → Skala depresji Becka (Beck)
+Skąpo/underdeveloped → Skąpo
+Skąpo/발육부진 → Skąpo
+Solicitant wnioskodawcy → Wnioskodawcy
+Sources? Czy Pani/Pan (lub Pani/Pana partner/ka) otrzymuje dochód → Czy Pani/Pan (lub Pani/Pana partner/ka) otrzymuje dochód
+Soţul meu este proprietar, co-proprietar sau deţinător al unei ferme de → Małżonek jest właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego
+Specialty Specjalizacja → Specjalizacja
+Spouse jest/ is nie jest/ is not właścicielem, współwłaścicielem lub… → Jest nie jest właścicielem, współwłaścicielem lub…
+Sprawny/normal → Sprawny
+Sprawny/regular → Sprawny
+Sprawny/정상 → Sprawny
+Spécialiste. Précisez → Specjalista. Podaj jaki
+Spécialité Specjalizacja → Specjalizacja
+Stan świadomości / kontakt słowno-logiczny / zachowanie / mowa / Стан… → Stan świadomości / kontakt słowno-logiczny / zachowanie / mowa
+Started paying → Początek płatności
+Statement → Oświadczenie
+Statement showing details of loans → Wyciąg ze szczegółami pożyczek
+Stelle → Instytucja
+Sterbedatum (Tag / Monat / Jahr) → Data zgonu (dzień / miesiąc / rok)
+Sterbedatum (Tag / Monat / Jahr) – männlich weiblich męska żeńska → Męska żeńska
+Stopień pokrewieństwa ze zmarłym / Relaţia cu persoana decedată → Stopień pokrewieństwa ze zmarłym
+Stosunek do Pana/Pani Ilość posiłków oferowanych Day/Dzień Month/Miesiąc… → Stosunek do Pana/Pani Ilość posiłków oferowanych Dzień Miesiąc…
+Stosunek pokrewień - stwa → Stosunek pokrewieństwa
+Stosunek pokrewień - stwa Blood relationship → Stosunek pokrewieństwa
+Stosunek pokrewień- stwa → Stosunek pokrewieństwa
+Stosunek pokrewień- stwa Relaţia cu persoana decedată → Stosunek pokrewieństwa
+Stosunek pokrewieństwa 9 Lien de parenté 9 → Stosunek pokrewieństwa 9
+Strona 1: de → Strona 1
+Studia, praca najemna, praca na rodzaj Państwo Wymienić własny rachunek, słuŜba… → Studia, praca najemna, praca na rodzaj Państwo Wymienić własny rachunek, służba…
+Stwa do pracy Прізвище та ім’я Дата Ідентифікаційний школи або Ступінь Інваліди… → Stwa do pracy
+Subject → Dotyczy
+Suivantes → Następujące
+Suma otrzymana za dany Currency przedmiot → Suma otrzymana za dany przedmiot
+Suma otrzymana za dany Currency przedmiot Waluta → Suma otrzymana za dany przedmiot Waluta
+Suma pobierana za Currency wynajem lub wyżywienie → Suma pobierana za wynajem lub wyżywienie
+Superannuation pension → Emerytura z funduszu emerytalnego
+Superannuation pension (defined benefit) → Emerytura z funduszu emerytalnego (o określonym świadczeniu)
+Survivor Pension, please provide Australian residence details for your… → Renta rodzinna, podaj dane o zamieszkaniu zmarłego partnera w Australii
+Survivors’ pension → Renta rodzinna
+Swobodne/normal → Swobodne
+Swobodne/regular → Swobodne
+Swobodne/정상 → Swobodne
+Séparé légalement f) W prawnej coché la separacji case b), c), d), e) → W prawnej separacji
+Séparé légalement f) W prawnej separacji → W prawnej separacji
+Słabe/poor → Słabe
+Słabe/빈약 → Słabe
+Tag der Eheschließung mit der / Data zawarcia związku małżeńskiego dem… → Data zawarcia związku małżeńskiego
+Tag der Eheschließung mit der / dem Versicherten → Data zawarcia małżeństwa z osobą ubezpieczoną
+Tag der Eheschließung mit der / dem Versicherten (Tag / Monat / Jahr) → Data zawarcia małżeństwa z osobą ubezpieczoną (dzień / miesiąc / rok)
+Tag der Eheschließung mit der / dem Versicherten (Tag / Monat / Jahr) – ja / tak nein / nie → Tak nie
+Taille → Wzrost
+Taille 2 a) Depuis quand connaissez- b) Quand avez-vous commencé à traiter le… → Wzrost. Od kiedy lekarz zna i leczy pacjenta
+Taille 2 a) Depuis quand connaissez- vous le patient? Od kiedy zna Pan/i… → Od kiedy zna Pan/i…
+Taille Wzrost 1 → Wzrost 1
+Tak / da → Tak
+Tak / yes → Tak
+Tak / yes rentę rolniczą z tytułu niezdolności → Tak rentę rolniczą z tytułu niezdolności
+Tak /oui → Tak
+Tak w zakresie/yes, facilitating → Tak w zakresie
+Tak w zakresie/예, 다음을 촉진하기 위해 → Tak w zakresie
+Tak ze względu/ → Tak ze względu
+Tak ze względu/yes, in relation to → Tak ze względu
+Tak ze względu/예, 관련 사항. → Tak ze względu
+Tak/ da → Tak
+Tak/ da dołączyć să ataşaţi wyrok o hotărâre sądu lub judecătorească → Tak dołączyć wyrok sądu lub
+Tak/ da działalność zawodową/ În → Tak działalność zawodową
+Tak/ da lub ustanie działalność → Tak lub ustanie działalność
+Tak/ da nad dzieckiem całkowicie → Tak nad dzieckiem całkowicie
+Tak/ da podać, czy w chwili śmierci → Tak podać, czy w chwili śmierci
+Tak/ da podać, w jaki sposób/ dacă → Tak podać, w jaki sposób
+Tak/ da podać/ Dacă da, vă rugăm → Tak podać
+Tak/ yes → Tak
+Tak/ yes If yes, please indicate → Tak
+Tak/ yes a social insurance → Tak
+Tak/yes → Tak
+Tak/yes tak/yes → Tak tak
+Tak/예 → Tak
+Telefax, E-Mail (Angabe freiwillig) → Faks, e-mail (dane dobrowolne)
+Telefax, E-Mail (Angabe freiwillig) Fax, e-mail (dane dobrowolne) → (dane dobrowolne)
+Telephone No. Numer telefonu → Numer telefonu
+Tension artérielle → Ciśnienie krwi
+The average basis of the contribution base as required by Polish law during the… → Średnia podstawa wymiaru składek według prawa polskiego
+The conjugal union existed prior to the death of my spouse → Wspólność małżeńska istniała do śmierci małżonka
+The date(s) of admission Data/y przyjęcia Year Month Day Rok Miesiąc Dzień → Przyjęcia Rok Miesiąc Dzień
+The deceased person was the main source of my support → Osoba zmarła była głównym źródłem mojego utrzymania
+The from → Od
+The reason(s) for admission Powód/y przyjęcia → Powód/y przyjęcia
+This form → Ten formularz
+Titre Nom et prénom → Tytuł, imię i nazwisko
+Titre de l'emploi Nazwa stanowiska → Nazwa stanowiska
+Traitement : Indiquez le genre et la réaction. Leczenie: Podać rodzaj i… → Leczenie: Podać rodzaj i…
+Traitement Leczenie → Leczenie
+Travail suite à → Niezdolność do pracy w następstwie
+Treatment: List type and response. Leczenie: Podać rodzaj i reakcję. 9 → Leczenie: Podać rodzaj i reakcję. 9
+Tutore legal al copiilor opiekuna prawnego małoletnich dzieci → Opiekuna prawnego małoletnich dzieci
+Type of account (e.g. savings, cheque) → Rodzaj rachunku (np. oszczędnościowy, czekowy)
+Type of investment → Rodzaj inwestycji
+Type of investment Rodzaj inwestycji → Rodzaj inwestycji
+Type of shares Number of shares wzrost → Rodzaj i liczba akcji
+Télécopieur → Faks
+Téléphone → Telefon
+Téléphone Poste → Telefon, numer wewnętrzny
+Téléphone au Telefon domowy → Telefon domowy
+Téléphone au domicile → Telefon domowy
+Téléphone au domicile Telefon domowy → Telefon domowy
+Ultima adresă de domiciliu din Moldova / Ostatni adres zamieszkania w Mołdawii → Ostatni adres zamieszkania w Mołdawii
+Ultima adresă de domiciliu din Moldova/ Ostatni adres zamieszkania w Mołdawii → Ostatni adres zamieszkania w Mołdawii
+Un accident de muncă sau o boală profesională wypadkiem przy pracy lub chorobą… → Wypadkiem przy pracy lub chorobą…
+Union civile W związku cywilnym → W związku cywilnym
+Union civile dissoute Po : rozwiązaniu związku cywilnego → Po : rozwiązaniu związku cywilnego
+Union civile dissoute Po rozwiązaniu związku cywilnego → Po rozwiązaniu związku cywilnego
+Union civile ou W związku g), indiquez cywilnym depuis quelle → W związku g), cywilnym
+Universitaire Studia magisterskie → Studia magisterskie
+Unterschrift der Antragstellerin / des Antragstellers → Podpis wnioskodawcy
+Utrudniony/dysbasia → Utrudniony
+Utrudniony/곤란 → Utrudniony
+Utrzymywania higieny osobistej//personal → Utrzymywania higieny osobistej
+Utrzymywania higieny osobistej//개인위생 → Utrzymywania higieny osobistej
+V. Lekarz sporządzający raport i przeprowadzający badanie: / Лікар, який… → V. Lekarz sporządzający raport i przeprowadzający badanie
+Vehicles Pojazdy → Pojazdy
+Versicherungsnummer der / des Hinterbliebenen → Numer ubezpieczenia osoby pozostałej przy życiu
+Versicherungsträger → Instytucja ubezpieczeniowa
+Veuf Wdowiec → Wdowiec
+Veuillez → Proszę
+Veuillez indiquer dans l’ordre Veuillez Veuillez rok/miesiąc/dzień… → Rok/miesiąc/dzień…
+Veuillez écrire la date dans l’ordre suivant année, mois, jour, p.e x. → Datę wpisz w kolejności: rok, miesiąc, dzień
+Ville → Miejscowość
+Ville Miasto → Miasto
+Votre demande sera traitée au ZUS par → Wniosek rozpatrzy jednostka ZUS
+Votre demande sera traitée par → Wniosek rozpatrzy
+Votre demande sera traitée à la KRUS par → KRUS
+Votre nom de famille Pana(-i) nazwisko → Pana(-i) nazwisko
+Votre prénom Pana(-i) imię → Pana(-i) imię
+Votre retraite sera calculée non pas seulement d’après les nouvelles règles… → Emerytura zostanie obliczona nie tylko według nowych zasad
+W Polsce, w Australii lub w innym państwie an owner, co-owner, or in possession… → W Polsce, w Australii lub w innym państwie
+W Polsce, w Kanadzie lub w innym państwie owner, co-owner or holder of a farm of → W Polsce, w Kanadzie lub w innym państwie
+W Polsce, w Mołdawii lub w innym państwie proprietar, co-proprietar sau… → W Polsce, w Mołdawii lub w innym państwie
+W Polsce, w Stanach Zjednoczonych lub w innym państwie an owner, co-owner, or… → W Polsce, w Stanach Zjednoczonych lub w innym państwie
+W granicach normy /en norme → W granicach normy
+W granicach normy/within limits → W granicach normy
+W granicach normy/정상범위 내 → W granicach normy
+W których gettach osoba ubezpie- czona przebywała przymusowo? → W których gettach osoba ubezpieczona przebywała przymusowo?
+W prawnej separacji W związku cywilnym Po rozwiązaniu związku cywilnego Si vous… → W prawnej separacji W związku cywilnym Po rozwiązaniu związku cywilnego
+W separacji separated → W separacji
+W separacji separaţi → W separacji
+W separacji séparé/e → W separacji
+W zaniku/disappearing → W zaniku
+W zaniku/소실 → W zaniku
+Waga/ → Waga
+Waga/Weight. → Waga
+Wahrheitsgemäße Erklärung der Antragstellerin / des Antragstellers → Oświadczenie wnioskodawcy zgodne z prawdą
+Was decedent or his/her spouse established as the child's caregiver by the court → Czy sąd ustanowił osobę zmarłą lub jej małżonka opiekunem dziecka
+Was the deceased person or his/her spouse established as the child's caregiver by the court → Czy sąd ustanowił osobę zmarłą lub jej małżonka opiekunem dziecka
+Was the deceased person or his/her spouse established as the child's caregiver by the… → Czy sąd ustanowił osobę zmarłą lub jej małżonka opiekunem dziecka
+Wdowiec/ wdowa văduv(ă) → Wdowiec/ wdowa
+Wdowiec/ wdowa widowed → Wdowiec/ wdowa
+Wdowiec/wdowa veuf/veuve → Wdowiec/wdowa
+Wdowiec/wdowa văduv(ă) → Wdowiec/wdowa
+Weiblich żeńska Płeć → Żeńska Płeć
+What is your CURRENT relationship status? → Jaki jest Twój OBECNY stan cywilny?
+What is your estimate of the net market value of your (and your partner’s)… → Szacunkowa wartość rynkowa netto majątku
+What to do now → Co teraz zrobić
+When are you going to claim? Who is claiming this → Kiedy i kto złoży wniosek
+Who works for this employer? Kto pracuje dla tego pracodawcy? → Kto pracuje dla tego pracodawcy?
+Wiederheirat am (Tag / Monat / Jahr) → Data ponownego małżeństwa (dzień / miesiąc / rok)
+Wiederheirat am Ponowne małżeństwo zawarto dnia (Tag / Monat / Jahr) → Ponowne małżeństwo zawarto dnia
+Wife → Żona
+Will you (and/or your partner) be claiming any pension → Czy Pani/Pan (lub partner/ka) będzie wnioskować o emeryturę
+With a tick or → Znakiem √ lub
+Wnioskodawcy applicant → Wnioskodawcy
+Wnioskodawcy la solicitant → Wnioskodawcy
+Wnioskodawcy the applicant → Wnioskodawcy
+Wolny/ a → Wolny/a
+Wolny/a célibataire → Wolny/a
+Wolny/a single → Wolny/a
+Wolny/a singur(ă) → Wolny/a
+Współpraca osoby badanej przy badaniu: / Співпраця обстежуваної особи з… → Współpraca osoby badanej przy badaniu
+Wurde, ist beizufügen. → Należy dołączyć
+Wykształcenie, zawód wyuczony / → Wykształcenie, zawód wyuczony
+Wykształcenie, zawód wyuczony: / → Wykształcenie, zawód wyuczony
+Wymienić dołączone dowody Note additional evidence → Wymienić dołączone dowody
+Wymienić dołączone dowody Please list the documents attached → Wymienić dołączone dowody
+Wymienić dołączone dowody Rugăm să numiţi documentele anexate → Wymienić dołączone dowody
+Wymienić dołączone dowody Veuillez énumérer les pièces justificatives → Wymienić dołączone dowody
+Wymień dołączone dowody 11 Veuillez énumérer les pièces justifi cative → Wymień dołączone dowody 11
+Wymień dołączone dowody 5 Veuillez énumérer les justifi catifs joints → Wymień dołączone dowody 5
+Wynik kwalifikacji / → Wynik kwalifikacji
+Wyniki badania przedmiotowego/기초 의료 검진 결과 → Wyniki badania przedmiotowego
+Wypadki wraz z ich odległymi następstwami : / → Wypadki wraz z ich odległymi następstwami
+Wypadkiem przy pracy lub chorobą zawodową accident at work or occupational disease → Wypadkiem przy pracy lub chorobą zawodową
+Wypadkiem przy pracy lub chorobą zawodową un accident de muncă sau o boală… → Wypadkiem przy pracy lub chorobą zawodową
+Wypadkiem przy pracy rolniczej w dniu accidentul de muncă în funcţia agricolă → Wypadkiem przy pracy rolniczej w dniu
+Wypadkiem w drodze do pracy lub z pracy accident on way to or from work → Wypadkiem w drodze do pracy lub z pracy
+Wypadkiem w drodze do pracy lub z pracy un accident pe drumul spre sau dinspre… → Wypadkiem w drodze do pracy lub z pracy
+Wypadku przy pracy lub choroby zawodowej accident at work or occupational disease → Wypadku przy pracy lub choroby zawodowej
+Wypadku przy pracy lub choroby zawodowej an accident at work or occupational disease → Wypadku przy pracy lub choroby zawodowej
+Wypadku w drodze do pracy lub z pracy accident on way to or from work → Wypadku w drodze do pracy lub z pracy
+Wypadku w drodze do pracy lub z pracy an accident on way to or from work → Wypadku w drodze do pracy lub z pracy
+Wysokość aktualnej Currency Lent by you Lent by inwestycji → Wysokość aktualnej inwestycji
+Wysokość aktualnej Currency inwestycji → Wysokość aktualnej inwestycji
+Wywiad rodzinny: / → Wywiad rodzinny
+Wzrost/ → Wzrost
+Wzrost/Height. → Wzrost
+Wzrost/Height. Waga/Weight. kg RR/Blood Pressure. → Wzrost/Height. Waga
+Wzrost/Height. Waga/Weight. kg RR/Blood Pressure. mmHg Tętno/Pulse. → Wzrost/Height. Waga Tętno
+Year Month Day → Rok Miesiąc Dzień
+Year Month Day Rok Miesiąc Dzień → Rok Miesiąc Dzień
+Years to → Lata do
+Yes → Tak
+Yes Give details below Tak Podać szczegółowe dane poniżej → Tak Podać szczegółowe dane poniżej
+Yes If yes, please indicate dosage and frequency. Tak Jeżeli tak, proszę podać… → Tak Jeżeli tak, proszę podać…
+Yes If yes, please list: Tak Jeżeli tak, proszę podać → Tak Jeżeli tak, proszę podać
+Yes If yes, please specify: Tak Jeżeli tak, proszę podać jakie → Tak Jeżeli tak, proszę podać jakie
+Yes Tak → Tak
+You → Ty
+You / Pani/Pan Your partner / Pani/Pana partner/ka → Pani/Pan / partner/ka
+You / Pani/Pan Your partner / Pani/Pana partner/ka: of → Pani/Pan / partner/ka: z
+You / Pani/Pan Your partner / Pani/Pana partner/ka: to → Pani/Pan / partner/ka: do
+You must still answer all the questions about your partner, as your partner’s… → Odpowiedz na wszystkie pytania o partnera
+You partner → Partner/ka
+You will need to complete and attach a Compensation and damages form → Trzeba wypełnić i dołączyć formularz dotyczący odszkodowań
+You will need to complete and attach a Private Company form (Mod PC). If you → Trzeba wypełnić i dołączyć formularz dotyczący spółki prywatnej (Mod PC)
+You will need to complete and attach a Private Trust form (Mod PT). If you do… → Trzeba wypełnić i dołączyć formularz dotyczący funduszu powierniczego (Mod PT)
+You will need to complete and attach a Real estate details form (Mod R). A → Trzeba wypełnić i dołączyć formularz dotyczący nieruchomości (Mod R)
+You will need to complete and attach a Real estate details form (Mod R). If you → Trzeba wypełnić i dołączyć formularz dotyczący nieruchomości (Mod R)
+Your → Twój
+Your deceased partner. → Zmarły partner lub partnerka
+Your partner → Partner/ka
+Your partner Pani/Pana → Partner Pani/Pana
+Your partner partner/ka Pani/Pana → Pani/Pana
+Your partner partnera/kę Pani/Pana → Partner partnera/kę Pani/Pana
+Your partner’s name → Imię i nazwisko partnera/ki
+Your partner’s sex → Płeć partnera/ki
+Your share → Twój udział
+Your share Partner’s share % % Pani/Pana Udział → Pani/Pana Udział
+Your signature Podpis klienta → Podpis klienta
+Z jakiego powodu osoba ubezpie- czona była prześladowana? → Z jakiego powodu osoba ubezpieczona była prześladowana?
+Z partnerem Partner in prison → Partner w więzieniu
+Zaczerwienione/red → Zaczerwienione
+Zaczerwienione/redden → Zaczerwienione
+Zaczerwienione/적화 → Zaczerwienione
+Zaniki mięśniowe/muscular athropy → Zaniki mięśniowe
+Zaniki mięśniowe/근위축증 → Zaniki mięśniowe
+Zarejestrowany zgodnie z prawem australijskich Partner’s illness stanów i… → Zarejestrowany zgodnie z prawem australijskich stanów i…
+Zarobki Full-time → Zarobki
+Zawód wykonywany / → Zawód wykonywany
+Zawód wykonywany: / → Zawód wykonywany
+Załatwiania potrzeb fizjologicznych/physiological needs fulfillment; needs… → Załatwiania potrzeb fizjologicznych
+Załatwiania potrzeb życiowych poza domem/집밖 생활 필요 충족 → Załatwiania potrzeb życiowych poza domem
+Załatwiania potrzeb życiowych poza opieki innych osób/Does the insured's mental → Załatwiania potrzeb życiowych poza opieki innych osób
+Zdrowy/healthy → Zdrowy
+Zdrowy/건강 → Zdrowy
+Zeiten des Schul- / Fachschul- oder Hochschul- Okresy nauki w szkole / szkole… → Okresy nauki w szkole / szkole…
+Zeiten in Deutschland Okresy w Niemczech → Okresy w Niemczech
+Zeitraum von – bis Monat / Jahr – Monat / Jahr → Okres od – do (miesiąc / rok)
+Zeitraum von – bis Monat / Jahr – Monat / Jahr Arbeitsstelle / Arbeitg → Okres od – do (miesiąc / rok), miejsce pracy, pracodawca
+Zeitraum von – bis Monat / Jahr – Monat / Jahr Art der Verfolgung → Okres od – do (miesiąc / rok), rodzaj prześladowania
+Zeitraum von – bis Monat / Jahr – Monat / Jahr Aufenthaltsort → Okres od – do (miesiąc / rok), miejsce pobytu
+Zeitraum von – bis Okres od - do → Okres od - do
+Zeitraum von – bis Tag / Monat / Jahr – Tag / Monat / Jahr In → Okres od – do (dzień / miesiąc / rok), w
+Zeitraum von – bis Tag / Monat / Jahr – Tag / Monat / Jahr In – ↓ nein nie ↓ → Nie ↓
+Zgłaszane obecnie dolegliwości / → Zgłaszane obecnie dolegliwości
+Zgłaszane obecnie dolegliwości: / → Zgłaszane obecnie dolegliwości
+Zgłaszałem/ am w przeszłości wniosek o polską emeryturę–rentę → Zgłaszałem w przeszłości wniosek o polską emeryturę–rentę
+Zgłaszałem/ am wniosek o ustalenie kapitału początkowego → Zgłaszałem wniosek o ustalenie kapitału początkowego
+Zmieniona/changed → Zmieniona
+Zmieniona/변형 → Zmieniona
+a) geboren am (Tag / Monat / Jahr) geboren in → Data urodzenia (dzień / miesiąc / rok), miejsce urodzenia
+an award for a period of disability, sick pay from social insurance or rehabilitation benefits → Świadczenie za okres niezdolności do pracy, zasiłek chorobowy lub świadczenie rehabilitacyjne
+année → Rok
+b) Zeitraum vom – bis Tag / Monat / Jahr – Tag / Monat / Jahr in – nein / nie → Nie
+b) geboren am (Tag / Monat / Jahr) geboren in → Data urodzenia (dzień / miesiąc / rok), miejsce urodzenia
+b) geboren am (Tag / Monat / Jahr) geboren in – ja / tak → Tak
+c) Zeitraum vom – bis Tag / Monat / Jahr – Tag / Monat / Jahr in – nein / nie → Nie
+do → Do
+do (rok–miesiąc– dzień) → Do (rok–miesiąc– dzień)
+do (rok–miesiąc– dzień) ( ) → Do (rok–miesiąc– dzień) ( )
+do (rok–miesiąc–dzień ) to (year-month-day) → Do (rok–miesiąc–dzień )
+do (rok–miesiąc–dzień) ( ) → Do (rok–miesiąc–dzień) ( )
+do (rok–miesiąc–dzień) to (year-month-day) → Do (rok–miesiąc–dzień)
+do rok/miesiąc/dzień au année/mois/jour → Do rok/miesiąc/dzień
+do/ To (rok–miesiąc–dzień) (Year-Month-Day) → Do (rok–miesiąc–dzień)
+do/ până la (rok–miesiąc–dzień) (Anul-luna-ziua) → Do (rok–miesiąc–dzień)
+family pension → Renta rodzinna
+geboren am (Tag / Monat / Jahr) → Data urodzenia (dzień / miesiąc / rok)
+geboren am (Tag / Monat / Jahr) – ↓ ja tak ↓ → Tak ↓
+in der Eigenschaft als Gesetzlicher Vertreter Vormund Betreuer Bevollm → Jako przedstawiciel ustawowy, opiekun, kurator, pełnomocnik
+my spouse is the owner, co-owner, or in possession of a farm of ……………… hectares 2 → Małżonek jest właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego
+my spouse is the owner, co-owner, or in possession of a farm with square footage of ……………… hectares 2 → Małżonek jest właścicielem, współwłaścicielem lub posiadaczem gospodarstwa rolnego
+männlich → Mężczyzna
+nein / nie → Nie
+nie → Nie
+od → Od
+od (rok–miesiąc– dzień) → Od (rok–miesiąc– dzień)
+od (rok–miesiąc– dzień) ( ) → Od (rok–miesiąc– dzień) ( )
+od (rok–miesiąc–dzień ) from (year-month-day) → Od (rok–miesiąc–dzień )
+od (rok–miesiąc–dzień) ( ) → Od (rok–miesiąc–dzień) ( )
+od (rok–miesiąc–dzień) from (year-month-day) → Od (rok–miesiąc–dzień)
+od / de la (rok–miesiąc–dzień) (Anul-luna-ziua) → Od (rok–miesiąc–dzień)
+od rok/miesiąc/dzień du année/mois/jour → Od rok/miesiąc/dzień
+od/ From (rok–miesiąc–dzień) (Year-Month-Day) → Od (rok–miesiąc–dzień)
+od/ de la (rok–miesiąc–dzień) (Anul-luna-ziua) → Od (rok–miesiąc–dzień)
+tak nein → Tak
+weiblich → Kobieta
+wypadkiem przy pracy lub chorobą zawodową accident at work or occupational disease → Wypadkiem przy pracy lub chorobą zawodową
+wypadkiem w drodze do pracy lub z pracy accident on way to or from work → Wypadkiem w drodze do pracy lub z pracy
+wypadku przy pracy lub choroby zawodowej accident at work or occupational disease → Wypadku przy pracy lub choroby zawodowej
+wypadku przy pracy lub choroby zawodowej an accident at work or occupational disease → Wypadku przy pracy lub choroby zawodowej
+wypadku w drodze do pracy lub z pracy accident on way to or from work → Wypadku w drodze do pracy lub z pracy
+wypadku w drodze do pracy lub z pracy an accident on way to or from work → Wypadku w drodze do pracy lub z pracy
+Énumérer rok/miesiąc/dzień rok/miesiąc/dzień cotisées et non-cotisées… → Rok/miesiąc/dzień rok/miesiąc/dzień
+Étiez-vous invalide? a) a) Był(a) Pan(i) niepełnosprawny(-a)? → Był(a) Pan(i) niepełnosprawny(-a)?
+Êtes-vous devenu invalide? a) a) Stał(a) się Pan(i) niepełnosprawny(-a)? → Stał(a) się Pan(i) niepełnosprawny(-a)?
+În perioada W okresie → W okresie
+În perioada/ W okresie → W okresie
+În prezent beneficiez de pensie de invaliditate din Moldova / Pobieram mołdawską rentę z tytułu niezdolności do pracy → Pobieram mołdawską rentę z tytułu niezdolności do pracy
+În prezent beneficiez de pensie de invaliditate din Moldova / Pobieram mołdawską rentę z… → Pobieram mołdawską rentę z…
+În prezent beneficiez de pensie pentru limită de vîrstă din Moldova/ Pobieram mołdawską emeryturę → Pobieram mołdawską emeryturę
+În prezent beneficiez de pensie pentru limită de vîrstă din Moldova/ Pobieram mołdawską… → Pobieram mołdawską…
+Średnie/average → Średnie
+Średnie/mean tak → Średnie
+Średnie/mean tak/yes → Średnie
+Średnie/보통 → Średnie
+Ŝonaty → Żonaty
+Ŝonaty/zamęŜna marié/e → Żonaty/zamężna
+Ŝonaty/zamęŜna married → Żonaty/zamężna
+Şomajul, concediul pentru creşterea copilului → Bezrobocie, urlop wychowawczy
+Ştampila 6.4 Data → 6.4 Data
+Ştampila 8.4 Data → 8.4 Data
+Ţara în care ocupaţia sau activitatea profesională a fost desfăşurată → Państwo wykonywanej pracy
+Żonaty/zamężna căsătorit(ă) → Żonaty/zamężna
+Żonaty/zamężna małżeńskiego → Żonaty/zamężna
+Адреса на институцијата numer sprawy → Numer sprawy
+Адреса на носителот numer świadczenia → Numer świadczenia
+Адресу установи numer sprawy → Numer sprawy
+В Україні / na Ukrainie → Na Ukrainie
+В Україні/ na Ukrainie → Na Ukrainie
+Вказати по-порядку, чим займалася Держава, в якій Перерахувати dzień) dzień)… → Dzień) dzień)…
+Втрачено всякий інтерес до сексуальних справ / 3. Utraciłem wszelkie… → 3. Utraciłem wszelkie…
+Голова: - нормальної будови, - з відхиленнями від норми / Głowa: - prawidłowa… → Głowa: - prawidłowa…
+Госпіталізації (з додаванням медичної документації): / Hospitalizacje… → Hospitalizacje…
+Державі albo або właścicielem, współwłaścicielem lub posiadaczem gospodarstwa… → Albo właścicielem, współwłaścicielem lub posiadaczem gospodarstwa…
+Здійснює трудову діяльність / wykonuje działalność zawodową → Wykonuje działalność zawodową
+Назву установи adres instytucji → Adres instytucji
+Назву установи, яка здійснює виплати допомоги adres instytucji → Adres instytucji
+Назив на институцијата adres instytucji → Adres instytucji
+Назив на носителот што ја исплатува пензијата adres instytucji → Adres instytucji
+Назив на носителот што ја исплаќа пензијата adres instytucji → Adres instytucji
+Назив на носителот што ја исплаќа пензијата numer świadczenia → Numer świadczenia
+Не здійснює трудову діяльність з / nie wykonuje działalności zawodowej od dnia → Nie wykonuje działalności zawodowej od dnia
+Ні / nie → Nie
+Ні/ nie → Nie
+Пенсія за вислугу років emerytura za wysługę lat → Emerytura za wysługę lat
+Пенсія по інвалідності renta z tytułu niezdolności do pracy → Renta z tytułu niezdolności do pracy
+Постава: - нормальна, - неправильна (oписати відхилення від норми) / Postawa: -… → Postawa: -…
+Презиме и име Дата на Број за иден- Степен на училиштето do pracy раѓање… → Do pracy
+Прошу прийняти підставою для визначення розміру пенсії przeciętną podstawę… → Przeciętną podstawę…
+Співпраця обстежуваної особи з медиками при обстеженні: / Współpraca osoby… → Współpraca osoby…
+Стан свідомості / словесно-логічне спілкування / поведінка / мова / Stan… → Stan…
+Так / tak → Tak
+Так/ tak → Tak
+У Польщi / w Polsce → W Polsce
+У Польщi/ w Polsce → W Polsce
+Шкала депресії Бека (Beck) / Skala depresji Becka → (Beck) / Skala depresji Becka
+’ , 1.2 Imię, imię ojca → 1.2 Imię, imię ojca
+’ , 2.2 Imię, imię ojca → 2.2 Imię, imię ojca
+’ , Imię, imię ojca → Imię, imię ojca
+• Inne emerytury, świadczenia lub zasiłki spoza Australii. No Go to next… → Inne emerytury, świadczenia lub zasiłki spoza Australii.
+• Płatności dla wdowy po poległym żołnierzu • Odszkodowania wojenne → Płatności dla wdowy po poległym żołnierzu • Odszkodowania wojenne
+• details of schools that children attended → Dane szkół, do których chodziły dzieci
+• innych urzędów (np. zasiłek edukacyjny, renta dla wdowy po kombatancie) → Innych urzędów (np. zasiłek edukacyjny, renta dla wdowy po kombatancie)
+• name, address and dates of → Nazwa, adres i daty
+• name, place and date of birth of children → Imię i nazwisko, miejsce i data urodzenia dzieci
+• names, addresses of property owned → Nazwa i adres posiadanej nieruchomości
+• odpraw Jak często jest płacona podać jej wielkość → Odpraw Jak często jest płacona podać jej wielkość
+• own your own home, • have a life interest in your home, or → Dom własny lub prawo dożywotniego zamieszkania
+• payments as a war widow → Świadczenia dla wdowy wojennej
+• payments for children • superannuation payments → Świadczenia na dzieci, wypłaty z funduszu emerytalnego
+• podawanie fałszywych informacji jest poważnym • wykroczeniem. Centrelink może… → Podawanie fałszywych informacji jest poważnym • wykroczeniem. Centrelink może…
+□ nie/ non □ tak/ oui w zakresie/ pour → □ nie □ tak w zakresie
+□ nie/no □ tak ze względu/yes, in relation to → □ nie □ tak ze względu
+☐☐ Czy dziecko ma prawo do renty po zmarłych rodzicach? Does child have right to pension through deceased parents → Czy dziecko ma prawo do renty po zmarłych rodzicach?
+☐☐ Czy dziecko ma prawo do renty po zmarłych rodzicach? Does child have right to pension… → ☐☐ Czy dziecko ma prawo do renty po zmarłych rodzicach?
+☐☐ Czy rodzice dziecka Ŝyją? Are parents of child living → ☐☐ Czy rodzice dziecka żyją?
+가입자 사망/ Zgon osoby ubezpieczonej → Zgon osoby ubezpieczonej
+국적상실(국외이주)/Zrzeczenie się obywatelstwa koreańskiego (Emigracja z Korei) → Zrzeczenie się obywatelstwa koreańskiego (Emigracja z Korei)
+군복무/Służba wojskowa → Służba wojskowa
+군복무/Służba wojskowa 수감/Pobyt w więzieniu 기타/Inny b) 대리인 성명/Nazwisko 이름/ Imiona… → Służba wojskowa Pobyt w więzieniu Inny Nazwisko / Imiona…
+근로/Zatrudnienie → Zatrudnienie
+급여를 지급하는 기관 명칭 adres instytucji → Adres instytucji
+급여지급 기관 명칭 adres instytucji → Adres instytucji
+기관명칭 adres instytucji → Adres instytucji
+기관의 주소 numer sprawy → Numer sprawy
+기관주소 numer sprawy → Numer sprawy
+기타 /Inna ( ) → Inna ( )
+기타/Inna ( → Inna
+기타/Inny → Inny
+남 /Mężczyzna → Mężczyzna
+남/Mężczyzna → Mężczyzna
+년/rocznie → Rocznie
+노동능력의 경미한 제한 / Nieznacznie ograniczona zdolność do pracy → Nieznacznie ograniczona zdolność do pracy
+노동능력의 고도한 제한 / W wysokim stopniu ograniczona zdolność do pracy → W wysokim stopniu ograniczona zdolność do pracy
+노동능력의 현저한 제한 / Znacznie ograniczona zdolność do pracy → Znacznie ograniczona zdolność do pracy
+노동활동 불능으로 상시개호 필요 / Osoba jest niezdolna do jakiejkolwiek pracy, wymaga stałej… → Osoba jest niezdolna do jakiejkolwiek pracy, wymaga stałej…
+노령연금/ Emerytura → Emerytura
+대표자 성명 및 생년월일/ Nazwisko i data urodzenia przedstawiciela firmy → Nazwisko i data urodzenia przedstawiciela firmy
+미성년자/Nieletność → Nieletność
+반환일시금/Refundacja ryczałtowa → Refundacja ryczałtowa
+부상/ Uraz → Uraz
+분할연금/ Emerytura dzielona → Emerytura dzielona
+사고 /Uraz → Uraz
+사고/Wypadek → Wypadek
+사망 추정일/ Przypuszczalna data zgonu → Przypuszczalna data zgonu
+사망 추정일/Przypuszczalna data zgonu → Przypuszczalna data zgonu
+사망 추정장소/ Przypuszczalne miejsce → Przypuszczalne miejsce
+사망 추정장소/Przypuszczalne miejsce → Przypuszczalne miejsce
+사망일/Data zgonu → Data zgonu
+사망장소/Miejsce zgonu → Miejsce zgonu
+성명/Nazwisko Jest i imiona → Nazwisko i imiona
+수감/Pobyt w więzieniu → Pobyt w więzieniu
+수표수취 희망주소 / Adres, na który przekazywane będą czeki → Adres, na który przekazywane będą czeki
+아니오 / Nie → Nie
+아니오/ Nie → Nie
+아니오/Nie → Nie
+여 /Kobieta → Kobieta
+여/Kobieta → Kobieta
+연금급여 지급 기관 명칭 numer świadczenia → Numer świadczenia
+예 / Tak → Tak
+예/ Tak → Tak
+예/ Tak Jeżeli “Tak”, kwota zarobków → Tak Jeżeli “Tak”, kwota zarobków
+예/Tak → Tak
+유족연금/ Renta rodzinna → Renta rodzinna
+유족연금/Renta rodzinna → Renta rodzinna
+은행 & 지점명/ Nazwa banku i oddziału 은행 & 지점 코드 / Kod banku i oddziału 은행주소 / Adres… → Nazwa banku i oddziału / Kod banku i oddziału / Adres…
+일반 노동능력 유지 / Zachowana zdolność do pracy → Zachowana zdolność do pracy
+일시금/ Świadczenie ryczałtowe → Świadczenie ryczałtowe
+자영업/Praca na własny rachunek → Praca na własny rachunek
+장애연금/ Renta z tytułu niezdolności do pracy → Renta z tytułu niezdolności do pracy
+전자우편주소 / Adres e-mail → Adres e-mail
+전자우편주소/ Adres e-mail → Adres e-mail
+주/tygodniowo → Tygodniowo
+질병 /Choroba → Choroba
+질병/ Choroba → Choroba
+질병/Choroba → Choroba
+한정자 또는 금치산자/Ubezwłasnowolnienie → Ubezwłasnowolnienie
+해외송금/ Wypłata za granicę → Wypłata za granicę
+해외체류/Pobyt za granicą → Pobyt za granicą
