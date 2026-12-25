@@ -14,3 +14,24 @@ zsieci: 1
 linie: etykiety
 przygotuj: wniosek o upadłość; lista pracowników i kwot
 ==
+-1:9,1:12,1:13
+1:0 | Nazwa i adres wnioskodawcy | Pełna nazwa i adres firmy.
+1:2-1:3 | Nazwa i adres wnioskodawcy, dalszy ciąg | Dokończ nazwę i adres firmy.
+1:1 | Miejscowość i data | Miejscowość i dzień, w którym podpisujesz dokument.
+1:5 | Marszałek województwa | Nazwa województwa, np. „małopolskiego”.
+1:6 | Kwota zaliczek w złotych | Suma dla wszystkich pracowników razem, cyframi. | zbiorczy wykaz pensji | kwota
+1:7 | Kwota zaliczek słownie | Ta sama kwota zapisana słowami.
+1:8 | Liczba pracowników | Ilu pracownikom brakuje pensji.
+1:16 | Lp. | Numer kolejny pracownika na liście: 1, 2, 3. |  | tekst
+1:17 | Nazwisko, imiona i nazwisko rodowe | Dane jednego pracownika.
+1:18 | Data urodzenia | Data urodzenia pracownika.
+1:19 | Numer PESEL | Gdy pracownik nie ma numeru PESEL, wpisz rodzaj, serię i numer dokumentu.
+1:20 | Obywatelstwo i płeć | Obywatelstwo i płeć pracownika.
+1:21 | Adres zameldowania, zamieszkania i do korespondencji | Dwa ostatnie tylko wtedy, gdy są inne niż adres zameldowania na stałe.
+1:22 | Orzeczenie o niepełnosprawności | Wpisz, czy pracownik je ma i jaki to stopień.
+1:23 | Prawo do emerytury lub renty | Wpisz, czy pracownik ma ustalone to prawo.
+1:24 | Oddział NFZ | Nazwa i kod oddziału wojewódzkiego NFZ pracownika.
+1:25 | Urząd skarbowy | Nazwa i adres urzędu skarbowego pracownika.
+1:26 | Sposób wypłaty | Napisz, jak pracownik dostanie pieniądze, np. numer konta.
+1:27 | Roczny limit składek emerytalnych i rentowych | Wpisz, czy pracownik osiągnął ten limit, licząc razem z tą zaliczką.
+1:28 | Podpis pracownika | Pracownik podpisuje się odręcznie. Potwierdza, że podał prawdę.

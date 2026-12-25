@@ -14,3 +14,5 @@ zsieci: 1
 linie: etykiety
 przygotuj: dokument tożsamości; orzeczenie lekarskie; dyplom lub zaświadczenie o kursie; dowód opłaty
 ==
+
+2:1-2:2 | Adres zamieszkania | Pełny adres: województwo, gmina, miejscowość, kod, ulica i numer.

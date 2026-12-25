@@ -10,6 +10,7 @@ SKLEJ = ((r"(?i)(poło) ?(ż) ?(enie)", r"\1\2\3"), (r"\b([Kk]si) ?(ę) ?(gi)", 
 _czysc = czysc
 def czysc(t):
     t = re.sub(r"(?<!\S)(?:[^\W\d_] ){4,}[^\W\d_]{1,2}(?!\S)", lambda m: m[0].replace(" ", ""), _czysc(t))      # „p r z e d ł u ż e n ie”
+    if re.search(r"(?<!\w)[a-ząćęłńóśźż]{4,}[A-ZŁŚŻ](?!\w)", t): t = t[::-1]      # napis obrócony o 180 stopni: „einelśerkyW”
     for a, b in SKLEJ: t = re.sub(a, b, t)
     return t
 

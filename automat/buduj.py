@@ -23,9 +23,15 @@ def slownik():
     return out
 
 CZYTELNE = r"[^\W\d_]{3}"
+OBCY = r"(?i)\b(the|and|your|from|der|und|oder|les|des|vous|votre|din|sau)\b|[А-Яа-я가-힣ăţş]|\.{4}"
+def obok_tematu(m, t):
+    """Słowo ze słownika pada mimochodem w długim zdaniu („Na podstawie ustawy o… niewypłacalności pracodawcy”), więc nie mówi, co wpisać."""
+    t = t.split("\n")[0]; return m.end() < len(t.rstrip(" .:;,)*0123456789"))-2 and not re.search(OBCY, t) and (m.start() > 60 or bool(re.match(r"(?i)\W*(na podstawie|zgodnie z|w związku|w przypadku|oświadczam|wnoszę)", t)))
 def szukaj(dz, t):
     b = re.sub(r"^\W*(\d+(\.\d+)*[.)]?|[a-zA-Z]\))\s+", "", t or "")      # „16. Poczta” to dla słownika „Poczta”
-    return next(((o, p, y) for r, o, p, y in slownik()[dz] if t and (r.search(t) or r.search(b))), None)
+    for r, o, p, y in slownik()[dz] if t else []:
+        m = r.search(t) or r.search(b)
+        if m and not (dz == "etykieta" and not re.match("Podaj daty|Placówka|Dopisz|Kwota na rękę|Data w|Jedenaście|Dwadzieścia|Napisz", o) and obok_tematu(m, m.string)): return o, p, y
 
 SKROT = r"\s*(\(art\.|\(po zaokr|\(zgodne z|\(należy|\(zaznacz|\(z kwadrat|\(skreśl|\(niepotrzebne|\(dzień|\(wymień|\(uzupełn|\(w przypadku|\(jeśli|\(Możesz|Odlicz(?:enie|enia|ysz) (?:podatnika|nie)|W poz\.|Wpisz|Jeśli|Kwota (?:z|nie|ni)|Od (?:sumy|kwoty)|Suma (?:kwot|wyk)|Należy|, o któr|Tę poz|Poz\.|– wykazan|Podatnik -|Różnicę|\d\.\s[a-zż]).*"
 def krotko(t, n=80):

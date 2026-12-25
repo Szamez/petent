@@ -13,3 +13,4 @@ linie: etykiety
 uwaga: Wypełnia go lekarz.
 przygotuj: dokumentacja medyczna
 ==
+1:2 | Adres | Pełny adres: ulica, numer, kod i miejscowość.
