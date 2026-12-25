@@ -1,0 +1,26 @@
+nazwa: Cofnięcie pozwu lub wniosku
+skrot: Cofnięcie pozwu
+krotko: Np. dłużnik zapłacił albo zawarliście ugodę
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 203 i 512 Kodeksu postępowania cywilnego
+kiedy: Do rozpoczęcia rozprawy bez zgody drugiej strony, potem za jej zgodą.
+gdzie: Sąd, który prowadzi sprawę
+uwaga: Bez zrzeczenia się roszczenia możesz pozwać jeszcze raz. Ze zrzeczeniem już nie. Cofnięcie przed wysłaniem pozwu drugiej stronie oznacza zwrot całej opłaty.
+przygotuj: sygnatura sprawy; dowód zapłaty lub ugoda
+razem: ugoda; pozew-zaplata
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Np. „Sąd Rejonowy w Lublinie, I Wydział Cywilny”.
+@pole Sygnatura akt | Np. „I C 123/27”.
+@strony Składający: nazwa adres pesel; Druga strona: nazwa adres
+# Cofnięcie pozwu lub wniosku
+[] Cofam | Zaznacz jedną odpowiedź. | w całości; w części podanej niżej
+@pole Cofana część | Np. „co do kwoty 2000 zł, którą pozwany zapłacił”. Przy całości zostaw puste.
+[] Zrzeczenie się roszczenia | Po zrzeczeniu nie pozwiesz drugi raz o to samo. | bez zrzeczenia się roszczenia; ze zrzeczeniem się roszczenia
+> Powód | Np. „pozwany zapłacił całość po wniesieniu pozwu, 3 marca 2027”. | dowód zapłaty lub ugoda | 34
+[] Koszty | Gdy dłużnik zapłacił dopiero po pozwie, możesz żądać zwrotu kosztów. | wnoszę o zasądzenie kosztów od drugiej strony; nie żądam kosztów
+Wnoszę o umorzenie postępowania w tym zakresie i zwrot należnej części opłaty na konto:
+@pole Numer konta | 26 cyfr z aplikacji banku. | numer konta | konto
+@podpisy Składający

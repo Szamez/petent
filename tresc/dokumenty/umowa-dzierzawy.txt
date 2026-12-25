@@ -1,0 +1,31 @@
+nazwa: Umowa dzierżawy
+skrot: Dzierżawa
+krotko: Działka, pole, sad lub lokal na działalność
+kategoria: Umowy
+wersja: Na podstawie art. 693-709 Kodeksu cywilnego
+kiedy: Przed przekazaniem gruntu lub lokalu.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Dzierżawa na ponad rok musi być na piśmie. Bez innych ustaleń ziemię rolną wypowiada się rok naprzód, a pozostałe rzeczy pół roku naprzód.
+przygotuj: numer działki; numer księgi wieczystej; dowody osobiste
+razem: wypis-egib
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Umowa dzierżawy
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Wydzierżawiający: nazwa adres pesel tel; Dzierżawca: nazwa adres pesel tel
+## § 1. Przedmiot
+> Co jest dzierżawione | Miejscowość, numery działek, obręb, powierzchnia i klasa ziemi albo adres lokalu. | | 28
+@pole Numer księgi wieczystej | Sprawdzisz w niej za darmo, kto jest właścicielem.
+[] Przeznaczenie | Zaznacz jedną odpowiedź. | rolnicze; pod działalność gospodarczą; inne, opisane niżej
+## § 2. Czas i czynsz
+Dzierżawa trwa od {Od kiedy | Pierwszy dzień dzierżawy. | | data | 34} do {Do kiedy | Przy umowie bez końca zostaw puste. | | data | 34}.
+Czynsz: {Czynsz | Kwota w złotych. | | kwota | 36} zł, płatny {Kiedy płatny | Np. „raz w roku do 30 września”. | | | *}
+@pole Numer konta | 26 cyfr z aplikacji banku. | numer konta | konto
+@pole Kto płaci podatek od gruntu | Zwykle właściciel, chyba że ustalicie inaczej.
+## § 3. Zasady
+Dzierżawca używa gruntu lub lokalu zgodnie z przeznaczeniem i dba o jego stan. Poddzierżawa wymaga pisemnej zgody Wydzierżawiającego. Po zakończeniu Dzierżawca zwraca przedmiot w stanie niepogorszonym, z uwzględnieniem zwykłego zużycia.
+@pole Okres wypowiedzenia | Np. „6 miesięcy, na koniec roku dzierżawnego”.
+> Dodatkowe ustalenia | Np. dopłaty bezpośrednie, ogrodzenie, nakłady, zbiory po zakończeniu. | | 34
+W sprawach nieuregulowanych stosuje się Kodeks cywilny. Zmiany umowy wymagają formy pisemnej. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Wydzierżawiający; Dzierżawca

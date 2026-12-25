@@ -1,0 +1,25 @@
+nazwa: Klauzula informacyjna RODO
+skrot: Klauzula RODO
+krotko: Co firma robi z danymi klientów
+kategoria: Firma
+wersja: Na podstawie art. 13 RODO
+kiedy: W chwili zbierania danych, np. przy umowie lub w formularzu na stronie.
+gdzie: Dla osoby, której dane zbierasz
+uwaga: Nie potrzebujesz podpisu, ale musisz umieć wykazać, że informacja była dostępna. Zgoda jest potrzebna tylko wtedy, gdy nie masz innej podstawy, np. umowy.
+przygotuj: lista celów; komu przekazujesz dane; jak długo je trzymasz
+razem: rodo-rejestr; rodo-powierzenie; rodo
+strona: https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=pl
+sposob: wlasny
+==
+# Informacja o przetwarzaniu danych
+@pole Administrator danych | Nazwa firmy, adres i NIP.
+@pole Kontakt w sprawie danych | E-mail lub telefon. Jeśli masz inspektora ochrony danych, podaj też jego kontakt.
+> Po co i na jakiej podstawie | Np. „wykonanie umowy, art. 6 ust. 1 lit. b; faktury, art. 6 ust. 1 lit. c; dochodzenie roszczeń, art. 6 ust. 1 lit. f RODO”. | | 34
+> Komu przekazujemy dane | Np. biuro rachunkowe, hosting, kurier, bank. | | 18
+> Jak długo przechowujemy dane | Np. „5 lat od końca roku podatkowego, a przy roszczeniach do ich przedawnienia”. | | 18
+[] Dane poza Europejski Obszar Gospodarczy | Np. przez amerykańskie usługi w chmurze. | nie przekazujemy; przekazujemy, na zasadach opisanych niżej
+@pole Zabezpieczenie przekazania | Np. „standardowe klauzule umowne”. Jeśli nie przekazujesz, zostaw puste.
+Masz prawo do dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przeniesienia oraz do sprzeciwu wobec przetwarzania opartego na naszym uzasadnionym interesie. Zgodę możesz cofnąć w każdej chwili, co nie wpływa na wcześniejsze przetwarzanie. Możesz złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych.
+[] Podanie danych jest | Zaznacz jedną odpowiedź. | dobrowolne, ale potrzebne do zawarcia umowy; wymagane przez prawo; dobrowolne
+[] Automatyczne decyzje i profilowanie | Np. automatyczna ocena klienta. | nie stosujemy; stosujemy, na zasadach opisanych niżej
+> Opis automatycznych decyzji | Na czym polegają i co oznaczają dla osoby. Jeśli ich nie ma, zostaw puste. | | 16

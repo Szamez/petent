@@ -1,0 +1,29 @@
+nazwa: Potwierdzenie salda
+skrot: Potwierdzenie salda
+krotko: Czy obie firmy widzą ten sam dług
+kategoria: Firma
+wersja: Na podstawie art. 26 ust. 1 pkt 2 ustawy o rachunkowości
+kiedy: Zwykle na koniec roku.
+gdzie: Druga firma, listem lub e-mailem
+uwaga: Podpis dłużnika bez zastrzeżeń może zostać uznany za przyznanie długu i przerwać przedawnienie.
+przygotuj: lista niezapłaconych faktur
+razem: wezwanie-zaplata; uznanie-dlugu
+strona: https://eli.gov.pl/eli/DU/2026/1651/ogl
+sposob: wlasny
+==
+# Potwierdzenie salda
+@data
+@strony Wysyłający: nazwa adres nip; Odbiorca: nazwa adres nip
+@pole Saldo na dzień | Zwykle 31 grudnia. | | data
+@tabela 6
+- Dokument | 86 | np# | | | Np. „faktura 5/2027 z 1 lutego 2027”.
+- Winni jesteście nam | 42 | wn# | kwota | | Kwota w złotych.
+- Jesteśmy Wam winni | 42 | ma# | kwota | | Kwota w złotych.
+@suma Razem na naszą korzyść (zł) | razem-wn | @wn6 | Suma kolumny.
+@suma Razem na Waszą korzyść (zł) | razem-ma | @ma6 | Suma kolumny.
+Prosimy o odesłanie podpisanego potwierdzenia w ciągu 14 dni.
+@podpisy Wysyłający
+## Odpowiedź Odbiorcy
+[] Saldo | Wypełnia druga firma. | zgodne; niezgodne z powodu podanego niżej
+> Przyczyna niezgodności | Np. „faktura 7/2026 zapłacona 3 grudnia”. | | 20
+@podpisy Odbiorca

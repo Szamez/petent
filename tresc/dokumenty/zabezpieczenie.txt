@@ -1,0 +1,26 @@
+nazwa: Wniosek o zabezpieczenie
+skrot: Zabezpieczenie
+krotko: Ochrona pieniędzy lub praw, zanim zapadnie wyrok
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 730-757 Kodeksu postępowania cywilnego
+kiedy: Przed pozwem, w pozwie albo w trakcie sprawy.
+gdzie: Sąd, który prowadzi lub będzie prowadzić sprawę
+uwaga: Wniosek zawarty w pozwie jest bezpłatny. Złożony osobno kosztuje 100 zł, a przed pozwem o pieniądze czwartą część opłaty od pozwu. Sąd wyznaczy wtedy termin na złożenie pozwu.
+przygotuj: dowody roszczenia; informacje o majątku drugiej strony; dowód wpłaty
+razem: pozew-zaplata; pozew-alimenty; pozew-rozwod
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Np. „Sąd Rejonowy w Lublinie, I Wydział Cywilny”.
+@pole Sygnatura akt | Jeśli sprawy jeszcze nie ma, wpisz „przed wszczęciem postępowania”.
+@strony Uprawniony: nazwa adres pesel tel; Obowiązany: nazwa adres
+# Wniosek o udzielenie zabezpieczenia
+@pole Czego dotyczy sprawa | Np. „zapłata 20 000 zł z umowy pożyczki” albo „kontakty z dzieckiem”.
+[] Proszę o zabezpieczenie przez | Możesz zaznaczyć kilka. | zajęcie konta bankowego; zajęcie wynagrodzenia; hipotekę przymusową; zakaz sprzedaży rzeczy lub nieruchomości; płacenie co miesiąc podanej kwoty; ustalenie zasad na czas procesu, np. kontaktów z dzieckiem
+@pole Kwota zabezpieczenia (zł) | Dług z odsetkami i kosztami. W sprawach bez pieniędzy zostaw puste. | | kwota
+> Dokładny opis zabezpieczenia | Np. numer konta, numer księgi wieczystej, pracodawca albo dni i godziny kontaktów. | | 34
+> Dlaczego roszczenie jest wiarygodne | Fakty i dokumenty, np. umowa, wezwanie, przelewy. | dowody roszczenia | 48
+> Dlaczego zabezpieczenie jest pilne | Np. dłużnik wyprzedaje majątek. Przy alimentach nie musisz tego wykazywać. | | 34
+> Załączniki | Dowody, odpis wniosku dla drugiej strony, dowód opłaty. | | 16
+@podpisy Uprawniony

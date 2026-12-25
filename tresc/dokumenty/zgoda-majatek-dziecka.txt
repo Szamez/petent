@@ -1,0 +1,27 @@
+nazwa: Zgoda sądu na czynność z majątkiem dziecka
+skrot: Majątek dziecka
+krotko: Sprzedaż udziału, wypłata oszczędności, ugoda
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 101 par. 3 Kodeksu rodzinnego i opiekuńczego i art. 583 Kodeksu postępowania cywilnego
+kiedy: Przed podpisaniem umowy. Zgoda działa dopiero po uprawomocnieniu.
+gdzie: Sąd rejonowy, wydział rodzinny, właściwy dla miejsca pobytu dziecka
+uwaga: Opłata to 100 zł od wniosku. Bez zgody sądu taka czynność jest nieważna. Wniosek może złożyć jeden rodzic, a sąd wysłucha drugiego.
+przygotuj: odpis aktu urodzenia dziecka; dokument własności; projekt umowy; wycena; dowód wpłaty 100 zł
+razem: spadek-odrzucenie; dzial-spadku
+strona: https://eli.gov.pl/eli/DU/2026/236/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd | Np. „Sąd Rejonowy w Lublinie, Wydział Rodzinny i Nieletnich”.
+@strony Wnioskodawca (rodzic): osoba adres pesel tel; Drugi rodzic: osoba adres pesel
+@pole Imię i nazwisko dziecka | Przepisz z aktu urodzenia. | odpis aktu urodzenia dziecka
+@pole PESEL dziecka | 11 cyfr. | odpis aktu urodzenia dziecka | pesel
+# Wniosek o zezwolenie na czynność
+Wnoszę o zezwolenie na dokonanie w imieniu dziecka czynności przekraczającej zwykły zarząd jego majątkiem:
+> Jaka czynność | Np. „sprzedaż udziału 1/4 w mieszkaniu, księga LU1I/00001234/5, za co najmniej 100 000 zł”. | projekt umowy | 32
+@pole Wartość majątku dziecka (zł) | Cena rynkowa rzeczy lub kwota, której dotyczy zgoda. | wycena | kwota
+@pole Co stanie się z pieniędzmi dziecka | Np. „wpłata na konto dziecka do 18. urodzin”.
+> Dlaczego to jest dobre dla dziecka | Np. mieszkanie stoi puste i przynosi koszty, pieniądze pójdą na większe mieszkanie. | | 66
+[] Drugi rodzic | Zaznacz jedną odpowiedź. | zgadza się; nie zgadza się; nie ma władzy rodzicielskiej lub nie żyje
+> Dowody i załączniki | Akt urodzenia, dokument własności, projekt umowy, wycena, dowód opłaty, odpis dla drugiego rodzica. | | 24
+@podpisy Wnioskodawca; Drugi rodzic, jeśli się zgadza

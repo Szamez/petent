@@ -1,0 +1,32 @@
+nazwa: Pozew lub wniosek o separację
+skrot: Separacja
+krotko: Osobne życie bez rozwodu
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 61(1)-61(6) Kodeksu rodzinnego i opiekuńczego
+kiedy: Gdy nie ma już więzi, bliskości i wspólnego domu, ale nie chcecie rozwodu.
+gdzie: Sąd okręgowy właściwy dla ostatniego wspólnego miejsca zamieszkania
+uwaga: Pozew kosztuje 600 zł. Zgodny wniosek małżonków bez małoletnich dzieci kosztuje 100 zł. Po separacji nie można wziąć nowego ślubu. Można ją znieść na wspólny wniosek.
+przygotuj: odpis aktu małżeństwa; odpisy aktów urodzenia dzieci; dowód wpłaty
+razem: pozew-rozwod; pozew-alimenty; podzial-majatku
+strona: https://eli.gov.pl/eli/DU/2026/236/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd | Np. „Sąd Okręgowy w Lublinie, Wydział Cywilny Rodzinny”.
+@strony Małżonek składający pismo: osoba adres pesel tel; Drugi małżonek: osoba adres pesel
+# Pismo o separację
+[] Rodzaj pisma | Zgodny wniosek jest możliwy, gdy nie macie wspólnych małoletnich dzieci. | pozew o separację; zgodny wniosek obojga małżonków
+Wnoszę o orzeczenie separacji małżeństwa zawartego dnia {Data ślubu | Przepisz z aktu małżeństwa. | odpis aktu małżeństwa | data | 34} w {Miejsce ślubu | Urząd stanu cywilnego z aktu małżeństwa. | odpis aktu małżeństwa | | *}
+@pole Numer aktu małżeństwa | Przepisz z odpisu. | odpis aktu małżeństwa
+[] Wina | Przy zgodnym wniosku sąd nie orzeka o winie. | bez orzekania o winie; z winy drugiego małżonka; z winy obu stron
+## Wspólne małoletnie dzieci
+@tabela 3
+- Imię i nazwisko | 100 | dz# | | | Tylko dzieci poniżej 18 lat. Jeśli ich nie ma, zostaw puste.
+- Data urodzenia | 70 | du# | data | | Przepisz z aktu urodzenia.
+@pole Dzieci mają mieszkać z | Np. z matką, na zmianę.
+@pole Alimenty na każde dziecko | Kwota miesięcznie, np. „po 1200 zł”.
+> Kontakty z dziećmi | Np. „co drugi weekend od piątku 17:00 do niedzieli 18:00, połowa wakacji”. | | 22
+> Uzasadnienie | Od kiedy jesteście małżeństwem, od kiedy i dlaczego nie żyjecie razem, że ustały więzi, bliskość i wspólny budżet, oraz jak wygląda sytuacja dzieci. | | 70
+@pole Próba mediacji | Np. „mediacji nie było, bo obie strony chcą separacji”. Sąd wymaga tej informacji.
+> Dowody i załączniki | Odpisy aktów, dowód opłaty, odpis pisma dla drugiego małżonka. | | 22
+@podpisy Składający pismo; Drugi małżonek, tylko przy zgodnym wniosku

@@ -1,0 +1,25 @@
+nazwa: Spis z natury (remanent)
+skrot: Remanent
+krotko: Towary i materiały na koniec roku
+kategoria: Firma
+wersja: Na podstawie par. 20-22 rozporządzenia o księdze przychodów i rozchodów (Dz.U. 2025 poz. 1299)
+kiedy: 31 grudnia, przy rozpoczęciu działalności w ciągu roku i przy jej likwidacji.
+gdzie: Zostaje w firmie, wartość wpisujesz do księgi
+uwaga: Obowiązek dotyczy księgi przychodów i rozchodów. Gdy nie masz towaru, zrób spis z wartością 0. Cudze towary wpisz bez wyceny i podaj właściciela.
+przygotuj: policzony towar; ceny zakupu
+strona: https://eli.gov.pl/eli/DU/2025/1299/ogl
+sposob: wlasny
+==
+# Spis z natury
+@pole Firma | Imię i nazwisko właściciela lub nazwa firmy, adres i NIP.
+@pole Data spisu | Dzień, na który liczysz towar. | | data
+@tabela 20
+- Nr | 10 | | | |
+- Nazwa towaru lub materiału | 66 | np# | | | Dokładnie, np. „farba biała 10 l”.
+- Jednostka | 20 | je# | | | Np. szt., kg, m.
+- Ilość | 20 | il# | ilosc | | Tyle, ile policzyłeś.
+- Cena | 25 | ce# | kwota | | Cena zakupu za jednostkę albo niższa cena rynkowa.
+- Wartość | 29 | wa# | kwota | il#*ce# | Ilość razy cena.
+@suma Razem (zł) | razem | @wa20 | Suma wartości z tego arkusza.
+@pole Spis zakończono na pozycji | Numer ostatniej pozycji. Ta informacja jest obowiązkowa.
+@podpisy Osoby, które liczyły towar; Właściciel firmy

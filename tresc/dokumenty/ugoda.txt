@@ -1,0 +1,28 @@
+nazwa: Ugoda
+skrot: Ugoda
+krotko: Koniec sporu bez sądu
+kategoria: Zakupy i długi
+wersja: Na podstawie art. 917 i 918 Kodeksu cywilnego
+kiedy: Gdy obie strony są gotowe coś ustąpić.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Z taką ugodą nie pójdziesz od razu do komornika. Gdy chcesz tej pewności, podpiszcie ją przed sądem, u mediatora albo z poddaniem się egzekucji u notariusza.
+przygotuj: umowa lub faktura; dotychczasowe pisma; numer konta
+razem: uznanie-dlugu; wezwanie-zaplata; pozew-zaplata
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Ugoda
+zawarta dnia {Data ugody | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Strona A: nazwa adres pesel; Strona B: nazwa adres pesel
+## § 1. Spór
+> Czego dotyczy spór | Krótko: jaka umowa lub zdarzenie, kto czego żąda i dlaczego druga strona się nie zgadza. | | 38
+## § 2. Ustępstwa
+> Do czego zobowiązuje się Strona A | Np. „zapłaci 3000 zł w 3 ratach” albo „odbierze towar do 1 marca”. | | 28
+> Do czego zobowiązuje się Strona B | Np. „nie będzie żądać odsetek” albo „odda rzeczy”. | | 28
+@pole Numer konta do zapłaty | 26 cyfr. Jeśli nikt nie płaci, zostaw puste. | numer konta | konto
+@pole Skutek opóźnienia | Np. „cała kwota staje się płatna od razu, z odsetkami ustawowymi”.
+## § 3. Zakończenie sporu
+Strony oświadczają, że po wykonaniu tej ugody nie będą miały wobec siebie żadnych roszczeń z opisanego wyżej sporu.
+@pole Toczące się sprawy | Np. „Strona A cofnie pozew o sygnaturze I C 12/27”. Jeśli ich nie ma, wpisz „brak”.
+Zmiany ugody wymagają formy pisemnej. Ugodę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Strona A; Strona B

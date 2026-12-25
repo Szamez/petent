@@ -1,0 +1,28 @@
+nazwa: Zażalenie na postanowienie sądu
+skrot: Zażalenie
+krotko: Np. odmowa zwolnienia z kosztów, koszty procesu, zwrot pozwu
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 394-397 Kodeksu postępowania cywilnego
+kiedy: Tydzień od odebrania postanowienia z uzasadnieniem.
+gdzie: Sąd, który wydał postanowienie
+uwaga: Jeśli postanowienie ogłoszono bez uzasadnienia, najpierw w 7 dni poproś o nie (30 zł). Opłata to zwykle piąta część opłaty od pozwu, co najmniej 30 zł. Termin i opłata są w pouczeniu.
+przygotuj: postanowienie z uzasadnieniem; koperta z datą odebrania; dowód wpłaty
+razem: koszty-sadowe; wyrok-uzasadnienie; przywrocenie-terminu
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd rozpoznający zażalenie | Przepisz z pouczenia przy postanowieniu.
+@pole Za pośrednictwem sądu | Sąd, który wydał postanowienie. Tam wysyłasz pismo.
+@pole Sygnatura akt | Np. „I C 123/27”. | postanowienie z uzasadnieniem
+@strony Skarżący: nazwa adres pesel tel; Druga strona: nazwa adres
+# Zażalenie
+na postanowienie z dnia {Data postanowienia | Przepisz z postanowienia. | postanowienie z uzasadnieniem | data | 34}, odebrane dnia {Data odebrania | Od tego dnia liczysz termin. | koperta z datą odebrania | data | 34}.
+@pole Czego dotyczy postanowienie | Np. „odmowa zwolnienia od kosztów sądowych”.
+[] Zaskarżam postanowienie | Zaznacz jedną odpowiedź. | w całości; w części podanej niżej
+@pole Zaskarżona część | Przy całości zostaw puste.
+[] Wnoszę o | Zaznacz jedną odpowiedź. | zmianę postanowienia w sposób podany niżej; uchylenie postanowienia
+@pole Jak ma brzmieć zmiana | Np. „zwolnienie mnie od kosztów w całości”.
+> Zarzuty i uzasadnienie | Napisz, co sąd pominął lub ocenił źle, i jakie dokumenty to potwierdzają. | | 100
+> Załączniki | Odpis pisma dla drugiej strony, dowód opłaty, dokumenty. | | 16
+@podpisy Skarżący

@@ -1,0 +1,32 @@
+nazwa: Umowa cesji (sprzedaż lub przekazanie długu)
+skrot: Cesja
+krotko: Prawo do pieniędzy przechodzi na inną osobę
+kategoria: Umowy
+wersja: Na podstawie art. 509-518 Kodeksu cywilnego
+kiedy: Gdy ktoś inny ma odzyskać dług zamiast Ciebie.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Zgoda dłużnika nie jest potrzebna, chyba że umowa jej wymaga. Zawiadom go na piśmie, bo do tego czasu może skutecznie zapłacić staremu wierzycielowi.
+przygotuj: umowa lub faktura, z której wynika dług; dane dłużnika
+razem: cesja-zawiadomienie; pcc-3
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Umowa przelewu wierzytelności (cesja)
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Zbywca: nazwa adres nip; Nabywca: nazwa adres nip
+## § 1. Wierzytelność
+@pole Dłużnik | Imię i nazwisko lub firma oraz adres dłużnika.
+@pole Kwota długu (zł) | Sam dług, bez odsetek. | umowa lub faktura | kwota
+@pole Z czego wynika dług | Np. „umowa pożyczki z 5 maja 2026” albo „faktura 5/2027”. | umowa lub faktura
+@pole Termin zapłaty długu | Dzień, do którego dłużnik miał zapłacić. | | data
+Zbywca oświadcza, że wierzytelność istnieje, należy do niego, nie jest przedawniona ani obciążona i może ją przenieść bez zgody dłużnika.
+## § 2. Przelew
+Zbywca przenosi na Nabywcę opisaną wierzytelność razem z wszystkimi związanymi z nią prawami, w tym z zaległymi odsetkami.
+[] Przeniesienie następuje | Zaznacz jedną odpowiedź. | odpłatnie, za cenę podaną niżej; nieodpłatnie; w zamian za zwolnienie Zbywcy z jego długu wobec Nabywcy
+@pole Cena (zł) | Przy przekazaniu za darmo zostaw puste. | | kwota
+@pole Termin i sposób zapłaty | Np. „przelewem w 7 dni na konto Zbywcy” z numerem konta.
+## § 3. Zawiadomienie i dokumenty
+[] Dłużnika zawiadomi | Zawiadomienie od Zbywcy jest pewniejsze. | Zbywca; Nabywca
+> Przekazane dokumenty | Np. umowa, faktury, wezwania do zapłaty, potwierdzenia nadania. | | 24
+W sprawach nieuregulowanych stosuje się Kodeks cywilny. Zmiany umowy wymagają formy pisemnej. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Zbywca; Nabywca

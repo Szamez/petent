@@ -1,0 +1,28 @@
+nazwa: Wniosek o zniesienie współwłasności
+skrot: Zniesienie współwłasności
+krotko: Wspólne mieszkanie, działka, auto
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 210-212 Kodeksu cywilnego i art. 617-625 Kodeksu postępowania cywilnego
+kiedy: Każdy współwłaściciel może to zrobić w dowolnej chwili.
+gdzie: Sąd rejonowy właściwy dla miejsca, w którym jest rzecz
+uwaga: Opłata to 1000 zł, a przy zgodnym planie podziału 300 zł. Jeśli wszyscy są zgodni, przy nieruchomości szybszy bywa notariusz.
+przygotuj: odpis księgi wieczystej lub inny dowód własności; wycena; dowód wpłaty
+razem: dzial-spadku; podzial-majatku; koszty-sadowe
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Np. „Sąd Rejonowy w Lublinie, I Wydział Cywilny”.
+@strony Wnioskodawca: osoba adres pesel tel; Uczestnik 1: osoba adres pesel
+> Pozostali współwłaściciele | Imię, nazwisko, adres i udział każdej osoby. Jeśli ich nie ma, wpisz „brak”. | | 20
+# Wniosek o zniesienie współwłasności
+> Wspólna rzecz | Nieruchomość: adres, powierzchnia, numer działki i księgi. Auto: marka, VIN, numer rejestracyjny. | odpis księgi wieczystej lub inny dowód własności | 26
+@pole Wartość rzeczy (zł) | Obecna cena rynkowa w złotych. | | kwota
+@pole Udziały | Np. „wnioskodawca 1/2, uczestnik 1/2”.
+[] Proszę o | Zaznacz jedną odpowiedź. | podział rzeczy na części; przyznanie rzeczy mnie, ze spłatą pozostałych; przyznanie rzeczy innej osobie, ze spłatą; sprzedaż i podział pieniędzy
+@pole Spłata | Kto komu, ile i w jakim terminie dopłaca.
+[] Podział jest | Przy zgodnym planie opłata jest niższa. | uzgodniony ze wszystkimi; nieuzgodniony
+> Rozliczenie nakładów i korzystania | Np. remont, podatki, czynsz albo używanie rzeczy tylko przez jedną osobę. | | 30
+> Uzasadnienie | Skąd wzięła się współwłasność, kto korzysta z rzeczy i dlaczego proponujesz taki sposób. | | 58
+> Dowody i załączniki | Dowód własności, wycena, dowód opłaty, odpis dla każdego uczestnika. | | 22
+@podpisy Wnioskodawca

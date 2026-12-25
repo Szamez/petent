@@ -1,0 +1,34 @@
+nazwa: Wniosek o dział spadku
+skrot: Dział spadku
+krotko: Kto ze spadkobierców dostaje które rzeczy
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 680-689 Kodeksu postępowania cywilnego
+kiedy: Po stwierdzeniu nabycia spadku. Nie ma terminu końcowego.
+gdzie: Sąd rejonowy ostatniego miejsca zwykłego pobytu zmarłego
+uwaga: Opłata to 500 zł, a przy zgodnym planie 300 zł. Razem ze zniesieniem współwłasności 1000 zł, a zgodnie 600 zł. Zgodni spadkobiercy mogą też podpisać umowę, a przy nieruchomości u notariusza.
+przygotuj: postanowienie spadkowe lub akt poświadczenia dziedziczenia; numery ksiąg wieczystych; dowód wpłaty
+razem: spadek-stwierdzenie; wykaz-inwentarza; zniesienie-wspolwlasnosci
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Np. „Sąd Rejonowy w Lublinie, I Wydział Cywilny”.
+@strony Wnioskodawca: osoba adres pesel tel; Uczestnik 1: osoba adres pesel
+> Pozostali spadkobiercy | Imię, nazwisko, adres i udział każdej osoby. Jeśli ich nie ma, wpisz „brak”. | | 22
+# Wniosek o dział spadku
+@pole Zmarły | Imię, nazwisko i PESEL.
+@pole Data śmierci | Przepisz z aktu zgonu. | | data
+@pole Postanowienie spadkowe | Sąd, data i sygnatura albo numer aktu poświadczenia dziedziczenia. | postanowienie spadkowe lub akt poświadczenia dziedziczenia
+@pole Testamenty | Np. „testament otwarty w sprawie I Ns 5/26” albo „brak”. Sąd wymaga tej informacji.
+@pole Spis inwentarza | Sygnatura i komornik albo „nie sporządzono”.
+## Majątek spadkowy
+@tabela 7
+- Składnik | 90 | np# | | | Np. mieszkanie z numerem księgi, auto z numerem rejestracyjnym, konto, meble.
+- Wartość | 36 | wa# | kwota | | Obecna cena rynkowa w złotych.
+- Komu ma przypaść | 44 | ko# | | | Imię osoby albo „sprzedaż”.
+@suma Razem wartość (zł) | razem | @wa7 | Suma wszystkich pozycji. Wpisz ją też jako wartość przedmiotu sprawy.
+@pole Spłata | Kto komu, ile i w jakim terminie dopłaca.
+[] Podział jest | Przy zgodnym planie opłata jest niższa. | uzgodniony ze wszystkimi; nieuzgodniony
+> Uzasadnienie | Kto korzysta z rzeczy, kto spłacał długi lub robił remont, jakie darowizny dał zmarły. | | 46
+> Dowody i załączniki | Postanowienie, odpisy ksiąg, wyceny, dowód opłaty, odpis dla każdego uczestnika. | | 20
+@podpisy Wnioskodawca

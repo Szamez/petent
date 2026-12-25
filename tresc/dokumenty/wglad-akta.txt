@@ -1,0 +1,25 @@
+nazwa: Wniosek o wgląd do akt i kopie
+skrot: Wgląd do akt
+krotko: Sąd, policja, prokuratura
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 9 Kodeksu postępowania cywilnego i art. 156 Kodeksu postępowania karnego
+kiedy: W każdej chwili trwania sprawy i po jej zakończeniu.
+gdzie: Sąd lub jednostka, która prowadzi sprawę. Często wystarczy e-mail do czytelni akt
+uwaga: Zdjęcia akt możesz zwykle zrobić telefonem za darmo. Odpis z pieczątką kosztuje w sądzie cywilnym 20 zł za każde 10 stron. W trakcie śledztwa zgodę daje prokurator lub policja.
+przygotuj: sygnatura sprawy; dowód osobisty; pełnomocnictwo, jeśli działasz za kogoś
+razem: pelnomocnictwo; wyrok-uzasadnienie
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd lub urząd | Nazwa i wydział albo komisariat lub prokuratura.
+@pole Sygnatura akt | Np. „I C 123/27”.
+@strony Wnioskodawca: osoba adres pesel tel
+[] Moja rola w sprawie | Zaznacz jedną odpowiedź. | strona lub uczestnik; pokrzywdzony; podejrzany, oskarżony lub obwiniony; pełnomocnik; inna osoba
+# Wniosek o udostępnienie akt
+[] Proszę o | Możesz zaznaczyć kilka. | wgląd do akt w czytelni; zgodę na zrobienie zdjęć; zwykłe kopie; odpisy poświadczone; odpis orzeczenia z prawomocnością; nagranie z rozprawy
+> Które dokumenty | Np. „opinia biegłego, karty 45-60” albo „całe akta”. | | 18
+@pole Proponowany termin | Dzień, w którym możesz przyjść do czytelni.
+> Uzasadnienie | Potrzebne, gdy nie jesteś stroną sprawy. Napisz, dlaczego musisz zobaczyć akta. | | 20
+[] Kopie odbiorę | Zaznacz jedną odpowiedź. | osobiście; pocztą na podany adres
+@podpisy Wnioskodawca

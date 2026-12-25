@@ -1,0 +1,28 @@
+nazwa: Pozew o eksmisję (opróżnienie lokalu)
+skrot: Eksmisja
+krotko: Gdy lokator nie chce się wyprowadzić
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 222 i 675 Kodeksu cywilnego i art. 14 ustawy o ochronie praw lokatorów
+kiedy: Po skutecznym wypowiedzeniu umowy i wezwaniu do wyprowadzki.
+gdzie: Sąd rejonowy właściwy dla adresu lokalu
+uwaga: Opłata to 200 zł. Nie wolno samemu wymieniać zamków ani odcinać mediów. Sąd sprawdza, czy lokatorowi należy się lokal socjalny. Przy najmie okazjonalnym nie potrzebujesz pozwu.
+przygotuj: umowa najmu; wypowiedzenie z dowodem nadania; dokument własności; dowód wpłaty 200 zł
+razem: wypowiedzenie-najmu; wezwanie-zaplata; najem-okazjonalny-zadanie
+strona: https://eli.gov.pl/eli/DU/2023/725/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Np. „Sąd Rejonowy w Lublinie, I Wydział Cywilny”.
+@strony Powód: nazwa adres pesel tel; Pozwany: osoba adres pesel
+> Pozostali mieszkańcy | Pozwij wszystkich dorosłych, którzy tam mieszkają: imię, nazwisko, PESEL. Dzieci wymień w uzasadnieniu. | | 18
+# Pozew o opróżnienie lokalu
+@pole Wartość przedmiotu sporu (zł) | Czynsz za 3 miesiące. | | kwota
+Wnoszę o nakazanie pozwanym, aby opróżnili i wydali mi w stanie wolnym od osób i rzeczy lokal:
+@pole Adres lokalu | Ulica, numer, kod i miejscowość.
+Wnoszę też o zasądzenie kosztów procesu i o rozpoznanie sprawy także pod moją nieobecność.
+[] Tytuł pozwanego do lokalu wygasł | Zaznacz jedną odpowiedź. | po wypowiedzeniu umowy; po upływie czasu umowy; pozwany nigdy nie miał umowy
+@pole Data wygaśnięcia | Ostatni dzień umowy. Jeśli umowy nie było, zostaw puste. | | data
+> Uzasadnienie | Umowa, powód i data wypowiedzenia, wezwanie do wyprowadzki, zaległości. Napisz, co wiesz o dzieciach, niepełnosprawności i dochodach mieszkańców. | | 76
+@pole Próba ugody | Np. „wezwanie do wyprowadzki z 1 lutego 2027, bez odpowiedzi”. Sąd wymaga tej informacji.
+> Dowody i załączniki | Dokument własności, umowa, wypowiedzenie, wezwanie, dowód opłaty, odpisy dla każdego pozwanego. | | 24
+@podpisy Powód

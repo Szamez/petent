@@ -1,0 +1,24 @@
+nazwa: Aneks do umowy
+skrot: Aneks
+krotko: Zmiana umowy, która już obowiązuje
+kategoria: Umowy
+wersja: Na podstawie art. 77 Kodeksu cywilnego
+kiedy: Gdy obie strony zgadzają się coś zmienić.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Aneks musi mieć co najmniej taką formę jak umowa. Umowę od notariusza zmienisz tylko u notariusza.
+przygotuj: umowa, którą zmieniacie
+razem: rozwiazanie-umowy; umowa-najmu; umowa-uslugi
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Aneks nr {Numer aneksu | Pierwszy aneks ma numer 1. | | | 20}
+zawarty dnia {Data aneksu | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Strona A: nazwa adres nip; Strona B: nazwa adres nip
+@pole Zmieniana umowa | Nazwa i numer umowy, np. „umowa najmu”. | umowa, którą zmieniacie
+@pole Data umowy | Dzień podpisania. | umowa, którą zmieniacie | data
+## § 1. Zmiany
+> Co się zmienia | Podaj numer paragrafu i jego nową treść, np. „§ 3 otrzymuje brzmienie: czynsz wynosi 2500 zł”. | | 80
+## § 2. Pozostałe postanowienia
+Zmiany obowiązują od dnia {Od kiedy zmiany | Może to być dzień podpisania lub późniejszy. | | data | 34}. Pozostałe postanowienia umowy nie zmieniają się.
+Aneks sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Strona A; Strona B

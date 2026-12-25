@@ -1,0 +1,27 @@
+nazwa: Najem okazjonalny: oświadczenie o drugim mieszkaniu
+skrot: Zgoda na drugie mieszkanie
+krotko: Gdzie zamieszka najemca i zgoda właściciela
+kategoria: Umowy
+wersja: Na podstawie art. 19a ust. 2 pkt 2 i 3 ustawy o ochronie praw lokatorów
+kiedy: Razem z umową najmu okazjonalnego.
+gdzie: Dla wynajmującego
+uwaga: Wynajmujący może żądać, żeby podpis właściciela drugiego mieszkania poświadczył notariusz. Drugim mieszkaniem może być np. dom rodziców.
+przygotuj: adres drugiego mieszkania; dokument własności drugiego mieszkania
+razem: najem-okazjonalny
+strona: https://eli.gov.pl/eli/DU/2023/725/ogl
+sposob: wlasny
+==
+@data
+@strony Najemca: osoba adres pesel; Właściciel drugiego lokalu: osoba adres pesel
+# Oświadczenia do najmu okazjonalnego
+@pole Wynajmujący | Imię i nazwisko właściciela wynajmowanego mieszkania.
+@pole Adres wynajmowanego mieszkania | Ulica, numer, kod i miejscowość.
+@pole Data umowy najmu | Dzień podpisania umowy najmu. | | data
+## Oświadczenie najemcy
+Wskazuję lokal, w którym zamieszkam razem z osobami mieszkającymi ze mną, jeśli będę musiał opróżnić wynajmowane mieszkanie:
+@pole Adres drugiego mieszkania | Ulica, numer, kod i miejscowość.
+@podpisy Najemca
+## Oświadczenie właściciela drugiego lokalu
+[] Mam do tego lokalu | Zaznacz jedną odpowiedź. | własność; spółdzielcze prawo do lokalu; inny tytuł prawny
+Wyrażam zgodę, aby najemca i osoby z nim mieszkające zamieszkali w tym lokalu, jeśli będą musieli opróżnić wynajmowane mieszkanie.
+@podpisy Właściciel drugiego lokalu

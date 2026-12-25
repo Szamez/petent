@@ -1,0 +1,31 @@
+nazwa: Umowa powierzenia przetwarzania danych
+skrot: Powierzenie danych
+krotko: Z biurem rachunkowym, hostingiem, agencją
+kategoria: Firma
+wersja: Na podstawie art. 28 RODO
+kiedy: Zanim inna firma zacznie przetwarzać dane Twoich klientów lub pracowników.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony. Może być elektronicznie
+uwaga: Duże firmy, np. hosting, mają zwykle własną gotową umowę w regulaminie lub panelu klienta. Sprawdź, zanim wyślesz swoją.
+przygotuj: umowa główna; lista danych; lista podwykonawców
+razem: rodo-rejestr; rodo-klauzula; umowa-b2b
+strona: https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=pl
+sposob: wlasny
+==
+# Umowa powierzenia przetwarzania danych
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Administrator: nazwa adres nip; Przetwarzający: nazwa adres nip
+## § 1. Przedmiot
+@pole Umowa główna | Nazwa i data umowy o usługę, np. „obsługa księgowa z 5 maja 2026”. | umowa główna
+> Cel i charakter przetwarzania | Np. prowadzenie księgowości, przechowywanie kopii strony. | | 18
+> Rodzaj danych i kategorie osób | Np. „imię, nazwisko, adres i konto klientów i pracowników”. | | 22
+Przetwarzanie trwa tak długo jak umowa główna.
+## § 2. Obowiązki Przetwarzającego
+Przetwarzający: 1) przetwarza dane tylko na udokumentowane polecenie Administratora, 2) dopuszcza do danych tylko osoby zobowiązane do tajemnicy, 3) stosuje zabezpieczenia wymagane przez art. 32 RODO, 4) pomaga Administratorowi odpowiadać na żądania osób i wypełniać obowiązki z art. 32-36 RODO, 5) po zakończeniu usług usuwa albo zwraca dane, zależnie od decyzji Administratora, 6) udostępnia informacje potrzebne do wykazania zgodności i umożliwia audyty.
+O naruszeniu ochrony danych Przetwarzający zawiadamia Administratora najpóźniej w ciągu {Godziny na zawiadomienie | Np. 24. Administrator ma tylko 72 godziny na zgłoszenie do urzędu. | | | 16} godzin od jego wykrycia.
+## § 3. Podwykonawcy
+[] Dalsze powierzenie danych | Zaznacz jedną odpowiedź. | tylko za pisemną zgodą na każdego podwykonawcę; ogólna zgoda, z obowiązkiem informowania o zmianach
+> Zatwierdzeni podwykonawcy | Nazwy i usługi. Jeśli ich nie ma, wpisz „brak”. | | 18
+Podwykonawcę wiążą te same obowiązki, a Przetwarzający odpowiada za niego jak za siebie.
+> Dodatkowe ustalenia | Jeśli ich nie ma, wpisz „brak”. | | 18
+Zmiany umowy wymagają formy pisemnej lub elektronicznej.
+@podpisy Administrator; Przetwarzający

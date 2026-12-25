@@ -1,0 +1,27 @@
+nazwa: Wniosek o klauzulę wykonalności
+skrot: Klauzula wykonalności
+krotko: Bez niej komornik nie zacznie działać
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 776-795 Kodeksu postępowania cywilnego
+kiedy: Gdy wyrok, nakaz lub ugoda są prawomocne, a druga strona nie płaci.
+gdzie: Sąd pierwszej instancji, który prowadził sprawę. Przy akcie notarialnym sąd rejonowy
+uwaga: Przy wyroku, nakazie zapłaty i ugodzie sądowej wniosek jest bezpłatny. Przy akcie notarialnym lub zmianie wierzyciela kosztuje 50 zł. Nakaz z e-sądu dostaje klauzulę sam.
+przygotuj: sygnatura sprawy; wyrok, nakaz, ugoda lub akt notarialny; dowód wpłaty 50 zł, jeśli jest potrzebna
+razem: egzekucja; pozew-zaplata; najem-okazjonalny-zadanie
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Np. „Sąd Rejonowy w Lublinie, I Wydział Cywilny”.
+@pole Sygnatura akt | Np. „I C 123/27”. Przy akcie notarialnym zostaw puste.
+@strony Wierzyciel: nazwa adres pesel tel; Dłużnik: nazwa adres
+# Wniosek o nadanie klauzuli wykonalności
+[] Wnoszę o nadanie klauzuli | Zaznacz jedną odpowiedź. | wyrokowi lub postanowieniu; nakazowi zapłaty; ugodzie; aktowi notarialnemu, w którym dłużnik poddał się egzekucji
+@pole Data dokumentu | Data wyroku, nakazu, ugody lub aktu. | | data
+@pole Kto wydał dokument i numer | Np. „Sąd Rejonowy w Lublinie” albo notariusz i numer repertorium.
+[] Klauzula ma dotyczyć | Zaznacz jedną odpowiedź. | stron z dokumentu; także małżonka dłużnika; następcy wierzyciela lub dłużnika, np. spadkobiercy
+@pole Małżonek lub następca | Imię, nazwisko, adres i PESEL. Przy samych stronach zostaw puste.
+> Uzasadnienie | Np. „wyrok jest prawomocny, a dłużnik nie zapłacił”. Akt notarialny: opisz, że minął termin. | | 40
+Proszę o doręczenie tytułu wykonawczego na mój adres.
+> Załączniki | Akt notarialny w wypisie, dowody, dowód opłaty, jeśli jest potrzebna. | | 18
+@podpisy Wierzyciel

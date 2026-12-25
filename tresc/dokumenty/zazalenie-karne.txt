@@ -1,0 +1,26 @@
+nazwa: Zażalenie na odmowę lub umorzenie śledztwa
+skrot: Zażalenie na umorzenie
+krotko: Gdy policja lub prokuratura kończy Twoją sprawę
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 306, 459 i 460 Kodeksu postępowania karnego
+kiedy: 7 dni od odebrania postanowienia.
+gdzie: Prokurator, który wydał lub zatwierdził postanowienie. Przekaże je sądowi
+uwaga: Jest bezpłatne. Masz prawo przejrzeć akta, zanim je napiszesz. Poproś o to od razu, bo termin biegnie.
+przygotuj: postanowienie; koperta z datą odebrania; dowody
+razem: przestepstwo; wglad-akta
+strona: https://eli.gov.pl/eli/DU/2026/490/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd | Sąd rejonowy z pouczenia przy postanowieniu. | postanowienie
+@pole Za pośrednictwem | Prokuratura Rejonowa, która wydała lub zatwierdziła postanowienie. | postanowienie
+@pole Sygnatura akt | Przepisz z postanowienia. | postanowienie
+@strony Skarżący: osoba adres pesel tel
+# Zażalenie
+na postanowienie z dnia {Data postanowienia | Przepisz z postanowienia. | postanowienie | data | 34}, odebrane dnia {Data odebrania | Od tego dnia liczysz termin. | koperta z datą odebrania | data | 34}.
+[] Postanowienie dotyczy | Zaznacz jedną odpowiedź. | odmowy wszczęcia śledztwa lub dochodzenia; umorzenia śledztwa lub dochodzenia
+@pole Jaka sprawa | Np. „oszustwo przy zakupie telefonu w internecie”.
+Zaskarżam postanowienie w całości i wnoszę o jego uchylenie oraz przekazanie sprawy do dalszego prowadzenia.
+> Czego nie zrobiono lub co oceniono źle | Np. nie przesłuchano świadka, nie sprawdzono konta bankowego, pominięto nagranie. | | 90
+> Jakie czynności trzeba wykonać | Np. przesłuchanie Jana Nowaka, zapytanie do banku. | | 34
+@podpisy Skarżący

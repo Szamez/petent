@@ -1,0 +1,25 @@
+nazwa: Dowód wewnętrzny
+skrot: Dowód wewnętrzny
+krotko: Koszt, na który nie ma faktury
+kategoria: Firma
+wersja: Na podstawie par. 8 rozporządzenia o księdze przychodów i rozchodów (Dz.U. 2025 poz. 1299)
+kiedy: W dniu poniesienia kosztu.
+gdzie: Zostaje w firmie jako podstawa wpisu do księgi
+uwaga: Możesz go użyć tylko do kosztów z listy w przepisach, np. diety w podróży, parking z parkometru, opłaty sądowe i notarialne albo część czynszu i prądu w domu.
+przygotuj: bilet lub inny ślad wydatku; wyliczenie kwoty
+razem: delegacja; kw
+strona: https://eli.gov.pl/eli/DU/2025/1299/ogl
+sposob: wlasny
+==
+# Dowód wewnętrzny nr {Numer dowodu | Własny numer, np. 2/2027. | | | 36}
+@pole Firma | Nazwa, adres i NIP.
+@pole Data wystawienia | Dzień, w którym wystawiasz dokument. | | data
+[] Rodzaj kosztu | Zaznacz jedną odpowiedź. | diety w podróży służbowej; parking z parkometru; opłata sądowa lub notarialna; część czynszu, prądu, wody, gazu lub telefonu w domu; zakup owoców, ziół lub produktów rolnych; inny koszt z listy w rozporządzeniu
+@tabela 5
+- Przedmiot wydatku | 80 | np# | | | Np. „parking Warszawa, 2 godziny”.
+- Ilość | 22 | il# | ilosc | | Przy jednej opłacie wpisz 1.
+- Cena | 32 | ce# | kwota | | Cena za jednostkę.
+- Wartość | 36 | wa# | kwota | il#*ce# | Ilość razy cena.
+@suma Razem (zł) | razem | @wa5 | Suma wszystkich pozycji.
+> Wyjaśnienie i sposób wyliczenia | Diety: cel, miejsce, data i godzina wyjazdu i powrotu, stawka. Czynsz: jaka część mieszkania służy firmie. | | 32
+@podpisy Osoba, która zapłaciła; Zatwierdzam

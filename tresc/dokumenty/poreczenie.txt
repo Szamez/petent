@@ -1,0 +1,25 @@
+nazwa: Poręczenie za cudzy dług
+skrot: Poręczenie
+krotko: Zapłacę, jeśli dłużnik nie zapłaci
+kategoria: Umowy
+wersja: Na podstawie art. 876-887 Kodeksu cywilnego
+kiedy: Przy pożyczce, najmie lub innej umowie, gdy druga strona chce zabezpieczenia.
+gdzie: Oryginał dla wierzyciela, kopia dla poręczyciela
+uwaga: Poręczasz własnym majątkiem, a wierzyciel może iść od razu do Ciebie. Wpisz najwyższą kwotę i datę końcową. Poręczenie musi być na piśmie.
+przygotuj: umowa, której dotyczy dług; dowody osobiste
+razem: umowa-pozyczki; umowa-najmu
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Umowa poręczenia
+@data
+@strony Wierzyciel: nazwa adres pesel; Poręczyciel: osoba adres pesel
+@pole Dłużnik | Imię i nazwisko lub firma oraz adres dłużnika.
+> Za jaki dług poręczasz | Umowa, jej data, kwota i termin spłaty. | umowa, której dotyczy dług | 28
+Poręczyciel zobowiązuje się wobec Wierzyciela zapłacić ten dług, gdyby Dłużnik go nie zapłacił, do kwoty najwyżej {Najwyższa kwota poręczenia | Razem z odsetkami i kosztami. | | kwota | 40} zł, słownie: {Kwota słownie | Ta sama kwota słowami. | | slownie | * | | slownie najwyzsza-kwota-poreczenia}
+Poręczenie obowiązuje do dnia {Koniec poręczenia | Np. rok po terminie spłaty długu. | | data | 34}.
+Gdy Dłużnik opóźni się z zapłatą, Wierzyciel niezwłocznie zawiadomi o tym Poręczyciela.
+[] Kiedy Wierzyciel może żądać zapłaty | Druga odpowiedź lepiej chroni Poręczyciela. | od razu po terminie zapłaty; dopiero po bezskutecznym wezwaniu Dłużnika na piśmie
+@pole Zgoda małżonka Poręczyciela | Imię i nazwisko. Bez zgody wierzyciel nie sięgnie do majątku wspólnego.
+@podpisy Wierzyciel; Poręczyciel
+@podpisy Małżonek Poręczyciela, zgadzam się

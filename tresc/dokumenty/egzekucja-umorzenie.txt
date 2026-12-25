@@ -1,0 +1,25 @@
+nazwa: Wniosek o umorzenie lub zawieszenie egzekucji
+skrot: Umorzenie egzekucji
+krotko: Pismo do komornika od wierzyciela lub dłużnika
+kategoria: Zakupy i długi
+wersja: Na podstawie art. 820, 824 i 825 Kodeksu postępowania cywilnego
+kiedy: Gdy dług jest spłacony, strony się dogadały albo dług przedawnił się przed egzekucją.
+gdzie: Komornik, który prowadzi sprawę
+uwaga: Dłużnik może żądać umorzenia, gdy dług przedawnił się, zanim wierzyciel poszedł do komornika. W innych przypadkach poproś o wniosek wierzyciela.
+przygotuj: pismo od komornika; dowód zapłaty lub ugoda
+razem: skarga-komornik; egzekucja; ugoda
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@pole Komornik | Imię, nazwisko i adres kancelarii. | pismo od komornika
+@pole Sygnatura akt | Np. „Km 123/27”. | pismo od komornika
+@strony Wierzyciel: nazwa adres; Dłużnik: nazwa adres pesel
+# Wniosek w sprawie egzekucji
+[] Składam jako | Zaznacz jedną odpowiedź. | wierzyciel; dłużnik
+[] Wnoszę o | Zaznacz jedną odpowiedź. | umorzenie egzekucji w całości; umorzenie egzekucji w części; zawieszenie egzekucji
+[] Powód | Zaznacz jedną odpowiedź. | wierzyciel tego żąda; dług przedawnił się przed złożeniem wniosku o egzekucję; sąd wstrzymał wykonanie wyroku lub zawiesił jego wykonalność; inny, opisany niżej
+@pole Zakres umorzenia | Np. „co do kwoty 2000 zł”. Przy całości zostaw puste.
+> Uzasadnienie | Podaj daty: kiedy dług powstał, kiedy zapłacono, kiedy zaczęła się egzekucja. | | 60
+> Załączniki | Np. potwierdzenia przelewów, ugoda, postanowienie sądu. | dowód zapłaty lub ugoda | 24
+@podpisy Składający wniosek

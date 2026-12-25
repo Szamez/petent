@@ -1,0 +1,29 @@
+nazwa: Pozew o obniżenie lub uchylenie alimentów
+skrot: Niższe alimenty
+krotko: Dla osoby, która płaci
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 133, 135 i 138 Kodeksu rodzinnego i opiekuńczego
+kiedy: Gdy zmieniła się Twoja sytuacja albo dorosłe dziecko samo się utrzymuje.
+gdzie: Sąd rejonowy, wydział rodzinny, właściwy dla miejsca zamieszkania osoby, która dostaje alimenty
+uwaga: Płać dotychczasową kwotę do czasu nowego wyroku. Pełnoletność sama nie kończy alimentów. Opłata zależy od różnicy za rok, np. do 4000 zł wynosi 200 zł.
+przygotuj: wyrok o alimentach; zaświadczenie o dochodach; dokumenty o zmianie sytuacji; dowód wpłaty
+razem: pozew-alimenty; koszty-sadowe
+strona: https://eli.gov.pl/eli/DU/2026/236/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd | Np. „Sąd Rejonowy w Lublinie, Wydział Rodzinny i Nieletnich”.
+@strony Powód (płaci alimenty): osoba adres pesel tel; Pozwany (dostaje alimenty): osoba adres pesel
+@pole Przedstawiciel dziecka | Imię i nazwisko rodzica. Gdy dziecko jest pełnoletnie, zostaw puste.
+# Pozew o zmianę alimentów
+@pole Wartość przedmiotu sporu (zł) | Różnica między starą a nową kwotą razy 12. | | kwota
+[] Wnoszę o | Zaznacz jedną odpowiedź. | obniżenie alimentów do kwoty podanej niżej; uchylenie obowiązku płacenia alimentów
+@pole Dotychczasowe alimenty (zł miesięcznie) | Przepisz z wyroku. | wyrok o alimentach | kwota
+@pole Nowa kwota (zł miesięcznie) | Przy uchyleniu wpisz 0. | | kwota
+@pole Wyrok lub ugoda | Sąd, data i sygnatura. | wyrok o alimentach
+@pole Zmiana od dnia | Zwykle dzień złożenia pozwu. | | data
+> Co się zmieniło | Porównaj sytuację z dnia wyroku i dziś: dochody, choroba, nowe dzieci, praca lub nauka pozwanego. | dokumenty o zmianie sytuacji | 80
+> Dowody | Np. zaświadczenia o dochodach, dokumentacja medyczna, świadkowie z adresami. | | 26
+@pole Próba ugody | Np. „pozwany nie zgodził się na niższą kwotę”. Sąd wymaga tej informacji.
+> Załączniki | Odpis pozwu z załącznikami, dowód opłaty, wyrok. | | 16
+@podpisy Powód

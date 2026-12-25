@@ -1,0 +1,28 @@
+nazwa: Wniosek o stwierdzenie zasiedzenia
+skrot: Zasiedzenie
+krotko: Działka lub dom używane latami jak własne
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 172-176 Kodeksu cywilnego i art. 609-610 Kodeksu postępowania cywilnego
+kiedy: Po 20 latach posiadania w dobrej wierze albo po 30 latach w złej wierze.
+gdzie: Sąd rejonowy właściwy dla miejsca położenia nieruchomości
+uwaga: Opłata to 2000 zł. Najem, dzierżawa i użyczenie się nie liczą, trzeba zachowywać się jak właściciel. Po wygranej zgłoś się do urzędu skarbowego, bo zasiedzenie jest opodatkowane.
+przygotuj: wypis i wyrys z ewidencji gruntów; odpis księgi wieczystej; dowody płacenia podatku; dane świadków; dowód wpłaty 2000 zł
+razem: wypis-egib; sd-3; koszty-sadowe
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Np. „Sąd Rejonowy w Lublinie, I Wydział Cywilny”.
+@strony Wnioskodawca: osoba adres pesel tel; Uczestnik (właściciel z księgi): nazwa adres
+> Inni zainteresowani | Spadkobiercy właściciela, współposiadacze. Imię, nazwisko i adres. Jeśli ich nie znasz, napisz to. | | 20
+# Wniosek o stwierdzenie zasiedzenia
+Wnoszę o stwierdzenie, że nabyłem przez zasiedzenie własność nieruchomości:
+> Opis nieruchomości | Miejscowość, numer działki, obręb, powierzchnia i numer księgi wieczystej. | wypis i wyrys z ewidencji gruntów | 24
+@pole Wartość nieruchomości (zł) | Obecna cena rynkowa w złotych. | | kwota
+Posiadam ją jak właściciel od dnia {Początek posiadania | Jeśli nie znasz dnia, wpisz ostatni dzień roku. | | data | 34}. Zasiedzenie nastąpiło dnia {Dzień zasiedzenia | Początek posiadania plus 20 albo 30 lat. | | data | 34}.
+[] Dobra czy zła wiara | Zła wiara: wiedziałeś, że grunt nie jest Twój. Zwykle wpisuje się 30 lat. | dobra wiara, 20 lat; zła wiara, 30 lat
+> Posiadanie poprzedników | Czas rodziców lub poprzedniego posiadacza można doliczyć. Podaj kto i od kiedy. | | 22
+> Uzasadnienie | Jak zacząłeś używać gruntu i co robiłeś: płot, uprawa, budowa, podatki. Czy ktoś się sprzeciwiał. | | 66
+> Dowody | Świadkowie z adresami, zdjęcia, decyzje podatkowe, rachunki. | dowody płacenia podatku | 28
+> Załączniki | Wypis i wyrys, odpis księgi, dowód opłaty, odpis dla każdego uczestnika. | | 18
+@podpisy Wnioskodawca

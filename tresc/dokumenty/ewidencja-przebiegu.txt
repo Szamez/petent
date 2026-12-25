@@ -1,0 +1,27 @@
+nazwa: Ewidencja przebiegu pojazdu (VAT)
+skrot: Kilometrówka VAT
+krotko: Auto tylko do firmy i pełny zwrot VAT
+kategoria: Firma
+wersja: Na podstawie art. 86a ust. 7 ustawy o VAT
+kiedy: Wpis przy każdym wyjeździe, podsumowanie na koniec miesiąca lub kwartału.
+gdzie: Zostaje w firmie, pokazujesz ją przy kontroli
+uwaga: Wcześniej zgłoś auto drukiem VAT-26 do 25. dnia miesiąca po pierwszym wydatku. Każda prywatna jazda odbiera prawo do pełnego VAT.
+przygotuj: numer rejestracyjny; stan licznika
+razem: vat-26; delegacja
+strona: https://eli.gov.pl/eli/DU/2026/1263/ogl
+sposob: wlasny
+==
+# Ewidencja przebiegu pojazdu
+@pole Firma | Nazwa i NIP podatnika.
+@pole Numer rejestracyjny | Przepisz z dowodu rejestracyjnego. | dowód rejestracyjny
+Prowadzona od {Od kiedy | Dzień rozpoczęcia ewidencji. | | data | 34} do {Do kiedy | Dzień zakończenia. W trakcie zostaw puste. | | data | 34}
+Stan licznika na początku: {Licznik na początku | Pierwszy dzień okresu. | | | 34} km, na koniec okresu: {Licznik na końcu | Ostatni dzień miesiąca lub kwartału. | | | 34} km
+@tabela 18
+- Nr | 10 | | | |
+- Data | 25 | da# | data | | Dzień wyjazdu.
+- Cel wyjazdu | 38 | ce# | | | Np. dostawa, spotkanie z klientem.
+- Skąd i dokąd | 45 | tr# | | | Np. „Lublin - Warszawa - Lublin”.
+- Kilometry | 20 | km# | | | Liczba przejechanych kilometrów.
+- Kierowca | 32 | ki# | | | Imię i nazwisko kierowcy.
+@pole Razem kilometrów w okresie | Suma z tabeli. Porównaj z różnicą stanu licznika.
+@podpisy Podatnik, potwierdzam wpisy

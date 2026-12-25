@@ -1,0 +1,25 @@
+nazwa: Wniosek o rozłożenie grzywny na raty
+skrot: Raty grzywny
+krotko: Grzywna z wyroku sądu
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 49 Kodeksu karnego wykonawczego
+kiedy: Po wezwaniu do zapłaty, zanim minie 30 dni.
+gdzie: Sąd, który wydał wyrok
+uwaga: Raty zwykle do roku, wyjątkowo do 3 lat. Mandat od policji to inna sprawa: o raty prosisz urząd skarbowy.
+przygotuj: wyrok i wezwanie do zapłaty; zaświadczenie o dochodach; rachunki
+razem: sprzeciw-karny; raty-podatku
+strona: https://eli.gov.pl/eli/DU/2026/1307/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Przepisz z wyroku. | wyrok i wezwanie do zapłaty
+@pole Sygnatura akt | Przepisz z wyroku, np. „II W 123/27”. | wyrok i wezwanie do zapłaty
+@strony Skazany: osoba adres pesel tel
+# Wniosek o rozłożenie grzywny na raty
+@pole Data wyroku | Przepisz z wyroku. | wyrok i wezwanie do zapłaty | data
+Zostało do zapłaty {Kwota do zapłaty | Grzywna i koszty z wezwania. | wyrok i wezwanie do zapłaty | kwota | 40} zł. Proszę o rozłożenie jej na {Liczba rat | Np. 10. | | | 16} rat po {Kwota raty | Tyle, ile naprawdę możesz płacić. | | kwota | 34} zł, płatnych do {Dzień płatności raty | Np. 10. | | | 16} dnia każdego miesiąca.
+@pole Dochód na rękę (zł miesięcznie) | Suma wszystkich dochodów w domu. | zaświadczenie o dochodach | kwota
+@pole Stałe wydatki (zł miesięcznie) | Czynsz, media, leki, kredyty, alimenty. | rachunki | kwota
+> Uzasadnienie | Dlaczego zapłata od razu byłaby zbyt ciężka dla Ciebie lub rodziny. | | 66
+> Załączniki | Zaświadczenie o dochodach, rachunki, zaświadczenia lekarskie. | | 18
+@podpisy Skazany

@@ -1,0 +1,28 @@
+nazwa: Umowa o poufności (NDA)
+skrot: NDA
+krotko: Tajemnica firmy, pomysłu lub danych
+kategoria: Firma
+wersja: Na podstawie art. 72(1) i 483 Kodeksu cywilnego
+kiedy: Zanim pokażesz komuś poufne informacje.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Dokładnie opisz, co jest poufne. Sąd może obniżyć karę umowną, która jest rażąco wysoka.
+przygotuj: dane obu firm; lista poufnych informacji
+razem: umowa-b2b; umowa-uslugi
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Umowa o zachowaniu poufności
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Ujawniający: nazwa adres nip; Odbiorca: nazwa adres nip
+@pole Cel przekazania informacji | Np. rozmowy o współpracy, wycena projektu.
+> § 1. Informacje poufne | Np. kod źródłowy, lista klientów, ceny, plany gry. | | 32
+## § 2. Obowiązki Odbiorcy
+Odbiorca używa informacji poufnych tylko w podanym celu, nie ujawnia ich innym osobom i chroni je tak jak własne tajemnice. Może je pokazać pracownikom i doradcom, którzy muszą je znać i też są zobowiązani do poufności. Odpowiada za nich jak za siebie.
+Poufność nie dotyczy informacji, które są publicznie znane, które Odbiorca znał wcześniej lub dostał legalnie od kogoś innego, ani tych, których ujawnienia wymaga prawo.
+Na żądanie Ujawniającego Odbiorca zwróci lub usunie informacje w ciągu {Dni na zwrot | Np. 14. | | | 16} dni.
+## § 3. Czas i kara
+Obowiązek poufności trwa do dnia {Koniec poufności | Np. 3 lata od podpisania. | | data | 34}.
+Za każde naruszenie Odbiorca zapłaci karę umowną {Kara umowna | Jeśli jej nie chcecie, wpisz 0. | | kwota | 40} zł. Ujawniający może żądać odszkodowania ponad tę kwotę.
+> Dodatkowe ustalenia | Jeśli ich nie ma, wpisz „brak”. | | 20
+W sprawach nieuregulowanych stosuje się Kodeks cywilny. Zmiany umowy wymagają formy pisemnej. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Ujawniający; Odbiorca

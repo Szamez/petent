@@ -1,0 +1,27 @@
+nazwa: Oświadczenie o potrąceniu (kompensata)
+skrot: Potrącenie
+krotko: Wzajemne długi znoszą się nawzajem
+kategoria: Zakupy i długi
+wersja: Na podstawie art. 498 i 499 Kodeksu cywilnego
+kiedy: Gdy Ty jesteś komuś winien pieniądze, a on Tobie, i minęły terminy zapłaty.
+gdzie: Druga strona, listem poleconym
+uwaga: Zgoda drugiej strony nie jest potrzebna. Nie potrącisz m.in. alimentów i odszkodowania za czyn niedozwolony.
+przygotuj: umowy lub faktury z obu stron
+razem: wezwanie-zaplata; ugoda
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+@data
+@strony Składający: nazwa adres nip; Druga strona: nazwa adres nip
+# Oświadczenie o potrąceniu
+## Mój dług wobec Państwa
+@pole Podstawa mojego długu | Np. „faktura 5/2027 z 1 lutego 2027”.
+@pole Kwota mojego długu (zł) | Dokładna kwota z faktury lub umowy. | | kwota
+## Państwa dług wobec mnie
+@pole Podstawa długu drugiej strony | Np. „faktura 5/2027 z 1 lutego 2027”.
+@pole Kwota długu drugiej strony (zł) | Dokładna kwota z faktury lub umowy. | | kwota
+@pole Termin zapłaty tego długu | Musi już minąć. | | data
+Na podstawie art. 498 Kodeksu cywilnego potrącam moją wierzytelność z Państwa wierzytelnością. Obie umarzają się do wysokości niższej z nich, czyli do kwoty {Potrącana kwota | Niższa z dwóch kwot. | | kwota | 40} zł.
+@pole Zostaje do zapłaty | Kto i ile jeszcze dopłaca, np. „Państwo: 300 zł do 15 marca”. Jeśli nic, wpisz „nic”.
+@pole Numer konta | 26 cyfr z aplikacji banku. | numer konta | konto
+@podpisy Składający

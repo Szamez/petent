@@ -1,0 +1,24 @@
+nazwa: Żądanie opróżnienia lokalu (najem okazjonalny)
+skrot: Żądanie wyprowadzki
+krotko: Gdy umowa się skończyła, a najemca nie chce wyjść
+kategoria: Umowy
+wersja: Na podstawie art. 19d ustawy o ochronie praw lokatorów
+kiedy: Po wygaśnięciu lub rozwiązaniu umowy, gdy najemca dalej mieszka.
+gdzie: Najemca, osobiście za pokwitowaniem lub listem poleconym
+uwaga: Twój podpis musi poświadczyć notariusz. Gdy najemca nie wyjdzie w terminie, złóż do sądu wniosek o klauzulę wykonalności do jego oświadczenia.
+przygotuj: umowa najmu okazjonalnego; oświadczenie najemcy od notariusza; potwierdzenie zgłoszenia w urzędzie skarbowym
+razem: najem-okazjonalny; klauzula-wykonalnosci; egzekucja
+strona: https://eli.gov.pl/eli/DU/2023/725/ogl
+sposob: wlasny
+==
+@data
+@strony Właściciel: osoba adres pesel; Najemca: osoba adres
+# Żądanie opróżnienia lokalu
+Umowa najmu okazjonalnego z dnia {Data umowy najmu | Dzień podpisania umowy najmu. | umowa najmu okazjonalnego | data | 34} dotyczyła lokalu:
+@pole Adres wynajmowanego mieszkania | Ulica, numer, kod i miejscowość.
+[] Umowa przestała obowiązywać | Zaznacz jedną odpowiedź. | bo minął czas, na jaki była zawarta; po wypowiedzeniu
+@pole Data zakończenia umowy | Ostatni dzień umowy. | | data
+@pole Przyczyna wypowiedzenia | Np. zaległy czynsz za 3 miesiące. Jeśli umowa sama wygasła, zostaw puste.
+Na podstawie art. 19d ust. 2 ustawy o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego żądam, aby Najemca i osoby z nim zamieszkujące opróżnili i wydali lokal w ciągu {Liczba dni na wyprowadzkę | Co najmniej 7 dni. | | | 16} dni od doręczenia tego pisma.
+Po bezskutecznym upływie tego terminu złożę do sądu wniosek o nadanie klauzuli wykonalności aktowi notarialnemu, w którym Najemca poddał się egzekucji.
+@podpisy Właściciel, podpis poświadczony notarialnie

@@ -1,0 +1,24 @@
+nazwa: Rozwiązanie umowy za zgodą obu stron
+skrot: Rozwiązanie umowy
+krotko: Najem, usługa, współpraca
+kategoria: Umowy
+wersja: Na podstawie art. 77 par. 2 Kodeksu cywilnego
+kiedy: Gdy obie strony chcą zakończyć umowę wcześniej.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Do umowy o pracę użyj osobnego wzoru. Spiszcie też rozliczenie pieniędzy, żeby później nie było sporu.
+przygotuj: umowa, którą kończycie; rozliczenie wpłat
+razem: porozumienie-stron; protokol-mieszkania; aneks
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Porozumienie o rozwiązaniu umowy
+@data
+@strony Strona A: nazwa adres nip; Strona B: nazwa adres nip
+@pole Kończona umowa | Nazwa i numer umowy, np. „umowa najmu”. | umowa, którą kończycie
+@pole Data umowy | Dzień podpisania. | umowa, którą kończycie | data
+Strony zgodnie rozwiązują tę umowę z dniem {Data rozwiązania umowy | Ostatni dzień umowy. | | data | 34}.
+> Rozliczenie | Kto komu, ile i do kiedy zapłaci, np. zwrot kaucji lub zapłata za wykonane prace. | | 38
+> Zwrot rzeczy i dokumentów | Np. klucze, sprzęt, projekty i termin zwrotu. | | 26
+Po wykonaniu tych ustaleń strony nie będą miały wobec siebie żadnych roszczeń z rozwiązanej umowy.
+Porozumienie sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Strona A; Strona B

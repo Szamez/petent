@@ -1,0 +1,25 @@
+nazwa: Testament: wzór do przepisania ręcznie
+skrot: Testament
+krotko: Ułóż treść tutaj, potem przepisz ją długopisem
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 941-1011 Kodeksu cywilnego
+kiedy: W dowolnej chwili. Testament możesz zmienić lub odwołać, kiedy chcesz.
+gdzie: W domu, u zaufanej osoby albo u notariusza
+uwaga: Wydruk jest nieważny. Całość przepisz własnym pismem, wpisz datę i podpisz się imieniem i nazwiskiem. Jeden testament to jedna osoba, małżonkowie piszą dwa. Najbliżsi pominięci w testamencie mogą żądać zachowku.
+przygotuj: dane spadkobierców; numery ksiąg wieczystych
+razem: spadek-stwierdzenie; zachowek
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+% Wzór do ręcznego przepisania. Sam wydruk nie jest testamentem, nawet podpisany.
+@data
+# Testament
+Ja, {Imię i nazwisko | Wpisz tak, jak w dowodzie osobistym. | | | *}
+urodzony dnia {Data urodzenia | Wpisz datę z dowodu. | | data | 34}, PESEL {PESEL | 11 cyfr z dowodu lub mObywatela. | | pesel | *}
+oświadczam, że jestem świadomy tego, co piszę, i nikt mnie do tego nie zmusza.
+Odwołuję wszystkie wcześniejsze testamenty.
+> Do całego spadku powołuję | Imię, nazwisko, data urodzenia i część, np. „żonę Annę Nowak, ur. 5 maja 1970, w połowie”. | | 38
+> Gdyby ta osoba nie mogła lub nie chciała dziedziczyć, na jej miejsce powołuję | Imię, nazwisko i data urodzenia. Możesz pominąć. | | 22
+> Zapisy: kto ma dostać konkretną rzecz | Np. „siostrzeńcowi Janowi Nowakowi zapisuję mój rower”. Możesz pominąć. | | 28
+> Inne życzenia | Np. wykonawca testamentu, opieka nad psem. Możesz pominąć. | | 24
+@podpisy Imię i nazwisko, własnoręcznie

@@ -1,0 +1,22 @@
+nazwa: KP, dowód wpłaty gotówki
+skrot: KP
+krotko: Potwierdzenie, że kasa przyjęła pieniądze
+kategoria: Firma
+wersja: Na podstawie art. 20 i 21 ustawy o rachunkowości i art. 462 Kodeksu cywilnego
+kiedy: Przy każdym przyjęciu gotówki.
+gdzie: Oryginał dla wpłacającego, kopia dla firmy
+uwaga: KP nie zastępuje paragonu ani faktury. Między firmami od 15 000 zł za jedną transakcję płaci się przelewem.
+przygotuj: za co jest wpłata; kwota
+razem: kw; rachunek; faktura-zw
+strona: https://eli.gov.pl/eli/DU/2026/1651/ogl
+sposob: wlasny
+==
+# KP nr {Numer dowodu | Własny numer, np. 2/2027. | | | 36}
+@pole Data wpłaty | Dzień przyjęcia gotówki. | | data
+@strony Przyjmuje: nazwa adres nip; Wpłaca: nazwa adres
+@tabela 4
+- Za co | 130 | np# | | | Np. „faktura 5/2027” albo „kaucja za wynajem”.
+- Kwota | 40 | wb# | kwota | | Kwota w złotych.
+@suma Razem (zł) | razem | wb1+wb2+wb3+wb4 | Suma wszystkich pozycji.
+@pole Słownie | Ta sama kwota słowami. | | | slownie | slownie razem
+@podpisy Kwotę otrzymałem; Wpłacający

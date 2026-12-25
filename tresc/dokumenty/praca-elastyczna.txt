@@ -1,0 +1,24 @@
+nazwa: Wniosek o elastyczną organizację pracy
+skrot: Elastyczna praca
+krotko: Dla rodzica dziecka do 8 lat
+kategoria: Praca
+wersja: Na podstawie art. 188(1) Kodeksu pracy
+kiedy: Co najmniej 21 dni przed planowanym początkiem.
+gdzie: Dla pracodawcy, na papierze lub elektronicznie
+uwaga: Pracodawca odpowiada w 7 dni. Może odmówić, ale musi podać przyczynę. Za złożenie wniosku nie wolno Cię zwolnić.
+przygotuj: data urodzenia dziecka
+razem: praca-zdalna; urlop-rodzica
+strona: https://eli.gov.pl/eli/DU/2026/1245/ogl
+sposob: wlasny
+==
+@data
+@strony Pracownik: osoba; Pracodawca: nazwa
+@pole Stanowisko | Przepisz z umowy o pracę.
+# Wniosek o elastyczną organizację pracy
+@pole Imię i nazwisko dziecka | Dziecko nie może mieć ukończonych 8 lat.
+@pole Data urodzenia dziecka | Przepisz z aktu urodzenia. | | data
+Proszę o elastyczną organizację pracy od {Od kiedy | Najwcześniej za 21 dni. | | data | 34} do {Do kiedy | Najpóźniej ósme urodziny dziecka. | | data | 34}.
+[] Rodzaj organizacji pracy | Możesz zaznaczyć kilka. | praca zdalna; ruchome godziny pracy; indywidualny rozkład czasu pracy; przerywany czas pracy; skrócony tydzień pracy; praca weekendowa; mniejszy wymiar etatu
+> Proponowane dni i godziny | Np. „poniedziałek-piątek 7:00-15:00, środa zdalnie”. | | 24
+> Przyczyna | Np. godziny otwarcia przedszkola, leczenie dziecka. | | 34
+@podpisy Pracownik; Data i podpis odbierającego

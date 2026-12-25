@@ -1,0 +1,30 @@
+nazwa: Umowa przedwstępna z zadatkiem lub zaliczką
+skrot: Umowa przedwstępna
+krotko: Rezerwacja mieszkania, działki, auta lub rzeczy
+kategoria: Umowy
+wersja: Na podstawie art. 389, 390 i 394 Kodeksu cywilnego
+kiedy: Gdy chcecie się związać teraz, a sprzedaż będzie później.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Zadatek przepada, gdy wycofa się kupujący, a gdy wycofa się sprzedawca, oddaje podwójnie. Zaliczka zawsze wraca. Przy mieszkaniu lub działce tylko umowa u notariusza pozwala zmusić drugą stronę do sprzedaży.
+przygotuj: dowody osobiste; numer księgi wieczystej lub dowód rejestracyjny; numer konta
+razem: umowa-auto; umowa-rzecz; wezwanie-zaplata
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Umowa przedwstępna sprzedaży
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Sprzedający: nazwa adres pesel tel; Kupujący: nazwa adres pesel tel
+## § 1. Przedmiot
+> Co będzie sprzedane | Mieszkanie: adres, powierzchnia i numer księgi wieczystej. Auto: marka, model, VIN i numer rejestracyjny. | | 28
+Sprzedający oświadcza, że jest właścicielem i że nie ma długów ani praw innych osób, które utrudniają sprzedaż, oprócz: {Obciążenia | Np. hipoteka banku. Jeśli ich nie ma, wpisz „brak”. | | | *}
+## § 2. Zobowiązanie
+Strony zobowiązują się zawrzeć umowę sprzedaży najpóźniej do dnia {Termin umowy sprzedaży | Ostatni dzień na podpisanie właściwej umowy. | | data | 34} za cenę {Cena | Cała cena w złotych. | | kwota | 40} zł, słownie: {Cena słownie | Ta sama kwota słowami. | | slownie | * | | slownie cena}
+@pole Sposób zapłaty reszty ceny | Np. „przelewem w dniu umowy sprzedaży” albo „z kredytu w ciągu 7 dni”.
+## § 3. Pieniądze przy podpisaniu
+Kupujący płaci {Kwota wpłaty | Zwykle do 10% ceny. | | kwota | 40} zł jako:
+[] Rodzaj wpłaty | Zaznacz jedną odpowiedź. | zadatek w rozumieniu art. 394 Kodeksu cywilnego; zaliczka, która podlega zwrotowi, gdy do sprzedaży nie dojdzie
+Wpłata zostanie zaliczona na poczet ceny. Zapłata nastąpi {Kiedy i jak płacisz | Np. „przelewem w dniu podpisania” albo „gotówką, co Sprzedający potwierdza”. | | | *}
+@pole Numer konta Sprzedającego | 26 cyfr z aplikacji banku. | numer konta | konto
+> Dodatkowe ustalenia | Np. co zostaje w mieszkaniu, termin wydania, co się dzieje, gdy bank odmówi kredytu. | | 34
+W sprawach nieuregulowanych stosuje się Kodeks cywilny. Zmiany umowy wymagają formy pisemnej. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Sprzedający; Kupujący

@@ -1,0 +1,22 @@
+nazwa: KW, dowód wypłaty gotówki
+skrot: KW
+krotko: Potwierdzenie, że kasa wydała pieniądze
+kategoria: Firma
+wersja: Na podstawie art. 20 i 21 ustawy o rachunkowości i art. 462 Kodeksu cywilnego
+kiedy: Przy każdej wypłacie gotówki, np. zaliczki.
+gdzie: Oryginał dla firmy, kopia dla odbierającego
+uwaga: KW potwierdza tylko wypłatę. Sam koszt musi mieć osobny dokument, np. fakturę. Między firmami od 15 000 zł za jedną transakcję płaci się przelewem.
+przygotuj: za co jest wypłata; kwota
+razem: kp; delegacja
+strona: https://eli.gov.pl/eli/DU/2026/1651/ogl
+sposob: wlasny
+==
+# KW nr {Numer dowodu | Własny numer, np. 2/2027. | | | 36}
+@pole Data wypłaty | Dzień wydania gotówki. | | data
+@strony Wypłaca: nazwa adres nip; Odbiera: nazwa adres
+@tabela 4
+- Za co | 130 | np# | | | Np. „zaliczka na delegację” albo „zwrot kaucji”.
+- Kwota | 40 | wb# | kwota | | Kwota w złotych.
+@suma Razem (zł) | razem | wb1+wb2+wb3+wb4 | Suma wszystkich pozycji.
+@pole Słownie | Ta sama kwota słowami. | | | slownie | slownie razem
+@podpisy Wypłacający; Kwotę otrzymałem

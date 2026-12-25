@@ -111,8 +111,8 @@ def uloz(linie, cel, skala):
                 for q, e in enumerate(wi): pisz(x+(mm*MM-szer(e, "semibold", 8))/2, y+(5 if len(wi) == 1 else 3.4+3.2*q)*MM, e, "semibold", 8)
                 for w, nr in enumerate(n):
                     yy = y+8*MM+w*wys
-                    if not kl: pisz(x+2*MM, yy+wys/2+1.2*MM, f"{nr}." if isinstance(nr, int) else {"zw": "zwolnione"}.get(nr, nr), z=9); continue
                     if plus: nr += plus[0]
+                    if not kl: pisz(x+2*MM, yy+wys/2+1.2*MM, f"{nr}." if isinstance(nr, int) else {"zw": "zwolnione"}.get(nr, nr), z=9); continue
                     k = nr if isinstance(nr, int) else nr.strip("%"); pole(x, yy, mm*MM, wys, f"{et}, {'pozycja' if isinstance(nr, int) else 'stawka'} {nr}", op, typ=ty, klucz=kl, licz=li.replace("@", str(k)), n=k)
                 x += mm*MM
             st["y"] = y+8*MM+wys*len(n)

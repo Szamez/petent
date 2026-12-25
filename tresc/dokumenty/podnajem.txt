@@ -1,0 +1,29 @@
+nazwa: Umowa podnajmu mieszkania
+skrot: Podnajem
+krotko: Najemca wynajmuje dalej całość lub pokój
+kategoria: Umowy
+wersja: Na podstawie art. 659-692 i 688(2) Kodeksu cywilnego
+kiedy: Przed przekazaniem kluczy, gdy masz już zgodę właściciela.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Podnajem mieszkania wymaga zgody właściciela. Bez niej może on wypowiedzieć Twoją umowę. Podnajem kończy się najpóźniej razem z Twoim najmem.
+przygotuj: umowa najmu; zgoda właściciela mieszkania; dowody osobiste
+razem: umowa-najmu; protokol-mieszkania
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Umowa podnajmu
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Najemca: osoba adres pesel tel; Podnajemca: osoba adres pesel tel
+## § 1. Lokal
+@pole Adres mieszkania | Ulica, numer, kod i miejscowość.
+@pole Podnajmowana część | Np. „pokój 12 m² z prawem do kuchni i łazienki” albo „całe mieszkanie”.
+Najemca oświadcza, że wynajmuje ten lokal od właściciela na podstawie umowy z dnia {Data umowy najmu | Dzień podpisania umowy najmu. | umowa najmu | data | 34} i ma jego pisemną zgodę na podnajem.
+## § 2. Czas i opłaty
+Podnajem trwa od {Od kiedy | Pierwszy dzień najmu. | | data | 34} do {Do kiedy | Ostatni dzień najmu. Przy umowie bez końca zostaw puste. | | data | 34}, nie dłużej niż umowa najmu z właścicielem.
+Czynsz: {Czynsz | Kwota za miesiąc, bez mediów. | | kwota | 36} zł miesięcznie, płatny do {Dzień płatności | Np. 10. | | | 16} dnia każdego miesiąca na konto:
+@pole Numer konta | 26 cyfr z aplikacji banku. | numer konta | konto
+> Opłaty dodatkowe | Np. czynsz do spółdzielni 600 zł, prąd i woda według liczników, internet. | | 18
+Kaucja: {Kaucja | Jeśli jej nie ma, wpisz 0. | | kwota | 36} zł, do zwrotu w ciągu miesiąca od opróżnienia lokalu, po potrąceniu należności.
+> Dodatkowe ustalenia | Np. okres wypowiedzenia, sprzątanie, zwierzęta, goście. | | 26
+W sprawach nieuregulowanych stosuje się Kodeks cywilny i ustawę o ochronie praw lokatorów. Zmiany umowy wymagają formy pisemnej. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Najemca; Podnajemca

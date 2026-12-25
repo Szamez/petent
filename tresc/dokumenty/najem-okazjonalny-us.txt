@@ -1,0 +1,24 @@
+nazwa: Zgłoszenie najmu okazjonalnego do urzędu skarbowego
+skrot: Zgłoszenie najmu
+krotko: 14 dni od rozpoczęcia najmu
+kategoria: Umowy
+wersja: Na podstawie art. 19b ustawy o ochronie praw lokatorów
+kiedy: W ciągu 14 dni od dnia rozpoczęcia najmu.
+gdzie: Urząd skarbowy właściwy dla miejsca zamieszkania właściciela
+uwaga: Bez zgłoszenia nie skorzystasz z łatwiejszej eksmisji. Zachowaj potwierdzenie, bo najemca może go zażądać, a sąd go wymaga. Zgłoszenie jest bezpłatne.
+przygotuj: umowa najmu okazjonalnego
+razem: najem-okazjonalny
+strona: https://eli.gov.pl/eli/DU/2023/725/ogl
+sposob: wlasny
+==
+@data
+@pole Urząd skarbowy | Urząd dla miejsca, w którym mieszkasz.
+@strony Właściciel: osoba adres pesel tel; Najemca: osoba adres pesel
+# Zgłoszenie umowy najmu okazjonalnego
+Na podstawie art. 19b ust. 1 ustawy o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego zgłaszam zawarcie umowy najmu okazjonalnego lokalu.
+@pole Adres wynajmowanego mieszkania | Ulica, numer, kod i miejscowość.
+@pole Data umowy najmu | Dzień podpisania umowy najmu. | umowa najmu okazjonalnego | data
+Najem trwa od {Od kiedy | Pierwszy dzień najmu. | | data | 34} do {Do kiedy | Ostatni dzień najmu. | | data | 34}.
+@pole Miesięczny czynsz (zł) | Kwota z umowy. Możesz pominąć. | umowa najmu okazjonalnego | kwota
+Proszę o potwierdzenie przyjęcia zgłoszenia.
+@podpisy Właściciel

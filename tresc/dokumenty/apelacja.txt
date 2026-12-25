@@ -1,0 +1,32 @@
+nazwa: Apelacja w sprawie cywilnej
+skrot: Apelacja
+krotko: Gdy nie zgadzasz się z wyrokiem pierwszego sądu
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 367-369 Kodeksu postępowania cywilnego
+kiedy: 2 tygodnie od odebrania wyroku z uzasadnieniem. Gdy sąd tak napisze w zawiadomieniu, 3 tygodnie.
+gdzie: Sąd, który wydał wyrok. Przekaże akta sądowi wyższej instancji
+uwaga: Najpierw w 7 dni od ogłoszenia wyroku musisz poprosić o uzasadnienie. Opłata jest taka jak od pozwu, a 100 zł za uzasadnienie się w nią wlicza. To trudne pismo, skorzystaj z darmowej pomocy prawnej.
+przygotuj: wyrok z uzasadnieniem; koperta z datą odebrania; dowód wpłaty; odpis dla drugiej strony
+razem: wyrok-uzasadnienie; koszty-sadowe; przywrocenie-terminu
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd wyższej instancji | Np. „Sąd Okręgowy w Lublinie”.
+@pole Za pośrednictwem sądu | Sąd, który wydał wyrok. Tam wysyłasz pismo.
+@pole Sygnatura akt | Przepisz z wyroku, np. „I C 123/27”. | wyrok z uzasadnieniem
+@strony Skarżący: nazwa adres pesel tel; Druga strona: nazwa adres
+[] W pierwszym sądzie byłem | Zaznacz jedną odpowiedź. | powodem; pozwanym; wnioskodawcą; uczestnikiem
+# Apelacja
+od orzeczenia z dnia {Data wyroku | Przepisz z wyroku. | wyrok z uzasadnieniem | data | 34}, które z uzasadnieniem odebrałem dnia {Data odebrania | Od tego dnia liczysz termin. | koperta z datą odebrania | data | 34}.
+@pole Wartość przedmiotu zaskarżenia (zł) | Kwota, o którą dalej się spierasz, w pełnych złotych. W sprawach bez pieniędzy zostaw puste. | | kwota
+[] Zaskarżam orzeczenie | Zaznacz jedną odpowiedź. | w całości; w części podanej niżej
+@pole Zaskarżona część | Np. „punkt 1 ponad kwotę 2000 zł”. Przy całości zostaw puste.
+[] Wnoszę o | Zaznacz jedną odpowiedź. | zmianę orzeczenia w sposób podany niżej; uchylenie orzeczenia i ponowne rozpoznanie sprawy
+@pole Jak ma brzmieć zmiana | Np. „oddalenie powództwa w całości”.
+Wnoszę też o zasądzenie kosztów procesu za obie instancje.
+> Zarzuty | Krótko, w punktach: jakie fakty sąd ustalił źle, które dowody pominął, jaki przepis naruszył. | wyrok z uzasadnieniem | 60
+> Uzasadnienie zarzutów | Wyjaśnij każdy zarzut. Wskaż konkretne dowody z akt. | | 90
+> Nowe fakty i dowody | Tylko z wyjaśnieniem, dlaczego nie mogłeś podać ich wcześniej. Jeśli ich nie ma, zostaw puste. | | 24
+> Załączniki | Odpis apelacji z załącznikami dla każdej drugiej strony, dowód opłaty. | | 16
+@podpisy Skarżący

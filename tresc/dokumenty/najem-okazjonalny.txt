@@ -1,0 +1,36 @@
+nazwa: Umowa najmu okazjonalnego
+skrot: Najem okazjonalny
+krotko: Najem z łatwiejszą eksmisją, dla prywatnego właściciela
+kategoria: Umowy
+wersja: Na podstawie art. 19a-19e ustawy o ochronie praw lokatorów
+kiedy: Przed przekazaniem kluczy.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Najem zgłoś do urzędu skarbowego w 14 dni od jego rozpoczęcia. Bez zgłoszenia i bez oświadczenia najemcy u notariusza tracisz łatwiejszą eksmisję.
+przygotuj: dowody osobiste; oświadczenie najemcy od notariusza; zgoda właściciela drugiego mieszkania; numer konta
+razem: najem-okazjonalny-lokal; najem-okazjonalny-us; protokol-mieszkania; najem-okazjonalny-zadanie
+strona: https://eli.gov.pl/eli/DU/2023/725/ogl
+sposob: wlasny
+==
+# Umowa najmu okazjonalnego
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Wynajmujący: osoba adres pesel tel; Najemca: osoba adres pesel tel
+## § 1. Lokal
+@pole Adres mieszkania | Ulica, numer, kod i miejscowość.
+Powierzchnia {Powierzchnia w m² | Z aktu własności albo z ogłoszenia. | | | 24} m², numer księgi wieczystej {Numer księgi wieczystej | Sprawdzisz w niej za darmo, kto jest właścicielem. | | | *}
+Wynajmujący oświadcza, że jest właścicielem lokalu i nie prowadzi działalności gospodarczej w zakresie wynajmowania lokali. Razem z Najemcą zamieszkają: {Kto jeszcze zamieszka | Imiona i nazwiska albo „nikt”. | | | *}
+## § 2. Czas trwania
+Umowa obowiązuje od {Od kiedy | Pierwszy dzień najmu. | | data | 34} do {Koniec najmu | Data jest obowiązkowa. Najem okazjonalny może trwać najwyżej 10 lat. | | data | 34}.
+## § 3. Opłaty
+Czynsz dla Wynajmującego: {Czynsz | Kwota za miesiąc, bez mediów. | | kwota | 36} zł miesięcznie, płatny do {Dzień płatności | Np. 10. | | | 16} dnia każdego miesiąca na konto:
+@pole Numer konta | 26 cyfr z aplikacji banku. | numer konta | konto
+> Opłaty dodatkowe | Np. czynsz do spółdzielni 600 zł, prąd i woda według liczników, internet. | | 16
+@pole Zasady podwyżki czynszu | Np. „raz w roku o wskaźnik inflacji GUS”. Bez takiego zapisu czynszu nie podniesiesz.
+Przy podpisaniu Najemca wpłaca kaucję {Kaucja | Najwyżej 6 miesięcznych czynszów. | | kwota | 36} zł. Wynajmujący zwróci ją w ciągu miesiąca od opróżnienia lokalu, po potrąceniu swoich należności i kosztów egzekucji.
+## § 4. Opróżnienie lokalu
+Najemca załącza: oświadczenie w formie aktu notarialnego o poddaniu się egzekucji i zobowiązaniu do opróżnienia lokalu, wskazanie innego lokalu, w którym zamieszka po opróżnieniu, oraz zgodę właściciela tamtego lokalu.
+Gdy Najemca straci możliwość zamieszkania w tamtym lokalu, w ciągu 21 dni wskaże inny i dostarczy nową zgodę. W przeciwnym razie Wynajmujący może wypowiedzieć umowę z co najmniej siedmiodniowym okresem wypowiedzenia.
+Wynajmujący zgłosi umowę naczelnikowi urzędu skarbowego w ciągu 14 dni od rozpoczęcia najmu i na żądanie pokaże Najemcy potwierdzenie.
+> Kiedy można wypowiedzieć umowę | Np. „Najemca może wypowiedzieć umowę z miesięcznym okresem wypowiedzenia”. | | 18
+> Dodatkowe ustalenia | Np. zwierzęta, palenie, miejsce parkingowe. Jeśli ich nie ma, wpisz „brak”. | | 16
+W sprawach nieuregulowanych stosuje się Kodeks cywilny i ustawę o ochronie praw lokatorów. Zmiany umowy wymagają formy pisemnej pod rygorem nieważności. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Wynajmujący; Najemca

@@ -1,0 +1,24 @@
+nazwa: Sprzeciw od wyroku nakazowego
+skrot: Sprzeciw od wyroku
+krotko: Wykroczenie lub przestępstwo osądzone bez rozprawy
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 506 Kodeksu postępowania karnego i art. 94 Kodeksu postępowania w sprawach o wykroczenia
+kiedy: 7 dni od odebrania wyroku. Tego terminu nie wydłużysz.
+gdzie: Sąd, który wydał wyrok
+uwaga: Jest bezpłatny i nie musisz go uzasadniać. Wyrok traci moc i będzie zwykła rozprawa. Sąd może wtedy wydać też surowszy wyrok.
+przygotuj: wyrok nakazowy; koperta z datą odebrania
+razem: wglad-akta; adwokat-z-urzedu; grzywna-raty
+strona: https://eli.gov.pl/eli/DU/2026/490/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Przepisz z wyroku. | wyrok nakazowy
+@pole Sygnatura akt | Przepisz z wyroku, np. „II W 123/27”. | wyrok nakazowy
+@strony Składający: osoba adres pesel tel
+# Sprzeciw od wyroku nakazowego
+[] W tej sprawie jestem | Zaznacz jedną odpowiedź. | obwinionym o wykroczenie; oskarżonym o przestępstwo
+Składam sprzeciw od wyroku nakazowego z dnia {Data wyroku | Przepisz z wyroku. | wyrok nakazowy | data | 34}, odebranego dnia {Data odebrania | Od tego dnia liczysz 7 dni. | koperta z datą odebrania | data | 34}.
+Wnoszę o rozpoznanie sprawy na zasadach ogólnych.
+> Uzasadnienie | Nie jest wymagane. Możesz napisać, z czym się nie zgadzasz. | | 60
+> Wnioski dowodowe | Np. świadek z adresem, nagranie, zdjęcia. Możesz pominąć. | | 30
+@podpisy Składający

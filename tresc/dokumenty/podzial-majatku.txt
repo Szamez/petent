@@ -1,0 +1,32 @@
+nazwa: Wniosek o podział majątku wspólnego
+skrot: Podział majątku
+krotko: Po rozwodzie, separacji lub rozdzielności
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 566 i 567 Kodeksu postępowania cywilnego
+kiedy: W dowolnej chwili po ustaniu wspólności, zwykle po prawomocnym rozwodzie.
+gdzie: Sąd rejonowy właściwy dla miejsca położenia majątku
+uwaga: Opłata to 1000 zł, a przy zgodnym planie podziału 300 zł. Gdy jesteście zgodni i nie macie mieszkania ani działki, wystarczy zwykła umowa. Z nieruchomością idzie się do notariusza lub do sądu.
+przygotuj: wyrok rozwodowy z prawomocnością; numery ksiąg wieczystych; dowody rejestracyjne; umowy kredytów; dowód wpłaty
+razem: pozew-rozwod; koszty-sadowe; zniesienie-wspolwlasnosci
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Np. „Sąd Rejonowy w Lublinie, I Wydział Cywilny”.
+@strony Wnioskodawca: osoba adres pesel tel; Uczestnik: osoba adres pesel
+# Wniosek o podział majątku wspólnego
+Wspólność majątkowa ustała dnia {Kiedy ustała wspólność | Np. dzień prawomocności rozwodu. | wyrok rozwodowy z prawomocnością | data | 34}.
+@pole Dlaczego ustała | Np. „rozwód, wyrok Sądu Okręgowego w Lublinie, I C 12/26”.
+[] Udziały w majątku | Zasadą są równe udziały. Nierównych żądasz tylko z ważnych powodów. | równe; nierówne, z powodów podanych w uzasadnieniu
+## Składniki majątku
+@tabela 8
+- Składnik | 90 | np# | | | Np. mieszkanie z numerem księgi, auto z numerem rejestracyjnym, konto, meble.
+- Wartość | 36 | wa# | kwota | | Obecna cena rynkowa w złotych.
+- Komu ma przypaść | 44 | ko# | | | Imię osoby albo „sprzedaż”.
+@suma Razem wartość (zł) | razem | @wa8 | Suma wszystkich pozycji. Wpisz ją też jako wartość przedmiotu sprawy.
+@pole Spłata | Kto komu, ile i w jakim terminie dopłaca.
+[] Podział jest | Przy zgodnym planie opłata jest niższa. | uzgodniony z uczestnikiem; nieuzgodniony
+> Kredyty i nakłady z majątku osobistego | Np. wkład własny z darowizny, spłacone raty. Sąd rozlicza je tylko w tej sprawie. | | 28
+> Uzasadnienie | Skąd pochodzi majątek, kto z niego korzysta i dlaczego proponujesz taki podział. | | 52
+> Dowody i załączniki | Wyrok, odpisy ksiąg, dokumenty aut, wyceny, dowód opłaty, odpis dla uczestnika. | | 22
+@podpisy Wnioskodawca

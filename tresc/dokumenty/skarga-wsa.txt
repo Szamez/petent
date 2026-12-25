@@ -1,0 +1,28 @@
+nazwa: Skarga do sądu administracyjnego
+skrot: Skarga do WSA
+krotko: Gdy odwołanie w urzędzie nic nie dało
+kategoria: Urząd
+wersja: Na podstawie art. 52-57 ustawy Prawo o postępowaniu przed sądami administracyjnymi
+kiedy: 30 dni od odebrania ostatecznej decyzji. Na bezczynność w każdej chwili, ale po ponagleniu.
+gdzie: Urząd, który wydał ostateczną decyzję. Przekaże ją sądowi w 30 dni
+uwaga: Wpis to zwykle 200 zł, przy bezczynności 100 zł, a przy decyzji o pieniądzach 1-4% kwoty, co najmniej 100 zł. Sprawy z pomocy społecznej, bezrobocia i ubezpieczeń społecznych są bez opłat. Skarga sama nie wstrzymuje decyzji.
+przygotuj: ostateczna decyzja; koperta z datą odebrania; dowód wpłaty
+razem: odwolanie-decyzja; ponaglenie; prawo-pomocy
+strona: https://eli.gov.pl/eli/DU/2026/143/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd | Np. „Wojewódzki Sąd Administracyjny w Lublinie”.
+@pole Za pośrednictwem urzędu | Urząd, który wydał ostateczną decyzję. Tam wysyłasz pismo. | ostateczna decyzja
+@strony Skarżący: nazwa adres pesel tel; Organ: nazwa adres
+# Skarga
+[] Skarżę | Zaznacz jedną odpowiedź. | decyzję; postanowienie; bezczynność lub przewlekłość urzędu; inny akt lub czynność
+@pole Numer i data decyzji | Przepisz z decyzji. Przy bezczynności podaj datę swojego wniosku i ponaglenia. | ostateczna decyzja
+@pole Data odebrania | Od tego dnia liczysz 30 dni. | koperta z datą odebrania | data
+@pole Wartość przedmiotu zaskarżenia (zł) | Tylko gdy decyzja dotyczy kwoty, np. podatku. | | kwota
+[] Wnoszę o | Możesz zaznaczyć kilka. | uchylenie decyzji lub postanowienia; stwierdzenie nieważności; zobowiązanie urzędu do załatwienia sprawy; wstrzymanie wykonania decyzji; zwrot kosztów postępowania
+> Zarzuty | Jakie prawo naruszono, np. „urząd nie zebrał wszystkich dowodów, art. 7 i 77 Kodeksu postępowania administracyjnego”. | | 44
+> Uzasadnienie | Opisz sprawę po kolei i wyjaśnij, dlaczego decyzja jest niezgodna z prawem. | | 84
+> Dlaczego wstrzymać wykonanie | Jaka duża szkoda lub nieodwracalny skutek grozi. Jeśli nie wnosisz o wstrzymanie, zostaw puste. | | 22
+> Załączniki | Odpis skargi dla każdej strony, decyzja, dowód wpisu. | | 16
+@podpisy Skarżący

@@ -635,7 +635,7 @@ kroki: Spiszcie umowę i zachowaj swój egzemplarz.; Oddaj kupującemu dowód re
 po: Zachowaj umowę przez 5 lat.; Sprzedałeś auto przed upływem pół roku od końca miesiąca zakupu i zarobiłeś? Wykaż to w PIT-36.; Odbierz zwrot składki OC, jeśli kupujący wypowie Twoją polisę.
 problem: Kupujący nie przerejestrował auta i przychodzą do Ciebie mandaty? Wyślij urzędowi lub straży kopię umowy sprzedaży.; Kupujący żąda zwrotu pieniędzy przez ukrytą wadę? Odpowiedz na piśmie i powołaj się na zapis w umowie.
 przygotuj: umowa sprzedaży lub darowizny; dane nowego właściciela
-dokumenty: umowa-auto; zbycie-pojazdu; pojazd
+dokumenty: umowa-auto; zbycie-pojazdu; pojazd; umowa-zamiany; umowa-przedwstepna
 koszt: Bezpłatnie
 termin: 30 dni od sprzedaży. Za spóźnienie grozi 250 zł kary.
 gdzie: Starostwo właściwe dla miejsca, w którym mieszkasz.
@@ -1176,7 +1176,7 @@ kroki: Załóż profil zaufany, jeśli go nie masz.; Wybierz nazwę, adres, kody
 po: W 7 dni zgłoś się do ZUS. Zwykle robisz to od razu w tym samym wniosku.; Zapamiętaj ulgę na start: przez 6 miesięcy płacisz tylko składkę zdrowotną.; Zgłoś się do VAT, jeśli musisz lub chcesz.; Załóż konto w banku i prowadź księgę przychodów albo ewidencję.; Zacznij wystawiać faktury w KSeF.
 problem: Pomyłka we wpisie? Popraw ją w CEIDG. Zmiany są bezpłatne i masz na nie 7 dni.; Ktoś żąda opłaty za wpis do rejestru firm? To oszustwo. CEIDG jest zawsze darmowe.
 przygotuj: profil zaufany, e-dowód lub podpis kwalifikowany; adres firmy; kody PKD; forma opodatkowania
-dokumenty: ceidg-1; vat-r; zus-zua; zza; zfa; rg-sc
+dokumenty: ceidg-1; vat-r; zus-zua; zza; zfa; rg-sc; umowa-b2b; rodo-rejestr; dowod-wewnetrzny; spis-z-natury
 koszt: Bezpłatnie. Uważaj na płatne „rejestry firm”, które wysyłają podobne pisma.
 czas: Najpóźniej następnego dnia roboczego po dniu wpływu wniosku.
 online: https://www.biznes.gov.pl/pl/portal/ou736
@@ -1255,7 +1255,7 @@ kroki: Poproś sąd o klauzulę wykonalności, jeśli nie ma jej na wyroku.; Wyb
 po: Odpowiadaj na pisma komornika. Możesz dopisywać nowe tropy.; Pieniądze przyjdą na konto, które podałeś we wniosku.
 problem: Komornik niczego nie znalazł? Umorzy sprawę. Możesz wrócić do niej, gdy dłużnik zacznie zarabiać.; Komornik zwleka lub robi błędy? Złóż skargę do sądu w tydzień.; Zajęto Twoje rzeczy, choć dług nie jest Twój? Najpierw napisz do wierzyciela, a potem w miesiąc złóż pozew o ich zwolnienie.
 przygotuj: oryginał wyroku lub nakazu z klauzulą wykonalności; adres dłużnika; numer konta; informacje o majątku dłużnika
-dokumenty: wezwanie-zaplata; pozew-zaplata; egzekucja; skarga-komornik
+dokumenty: wezwanie-zaplata; pozew-zaplata; egzekucja; skarga-komornik; klauzula-wykonalnosci; egzekucja-umorzenie
 koszt: Zwykle płaci dłużnik. Komornik może poprosić o zaliczkę na wydatki.
 gdzie: Kancelaria komornika. Listę mają sądy rejonowe.
 online: nie
@@ -1415,7 +1415,7 @@ kroki: Zaloguj się do bezpłatnej Aplikacji Podatnika KSeF profilem zaufanym al
 po: Wyślij klientowi numer faktury z KSeF.; Zaksięguj ją i wpisz do JPK.; Pilnuj terminu płatności.
 problem: Pomyłka w danych lub kwocie? Wystaw fakturę korygującą. W KSeF nie skasujesz faktury.; KSeF nie działa? Wystaw fakturę w trybie awaryjnym i prześlij ją po naprawie.
 przygotuj: swój NIP; NIP klienta; nazwy, ilości i ceny; stawka VAT lub podstawa zwolnienia
-dokumenty: proforma; zaw-fa; nota-obciazeniowa; vat-r; zaw-nr
+dokumenty: proforma; zaw-fa; nota-obciazeniowa; vat-r; zaw-nr; kp; kw; potwierdzenie-salda
 koszt: Bezpłatnie
 termin: Do 15. dnia miesiąca po miesiącu sprzedaży.
 online: https://ksef.podatki.gov.pl
@@ -1452,7 +1452,7 @@ kroki: Wyślij wezwanie do zapłaty listem poleconym i daj 7 dni.; Brak pienięd
 po: Dostałeś nakaz zapłaty? Poczekaj, czy dłużnik złoży sprzeciw. Potem poproś o klauzulę wykonalności.; Dalej nie płaci? Idź z wyrokiem do komornika.; W firmie odzyskaj VAT ulgą na złe długi po 90 dniach.
 problem: @sad; Dłużnik ogłosił upadłość? Zgłoś swój dług syndykowi w 30 dni od ogłoszenia.
 przygotuj: umowa lub faktura; adres dłużnika; dowód nadania wezwania
-dokumenty: wezwanie-zaplata; pozew-zaplata; egzekucja; nota-obciazeniowa; wierzytelnosc-upadlosc; rz-1; upadlosc-wierzyciel
+dokumenty: wezwanie-zaplata; pozew-zaplata; egzekucja; nota-obciazeniowa; wierzytelnosc-upadlosc; rz-1; upadlosc-wierzyciel; uznanie-dlugu; ugoda; potracenie; cesja; zabezpieczenie; klauzula-wykonalnosci; potwierdzenie-salda
 koszt: Pozew od 30 zł. Do 20 000 zł długu najwyżej 1000 zł. Przegrany zwraca koszty.
 termin: Faktury za usługi przedawniają się zwykle po 2 albo 3 latach.
 online: https://www.e-sad.gov.pl
@@ -1476,7 +1476,7 @@ kroki: Wypełnij VAT-R.; Złóż go przed pierwszą sprzedażą z VAT.; Po rejes
 po: Sprawdź po kilku dniach, czy jesteś na białej liście.; Od tej chwili co miesiąc wysyłasz JPK i płacisz VAT do 25. dnia.
 problem: @skarbowka; Urząd nie chce Cię wpisać? Zwykle pyta o adres firmy. Pokaż umowę najmu i opisz, co robisz.
 przygotuj: NIP; data pierwszej sprzedaży z VAT; adres firmy
-dokumenty: vat-r; nip-7; vat-26; vat-8; vat-z
+dokumenty: vat-r; nip-7; vat-26; vat-8; vat-z; ewidencja-przebiegu
 koszt: Bezpłatnie. Pisemne potwierdzenie rejestracji kosztuje 170 zł, ale nie jest potrzebne.
 online: https://www.podatki.gov.pl/e-urzad-skarbowy/
 online-opis: Zgłoszenie wyślesz z e-Urzędu Skarbowego albo razem z wpisem do CEIDG.
@@ -1488,7 +1488,7 @@ kroki: Wyślij kandydata na badania lekarskie i zrób szkolenie BHP.; Podpisz um
 po: Zgłoś pracownika do ZUS w 7 dni od pierwszego dnia pracy.; Załóż akta osobowe i ewidencję czasu pracy.; Daj informację o warunkach zatrudnienia w 7 dni.; Co miesiąc wysyłaj DRA i RCA i płać składki.; Sprawdź, czy musisz założyć PPK dla pracowników.
 problem: Spóźniłeś się ze zgłoszeniem? Zrób to od razu. Za brak zgłoszenia grozi grzywna.; Kontrola z Inspekcji Pracy lub ZUS? Poproś o upoważnienie i przygotuj akta.
 przygotuj: dane i PESEL pracownika; orzeczenie lekarskie; NIP firmy
-dokumenty: umowa-o-prace; informacja-zatrudnienie; zus-zua; pit-2; swiadectwo-pracy; zus-zwua; wypowiedzenie-pracodawca; zfa; dra; rca; pit-4r; pit-11; wypadek-protokol; ppk-rezygnacja; pel-k
+dokumenty: umowa-o-prace; informacja-zatrudnienie; zus-zua; pit-2; swiadectwo-pracy; zus-zwua; wypowiedzenie-pracodawca; zfa; dra; rca; pit-4r; pit-11; wypadek-protokol; ppk-rezygnacja; pel-k; rodo-upowaznienie
 koszt: Zgłoszenia są bezpłatne. Za badania lekarskie płaci pracodawca.
 online: https://www.zus.pl/ezus
 online-opis: Zgłoszenia do ZUS wyślesz z konta eZUS.
@@ -1566,7 +1566,7 @@ kroki: Sprawdź w księdze wieczystej, kto jest właścicielem.; Podpisz umowę 
 po: Spiszcie protokół ze zdjęciami i licznikami.; Płać przelewem i zachowaj potwierdzenia.; Właściciel zgłasza najem do urzędu skarbowego i płaci ryczałt.; Zamelduj się, jeśli mieszkasz tam ponad 30 dni.
 problem: Coś się zepsuło? Zgłoś to właścicielowi na piśmie od razu.; Właściciel chce Cię wyrzucić bez wyroku? Nie wolno mu wymieniać zamków. Zadzwoń na policję.
 przygotuj: dowody osobiste; numer księgi wieczystej; stany liczników
-dokumenty: umowa-najmu; protokol-mieszkania; wypowiedzenie-najmu; pobyt-czasowy; pit-28; doplata-czynsz; umowa-uzyczenia
+dokumenty: umowa-najmu; protokol-mieszkania; wypowiedzenie-najmu; pobyt-czasowy; pit-28; doplata-czynsz; umowa-uzyczenia; najem-okazjonalny; podnajem; podwyzka-czynszu; aneks; rozwiazanie-umowy; poreczenie; eksmisja
 koszt: Umowa jest bezpłatna. Podatek właściciela to 8,5% czynszu, a powyżej 100 000 zł rocznie 12,5%.
 termin: Kaucję oddaje się w miesiąc od opróżnienia mieszkania.
 uwaga: Najem okazjonalny lepiej chroni właściciela. Wymaga oświadczenia lokatora u notariusza i zgłoszenia do urzędu skarbowego w 14 dni.
@@ -1603,7 +1603,7 @@ kroki: Od razu zadzwoń na infolinię banku i zablokuj konto oraz karty.; Zgło�
 po: Bank powinien oddać pieniądze do końca następnego dnia roboczego. Może odmówić, gdy podejrzewa Twój udział.; Zmień hasła i zastrzeż PESEL.; Zgłoś oszustwo na incydent.cert.pl, a podejrzany SMS prześlij na 8080.
 problem: Bank odrzucił reklamację? Napisz do Rzecznika Finansowego. Pomoc jest bezpłatna albo prawie bezpłatna.; Policja umorzyła sprawę? Nadal możesz pozwać bank.
 przygotuj: wyciąg z konta; zrzuty ekranu; numer zgłoszenia na policji
-dokumenty: reklamacja-bank; pesel-zastrzezenie
+dokumenty: reklamacja-bank; pesel-zastrzezenie; przestepstwo
 koszt: Bezpłatnie
 termin: Bank powinien oddać pieniądze do końca następnego dnia roboczego. Na zgłoszenie masz najwyżej 13 miesięcy.
 uwaga: Bank może odmówić, jeśli sam zatwierdziłeś przelew. Wtedy zwróć się do Rzecznika Finansowego.
@@ -1617,7 +1617,7 @@ kroki: Spisz umowę, nawet w rodzinie.; Przelej pieniądze na konto, to najlepsz
 po: Każdą spłatę potwierdzaj przelewem albo na piśmie.; Spłaciłeś całość? Poproś o oświadczenie, że dług jest uregulowany.
 problem: Nie oddaje? Wyślij wezwanie do zapłaty z terminem, a potem pozew. Roszczenie przedawnia się po 6 latach.; Zapomniałeś zgłosić pożyczkę w urzędzie skarbowym? Zrób to teraz z czynnym żalem, zanim urząd zapyta.
 przygotuj: dane obu stron; termin zwrotu; numer konta
-dokumenty: umowa-pozyczki; pcc-3; wezwanie-zaplata; pozew-zaplata; sd-z2; rz-1
+dokumenty: umowa-pozyczki; pcc-3; wezwanie-zaplata; pozew-zaplata; sd-z2; rz-1; poreczenie; uznanie-dlugu; cesja
 koszt: Podatek 0,5% kwoty. Od najbliższej rodziny zwykle zero, jeśli dopełnisz formalności.
 termin: 14 dni na PCC-3.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/191/text.pdf
@@ -1673,7 +1673,7 @@ kroki: Zapisz datę odebrania listu. Masz 2 tygodnie.; Sprawdź, czy dług jest 
 po: Po sprzeciwie sprawa trafi na rozprawę. Zbieraj dowody i świadków.; Uznajesz dług? Zapłać w 2 tygodnie albo zaproponuj raty.
 problem: Nie wiedziałeś o nakazie, bo poszedł na stary adres? Poproś sąd o ponowne doręczenie na dobry adres i wstrzymanie komornika.; @sad; Długów jest więcej, niż udźwigniesz? Sprawdź upadłość konsumencką.
 przygotuj: nakaz zapłaty; koperta z datą; dowody zapłaty
-dokumenty: sprzeciw-nakaz; koszty-sadowe; upadlosc; skarga-komornik; wyrok-uzasadnienie
+dokumenty: sprzeciw-nakaz; koszty-sadowe; upadlosc; skarga-komornik; wyrok-uzasadnienie; przywrocenie-terminu; egzekucja-umorzenie; ugoda
 koszt: Bezpłatnie
 termin: 2 tygodnie od odebrania nakazu.
 uwaga: Nie ignoruj listu. Bez sprzeciwu nakaz staje się prawomocny i sprawa trafia do komornika.
@@ -1685,7 +1685,7 @@ kroki: Policz miesięczne koszty dziecka i zbierz rachunki.; Złóż pozew w są
 po: Poproś w pozwie o zabezpieczenie. Pieniądze popłyną już w czasie sprawy.; Masz wyrok, a drugi rodzic nie płaci? Idź do komornika. Tu nie płacisz zaliczek.; Komornik nic nie ściągnie przez 2 miesiące? Złóż w gminie wniosek do funduszu alimentacyjnego.; Koszty dziecka wzrosły? Złóż pozew o podwyższenie.
 problem: @sad; Rodzic nie płaci od 3 miesięcy? To przestępstwo. Możesz zgłosić je na policji.
 przygotuj: odpis aktu urodzenia dziecka; rachunki; dane drugiego rodzica
-dokumenty: pozew-alimenty; egzekucja
+dokumenty: pozew-alimenty; egzekucja; klauzula-wykonalnosci; zabezpieczenie; alimenty-zmiana
 koszt: Bezpłatnie
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/236/text.pdf
 @ rozwod | Rozwód | Sąd i odwołania | 0 | -
@@ -1695,7 +1695,7 @@ kroki: Zdecyduj, czy chcesz orzekania o winie. Bez niego jest szybciej.; Przy dz
 po: Wyrok staje się prawomocny, gdy przez tydzień od ogłoszenia nikt nie poprosi o uzasadnienie. Z uzasadnieniem i apelacją trwa to dłużej.; Masz 3 miesiące na powrót do dawnego nazwiska.; Podzielcie majątek umową u notariusza albo w sądzie.; Zmień dane w banku, ZUS i urzędzie skarbowym.
 problem: @sad; Boisz się małżonka? Zadzwoń na policję albo na Niebieską Linię 800 120 002. Sąd może też nakazać mu wyprowadzkę.
 przygotuj: odpis aktu małżeństwa; odpisy aktów urodzenia dzieci; zaświadczenie o dochodach
-dokumenty: pozew-rozwod; pozew-alimenty; koszty-sadowe; przemoc-nakaz
+dokumenty: pozew-rozwod; pozew-alimenty; koszty-sadowe; przemoc-nakaz; podzial-majatku; wladza-rodzicielska; pozew-separacja; zabezpieczenie
 koszt: 600 zł. Przy rozwodzie bez orzekania o winie sąd zwraca połowę.
 uwaga: Majątek zwykle dzieli się osobno, u notariusza albo w sądzie rejonowym. W trudnej sytuacji skorzystaj z darmowej pomocy prawnej.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/236/text.pdf
@@ -1706,7 +1706,7 @@ kroki: Zaproponuj drugiej stronie konkretny plan spotkań na piśmie.; Brak zgod
 po: Trzymaj się planu z postanowienia. Zmiany ustalajcie na piśmie.; Sytuacja się zmieniła? Możesz poprosić sąd o nowy plan.
 problem: Drugi rodzic nie daje się spotykać mimo postanowienia? Poproś sąd o zagrożenie zapłatą za każde złamanie planu.; @sad
 przygotuj: odpis aktu urodzenia dziecka; propozycja terminów
-dokumenty: kontakty-dziecko
+dokumenty: kontakty-dziecko; wladza-rodzicielska; zabezpieczenie
 koszt: 100 zł
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/236/text.pdf
 @ spadek | Spadek: sąd czy notariusz | Sąd i odwołania | 1 | sad
@@ -1716,7 +1716,7 @@ kroki: Wszyscy są zgodni? Idźcie razem do notariusza, załatwi to jednego dnia
 po: Zgłoś spadek w urzędzie skarbowym. Najbliższa rodzina ma na to 6 miesięcy.; Podzielcie majątek umową albo w sądzie.; Przepisz mieszkanie w księdze wieczystej, auto w starostwie i pieniądze w banku.
 problem: Pominięto Cię w testamencie? Dzieciom, małżonkowi, a czasem rodzicom należy się zachowek. Masz 5 lat na pozew.; Spadkobiercy się kłócą? U notariusza muszą być wszyscy zgodni. Zostaje sąd.; @sad
 przygotuj: odpis aktu zgonu; akty urodzenia i małżeństwa; testament
-dokumenty: spadek-stwierdzenie; sd-z2; sd-3; kw-wpis; wykaz-inwentarza; easc
+dokumenty: spadek-stwierdzenie; sd-z2; sd-3; kw-wpis; wykaz-inwentarza; easc; dzial-spadku; zachowek
 koszt: W sądzie 100 zł i 5 zł za rejestr. U notariusza zwykle 200-400 zł.
 termin: 6 miesięcy na zgłoszenie do urzędu skarbowego.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/468/text.pdf
@@ -1737,8 +1737,9 @@ przed: Spisz majątek i zdecyduj, co komu zostawiasz. Pamiętaj o zachowku dla n
 kroki: Napisz cały tekst własną ręką. Wydruk jest nieważny.; Wpisz datę, swoje dane i komu co zapisujesz, np. „Do całości spadku powołuję moją żonę Annę Nowak”.; Podpisz się pod spodem imieniem i nazwiskiem.; Schowaj go w bezpiecznym miejscu i powiedz komuś zaufanemu, gdzie jest. Notariusz może go wpisać do rejestru.
 po: Powiedz zaufanej osobie, gdzie leży testament, albo zostaw go u notariusza.; Możesz go zmienić w każdej chwili. Ważny jest ostatni.; Po rozwodzie, ślubie lub urodzeniu dziecka przeczytaj go jeszcze raz.
 problem: Testament z komputera jest nieważny, nawet z podpisem. Napisz go cały ręką.; Rodzina może go podważać? Zrób testament u notariusza.
+dokumenty: testament; zachowek
 koszt: Własnoręczny bezpłatnie. U notariusza 50 zł plus VAT.
-uwaga: Pominięte dzieci, małżonek i rodzice mogą żądać zachowku. Dlatego Petent nie daje druku: musi to być Twoje pismo odręczne.
+uwaga: Pominięte dzieci, małżonek i rodzice mogą żądać zachowku. Wzór z Petenta służy tylko do ułożenia treści. Potem przepisz ją ręcznie.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf
 @ odwolanie-decyzja | Odwołanie od decyzji urzędu | Sąd i odwołania | 1 | -
 kto: Osoba, która dostała decyzję i się z nią nie zgadza.
@@ -1747,7 +1748,7 @@ kroki: Przeczytaj pouczenie na końcu decyzji: jest tam termin i organ.; Napisz 
 po: Odwołanie wstrzymuje wykonanie decyzji, chyba że ma ona rygor natychmiastowej wykonalności.; Organ wyższy ma miesiąc na odpowiedź.; Dalej się nie zgadzasz? Masz 30 dni na skargę do sądu administracyjnego.
 problem: Minęło 14 dni? Poproś o przywrócenie terminu w 7 dni od ustania przeszkody i od razu dołącz odwołanie.; Nie stać Cię na sąd administracyjny? Złóż wniosek o prawo pomocy.
 przygotuj: decyzja; data jej odebrania
-dokumenty: odwolanie-decyzja; podanie; prawo-pomocy; odwolanie-zus
+dokumenty: odwolanie-decyzja; podanie; prawo-pomocy; odwolanie-zus; skarga-wsa
 koszt: Bezpłatnie
 termin: 14 dni od odebrania decyzji.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2025/1691/text.pdf
@@ -1758,7 +1759,7 @@ kroki: Sprawdź termin. Zwykle to miesiąc, w trudnej sprawie dwa.; Po terminie 
 po: Organ wyższy rozpatruje ponaglenie w 7 dni i może wyznaczyć urzędowi termin.; Na skargę dotyczącą zachowania urzędnika odpowiedź przychodzi w miesiąc.
 problem: Ponaglenie nie pomogło? Złóż skargę na bezczynność do sądu administracyjnego.; Napisz też do Rzecznika Praw Obywatelskich. To bezpłatne.
 przygotuj: numer sprawy; data złożenia wniosku
-dokumenty: ponaglenie; skarga-urzad; wniosek-informacja; podanie
+dokumenty: ponaglenie; skarga-urzad; wniosek-informacja; podanie; skarga-wsa
 koszt: Bezpłatnie
 termin: Odpowiedź na skargę przychodzi w miesiąc.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2025/1691/text.pdf
@@ -2130,7 +2131,7 @@ kroki: Wypełnij wniosek o kompensatę.; Dołącz odpis zawiadomienia o przestę
 po: Sąd wypłaci pieniądze w miesiąc od prawomocnego orzeczenia.; Sprawca zapłacił Ci później to samo? Zwróć kompensatę w tej części.
 problem: Nie znasz sprawcy? To nie przeszkadza. Kompensata należy się też, gdy go nie wykryto.; Potrzebujesz pieniędzy od razu? Poproś w Funduszu Sprawiedliwości o pomoc prawną, psychologa i zapłatę za leczenie.
 przygotuj: potwierdzenie zgłoszenia przestępstwa; dokumentacja lekarska; rachunki; zaświadczenie o zarobkach
-dokumenty: kompensata
+dokumenty: kompensata; przestepstwo
 koszt: Kompensata wynosi najwyżej 25 000 zł, a po śmierci ofiary 60 000 zł.
 termin: 3 lata od ujawnienia skutków, ale nie później niż 5 lat od przestępstwa
 gdzie: Sąd rejonowy właściwy dla Twojego miejsca pobytu.
@@ -2142,7 +2143,7 @@ kroki: Wezwij Policję. Może od razu nakazać sprawcy opuszczenie mieszkania i 
 po: Sprawca łamie zakaz? Dzwoń pod 112. Grozi mu za to kara.; Zapytaj ośrodek interwencji kryzysowej o schronienie, psychologa i prawnika.; Pomyśl o alimentach, opiece nad dziećmi i rozwodzie. Każdą z tych spraw znajdziesz w aplikacji.
 problem: Mieszkanie należy do sprawcy? Nakaz działa mimo to.; Policja nie chce pomóc? Poproś o nazwisko policjanta i napisz skargę do komendanta. Wniosek w sądzie złożysz bez Policji.; Boisz się iść do sądu? Możesz mieć przy sobie bliską osobę lub kogoś z organizacji pomocowej.
 przygotuj: dowód osobisty, jeśli go masz; opis zdarzeń z datami; świadkowie; zdjęcia, wiadomości, dokumenty od lekarza
-dokumenty: przemoc-nakaz; pozew-alimenty; pozew-rozwod
+dokumenty: przemoc-nakaz; pozew-alimenty; pozew-rozwod; przestepstwo
 koszt: Bezpłatnie
 gdzie: Policja, a wniosek w sądzie rejonowym właściwym dla wspólnego mieszkania.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/468/text.pdf
@@ -2866,7 +2867,7 @@ kroki: Kupujesz lub sprzedajesz rzecz? Wypełnij umowę sprzedaży z numerem ser
 po: Płać przelewem i pisz w tytule, za co.; Kupiłeś od osoby prywatnej rzecz za ponad 3000 zł? W 14 dni złóż PCC-3 i zapłać 2% podatku.; Co najmniej trzy takie umowy w miesiącu? Użyj PCC-4.
 problem: Rzecz ma ukrytą wadę? Napisz reklamację z tytułu rękojmi.; Fachowiec zniknął z zaliczką? Wezwij go do zapłaty, a potem złóż pozew.
 przygotuj: dane i PESEL obu stron; opis rzeczy lub prac; cena i terminy
-dokumenty: umowa-rzecz; umowa-uzyczenia; umowa-uslugi; protokol-odbioru; pcc-3; pcc-4; pcc-4a; wezwanie-zaplata
+dokumenty: umowa-rzecz; umowa-uzyczenia; umowa-uslugi; protokol-odbioru; pcc-3; pcc-4; pcc-4a; wezwanie-zaplata; umowa-zamiany; umowa-dzierzawy; umowa-przedwstepna; aneks
 koszt: Umowa bezpłatna. Podatek 2% przy cenie powyżej 3000 zł.
 gdzie: Umowę podpisujecie sami, bez urzędu.
 online: https://www.podatki.gov.pl/e-urzad-skarbowy/
@@ -2880,7 +2881,7 @@ kroki: Pasuje Ci termin? Weź dowód i wezwanie i przyjdź 20 minut wcześniej.;
 po: Jesteś świadkiem? Tego samego dnia, a najpóźniej w 3 dni, poproś o zwrot dojazdu i zarobku.; Weź potwierdzenie obecności dla pracodawcy. Ma obowiązek dać Ci wolne.
 problem: Nie przyszedłeś i dostałeś grzywnę? W tydzień napisz, dlaczego, i poproś o zwolnienie z grzywny.; Oskarżony lub pozwany to Twój bliski? Możesz odmówić zeznań.
 przygotuj: wezwanie; dowód osobisty; dowód przeszkody; bilety
-dokumenty: zmiana-terminu; koszty-sadowe
+dokumenty: zmiana-terminu; koszty-sadowe; wglad-akta; przywrocenie-terminu
 koszt: Bezpłatnie
 gdzie: Sąd podany w wezwaniu.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/468/text.pdf
@@ -2896,3 +2897,300 @@ koszt: Bezpłatnie
 termin: 14 dni od powrotu
 gdzie: Kadry lub księgowość w Twojej firmie.
 zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2023/2190/text.pdf
+@ najem-okazjonalny | Najem okazjonalny | Zakupy i umowy | 0 | us
+kto: Prywatny właściciel mieszkania, który nie prowadzi firmy wynajmującej lokale, i jego najemca.
+przed: Najemca musi mieć drugie mieszkanie, do którego wróci, np. dom rodziców, i zgodę jego właściciela.; Ustalcie datę końca. Najem okazjonalny trwa najwyżej 10 lat.
+kroki: Podpiszcie umowę najmu okazjonalnego.; Najemca idzie do notariusza i poddaje się egzekucji. Dostaje akt, który oddaje właścicielowi.; Najemca wskazuje drugie mieszkanie i dołącza zgodę jego właściciela.; Spiszcie protokół ze stanem liczników i przekażcie klucze.; Właściciel zgłasza umowę do swojego urzędu skarbowego w 14 dni od początku najmu.
+po: Zachowaj potwierdzenie zgłoszenia. Najemca może go zażądać.; Właściciel płaci ryczałt od czynszu i rozlicza go na PIT-28.; Najemca stracił drugie mieszkanie? Ma 21 dni na wskazanie innego.
+problem: Najemca nie wychodzi po zakończeniu umowy? Wyślij mu żądanie opróżnienia lokalu z podpisem poświadczonym u notariusza i daj co najmniej 7 dni.; Minął ten termin? Złóż w sądzie wniosek o klauzulę wykonalności do aktu notarialnego, a potem idź do komornika.; Umowy nie zgłoszono w terminie? Działa jak zwykły najem i potrzebny jest pozew o eksmisję.
+przygotuj: dowody osobiste; numer księgi wieczystej; zgoda właściciela drugiego mieszkania; akt notarialny najemcy
+dokumenty: najem-okazjonalny; najem-okazjonalny-lokal; najem-okazjonalny-us; protokol-mieszkania; najem-okazjonalny-zadanie; klauzula-wykonalnosci; pit-28
+koszt: Notariusz za oświadczenie najemcy bierze najwyżej 1/10 minimalnej pensji plus VAT. Zgłoszenie do urzędu skarbowego jest bezpłatne.
+termin: Zgłoszenie do urzędu skarbowego w 14 dni od rozpoczęcia najmu.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2023/725/text.pdf
+@ umowa-przedwstepna | Rezerwacja mieszkania lub auta: zadatek czy zaliczka | Zakupy i umowy | 0 | -
+kto: Kupujący i sprzedający, którzy chcą się związać przed właściwą umową.
+przed: Sprawdź księgę wieczystą mieszkania albo historię auta w internecie.; Zapytaj bank, ile potrwa decyzja o kredycie.
+kroki: Ustalcie cenę, termin sprzedaży i kwotę wpłaty.; Zdecydujcie, czy to zadatek, czy zaliczka, i wpiszcie to wprost.; Podpiszcie umowę przedwstępną. Przy mieszkaniu lub działce bezpieczniej u notariusza.; Zapłać przelewem i wpisz w tytule numer lub datę umowy.; W terminie podpiszcie właściwą umowę.
+po: Wpłata zalicza się na poczet ceny.; Pilnuj terminu. Roszczenia z takiej umowy przedawniają się po roku.
+problem: Sprzedający się wycofał? Przy zadatku żądaj podwójnej kwoty, przy zaliczce zwrotu wpłaty.; Kupujący się wycofał? Sprzedający zatrzymuje zadatek, ale zaliczkę musi oddać.; Bank odmówił kredytu? Zadatek wraca tylko wtedy, gdy umowa tak mówi. Dopisz to przed podpisaniem.
+przygotuj: dowody osobiste; numer księgi wieczystej lub dowód rejestracyjny; numer konta
+dokumenty: umowa-przedwstepna; umowa-auto; umowa-rzecz; wezwanie-zaplata; pozew-zaplata
+koszt: Zwykła umowa jest bezpłatna. U notariusza zapłacisz taksę zależną od wartości.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf
+@ ugoda | Ugoda i spłata długu w ratach | Zakupy i umowy | 0 | -
+kto: Osoby i firmy, które wolą się dogadać niż iść do sądu.
+przed: Policz dług z odsetkami i sprawdź, czy nie jest przedawniony.; Zdecyduj, z czego możesz ustąpić.
+kroki: Zaproponuj warunki na piśmie albo e-mailem.; Wybierz wzór: ugoda, gdy obie strony ustępują, albo uznanie długu z ratami, gdy dłużnik się nie kłóci.; Wpiszcie kwoty, terminy, konto i skutek opóźnienia.; Podpiszcie dwa egzemplarze.; Płaćcie przelewem i zachowajcie potwierdzenia.
+po: Trwa sprawa w sądzie? Cofnij pozew po zapłacie albo zawrzyjcie ugodę przed sądem.; Trwa egzekucja? Wierzyciel składa u komornika wniosek o umorzenie lub zawieszenie.
+problem: Dłużnik znowu nie płaci? Zwykła ugoda nie wystarczy komornikowi. Złóż pozew, a ugoda będzie mocnym dowodem.; Chcesz większej pewności? Zawrzyjcie ugodę przed mediatorem i poproście sąd o jej zatwierdzenie.
+przygotuj: umowa lub faktura; dotychczasowe pisma; numer konta
+dokumenty: ugoda; uznanie-dlugu; potracenie; cofniecie-pozwu; egzekucja-umorzenie; wezwanie-zaplata
+koszt: Zwykła ugoda jest bezpłatna.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf
+@ cesja | Przekazanie długu innej osobie (cesja) | Zakupy i umowy | 0 | -
+kto: Osoba lub firma, której ktoś jest winien pieniądze i która chce oddać lub sprzedać to prawo.
+przed: Sprawdź w umowie z dłużnikiem, czy cesja nie jest zakazana.; Zbierz dokumenty, które potwierdzają dług.
+kroki: Spiszcie umowę cesji i dokładnie opiszcie dług.; Przekaż nabywcy umowę, faktury i wezwania.; Zawiadom dłużnika na piśmie, komu ma teraz płacić.; Gdy cesja jest za pieniądze, nabywca sprawdza podatek PCC.
+po: Dłużnik płaci nowemu wierzycielowi.; Trwa sprawa w sądzie lub u komornika? Potrzebna może być nowa klauzula wykonalności.
+problem: Dłużnik zapłacił staremu wierzycielowi, zanim dostał zawiadomienie? Zapłata jest ważna, a pieniądze trzeba przekazać nabywcy.; Dostałeś pismo, że ktoś kupił Twój dług? Zażądaj kopii umowy cesji i sprawdź, czy dług nie jest przedawniony.
+przygotuj: umowa lub faktura, z której wynika dług; dane dłużnika
+dokumenty: cesja; cesja-zawiadomienie; klauzula-wykonalnosci; pcc-3
+koszt: Sama umowa jest bezpłatna.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf
+@ zmiana-umowy | Zmiana lub rozwiązanie umowy za zgodą stron | Zakupy i umowy | 0 | -
+kto: Osoby i firmy, które mają umowę i razem chcą ją zmienić albo zakończyć.
+przed: Sprawdź w umowie, jakiej formy wymagają zmiany.; Umowę zawartą u notariusza zmienisz tylko u notariusza.
+kroki: Ustalcie, co się zmienia i od kiedy.; Zmianę spiszcie w aneksie z numerem paragrafu i nową treścią.; Zakończenie spiszcie w porozumieniu razem z rozliczeniem pieniędzy.; Podpiszcie dwa egzemplarze i dołączcie je do umowy.
+po: Trzymaj aneks razem z umową.; Po rozwiązaniu zwróćcie rzeczy, klucze i pieniądze w ustalonym terminie.
+problem: Druga strona nie chce się zgodzić? Sprawdź, czy umowa pozwala ją wypowiedzieć i z jakim terminem.
+przygotuj: umowa, którą zmieniacie
+dokumenty: aneks; rozwiazanie-umowy; wypowiedzenie-uslugi; wypowiedzenie-najmu; porozumienie-stron
+koszt: Bezpłatnie
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf
+@ eksmisja | Lokator nie chce się wyprowadzić | Dom i nieruchomości | 0 | sad
+kto: Właściciel mieszkania, w którym ktoś mieszka mimo zakończenia umowy.
+przed: Sprawdź, czy umowa skończyła się zgodnie z prawem. Przy zaległym czynszu trzeba najpierw wezwać lokatora na piśmie i dać mu dodatkowy miesiąc.; Nie wymieniaj zamków i nie odcinaj prądu ani wody. To przestępstwo.
+kroki: Wypowiedz umowę na piśmie i podaj powód.; Wezwij lokatora do wyprowadzki i wyznacz termin.; Złóż pozew o opróżnienie lokalu i zapłać 200 zł.; Sąd zdecyduje też, czy lokatorom należy się lokal socjalny.; Z prawomocnym wyrokiem i klauzulą idź do komornika.
+po: Od wygaśnięcia umowy lokator płaci odszkodowanie, zwykle tyle co czynsz.; Gmina nie daje lokalu socjalnego? Możesz żądać od niej odszkodowania.
+problem: @sad; Masz najem okazjonalny? Pozew nie jest potrzebny. Wystarczy żądanie i klauzula do aktu notarialnego.
+przygotuj: umowa najmu; wypowiedzenie z dowodem nadania; dokument własności; dowód wpłaty 200 zł
+dokumenty: eksmisja; wypowiedzenie-najmu; wezwanie-zaplata; najem-okazjonalny-zadanie; klauzula-wykonalnosci; egzekucja
+koszt: 200 zł za pozew.
+gdzie: Sąd rejonowy właściwy dla adresu mieszkania.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2023/725/text.pdf
+@ wspolwlasnosc | Koniec współwłasności mieszkania lub działki | Dom i nieruchomości | 0 | sad
+kto: Każdy współwłaściciel. Zgoda pozostałych nie jest potrzebna, żeby złożyć wniosek.
+przed: Porozmawiaj z pozostałymi. Zgodny plan jest tańszy i szybszy.; Sprawdź w księdze wieczystej, kto ma jaki udział.
+kroki: Wybierz sposób: podział rzeczy, przejęcie przez jedną osobę ze spłatą albo sprzedaż.; Wszyscy się zgadzają? Przy nieruchomości idźcie do notariusza.; Nie ma zgody? Złóż wniosek w sądzie rejonowym.; Wpisz we wniosku nakłady i korzystanie z rzeczy, bo potem ich nie rozliczysz.; Po decyzji sądu złóż wniosek o wpis w księdze wieczystej.
+po: Spłatę możesz odebrać przez komornika, jeśli druga strona nie zapłaci.; Sprawdź podatek od czynności cywilnoprawnych i darowizn, gdy ktoś dostał więcej niż miał.
+problem: @sad; Jeden ze współwłaścicieli nie żyje? Najpierw trzeba ustalić jego spadkobierców.
+przygotuj: odpis księgi wieczystej lub inny dowód własności; wycena; dowód wpłaty
+dokumenty: zniesienie-wspolwlasnosci; kw-wpis; wypis-egib; spadek-stwierdzenie; koszty-sadowe
+koszt: 1000 zł, a przy zgodnym planie podziału 300 zł.
+gdzie: Sąd rejonowy właściwy dla miejsca, w którym jest rzecz.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2025/1228/text.pdf
+@ zasiedzenie | Zasiedzenie działki lub domu | Dom i nieruchomości | 0 | sad
+kto: Osoba, która od lat używa cudzej nieruchomości jak własnej, czyli jako posiadacz samoistny.
+przed: Policz lata: 20 w dobrej wierze, 30 w złej. Czas rodziców lub poprzednika można doliczyć.; Sprawdź, czy właściciel w tym czasie nie wystąpił do sądu. To przerywa bieg.
+kroki: Weź wypis i wyrys z ewidencji gruntów oraz sprawdź księgę wieczystą.; Zbierz dowody: podatki, zdjęcia, rachunki, świadkowie z sąsiedztwa.; Złóż wniosek w sądzie rejonowym i zapłać 2000 zł.; Przyjdź z świadkami na rozprawę.; Z prawomocnym postanowieniem złóż wniosek o wpis w księdze wieczystej.
+po: Zgłoś nabycie w urzędzie skarbowym na SD-3 w miesiąc. Podatek wynosi 7% wartości.; Zgłoś zmianę właściciela w starostwie i w gminie do podatku od nieruchomości.
+problem: @sad; Miałeś umowę najmu, dzierżawy lub użyczenia? Ten czas się nie liczy.; Właściciel nie żyje lub go nie znasz? Sąd ogłosi sprawę publicznie.
+przygotuj: wypis i wyrys z ewidencji gruntów; odpis księgi wieczystej; dowody płacenia podatku; dane świadków
+dokumenty: zasiedzenie; wypis-egib; kw-wpis; kw-zal; sd-3; koszty-sadowe
+koszt: 2000 zł za wniosek. Do tego podatek 7% wartości.
+gdzie: Sąd rejonowy właściwy dla miejsca położenia nieruchomości.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2025/1228/text.pdf
+@ uchwala-wspolnoty | Zaskarżenie uchwały wspólnoty mieszkaniowej | Dom i nieruchomości | 0 | sad
+kto: Właściciel mieszkania we wspólnocie, który uważa uchwałę za niezgodną z prawem lub krzywdzącą.
+przed: Poproś zarząd o treść uchwały i wyniki głosowania.; Zapisz datę zebrania lub zawiadomienia. Od niej liczysz termin.
+kroki: Napisz do zarządu, co jest nie tak. Czasem wystarczy nowa uchwała.; Złóż pozew do sądu okręgowego i zapłać 200 zł.; Od razu poproś o wstrzymanie wykonania uchwały.; Przyjdź na rozprawę z dokumentami i świadkami.
+po: Dopóki sąd nie wstrzyma uchwały, płać według niej.; Po wygranej uchwała przestaje obowiązywać.
+problem: @sad; Minęło 6 tygodni? Uchwały zwykle nie da się już uchylić. Zbierz głosy i zaproponuj nową.
+przygotuj: uchwała; zawiadomienie lub protokół zebrania; odpis księgi wieczystej lokalu; dowód wpłaty 200 zł
+dokumenty: uchwala-wspolnota; zabezpieczenie; koszty-sadowe
+koszt: 200 zł
+termin: 6 tygodni od uchwały na zebraniu albo od zawiadomienia o uchwale głosowanej na listach.
+gdzie: Sąd okręgowy właściwy dla adresu budynku.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/232/text.pdf
+@ separacja | Separacja małżonków | Sąd i odwołania | 0 | -
+kto: Małżonkowie, którzy nie żyją już razem, ale nie chcą rozwodu.
+przed: Zdecydujcie, czy składacie zgodny wniosek. Jest możliwy, gdy nie macie wspólnych małoletnich dzieci.; Pamiętaj, że po separacji nie można wziąć nowego ślubu.
+kroki: Zbierz odpis aktu małżeństwa i aktów urodzenia dzieci.; Wypełnij pozew albo zgodny wniosek.; Złóż go w sądzie okręgowym i zapłać 600 zł, a przy zgodnym wniosku 100 zł.; Przyjdź na rozprawę.
+po: Powstaje rozdzielność majątkowa. Majątek możecie podzielić umową lub w sądzie.; Pogodziliście się? Złóżcie wspólny wniosek o zniesienie separacji.; Każde z Was może później złożyć pozew o rozwód.
+problem: @sad; Drugi małżonek woli rozwód? Jeśli ma rację, sąd orzeknie rozwód.
+przygotuj: odpis aktu małżeństwa; odpisy aktów urodzenia dzieci; dowód wpłaty
+dokumenty: pozew-separacja; pozew-alimenty; podzial-majatku; koszty-sadowe
+koszt: Pozew 600 zł, zgodny wniosek 100 zł.
+gdzie: Sąd okręgowy ostatniego wspólnego miejsca zamieszkania.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/236/text.pdf
+@ podzial-majatku | Podział majątku po rozwodzie | Sąd i odwołania | 0 | sad
+kto: Byli małżonkowie oraz małżonkowie po separacji lub z rozdzielnością majątkową.
+przed: Zróbcie listę majątku z dnia ustania wspólności i jego dzisiejszą wartość.; Sprawdźcie, co jest majątkiem osobistym, np. darowizny i rzeczy sprzed ślubu.
+kroki: Spróbujcie się dogadać, kto co bierze i kto kogo spłaca.; Zgoda bez nieruchomości? Wystarczy umowa na piśmie. Z nieruchomością idźcie do notariusza.; Nie ma zgody? Złóż wniosek w sądzie rejonowym.; Wpisz nakłady z majątku osobistego, bo sąd rozlicza je tylko w tej sprawie.; Po decyzji zmień wpisy w księdze wieczystej i w dowodzie rejestracyjnym.
+po: Kredyt dalej spłacacie oboje, dopóki bank nie zgodzi się na zmianę.; Druga strona nie płaci? Postanowienie z klauzulą zanieś do komornika.
+problem: @sad; Druga strona ukrywa lub sprzedaje majątek? Złóż wniosek o zabezpieczenie.
+przygotuj: wyrok rozwodowy z prawomocnością; numery ksiąg wieczystych; dowody rejestracyjne; umowy kredytów
+dokumenty: podzial-majatku; zabezpieczenie; kw-wpis; pojazd; koszty-sadowe
+koszt: 1000 zł, a przy zgodnym planie podziału 300 zł.
+gdzie: Sąd rejonowy właściwy dla miejsca położenia majątku.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2025/1228/text.pdf
+@ dzial-spadku | Podział rzeczy ze spadku | Sąd i odwołania | 0 | sad
+kto: Spadkobiercy, którzy mają już postanowienie sądu lub akt od notariusza.
+przed: Ustalcie, co wchodzi do spadku i ile jest warte dzisiaj.; Sprawdźcie, czy ktoś dostał od zmarłego darowizny lub spłacał jego długi.
+kroki: Spróbujcie się dogadać, kto co bierze i kto kogo spłaca.; Zgoda bez nieruchomości? Wystarczy umowa na piśmie. Z nieruchomością idźcie do notariusza.; Nie ma zgody? Złóż wniosek o dział spadku.; Mieszkanie jest też Waszą współwłasnością z innego powodu? Połącz oba wnioski.; Po decyzji złóż wniosek o wpis w księdze wieczystej.
+po: Ktoś dostał więcej niż jego udział? Sprawdźcie podatek w urzędzie skarbowym.; Auto przerejestruj na nowego właściciela.
+problem: @sad; Nie znacie wszystkich spadkobierców? Najpierw przeprowadźcie sprawę o nabycie spadku.
+przygotuj: postanowienie spadkowe lub akt poświadczenia dziedziczenia; numery ksiąg wieczystych; wycena majątku
+dokumenty: dzial-spadku; spadek-stwierdzenie; kw-wpis; zniesienie-wspolwlasnosci; koszty-sadowe
+koszt: 500 zł, a przy zgodnym planie 300 zł. Razem ze zniesieniem współwłasności 1000 zł, a zgodnie 600 zł.
+gdzie: Sąd rejonowy ostatniego miejsca zwykłego pobytu zmarłego.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2025/1228/text.pdf
+@ zachowek | Zachowek dla pominiętych bliskich | Sąd i odwołania | 0 | sad
+kto: Dzieci, wnuki, małżonek i rodzice zmarłego, którzy dziedziczyliby z ustawy, a nic nie dostali albo dostali za mało.
+przed: Policz udział z ustawy i weź z niego połowę. Dzieci do 18 lat i osoby trwale niezdolne do pracy biorą dwie trzecie.; Dolicz do majątku darowizny, które zmarły rozdał za życia.
+kroki: Ustal, kto odziedziczył majątek lub dostał darowizny.; Wyślij mu wezwanie do zapłaty z wyliczeniem i terminem.; Nie zapłacił? Złóż pozew o zachowek.; Poproś sąd o wycenę, jeśli spieracie się o wartość.
+po: Zgłoś zachowek w urzędzie skarbowym. Najbliższa rodzina składa SD-Z2 w 6 miesięcy i nie płaci podatku.
+problem: @sad; Wydziedziczono Cię w testamencie? Możesz podważyć powód w tej samej sprawie.; Nie masz pieniędzy na spłatę zachowku? Poproś sąd o raty lub odroczenie.
+przygotuj: akt zgonu; testament lub postanowienie spadkowe; akt pokrewieństwa; wycena majątku
+dokumenty: zachowek; wezwanie-zaplata; spadek-stwierdzenie; sd-z2; koszty-sadowe
+koszt: Opłata zależy od kwoty: do 20 000 zł od 30 do 1000 zł, a powyżej 5% żądanej kwoty.
+termin: 5 lat od ogłoszenia testamentu, a gdy chodzi o darowizny, 5 lat od śmierci.
+gdzie: Sąd ostatniego miejsca zwykłego pobytu zmarłego. Do 100 000 zł rejonowy, powyżej okręgowy.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf
+@ alimenty-zmiana | Obniżenie lub koniec alimentów | Sąd i odwołania | 0 | sad
+kto: Osoba, która płaci alimenty, a jej sytuacja albo potrzeby dziecka się zmieniły.
+przed: Porównaj dochody i koszty z dnia wyroku i dzisiaj.; Porozmawiaj z drugą stroną. Zgodę możecie zapisać w ugodzie.
+kroki: Zbierz dowody zmiany: dochody, choroba, nowe dzieci, praca dorosłego dziecka.; Policz różnicę za rok. Od niej zależy opłata.; Złóż pozew w sądzie rejonowym osoby, która dostaje alimenty.; Możesz poprosić o niższą kwotę także na czas sprawy.; Płać starą kwotę do czasu nowego wyroku.
+po: Pokaż nowy wyrok komornikowi, jeśli prowadzi egzekucję.
+problem: @sad; Dziecko skończyło 18 lat? Alimenty nie kończą się same. Potrzebna jest zgoda dziecka albo wyrok.; Straciłeś pracę z własnej winy? Sąd może uznać, że nadal możesz zarabiać tyle co wcześniej.
+przygotuj: wyrok o alimentach; zaświadczenie o dochodach; dokumenty o zmianie sytuacji
+dokumenty: alimenty-zmiana; zabezpieczenie; koszty-sadowe; ugoda
+koszt: Od 30 do 1000 zł, gdy różnica za rok nie przekracza 20 000 zł. Powyżej 5% tej różnicy.
+gdzie: Sąd rejonowy, wydział rodzinny, właściwy dla osoby, która dostaje alimenty.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/236/text.pdf
+@ wladza-rodzicielska | Z kim ma mieszkać dziecko i kto o nim decyduje | Sąd i odwołania | 0 | sad
+kto: Rodzice, którzy nie mieszkają razem i nie są zgodni w sprawach dziecka.
+przed: Spróbujcie mediacji. Zgodny plan sąd zwykle przyjmuje.; Zapisuj, kto i jak zajmuje się dzieckiem.
+kroki: Napisz, o co prosisz: miejsce zamieszkania dziecka, podział decyzji albo jedna ważna sprawa.; Złóż wniosek w sądzie rejonowym i zapłać 100 zł.; Poproś o decyzję na czas sprawy, jeśli to pilne.; Sąd może skierować Was na rozmowę ze specjalistami lub wysłać kuratora.
+po: Trzymajcie się postanowienia. Gdy sytuacja się zmieni, sąd może je zmienić.; Pokaż postanowienie w szkole, u lekarza i w urzędzie, gdy trzeba.
+problem: @sad; Dziecku grozi niebezpieczeństwo? Dzwoń na 112. Sąd rodzinny zawiadomi też szkoła lub ośrodek pomocy.; Drugi rodzic nie zgadza się na paszport lub leczenie? Sąd może rozstrzygnąć tylko tę jedną sprawę.
+przygotuj: odpis aktu urodzenia dziecka; wcześniejsze orzeczenia; dowód wpłaty 100 zł
+dokumenty: wladza-rodzicielska; kontakty-dziecko; pozew-alimenty; zabezpieczenie; koszty-sadowe
+koszt: 100 zł
+gdzie: Sąd rejonowy, wydział rodzinny, właściwy dla miejsca pobytu dziecka.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/236/text.pdf
+@ majatek-dziecka | Zgoda sądu na sprzedaż majątku dziecka | Sąd i odwołania | 0 | sad
+kto: Rodzic, który chce w imieniu dziecka sprzedać jego udział, wypłacić duże oszczędności albo zawrzeć ugodę.
+przed: Przygotuj projekt umowy i wycenę.; Zastanów się, jaka jest korzyść dla dziecka. Sąd zapyta właśnie o to.
+kroki: Złóż wniosek w sądzie rodzinnym i zapłać 100 zł.; Napisz, na co pójdą pieniądze dziecka.; Sąd wysłucha drugiego rodzica.; Poczekaj, aż postanowienie się uprawomocni, i dopiero wtedy podpisz umowę.
+po: Pokaż postanowienie notariuszowi lub bankowi.; Pieniądze wpłać tak, jak nakazał sąd, zwykle na konto dziecka.
+problem: @sad; Dziecko dziedziczy długi? Przy odrzuceniu spadku zgoda sądu często nie jest potrzebna. Sprawdź sprawę „Spadek z długami”.
+przygotuj: odpis aktu urodzenia dziecka; dokument własności; projekt umowy; wycena
+dokumenty: zgoda-majatek-dziecka; spadek-odrzucenie; dzial-spadku; koszty-sadowe
+koszt: 100 zł
+gdzie: Sąd rejonowy, wydział rodzinny, właściwy dla miejsca pobytu dziecka.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/236/text.pdf
+@ apelacja | Nie zgadzam się z wyrokiem: apelacja i zażalenie | Sąd i odwołania | 1 | sad
+kto: Strona sprawy cywilnej, która przegrała w całości lub części.
+przed: Zapisz datę ogłoszenia wyroku. Masz tylko 7 dni na prośbę o uzasadnienie.; Umów się na darmową poradę prawną. Apelacja to trudne pismo.
+kroki: W 7 dni od ogłoszenia poproś o wyrok z uzasadnieniem i zapłać 100 zł.; Przeczytaj uzasadnienie i zaznacz, z czym się nie zgadzasz.; W 2 tygodnie od odebrania złóż apelację w sądzie, który wydał wyrok.; Zapłać taką opłatę jak od pozwu. Odejmij 100 zł za uzasadnienie.; Na postanowienie, np. o kosztach, składa się zażalenie w tydzień.
+po: Do końca sprawy w drugiej instancji wyrok zwykle nie jest prawomocny.; Sąd drugiej instancji może oddalić apelację, zmienić wyrok albo nakazać nową sprawę.
+problem: @sad; Spóźniłeś się nie ze swojej winy? W tydzień od ustania przeszkody złóż wniosek o przywrócenie terminu razem z apelacją.
+przygotuj: wyrok z uzasadnieniem; koperta z datą odebrania; dowód wpłaty
+dokumenty: wyrok-uzasadnienie; apelacja; zazalenie; przywrocenie-terminu; koszty-sadowe; adwokat-z-urzedu
+koszt: 100 zł za uzasadnienie i opłata od apelacji, taka jak od pozwu. Zażalenie: piąta część, co najmniej 30 zł.
+termin: 2 tygodnie od odebrania wyroku z uzasadnieniem, a gdy sąd tak zawiadomi, 3 tygodnie.
+gdzie: Sąd, który wydał wyrok.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/468/text.pdf
+@ termin-sad | Spóźnione pismo do sądu | Sąd i odwołania | 0 | sad
+kto: Osoba, która nie zdążyła z pismem do sądu przez chorobę, wypadek lub pismo wysłane na zły adres.
+przed: Zapisz dzień, w którym przeszkoda minęła. Od niego masz tydzień.; Znajdź dowód: kartę ze szpitala, zaświadczenie, kopertę.
+kroki: Napisz spóźnione pismo, np. sprzeciw od nakazu.; Napisz wniosek o przywrócenie terminu i wyjaśnij, dlaczego to nie Twoja wina.; Złóż oba pisma razem w tym samym sądzie.
+po: Sąd przywróci termin i zajmie się pismem albo odmówi.; W trakcie egzekucji poproś sąd o jej wstrzymanie, a komornika zawiadom o wniosku.
+problem: Sąd odmówił? Sprawdź w pouczeniu, czy możesz złożyć zażalenie.; Nakaz przyszedł na stary adres? Napisz, gdzie mieszkałeś, i dołącz dowód, np. umowę najmu.
+przygotuj: spóźnione pismo; dowód przeszkody, np. karta ze szpitala
+dokumenty: przywrocenie-terminu; sprzeciw-nakaz; apelacja; zazalenie
+koszt: Wniosek jest bezpłatny.
+termin: Tydzień od ustania przeszkody.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/468/text.pdf
+@ akta-sprawy | Wgląd do akt sprawy i kopie | Sąd i odwołania | 0 | sad
+kto: Strona sprawy, pokrzywdzony, podejrzany i ich pełnomocnicy. Inne osoby muszą podać powód.
+przed: Znajdź sygnaturę sprawy na dowolnym piśmie.; Załóż konto w Portalu Informacyjnym Sądów. Część dokumentów zobaczysz tam od razu.
+kroki: Napisz lub zadzwoń do czytelni akt i zamów akta.; Weź dowód osobisty, a za kogoś także pełnomocnictwo.; Zrób zdjęcia telefonem albo zamów kopie.; Potrzebujesz odpisu z pieczątką? Zaznacz to we wniosku i zapłać.
+po: Zapisz numery kart, na które chcesz się powołać w piśmie.
+problem: Odmówiono Ci akt w trakcie śledztwa? Możesz złożyć zażalenie w 7 dni.; Akt nie ma w czytelni? Są u sędziego lub biegłego. Zapytaj, kiedy wrócą.
+przygotuj: sygnatura sprawy; dowód osobisty; pełnomocnictwo, jeśli działasz za kogoś
+dokumenty: wglad-akta; pelnomocnictwo; wyrok-uzasadnienie
+koszt: Oglądanie i zdjęcia bezpłatnie. Odpis poświadczony 20 zł za każde 10 stron.
+online: https://portal.wroclaw.sa.gov.pl/
+online-opis: Portal Informacyjny Sądów pokazuje terminy, protokoły i część pism w Twojej sprawie.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2025/1228/text.pdf
+@ przestepstwo | Zgłoszenie przestępstwa | Sąd i odwołania | 1 | -
+kto: Każdy, kto stał się ofiarą przestępstwa albo o nim wie.
+przed: Ktoś jest w niebezpieczeństwie? Najpierw dzwoń na 112.; Zabezpiecz dowody: zrzuty ekranu, przelewy, wiadomości. Niczego nie kasuj.
+kroki: Oszustwo z przelewem? Od razu zadzwoń do banku i zastrzeż PESEL.; Idź na dowolny komisariat albo wyślij pismo do prokuratury.; Opisz po kolei, co się stało, i dołącz dowody.; Poproś o potwierdzenie przyjęcia i numer sprawy.
+po: Dostaniesz zawiadomienie o wszczęciu lub odmowie.; Jako pokrzywdzony możesz przeglądać akta i zgłaszać dowody.; Wydatki po ciężkim uszkodzeniu ciała może zwrócić kompensata państwowa.
+problem: Policja nie chce przyjąć zgłoszenia? Wyślij pismo listem poleconym do prokuratury.; Dostałeś odmowę lub umorzenie? Masz 7 dni na zażalenie.; Minęło 6 tygodni bez odpowiedzi? Złóż zażalenie na bezczynność do prokuratora nadrzędnego.
+przygotuj: dowód osobisty; zdjęcia, wiadomości, potwierdzenia przelewów; dane świadków
+dokumenty: przestepstwo; zazalenie-karne; wglad-akta; kompensata; pesel-zastrzezenie; oskarzenie-prywatne
+koszt: Bezpłatnie
+gdzie: Dowolny komisariat policji lub prokuratura.
+online: nie
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/490/text.pdf
+@ zniewaga | Zniesławienie, zniewaga lub uderzenie | Sąd i odwołania | 0 | sad
+kto: Osoba obrażona, pomówiona, uderzona lub z lekkimi obrażeniami do 7 dni. Takie sprawy prowadzi się samemu.
+przed: Zrób zrzuty ekranu z datą i adresem strony. Po pobiciu idź do lekarza po obdukcję.; Ustal imię, nazwisko i adres sprawcy. Możesz też złożyć skargę na policji, która zbierze dowody.
+kroki: Wypełnij prywatny akt oskarżenia.; Wpłać 1000 zł albo poproś o zwolnienie z tej kwoty.; Złóż pismo w sądzie rejonowym z miejsca zdarzenia.; Przyjdź na posiedzenie pojednawcze. Jeśli się nie pogodzicie, będzie rozprawa.
+po: Po wygranej sprawca zwraca Ci koszty.; Pieniędzy możesz też dochodzić w osobnej sprawie cywilnej.
+problem: Nie znasz sprawcy? Złóż skargę na policji.; Nie przyszedłeś na rozprawę bez usprawiedliwienia? Sąd uzna, że odstąpiłeś od oskarżenia.
+przygotuj: dane sprawcy; dowody i świadkowie; dowód wpłaty 1000 zł
+dokumenty: oskarzenie-prywatne; koszty-sadowe; przestepstwo
+koszt: 1000 zł zwracane przez sprawcę po wygranej.
+termin: Rok od dnia, w którym poznałeś sprawcę, najpóźniej 3 lata od czynu.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/490/text.pdf
+@ wyrok-nakazowy | Wyrok bez rozprawy: sprzeciw i raty grzywny | Sąd i odwołania | 0 | sad
+kto: Osoba, która dostała pocztą wyrok nakazowy za wykroczenie lub przestępstwo.
+przed: Zapisz datę odebrania. Na sprzeciw masz tylko 7 dni.; Zastanów się, czy warto. Po sprzeciwie sąd może wydać też surowszy wyrok.
+kroki: Nie zgadzasz się? W 7 dni złóż sprzeciw. Nie musisz go uzasadniać.; Zamów akta i sprawdź dowody.; Przyjdź na rozprawę i przedstaw swoją wersję.; Zgadzasz się, ale nie masz pieniędzy? Poproś sąd o raty grzywny.
+po: Po sprzeciwie wyrok traci moc.; Bez sprzeciwu wyrok się uprawomocnia i dostajesz wezwanie do zapłaty.
+problem: Nie zapłacisz grzywny? Sąd może zamienić ją na prace społeczne lub areszt. Lepiej od razu poproś o raty.; Spóźniłeś się nie ze swojej winy? W 7 dni od ustania przeszkody poproś o przywrócenie terminu i dołącz sprzeciw.
+przygotuj: wyrok nakazowy; koperta z datą odebrania
+dokumenty: sprzeciw-karny; grzywna-raty; wglad-akta; adwokat-z-urzedu
+koszt: Sprzeciw i wniosek o raty są bezpłatne.
+termin: 7 dni od odebrania wyroku.
+gdzie: Sąd, który wydał wyrok.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/490/text.pdf
+@ skarga-wsa | Skarga do sądu administracyjnego | Sąd i odwołania | 0 | -
+kto: Osoba lub firma, która dostała ostateczną decyzję urzędu i dalej się z nią nie zgadza.
+przed: Sprawdź, czy wykorzystałeś odwołanie w urzędzie. Bez niego sąd odrzuci skargę.; Zapisz datę odebrania decyzji.
+kroki: Napisz, jakie prawo urząd naruszył. Sąd nie bada, czy decyzja jest wygodna, tylko czy jest zgodna z prawem.; Poproś o wstrzymanie wykonania decyzji, jeśli grozi Ci duża szkoda.; Złóż skargę w urzędzie, który wydał ostateczną decyzję, w 30 dni.; Zapłać wpis, gdy sąd Cię wezwie. Nie stać Cię? Złóż PPF.
+po: Urząd ma 30 dni na przekazanie skargi z aktami. Może też sam zmienić decyzję.; Od wyroku przysługuje skarga kasacyjna, którą musi napisać adwokat lub radca prawny.
+problem: Urząd milczy? Najpierw złóż ponaglenie, a potem skargę na bezczynność.; Decyzja ZUS o emeryturze, rencie lub zasiłku? Idź do sądu pracy i ubezpieczeń, nie do administracyjnego.
+przygotuj: ostateczna decyzja; koperta z datą odebrania
+dokumenty: skarga-wsa; prawo-pomocy; prawo-pomocy-firma; ponaglenie; odwolanie-decyzja
+koszt: Zwykle 200 zł, przy bezczynności 100 zł, a przy decyzji o pieniądzach 1-4% kwoty.
+termin: 30 dni od odebrania ostatecznej decyzji.
+gdzie: Urząd, który wydał ostateczną decyzję.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/143/text.pdf
+@ rodo-firma | RODO w małej firmie | Firma | 0 | -
+kto: Każda firma, która ma dane klientów, pracowników lub adresy e-mail.
+przed: Spisz, jakie dane masz, gdzie leżą i po co ich potrzebujesz.; Usuń to, czego już nie potrzebujesz.
+kroki: Wypełnij rejestr czynności, osobny arkusz dla każdego celu.; Przygotuj klauzulę informacyjną i daj ją klientom oraz pracownikom.; Podpisz umowę powierzenia z firmami, które widzą dane, np. z biurem rachunkowym.; Daj pracownikom upoważnienia.; Zabezpiecz dane: hasła, dwuetapowe logowanie, kopie zapasowe.
+po: Odpowiadaj na żądania osób w miesiąc.; Aktualizuj rejestr, gdy dodajesz nowy program lub cel.
+problem: Dane wyciekły? Masz 72 godziny na zgłoszenie do Urzędu Ochrony Danych Osobowych, jeśli komuś coś grozi.; Klient żąda usunięcia danych? Usuń to, czego nie wymaga prawo, np. faktury zostają.
+przygotuj: lista programów z danymi; lista firm, które mają dostęp
+dokumenty: rodo-rejestr; rodo-klauzula; rodo-powierzenie; rodo-upowaznienie; rodo
+koszt: Bezpłatnie
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2019/1781/text.pdf
+@ wspolpraca-b2b | Współpraca między firmami (B2B) | Firma | 0 | -
+kto: Przedsiębiorca, który świadczy stałe usługi innej firmie, i firma, która je zleca.
+przed: Sprawdź, czy to na pewno nie jest etat. Stałe godziny, miejsce i polecenia szefa wskazują na umowę o pracę.; Pracujesz dla byłego pracodawcy? Sprawdź, czy możesz wybrać podatek liniowy lub ryczałt i ulgi w ZUS.
+kroki: Podpiszcie umowę o poufności, zanim pokażecie sobie dane.; Podpiszcie umowę o współpracy: zakres, stawka, terminy, prawa autorskie.; Wystawiaj faktury w KSeF.; Potwierdzajcie odbiór większych prac protokołem.
+po: Zmiany spisujcie w aneksie.; Na koniec rozliczcie pieniądze, sprzęt i dostęp do systemów.
+problem: Klient nie płaci? Wyślij wezwanie do zapłaty z odsetkami, a potem pozew.; Chcesz zakończyć współpracę? Sprawdź okres wypowiedzenia w umowie.
+przygotuj: NIP obu firm; zakres usług; stawka
+dokumenty: umowa-b2b; nda; protokol-odbioru; aneks; rozwiazanie-umowy; ewidencja-godzin; wezwanie-zaplata
+koszt: Bezpłatnie
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf
+@ dokumenty-firmy | Codzienne dokumenty firmy: kasa, remanent, auto | Firma | 0 | -
+kto: Przedsiębiorca, który sam prowadzi księgę przychodów i rozchodów lub ewidencję.
+przed: Ustal z księgowym, które dokumenty musisz prowadzić przy swojej formie podatku.
+kroki: Gotówkę przyjmuj na KP i wydawaj na KW.; Koszt bez faktury wpisz na dowód wewnętrzny, jeśli jest na liście z rozporządzenia.; Auto tylko do firmy? Zgłoś VAT-26 i prowadź ewidencję przebiegu.; 31 grudnia policz towar i sporządź spis z natury.; Na koniec roku potwierdź salda z dłużnikami.
+po: Trzymaj dokumenty 5 lat od końca roku, w którym minął termin podatku.
+problem: Nie zrobiłeś remanentu? Zrób go jak najszybciej, bo od niego zależy dochód.; Między firmami transakcja od 15 000 zł gotówką? Nie wliczysz jej do kosztów.
+przygotuj: stan kasy; stan licznika; ceny zakupu
+dokumenty: kp; kw; dowod-wewnetrzny; spis-z-natury; ewidencja-przebiegu; vat-26; potwierdzenie-salda; delegacja
+koszt: Bezpłatnie
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2025/1299/text.pdf
+@ elastyczna-praca | Elastyczna praca dla rodzica | Praca i ZUS | 0 | -
+kto: Pracownik, który wychowuje dziecko do 8 lat.
+przed: Zastanów się, co Ci pomoże: praca zdalna, ruchome godziny, krótszy etat czy inny rozkład.; Niższy etat oznacza niższą pensję.
+kroki: Napisz wniosek co najmniej 21 dni przed początkiem.; Podaj dane dziecka, powód, daty i rodzaj organizacji pracy.; Złóż go na papierze albo elektronicznie i zachowaj potwierdzenie.; Pracodawca odpowiada w 7 dni.
+po: Możesz wrócić do dawnej organizacji wcześniej, jeśli zmieni się sytuacja. Złóż o to wniosek.
+problem: Pracodawca odmówił? Musi podać przyczynę. Zapytaj o inny termin albo inny rodzaj organizacji.; Zwolniono Cię za wniosek? To niezgodne z prawem. Masz 21 dni na odwołanie do sądu pracy.
+przygotuj: data urodzenia dziecka
+dokumenty: praca-elastyczna; praca-zdalna; urlop-rodzica; odwolanie-praca
+koszt: Bezpłatnie
+termin: Co najmniej 21 dni przed planowanym początkiem.
+zrodlo: https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text.pdf

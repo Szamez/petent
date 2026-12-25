@@ -1,0 +1,28 @@
+nazwa: Zawiadomienie o przestępstwie
+skrot: Zawiadomienie o przestępstwie
+krotko: Oszustwo, kradzież, groźby, podszywanie się
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 303-305 Kodeksu postępowania karnego
+kiedy: Jak najszybciej, zanim znikną dowody, np. nagrania z kamer.
+gdzie: Komisariat policji lub prokuratura
+uwaga: Jest bezpłatne. W nagłym niebezpieczeństwie dzwoń na 112. Pisz tylko to, co wiesz, bo za fałszywe zawiadomienie grozi kara. Masz prawo do potwierdzenia przyjęcia.
+przygotuj: dowód osobisty; zdjęcia, wiadomości, potwierdzenia przelewów; dane świadków
+razem: zazalenie-karne; kompensata; utrata-dowodu
+strona: https://eli.gov.pl/eli/DU/2026/490/ogl
+sposob: wlasny
+==
+@data
+@pole Komisariat lub prokuratura | Najlepiej z miejsca zdarzenia.
+@strony Zawiadamiający: osoba adres pesel tel
+# Zawiadomienie o podejrzeniu popełnienia przestępstwa
+[] Jestem | Zaznacz jedną odpowiedź. | pokrzywdzonym; świadkiem; osobą, która się o tym dowiedziała
+@pole Co się stało | Jednym zdaniem, np. „oszustwo przy zakupie telefonu w internecie”.
+@pole Kiedy | Data i godzina albo okres.
+@pole Gdzie | Adres, strona internetowa albo profil.
+@pole Sprawca | Imię, nazwisko, wygląd, numer konta, telefon, profil. Jeśli nieznany, wpisz „nieznany”.
+> Opis zdarzenia | Po kolei: co, kto, jak. Oddziel to, co widziałeś, od tego, co Ci powiedziano. | | 84
+@pole Szkoda (zł) | Wartość strat. Jeśli jej nie ma, wpisz 0. | | kwota
+> Dowody | Np. zrzuty ekranu, przelewy, nagrania, rachunki. Oryginały zachowaj. | zdjęcia, wiadomości, potwierdzenia przelewów | 28
+> Świadkowie | Imię, nazwisko i telefon. Jeśli ich nie ma, wpisz „brak”. | dane świadków | 18
+[] Dodatkowe wnioski | Możesz zaznaczyć kilka. | wnoszę o ściganie sprawcy; proszę o zabezpieczenie nagrań z kamer; proszę o informację o wszczęciu lub odmowie
+@podpisy Zawiadamiający

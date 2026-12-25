@@ -1,0 +1,26 @@
+nazwa: Prywatny akt oskarżenia
+skrot: Prywatny akt oskarżenia
+krotko: Zniesławienie, zniewaga, uderzenie, lekkie obrażenia
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 59, 487 i 488 Kodeksu postępowania karnego
+kiedy: Do roku od dnia, w którym poznałeś sprawcę, najpóźniej 3 lata od czynu.
+gdzie: Sąd rejonowy, wydział karny, z miejsca zdarzenia
+uwaga: Trzeba wpłacić 1000 zł, tyle wynosi ryczałt od lipca 2025 r. Możesz prosić o zwolnienie z tej kwoty. Zamiast pisać do sądu, możesz złożyć skargę na policji.
+przygotuj: dane sprawcy; dowody i świadkowie; dowód wpłaty 1000 zł
+razem: przestepstwo; koszty-sadowe
+strona: https://eli.gov.pl/eli/DU/2026/490/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Np. „Sąd Rejonowy w Lublinie, IV Wydział Karny”.
+@strony Oskarżyciel prywatny: osoba adres pesel tel; Oskarżony: osoba adres
+# Prywatny akt oskarżenia
+Oskarżam wskazaną osobę o to, że dnia {Data zdarzenia | Dzień, w którym to się stało. | | data | 34} w miejscowości {Miejsce zdarzenia | Miejscowość albo strona internetowa. | | | *}
+[] Popełniła przestępstwo | Zaznacz jedną odpowiedź. | zniesławienie, art. 212 Kodeksu karnego; zniewaga, art. 216 Kodeksu karnego; naruszenie nietykalności, art. 217 Kodeksu karnego; lekkie uszkodzenie ciała, art. 157 par. 2 Kodeksu karnego
+> Co dokładnie zrobił oskarżony | Podaj słowa lub zachowanie, bez ocen. | | 34
+> Uzasadnienie | Okoliczności, kto to widział i jakie były skutki. | | 58
+> Dowody | Świadkowie z adresami, nagrania, zrzuty ekranu, obdukcja. | dowody i świadkowie | 28
+[] Wnoszę też o | Możesz pominąć. | zadośćuczynienie lub odszkodowanie w kwocie podanej niżej; podanie wyroku do publicznej wiadomości
+@pole Kwota (zł) | Jeśli nie żądasz pieniędzy, zostaw puste. | | kwota
+> Załączniki | Odpis dla oskarżonego, dowody, dowód wpłaty. | | 16
+@podpisy Oskarżyciel prywatny

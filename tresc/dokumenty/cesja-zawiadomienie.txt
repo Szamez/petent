@@ -1,0 +1,24 @@
+nazwa: Zawiadomienie dłużnika o cesji
+skrot: Zawiadomienie o cesji
+krotko: Komu dłużnik ma teraz płacić
+kategoria: Umowy
+wersja: Na podstawie art. 512 i 515 Kodeksu cywilnego
+kiedy: Od razu po podpisaniu umowy cesji.
+gdzie: Dłużnik, listem poleconym
+uwaga: Zanim dłużnik dostanie to pismo, może skutecznie zapłacić poprzedniemu wierzycielowi.
+przygotuj: umowa cesji; numer konta nowego wierzyciela
+razem: cesja; wezwanie-zaplata
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+@data
+@strony Dotychczasowy wierzyciel: nazwa adres; Dłużnik: nazwa adres
+# Zawiadomienie o przelewie wierzytelności
+Zawiadamiam, że umową z dnia {Data umowy cesji | Dzień podpisania umowy. | umowa cesji | data | 34} przeniosłem na nowego wierzyciela wierzytelność wobec Państwa:
+@pole Kwota długu (zł) | Sam dług, bez odsetek. | umowa lub faktura | kwota
+@pole Z czego wynika dług | Np. „umowa pożyczki z 5 maja 2026” albo „faktura 5/2027”. | umowa lub faktura
+@pole Nowy wierzyciel | Imię i nazwisko lub firma, adres, NIP lub PESEL.
+Od dnia otrzymania tego pisma proszę płacić wyłącznie nowemu wierzycielowi, na konto:
+@pole Numer konta nowego wierzyciela | 26 cyfr z aplikacji banku. | numer konta nowego wierzyciela | konto
+@pole Tytuł przelewu | Np. „faktura 5/2027”.
+@podpisy Dotychczasowy wierzyciel; Nowy wierzyciel

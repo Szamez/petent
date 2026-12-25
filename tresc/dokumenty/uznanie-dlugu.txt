@@ -1,0 +1,29 @@
+nazwa: Uznanie długu ze spłatą w ratach
+skrot: Uznanie długu
+krotko: Dłużnik potwierdza dług i terminy rat
+kategoria: Zakupy i długi
+wersja: Na podstawie art. 123 par. 1 pkt 2 i art. 353(1) Kodeksu cywilnego
+kiedy: Gdy dłużnik chce zapłacić, ale potrzebuje czasu.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Dłużniku: podpis przerywa przedawnienie, które liczy się wtedy od nowa. Zanim podpiszesz, sprawdź, czy dług nie jest już przedawniony i czy kwota się zgadza.
+przygotuj: umowa lub faktura; numer konta
+razem: ugoda; wezwanie-zaplata; pozew-zaplata
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Uznanie długu i spłata w ratach
+@data
+@strony Wierzyciel: nazwa adres pesel; Dłużnik: nazwa adres pesel
+Dłużnik uznaje swój dług wobec Wierzyciela w kwocie {Kwota długu | Sam dług, bez odsetek. | umowa lub faktura | kwota | 40} zł, słownie: {Kwota słownie | Ta sama kwota słowami. | | slownie | * | | slownie kwota-dlugu}
+@pole Z czego wynika dług | Np. „umowa pożyczki z 5 maja 2026” albo „faktura 5/2027”. | umowa lub faktura
+@pole Odsetki do dnia podpisania (zł) | Jeśli ich nie liczycie, wpisz 0. | | kwota
+Dłużnik zapłaci dług w ratach:
+@tabela 8 dwie
+- Rata | 12 | | | |
+- Termin | 35 | dt# | data | | Dzień, do którego trzeba zapłacić tę ratę.
+- Kwota | 38 | kw# | kwota | | Kwota raty w złotych.
+@suma Razem raty (zł) | razem | kw1+kw2+kw3+kw4+kw5+kw6+kw7+kw8+kw9+kw10+kw11+kw12+kw13+kw14+kw15+kw16 | Suma rat powinna być równa długowi z odsetkami.
+@pole Numer konta Wierzyciela | 26 cyfr z aplikacji banku. | numer konta | konto
+[] Gdy Dłużnik spóźni się z ratą | Zaznacz jedną odpowiedź. | cały dług staje się płatny od razu; płaci tylko odsetki za opóźnienie
+W czasie terminowej spłaty Wierzyciel nie będzie kierował sprawy do sądu ani do komornika.
+@podpisy Wierzyciel; Dłużnik

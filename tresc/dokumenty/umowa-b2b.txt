@@ -1,0 +1,33 @@
+nazwa: Umowa o współpracy (B2B)
+skrot: Umowa B2B
+krotko: Stałe usługi między dwiema firmami
+kategoria: Firma
+wersja: Na podstawie art. 750 i 734-751 Kodeksu cywilnego
+kiedy: Przed rozpoczęciem współpracy.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Jeśli pracujesz pod kierownictwem, w miejscu i godzinach wyznaczonych przez zleceniodawcę, sąd może uznać to za etat, niezależnie od nazwy umowy.
+przygotuj: NIP obu firm; zakres usług; stawka; numer konta
+razem: nda; faktura-vat; ewidencja-godzin; protokol-odbioru
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Umowa o współpracy
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Zlecający: nazwa adres nip; Wykonawca: nazwa adres nip
+## § 1. Usługi
+> Zakres usług | Co dokładnie robi Wykonawca, np. „programowanie aplikacji i poprawki błędów”. | | 32
+Wykonawca sam organizuje swoją pracę, używa własnego sprzętu i odpowiada za wynik. Może korzystać z pomocy innych osób, chyba że strony ustalą inaczej.
+## § 2. Wynagrodzenie
+[] Sposób rozliczenia | Zaznacz jedną odpowiedź. | stała kwota miesięcznie; stawka za godzinę; kwota za zlecenie
+@pole Stawka netto (zł) | Kwota bez VAT. | | kwota
+Do kwoty dolicza się VAT, jeśli Wykonawca jest jego podatnikiem. Wykonawca wystawia fakturę na koniec miesiąca. Termin zapłaty: {Dni na zapłatę | Między firmami zwykle najwyżej 60 dni. | | | 16} dni od doręczenia faktury, na konto:
+@pole Numer konta Wykonawcy | 26 cyfr z aplikacji banku. | numer konta | konto
+## § 3. Czas trwania
+Umowa obowiązuje od {Od kiedy | Pierwszy dzień współpracy. | | data | 34} do {Do kiedy | Przy umowie bez końca zostaw puste. | | data | 34}. Każda strona może ją wypowiedzieć na piśmie z okresem wypowiedzenia {Okres wypowiedzenia | Np. „1 miesiąc”. | | | 34}.
+## § 4. Prawa autorskie i poufność
+[] Prawa do efektów pracy | Zaznacz jedną odpowiedź. | przechodzą na Zlecającego z chwilą zapłaty; zostają u Wykonawcy, który udziela licencji; nie dotyczy
+> Zakres praw autorskich | Np. „zwielokrotnianie, publikacja w internecie, zmiany”. Prawa przechodzą tylko w wymienionym zakresie. | | 22
+Strony zachowują w tajemnicy informacje o firmie drugiej strony, także po zakończeniu umowy.
+> Dodatkowe ustalenia | Np. przerwy, dojazdy, kary umowne, zakaz konkurencji. | | 24
+W sprawach nieuregulowanych stosuje się Kodeks cywilny. Zmiany umowy wymagają formy pisemnej. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Zlecający; Wykonawca

@@ -1,0 +1,31 @@
+nazwa: Pozew o zachowek
+skrot: Zachowek
+krotko: Gdy pominięto Cię w testamencie lub majątek rozdano
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 991-1007 Kodeksu cywilnego
+kiedy: 5 lat od ogłoszenia testamentu, a gdy chodzi o darowizny, 5 lat od śmierci.
+gdzie: Sąd ostatniego miejsca zwykłego pobytu zmarłego. Do 100 000 zł rejonowy, powyżej okręgowy
+uwaga: Należy się dzieciom, wnukom, małżonkowi i rodzicom, jeśli dziedziczyliby z ustawy. To połowa takiego udziału, a dla małoletnich i trwale niezdolnych do pracy dwie trzecie. Opłata jest taka jak przy pozwie o zapłatę.
+przygotuj: akt zgonu; testament lub postanowienie spadkowe; akt pokrewieństwa; wycena majątku; wezwanie do zapłaty
+razem: spadek-stwierdzenie; wezwanie-zaplata; koszty-sadowe
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Np. „Sąd Rejonowy w Lublinie, I Wydział Cywilny”.
+@strony Powód: osoba adres pesel tel; Pozwany: osoba adres pesel
+# Pozew o zachowek
+@pole Wartość przedmiotu sporu (zł) | Kwota, której żądasz, w pełnych złotych. | | kwota
+Wnoszę o zasądzenie od pozwanego na moją rzecz kwoty {Żądana kwota | Obliczony zachowek minus to, co już dostałeś. | | kwota | 40} zł z odsetkami ustawowymi za opóźnienie od dnia {Odsetki od dnia | Zwykle dzień po terminie z wezwania do zapłaty. | wezwanie do zapłaty | data | 34} do dnia zapłaty oraz zwrotu kosztów procesu.
+@pole Zmarły | Imię, nazwisko i PESEL.
+@pole Data śmierci | Przepisz z aktu zgonu. | akt zgonu | data
+@pole Kim jestem dla zmarłego | Np. syn, wnuczka, żona.
+@pole Mój udział z ustawy | Np. „1/3, bo zmarły miał żonę i dwoje dzieci”.
+## Obliczenie
+@pole Wartość spadku bez długów (zł) | Majątek minus długi zmarłego. | wycena majątku | kwota
+@pole Wartość darowizn (zł) | Darowizny zmarłego, które dolicza się do spadku. | | kwota
+@pole Co już dostałem (zł) | Darowizny i zapisy od zmarłego. Jeśli nic, wpisz 0. | | kwota
+> Uzasadnienie | Kto odziedziczył, dlaczego pominięto Ciebie, co wchodziło w skład majątku i jak liczysz kwotę. | | 66
+@pole Próba ugody | Np. „wezwanie do zapłaty z 1 lutego 2027, bez odpowiedzi”. Sąd wymaga tej informacji. | wezwanie do zapłaty
+> Dowody i załączniki | Akty stanu cywilnego, testament, wyceny, dowód opłaty, odpis dla pozwanego. | | 24
+@podpisy Powód

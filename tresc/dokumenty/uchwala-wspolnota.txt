@@ -1,0 +1,29 @@
+nazwa: Pozew o uchylenie uchwały wspólnoty
+skrot: Uchwała wspólnoty
+krotko: Dla właściciela mieszkania
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 25 ustawy o własności lokali
+kiedy: 6 tygodni od uchwały na zebraniu albo od zawiadomienia o uchwale głosowanej na listach.
+gdzie: Sąd okręgowy właściwy dla adresu budynku
+uwaga: Opłata to 200 zł. Uchwała obowiązuje, dopóki sąd jej nie wstrzyma, dlatego poproś o wstrzymanie od razu. Tego terminu nie wydłużysz.
+przygotuj: uchwała; zawiadomienie lub protokół zebrania; odpis księgi wieczystej lokalu; dowód wpłaty 200 zł
+razem: zabezpieczenie; koszty-sadowe
+strona: https://eli.gov.pl/eli/DU/2026/232/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Np. „Sąd Okręgowy w Lublinie, I Wydział Cywilny”.
+@strony Powód: nazwa adres pesel tel; Pozwana wspólnota: nazwa adres nip
+# Pozew o uchylenie uchwały
+@pole Numer i data uchwały | Przepisz z uchwały. | uchwała
+@pole Czego dotyczy | Np. „podwyżka zaliczki na fundusz remontowy”. | uchwała
+@pole Data zebrania lub zawiadomienia | Od tego dnia liczysz 6 tygodni. | zawiadomienie lub protokół zebrania | data
+@pole Mój lokal | Adres i numer księgi wieczystej lokalu. | odpis księgi wieczystej lokalu
+[] Wnoszę o uchylenie | Zaznacz jedną odpowiedź. | całej uchwały; części uchwały podanej niżej
+@pole Zaskarżona część | Np. „paragraf 2”. Przy całości zostaw puste.
+[] Wstrzymanie wykonania uchwały | Uzasadnij to niżej. | wnoszę o wstrzymanie do końca sprawy; nie wnoszę
+[] Uchwała | Możesz zaznaczyć kilka. | jest niezgodna z prawem; jest niezgodna z umową właścicieli; narusza zasady prawidłowego zarządzania; narusza moje interesy
+> Uzasadnienie | Co jest nie tak z treścią lub głosowaniem i jaki ma to skutek dla Ciebie. | | 76
+@pole Próba ugody | Np. „pismo do zarządu z 1 lutego 2027, bez odpowiedzi”. Sąd wymaga tej informacji.
+> Dowody i załączniki | Uchwała, protokół, odpis księgi, dowód opłaty, odpis pozwu dla wspólnoty. | | 24
+@podpisy Powód

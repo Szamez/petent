@@ -1,0 +1,22 @@
+nazwa: Podwyżka czynszu
+skrot: Podwyżka czynszu
+krotko: Wypowiedzenie dotychczasowej wysokości czynszu
+kategoria: Umowy
+wersja: Na podstawie art. 8a ustawy o ochronie praw lokatorów
+kiedy: 3 miesiące przed podwyżką, licząc na koniec miesiąca.
+gdzie: Lokator, osobiście za pokwitowaniem lub listem poleconym
+uwaga: Pismo jest obowiązkowe, sam e-mail nie wystarczy. Lokator może w piśmie zażądać przyczyny i wyliczenia. Masz wtedy 14 dni na odpowiedź, inaczej podwyżka jest nieważna.
+przygotuj: umowa najmu; wyliczenie kosztów
+razem: umowa-najmu; wypowiedzenie-najmu
+strona: https://eli.gov.pl/eli/DU/2023/725/ogl
+sposob: wlasny
+==
+@data
+@strony Wynajmujący: nazwa adres; Najemca: osoba adres
+# Wypowiedzenie wysokości czynszu
+@pole Adres wynajmowanego mieszkania | Ulica, numer, kod i miejscowość.
+@pole Data umowy najmu | Dzień podpisania umowy najmu. | umowa najmu | data
+Wypowiadam dotychczasową wysokość czynszu {Dotychczasowy czynsz | Kwota za miesiąc z umowy albo ostatniej podwyżki. | | kwota | 36} zł miesięcznie, z zachowaniem trzymiesięcznego terminu wypowiedzenia, ze skutkiem na dzień {Koniec wypowiedzenia | Ostatni dzień miesiąca, co najmniej 3 miesiące po doręczeniu pisma. | | data | 34}.
+Od następnego dnia czynsz wyniesie {Nowy czynsz | Kwota za miesiąc. | | kwota | 36} zł miesięcznie.
+> Przyczyna i wyliczenie podwyżki | Np. wzrost cen o wskaźnik GUS, wyższe opłaty wspólnoty, remont. | | 45
+@podpisy Wynajmujący; Data i podpis odbierającego

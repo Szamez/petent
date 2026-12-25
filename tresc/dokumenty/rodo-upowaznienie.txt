@@ -1,0 +1,24 @@
+nazwa: Upoważnienie do przetwarzania danych osobowych
+skrot: Upoważnienie RODO
+krotko: Dla pracownika lub zleceniobiorcy
+kategoria: Firma
+wersja: Na podstawie art. 29 i 32 ust. 4 RODO
+kiedy: Zanim dana osoba dostanie dostęp do danych klientów lub pracowników.
+gdzie: Jeden egzemplarz dla firmy, drugi dla upoważnionego
+uwaga: Daj dostęp tylko do tego, co jest potrzebne na danym stanowisku. Odbierz go w dniu zakończenia pracy.
+przygotuj: zakres obowiązków
+razem: rodo-rejestr; nda
+strona: https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=pl
+sposob: wlasny
+==
+# Upoważnienie do przetwarzania danych
+@data
+@strony Administrator danych: nazwa adres nip; Upoważniony: osoba
+@pole Stanowisko | Przepisz z umowy o pracę.
+Upoważniam wskazaną osobę do przetwarzania danych osobowych w zakresie:
+> Jakie dane i w jakich systemach | Np. dane klientów w sklepie internetowym, akta osobowe, poczta firmowa. | | 28
+[] Dozwolone czynności | Możesz zaznaczyć kilka. | przeglądanie; wprowadzanie i zmiana; udostępnianie; usuwanie
+Upoważnienie obowiązuje od {Od kiedy | Pierwszy dzień dostępu. | | data | 34} do {Do kiedy | Przy dostępie bez końca zostaw puste. | | data | 34}, nie dłużej niż do końca współpracy.
+@podpisy Administrator danych
+Zobowiązuję się przetwarzać dane tylko na polecenie administratora, chronić je i zachować w tajemnicy, także po zakończeniu współpracy.
+@podpisy Upoważniony

@@ -1,0 +1,25 @@
+nazwa: Rejestr czynności przetwarzania danych
+skrot: Rejestr RODO
+krotko: Lista, po co firma używa danych
+kategoria: Firma
+wersja: Na podstawie art. 30 ust. 1 RODO
+kiedy: Zanim zaczniesz używać danych, potem przy każdej zmianie.
+gdzie: Zostaje w firmie, pokazujesz go urzędowi na żądanie
+uwaga: Mała firma też zwykle musi go mieć, bo regularnie używa danych klientów lub pracowników. Dla każdej czynności wypełnij osobny arkusz.
+przygotuj: lista programów z danymi; lista firm, które mają dostęp
+razem: rodo-klauzula; rodo-powierzenie; rodo-upowaznienie
+strona: https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=pl
+sposob: wlasny
+==
+# Rejestr czynności przetwarzania
+@pole Administrator danych | Nazwa firmy, adres i NIP.
+@pole Kontakt w sprawie danych | E-mail lub telefon. Jeśli masz inspektora ochrony danych, podaj też jego kontakt.
+@pole Nazwa czynności | Np. „obsługa zamówień”, „kadry i płace”, „newsletter”.
+> Cel przetwarzania | Np. realizacja zamówień i reklamacji. | | 18
+> Kategorie osób | Np. klienci, pracownicy, kandydaci do pracy. | | 16
+> Kategorie danych | Np. imię, nazwisko, adres, e-mail, historia zakupów. | | 20
+> Odbiorcy danych | Np. biuro rachunkowe, hosting, kurier, bank. | | 18
+@pole Przekazanie poza EOG | Kraj i zabezpieczenie albo „brak”.
+@pole Kiedy dane usuwacie | Np. „5 lat od końca roku podatkowego”.
+> Zabezpieczenia | Np. hasła, dwuetapowe logowanie, szyfrowany dysk, kopie zapasowe, zamykana szafa. | | 22
+@pole Data wpisu lub zmiany | Dzień, w którym uzupełniasz rejestr. | | data

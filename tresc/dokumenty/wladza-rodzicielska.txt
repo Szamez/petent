@@ -1,0 +1,27 @@
+nazwa: Wniosek o władzę rodzicielską lub miejsce zamieszkania dziecka
+skrot: Opieka nad dzieckiem
+krotko: Gdy rodzice nie mieszkają razem i nie są zgodni
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 97, 107 i 109-111 Kodeksu rodzinnego i opiekuńczego
+kiedy: W dowolnej chwili. Sąd może też zmienić wcześniejsze orzeczenie.
+gdzie: Sąd rejonowy, wydział rodzinny, właściwy dla miejsca pobytu dziecka
+uwaga: Opłata to 100 zł. Jeśli dziecku grozi niebezpieczeństwo, napisz to na początku i poproś o decyzję na czas sprawy.
+przygotuj: odpis aktu urodzenia dziecka; wcześniejsze orzeczenia; dowód wpłaty 100 zł
+razem: kontakty-dziecko; pozew-alimenty; zabezpieczenie
+strona: https://eli.gov.pl/eli/DU/2026/236/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd | Np. „Sąd Rejonowy w Lublinie, Wydział Rodzinny i Nieletnich”.
+@strony Wnioskodawca: osoba adres pesel tel; Drugi rodzic: osoba adres pesel
+@pole Imię i nazwisko dziecka | Przepisz z aktu urodzenia. | odpis aktu urodzenia dziecka
+@pole Data urodzenia dziecka | Przepisz z aktu urodzenia. | odpis aktu urodzenia dziecka | data
+# Wniosek w sprawie władzy rodzicielskiej
+[] Wnoszę o | Możesz zaznaczyć kilka. | ustalenie, że dziecko mieszka ze mną; powierzenie władzy mnie i ograniczenie jej drugiemu rodzicowi; pozbawienie drugiego rodzica władzy; zawieszenie władzy drugiego rodzica; rozstrzygnięcie ważnej sprawy dziecka opisanej niżej
+@pole Ważna sprawa dziecka | Np. szkoła, leczenie, paszport, wyjazd. Jeśli nie dotyczy, zostaw puste.
+@pole Zakres władzy drugiego rodzica | Np. „współdecydowanie o leczeniu i szkole”.
+> Zabezpieczenie na czas sprawy | Np. „dziecko mieszka ze mną do końca postępowania”. Możesz pominąć. | | 20
+> Uzasadnienie | Z kim dziecko mieszka, kto się nim zajmuje, jak drugi rodzic wykonuje obowiązki i co jest najlepsze dla dziecka. | | 84
+> Dowody | Np. opinia szkoły, świadkowie z adresami, dokumentacja medyczna, notatki policji. | | 28
+> Załączniki | Odpis wniosku dla drugiego rodzica, akt urodzenia, dowód opłaty. | | 16
+@podpisy Wnioskodawca

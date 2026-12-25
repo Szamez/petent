@@ -1,0 +1,25 @@
+nazwa: Wniosek o przywrócenie terminu w sądzie
+skrot: Przywrócenie terminu
+krotko: Spóźniłeś się nie ze swojej winy
+kategoria: Sąd i zaświadczenia
+wersja: Na podstawie art. 168 i 169 Kodeksu postępowania cywilnego
+kiedy: Tydzień od dnia, w którym minęła przeszkoda, np. od wyjścia ze szpitala.
+gdzie: Sąd, w którym trzeba było złożyć pismo
+uwaga: Razem z wnioskiem od razu złóż spóźnione pismo, np. sprzeciw. Bez niego wniosek nic nie da. Po roku od terminu jest to możliwe tylko wyjątkowo.
+przygotuj: spóźnione pismo; dowód przeszkody, np. karta ze szpitala
+razem: sprzeciw-nakaz; apelacja; zazalenie
+strona: https://eli.gov.pl/eli/DU/2026/468/ogl
+sposob: wlasny
+==
+@data
+@pole Sąd i wydział | Np. „Sąd Rejonowy w Lublinie, I Wydział Cywilny”.
+@pole Sygnatura akt | Np. „I C 123/27”.
+@strony Wnioskodawca: nazwa adres pesel tel; Druga strona: nazwa adres
+# Wniosek o przywrócenie terminu
+@pole Wnoszę o przywrócenie terminu do | Np. „wniesienia sprzeciwu od nakazu zapłaty z 1 lutego 2027”.
+Termin minął dnia {Kiedy minął termin | Ostatni dzień na złożenie pisma. | | data | 34}. Przeszkoda ustała dnia {Kiedy ustała przeszkoda | Np. dzień wyjścia ze szpitala. Od niego liczysz tydzień. | | data | 34}.
+> Dlaczego spóźnienie nie było z mojej winy | Np. nagła choroba, pobyt w szpitalu, pismo wysłane na stary adres. Podaj daty. | | 70
+> Dowody | Np. karta ze szpitala, zaświadczenie, zeznanie świadka. | dowód przeszkody, np. karta ze szpitala | 26
+Razem z tym wnioskiem składam pismo, z którym się spóźniłem.
+> Załączniki | Spóźnione pismo, dowody i odpisy dla drugiej strony. | spóźnione pismo | 18
+@podpisy Wnioskodawca

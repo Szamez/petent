@@ -1,0 +1,29 @@
+nazwa: Umowa zamiany rzeczy lub samochodów
+skrot: Zamiana
+krotko: Rzecz za rzecz, z dopłatą lub bez
+kategoria: Umowy
+wersja: Na podstawie art. 603 i 604 Kodeksu cywilnego
+kiedy: Przed wymianą rzeczy.
+gdzie: Dwa egzemplarze, po jednym dla każdej strony
+uwaga: Zamiana droższych rzeczy podlega podatkowi PCC-3, na który masz 14 dni. Mieszkania i działki zamienisz tylko u notariusza.
+przygotuj: dowody osobiste; dowody rejestracyjne aut
+razem: pcc-3; umowa-auto; zbycie-pojazdu
+strona: https://eli.gov.pl/eli/DU/2026/795/ogl
+sposob: wlasny
+==
+# Umowa zamiany
+zawarta dnia {Data umowy | Dzień podpisania. | | data | 32} w miejscowości {Miejscowość | Gdzie podpisujecie umowę. | | | *}
+@strony Strona A: nazwa adres pesel; Strona B: nazwa adres pesel
+## § 1. Przedmiot
+> Co daje Strona A | Opis i stan. Auto: marka, model, rok, VIN, numer rejestracyjny i przebieg. | | 28
+@pole Wartość rzeczy Strony A (zł) | Cena rynkowa. | | kwota
+> Co daje Strona B | Opis i stan. Auto: marka, model, rok, VIN, numer rejestracyjny i przebieg. | | 28
+@pole Wartość rzeczy Strony B (zł) | Cena rynkowa. | | kwota
+## § 2. Dopłata
+[] Dopłata | Zaznacz jedną odpowiedź. | bez dopłaty; dopłaca Strona A; dopłaca Strona B
+@pole Kwota dopłaty (zł) | Jeśli jej nie ma, zostaw puste. | | kwota
+## § 3. Wydanie
+Strony oświadczają, że rzeczy są ich własnością i nie mają obciążeń. Każda strona zna stan rzeczy, którą dostaje. Wydanie rzeczy, kluczy i dokumentów nastąpi dnia {Data wydania | Dzień wymiany. | | data | 34}.
+> Znane wady i ustalenia | Np. rysa na drzwiach, wymiana opon. Jeśli ich nie ma, wpisz „brak”. | | 30
+W sprawach nieuregulowanych stosuje się Kodeks cywilny. Zmiany umowy wymagają formy pisemnej. Umowę sporządzono w dwóch jednakowych egzemplarzach, po jednym dla każdej strony.
+@podpisy Strona A; Strona B

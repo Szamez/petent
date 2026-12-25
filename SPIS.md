@@ -1,11 +1,11 @@
 # Spis druków
 
-Razem w aplikacji: 677. Plik powstaje sam z katalogu `tresc/`.
+Razem w aplikacji: 733. Plik powstaje sam z katalogu `tresc/`.
 
 - Dziennik Ustaw: 249
 - ZUS: 245
+- Wzory Petenta: 120
 - Ministerstwo Finansów: 103
-- Wzory Petenta: 64
 - Inne urzędy: 16
 
 ## Dziennik Ustaw
@@ -512,6 +512,131 @@ Razem w aplikacji: 677. Plik powstaje sam z katalogu `tresc/`.
 | Zdrowie i ubezpieczenie | ZUS ZCNA | Zgłoszenie rodziny do ubezpieczenia zdrowotnego | wzór z zus.pl |
 | Zdrowie i ubezpieczenie | ZUS ZZA | Zgłoszenie do ubezpieczenia zdrowotnego | wzór z zus.pl |
 
+## Wzory Petenta
+
+| Dział | Druk | Do czego | Wersja |
+|---|---|---|---|
+| Auto | Oświadczenie sprawcy kolizji | Spisz na miejscu, gdy nikt nie jest ranny | Na podstawie art. 44 Prawa o ruchu drogowym i art. 16 ustawy o ubezpieczeniach obowiązkowych |
+| Auto | Zawiadomienie o sprzedaży auta | Do urzędu i do ubezpieczyciela OC | Na podstawie art. 78 Prawa o ruchu drogowym i art. 32 ustawy o ubezpieczeniach obowiązkowych |
+| Auto | Zgłoszenie szkody z OC sprawcy | Naprawa auta na koszt sprawcy | Na podstawie art. 14 i 16 ustawy o ubezpieczeniach obowiązkowych |
+| Firma | Dowód wewnętrzny | Koszt, na który nie ma faktury | Na podstawie par. 8 rozporządzenia o księdze przychodów i rozchodów (Dz.U. 2025 poz. 1299) |
+| Firma | Ewidencja przebiegu pojazdu (VAT) | Auto tylko do firmy i pełny zwrot VAT | Na podstawie art. 86a ust. 7 ustawy o VAT |
+| Firma | Faktura bez VAT dla osoby prywatnej | Dla firm zwolnionych z VAT i działalności nierejestrowanej | Na podstawie § 3 rozporządzenia w sprawie wystawiania faktur |
+| Firma | Faktura korygująca dla osoby prywatnej | Poprawka błędu, zwrotu lub rabatu | Na podstawie art. 106j ustawy o VAT |
+| Firma | Faktura pro forma | Oferta z kwotą do zapłaty z góry | Dokument zwyczajowy, przepisy o VAT go nie opisują |
+| Firma | Faktura z VAT dla osoby prywatnej | Dla klienta bez firmy, sama liczy VAT | Na podstawie art. 106e ustawy o VAT |
+| Firma | Faktura zaliczkowa dla osoby prywatnej | Gdy klient wpłacił zaliczkę | Na podstawie art. 106f ustawy o VAT |
+| Firma | KP, dowód wpłaty gotówki | Potwierdzenie, że kasa przyjęła pieniądze | Na podstawie art. 20 i 21 ustawy o rachunkowości i art. 462 Kodeksu cywilnego |
+| Firma | KW, dowód wypłaty gotówki | Potwierdzenie, że kasa wydała pieniądze | Na podstawie art. 20 i 21 ustawy o rachunkowości i art. 462 Kodeksu cywilnego |
+| Firma | Klauzula informacyjna RODO | Co firma robi z danymi klientów | Na podstawie art. 13 RODO |
+| Firma | Nota obciążeniowa | Kara umowna, odszkodowanie, odsetki, koszty | Na podstawie art. 471, 481 i 483 Kodeksu cywilnego |
+| Firma | Potwierdzenie salda | Czy obie firmy widzą ten sam dług | Na podstawie art. 26 ust. 1 pkt 2 ustawy o rachunkowości |
+| Firma | Protokół odbioru prac | Potwierdzenie końca remontu, usługi lub dzieła | Na podstawie art. 642 i 643 Kodeksu cywilnego |
+| Firma | Rachunek | Gdy nie masz obowiązku wystawiać faktury | Na podstawie art. 87 Ordynacji podatkowej i § 14 rozporządzenia o rachunkach |
+| Firma | Rejestr czynności przetwarzania danych | Lista, po co firma używa danych | Na podstawie art. 30 ust. 1 RODO |
+| Firma | Spis z natury (remanent) | Towary i materiały na koniec roku | Na podstawie par. 20-22 rozporządzenia o księdze przychodów i rozchodów (Dz.U. 2025 poz. 1299) |
+| Firma | Umowa o dzieło | Konkretny, gotowy efekt za umówioną cenę | Na podstawie art. 627-646 Kodeksu cywilnego |
+| Firma | Umowa o poufności (NDA) | Tajemnica firmy, pomysłu lub danych | Na podstawie art. 72(1) i 483 Kodeksu cywilnego |
+| Firma | Umowa o współpracy (B2B) | Stałe usługi między dwiema firmami | Na podstawie art. 750 i 734-751 Kodeksu cywilnego |
+| Firma | Umowa o wykonanie usługi lub remontu | Remont, naprawa, strona internetowa, transport | Na podstawie art. 627-646 i 750 Kodeksu cywilnego |
+| Firma | Umowa powierzenia przetwarzania danych | Z biurem rachunkowym, hostingiem, agencją | Na podstawie art. 28 RODO |
+| Firma | Umowa zlecenia | Praca lub usługa rozliczana za wykonane czynności | Na podstawie art. 734-751 Kodeksu cywilnego |
+| Firma | Upoważnienie do przetwarzania danych osobowych | Dla pracownika lub zleceniobiorcy | Na podstawie art. 29 i 32 ust. 4 RODO |
+| Podatki | Czynny żal | Spóźniony PIT, VAT lub niezgłoszona darowizna bez kary | Na podstawie art. 16 Kodeksu karnego skarbowego |
+| Podatki | Wniosek o raty, odroczenie lub umorzenie podatku | Gdy nie masz z czego zapłacić | Na podstawie art. 67a Ordynacji podatkowej |
+| Podatki | Wniosek o zaświadczenie z urzędu skarbowego | O dochodach lub o niezaleganiu z podatkami | Na podstawie art. 306a-306e Ordynacji podatkowej |
+| Praca | Ewidencja godzin zleceniobiorcy | Miesięczne zestawienie, samo sumuje godziny | Na podstawie art. 8b ustawy o minimalnym wynagrodzeniu za pracę |
+| Praca | Informacja o warunkach zatrudnienia | Dodatek do umowy o pracę, robi go pracodawca | Na podstawie art. 29 § 3 Kodeksu pracy |
+| Praca | Odwołanie od zwolnienia do sądu pracy | Gdy firma zwolniła Cię niesłusznie | Na podstawie art. 44, 45, 56 i 264 Kodeksu pracy |
+| Praca | Polecenie wyjazdu służbowego | Podróż służbowa i jej rozliczenie | Na podstawie art. 77(5) Kodeksu pracy |
+| Praca | Rozwiązanie umowy o pracę za porozumieniem stron | Koniec pracy w dniu, na który obie strony się zgadzają | Na podstawie art. 30 § 1 pkt 1 Kodeksu pracy |
+| Praca | Umowa o pracę | Okres próbny, czas określony lub nieokreślony | Na podstawie art. 25 i 29 Kodeksu pracy |
+| Praca | Wniosek o elastyczną organizację pracy | Dla rodzica dziecka do 8 lat | Na podstawie art. 188(1) Kodeksu pracy |
+| Praca | Wniosek o pracę zdalną | Okazjonalna, do 24 dni w roku, albo stała | Na podstawie art. 67(19) i 67(33) Kodeksu pracy |
+| Praca | Wniosek o urlop lub dzień wolny | Wypoczynkowy, na żądanie, bezpłatny, na dziecko, siła wyższa | Na podstawie Kodeksu pracy, m.in. art. 148(1), 163, 167(2), 173(1), 174 i 188 |
+| Praca | Wniosek o urlop ojcowski, rodzicielski lub wychowawczy | Dla mamy i taty na etacie | Na podstawie § 15, 17 i 19 rozporządzenia o wnioskach związanych z rodzicielstwem |
+| Praca | Wniosek o wydanie lub sprostowanie świadectwa pracy | Gdy go nie dostałeś albo ma błędy | Na podstawie art. 97 Kodeksu pracy |
+| Praca | Wypowiedzenie umowy o pracę przez pracodawcę | Z powodem i pouczeniem o sądzie pracy | Na podstawie art. 30, 36 i 264 Kodeksu pracy |
+| Praca | Wypowiedzenie umowy o pracę przez pracownika | Gdy to Ty odchodzisz z pracy | Na podstawie art. 30, 32 i 36 Kodeksu pracy |
+| Sąd i zaświadczenia | Apelacja w sprawie cywilnej | Gdy nie zgadzasz się z wyrokiem pierwszego sądu | Na podstawie art. 367-369 Kodeksu postępowania cywilnego |
+| Sąd i zaświadczenia | Cofnięcie pozwu lub wniosku | Np. dłużnik zapłacił albo zawarliście ugodę | Na podstawie art. 203 i 512 Kodeksu postępowania cywilnego |
+| Sąd i zaświadczenia | Pozew lub wniosek o separację | Osobne życie bez rozwodu | Na podstawie art. 61(1)-61(6) Kodeksu rodzinnego i opiekuńczego |
+| Sąd i zaświadczenia | Pozew o alimenty na dziecko | Także podwyższenie, z wnioskiem o pieniądze od razu | Na podstawie art. 133, 135 i 138 Kodeksu rodzinnego i opiekuńczego |
+| Sąd i zaświadczenia | Pozew o eksmisję (opróżnienie lokalu) | Gdy lokator nie chce się wyprowadzić | Na podstawie art. 222 i 675 Kodeksu cywilnego i art. 14 ustawy o ochronie praw lokatorów |
+| Sąd i zaświadczenia | Pozew o obniżenie lub uchylenie alimentów | Dla osoby, która płaci | Na podstawie art. 133, 135 i 138 Kodeksu rodzinnego i opiekuńczego |
+| Sąd i zaświadczenia | Pozew o rozwód | Bez orzekania o winie lub z winą | Na podstawie art. 56-61 Kodeksu rodzinnego i opiekuńczego |
+| Sąd i zaświadczenia | Pozew o uchylenie uchwały wspólnoty | Dla właściciela mieszkania | Na podstawie art. 25 ustawy o własności lokali |
+| Sąd i zaświadczenia | Pozew o zachowek | Gdy pominięto Cię w testamencie lub majątek rozdano | Na podstawie art. 991-1007 Kodeksu cywilnego |
+| Sąd i zaświadczenia | Pozew o zapłatę | Niezapłacona faktura, pożyczka, kaucja | Na podstawie art. 126 i 187 Kodeksu postępowania cywilnego |
+| Sąd i zaświadczenia | Prywatny akt oskarżenia | Zniesławienie, zniewaga, uderzenie, lekkie obrażenia | Na podstawie art. 59, 487 i 488 Kodeksu postępowania karnego |
+| Sąd i zaświadczenia | Sprzeciw od nakazu zapłaty | Gdy sąd każe zapłacić dług, z którym się nie zgadzasz | Na podstawie art. 480(2), 480(3) i 505 Kodeksu postępowania cywilnego |
+| Sąd i zaświadczenia | Sprzeciw od wyroku nakazowego | Wykroczenie lub przestępstwo osądzone bez rozprawy | Na podstawie art. 506 Kodeksu postępowania karnego i art. 94 Kodeksu postępowania w sprawach o wykroczenia |
+| Sąd i zaświadczenia | Testament: wzór do przepisania ręcznie | Ułóż treść tutaj, potem przepisz ją długopisem | Na podstawie art. 941-1011 Kodeksu cywilnego |
+| Sąd i zaświadczenia | Wniosek o dział spadku | Kto ze spadkobierców dostaje które rzeczy | Na podstawie art. 680-689 Kodeksu postępowania cywilnego |
+| Sąd i zaświadczenia | Wniosek o klauzulę wykonalności | Bez niej komornik nie zacznie działać | Na podstawie art. 776-795 Kodeksu postępowania cywilnego |
+| Sąd i zaświadczenia | Wniosek o podział majątku wspólnego | Po rozwodzie, separacji lub rozdzielności | Na podstawie art. 566 i 567 Kodeksu postępowania cywilnego |
+| Sąd i zaświadczenia | Wniosek o przyjęcie oświadczenia o odrzuceniu spadku | Gdy zmarły zostawił długi | Na podstawie art. 1015 i 1018 Kodeksu cywilnego oraz art. 640 i 641 Kodeksu postępowania cywilnego |
+| Sąd i zaświadczenia | Wniosek o przywrócenie terminu w sądzie | Spóźniłeś się nie ze swojej winy | Na podstawie art. 168 i 169 Kodeksu postępowania cywilnego |
+| Sąd i zaświadczenia | Wniosek o rozłożenie grzywny na raty | Grzywna z wyroku sądu | Na podstawie art. 49 Kodeksu karnego wykonawczego |
+| Sąd i zaświadczenia | Wniosek o stwierdzenie nabycia spadku | Kto i ile dziedziczy | Na podstawie art. 1025 Kodeksu cywilnego i art. 669-677 Kodeksu postępowania cywilnego |
+| Sąd i zaświadczenia | Wniosek o stwierdzenie zasiedzenia | Działka lub dom używane latami jak własne | Na podstawie art. 172-176 Kodeksu cywilnego i art. 609-610 Kodeksu postępowania cywilnego |
+| Sąd i zaświadczenia | Wniosek o ustalenie kontaktów z dzieckiem | Weekendy, wakacje, święta | Na podstawie art. 113-113(6) Kodeksu rodzinnego i opiekuńczego |
+| Sąd i zaświadczenia | Wniosek o wgląd do akt i kopie | Sąd, policja, prokuratura | Na podstawie art. 9 Kodeksu postępowania cywilnego i art. 156 Kodeksu postępowania karnego |
+| Sąd i zaświadczenia | Wniosek o wyrok z uzasadnieniem | Pierwszy krok do apelacji | Na podstawie art. 328 Kodeksu postępowania cywilnego |
+| Sąd i zaświadczenia | Wniosek o władzę rodzicielską lub miejsce zamieszkania dziecka | Gdy rodzice nie mieszkają razem i nie są zgodni | Na podstawie art. 97, 107 i 109-111 Kodeksu rodzinnego i opiekuńczego |
+| Sąd i zaświadczenia | Wniosek o zabezpieczenie | Ochrona pieniędzy lub praw, zanim zapadnie wyrok | Na podstawie art. 730-757 Kodeksu postępowania cywilnego |
+| Sąd i zaświadczenia | Wniosek o zmianę terminu rozprawy lub usprawiedliwienie | Choroba, wyjazd, kolizja z inną sprawą | Na podstawie art. 214 i 214(1) Kodeksu postępowania cywilnego |
+| Sąd i zaświadczenia | Wniosek o zniesienie współwłasności | Wspólne mieszkanie, działka, auto | Na podstawie art. 210-212 Kodeksu cywilnego i art. 617-625 Kodeksu postępowania cywilnego |
+| Sąd i zaświadczenia | Zawiadomienie o przestępstwie | Oszustwo, kradzież, groźby, podszywanie się | Na podstawie art. 303-305 Kodeksu postępowania karnego |
+| Sąd i zaświadczenia | Zażalenie na odmowę lub umorzenie śledztwa | Gdy policja lub prokuratura kończy Twoją sprawę | Na podstawie art. 306, 459 i 460 Kodeksu postępowania karnego |
+| Sąd i zaświadczenia | Zażalenie na postanowienie sądu | Np. odmowa zwolnienia z kosztów, koszty procesu, zwrot pozwu | Na podstawie art. 394-397 Kodeksu postępowania cywilnego |
+| Sąd i zaświadczenia | Zgoda sądu na czynność z majątkiem dziecka | Sprzedaż udziału, wypłata oszczędności, ugoda | Na podstawie art. 101 par. 3 Kodeksu rodzinnego i opiekuńczego i art. 583 Kodeksu postępowania cywilnego |
+| Umowy | Aneks do umowy | Zmiana umowy, która już obowiązuje | Na podstawie art. 77 Kodeksu cywilnego |
+| Umowy | Najem okazjonalny: oświadczenie o drugim mieszkaniu | Gdzie zamieszka najemca i zgoda właściciela | Na podstawie art. 19a ust. 2 pkt 2 i 3 ustawy o ochronie praw lokatorów |
+| Umowy | Pełnomocnictwo | Ktoś załatwi sprawę za Ciebie | Na podstawie art. 98-109 Kodeksu cywilnego i art. 32-33 Kodeksu postępowania administracyjnego |
+| Umowy | Podwyżka czynszu | Wypowiedzenie dotychczasowej wysokości czynszu | Na podstawie art. 8a ustawy o ochronie praw lokatorów |
+| Umowy | Poręczenie za cudzy dług | Zapłacę, jeśli dłużnik nie zapłaci | Na podstawie art. 876-887 Kodeksu cywilnego |
+| Umowy | Protokół zdawczo-odbiorczy mieszkania | Stan lokalu, liczniki i klucze przy najmie lub sprzedaży | Na podstawie art. 6c ustawy o ochronie praw lokatorów |
+| Umowy | Rozwiązanie umowy za zgodą obu stron | Najem, usługa, współpraca | Na podstawie art. 77 par. 2 Kodeksu cywilnego |
+| Umowy | Umowa cesji (sprzedaż lub przekazanie długu) | Prawo do pieniędzy przechodzi na inną osobę | Na podstawie art. 509-518 Kodeksu cywilnego |
+| Umowy | Umowa darowizny pieniędzy lub rzeczy | Prezent od rodziny lub znajomych | Na podstawie art. 888-902 Kodeksu cywilnego |
+| Umowy | Umowa dzierżawy | Działka, pole, sad lub lokal na działalność | Na podstawie art. 693-709 Kodeksu cywilnego |
+| Umowy | Umowa najmu mieszkania | Dla właściciela i lokatora | Na podstawie art. 659-692 Kodeksu cywilnego i ustawy o ochronie praw lokatorów |
+| Umowy | Umowa najmu okazjonalnego | Najem z łatwiejszą eksmisją, dla prywatnego właściciela | Na podstawie art. 19a-19e ustawy o ochronie praw lokatorów |
+| Umowy | Umowa podnajmu mieszkania | Najemca wynajmuje dalej całość lub pokój | Na podstawie art. 659-692 i 688(2) Kodeksu cywilnego |
+| Umowy | Umowa pożyczki | Między rodziną, znajomymi lub firmami | Na podstawie art. 720-724 Kodeksu cywilnego |
+| Umowy | Umowa przedwstępna z zadatkiem lub zaliczką | Rezerwacja mieszkania, działki, auta lub rzeczy | Na podstawie art. 389, 390 i 394 Kodeksu cywilnego |
+| Umowy | Umowa sprzedaży rzeczy | Telefon, meble, sprzęt, rower i inne rzeczy | Na podstawie art. 535-581 Kodeksu cywilnego |
+| Umowy | Umowa sprzedaży samochodu | Kupno lub sprzedaż auta, motocykla, przyczepy | Na podstawie art. 535-581 Kodeksu cywilnego |
+| Umowy | Umowa użyczenia | Bezpłatne używanie auta, mieszkania lub rzeczy | Na podstawie art. 710-719 Kodeksu cywilnego |
+| Umowy | Umowa zamiany rzeczy lub samochodów | Rzecz za rzecz, z dopłatą lub bez | Na podstawie art. 603 i 604 Kodeksu cywilnego |
+| Umowy | Upoważnienie do odbioru | Dziecko z przedszkola, paczka, wyniki badań, dokumenty | Na podstawie art. 95-98 Kodeksu cywilnego |
+| Umowy | Wypowiedzenie umowy najmu | Dla lokatora i dla właściciela | Na podstawie art. 673 i 688 Kodeksu cywilnego oraz art. 11 ustawy o ochronie praw lokatorów |
+| Umowy | Zawiadomienie dłużnika o cesji | Komu dłużnik ma teraz płacić | Na podstawie art. 512 i 515 Kodeksu cywilnego |
+| Umowy | Zgłoszenie najmu okazjonalnego do urzędu skarbowego | 14 dni od rozpoczęcia najmu | Na podstawie art. 19b ustawy o ochronie praw lokatorów |
+| Umowy | Żądanie opróżnienia lokalu (najem okazjonalny) | Gdy umowa się skończyła, a najemca nie chce wyjść | Na podstawie art. 19d ustawy o ochronie praw lokatorów |
+| Urząd | Odwołanie od decyzji urzędu | Gdy nie zgadzasz się z decyzją | Na podstawie art. 127-129 Kodeksu postępowania administracyjnego |
+| Urząd | Podanie do urzędu | Uniwersalne pismo do każdego urzędu | Na podstawie art. 63 Kodeksu postępowania administracyjnego |
+| Urząd | Ponaglenie na opieszały urząd | Gdy urząd nie załatwia sprawy w terminie | Na podstawie art. 35-37 Kodeksu postępowania administracyjnego |
+| Urząd | Skarga do sądu administracyjnego | Gdy odwołanie w urzędzie nic nie dało | Na podstawie art. 52-57 ustawy Prawo o postępowaniu przed sądami administracyjnymi |
+| Urząd | Skarga na urząd lub urzędnika | Złe zachowanie, zaniedbanie, łamanie prawa | Na podstawie art. 221-240 Kodeksu postępowania administracyjnego |
+| Urząd | Usprawiedliwienie nieobecności lub zwolnienie dla szkoły | Dla rodzica i pełnoletniego ucznia | Według statutu szkoły, na podstawie art. 99 Prawa oświatowego |
+| Urząd | Wniosek o informację publiczną | Pytanie do urzędu, szkoły, szpitala lub spółki miejskiej | Na podstawie art. 2, 10 i 13 ustawy o dostępie do informacji publicznej |
+| Urząd | Wniosek o odpis aktu z USC | Akt urodzenia, małżeństwa lub zgonu | Na podstawie art. 44 i 45 Prawa o aktach stanu cywilnego |
+| ZUS i świadczenia | Odwołanie od decyzji ZUS | Emerytura, renta, zasiłek, składki | Na podstawie art. 477(9) i 477(10) Kodeksu postępowania cywilnego |
+| Zakupy i długi | Odszkodowanie za opóźniony lub odwołany lot | 250, 400 lub 600 euro od linii lotniczej | Na podstawie art. 5-7 rozporządzenia (WE) nr 261/2004 |
+| Zakupy i długi | Oświadczenie o potrąceniu (kompensata) | Wzajemne długi znoszą się nawzajem | Na podstawie art. 498 i 499 Kodeksu cywilnego |
+| Zakupy i długi | Reklamacja do banku lub ubezpieczyciela | Transakcja, której nie zrobiłeś, błędna opłata, odmowa wypłaty | Na podstawie ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego |
+| Zakupy i długi | Reklamacja towaru | Zepsuta lub niezgodna z opisem rzecz ze sklepu | Na podstawie art. 43a-43g ustawy o prawach konsumenta |
+| Zakupy i długi | Reklamacja usługi | Remont, naprawa, kurs, wycieczka, fryzjer | Na podstawie art. 636-638 i 750 Kodeksu cywilnego oraz art. 7a ustawy o prawach konsumenta |
+| Zakupy i długi | Ugoda | Koniec sporu bez sądu | Na podstawie art. 917 i 918 Kodeksu cywilnego |
+| Zakupy i długi | Uznanie długu ze spłatą w ratach | Dłużnik potwierdza dług i terminy rat | Na podstawie art. 123 par. 1 pkt 2 i art. 353(1) Kodeksu cywilnego |
+| Zakupy i długi | Wezwanie do zapłaty | Ostatni krok przed sądem | Na podstawie art. 455 i 481 Kodeksu cywilnego oraz art. 187 Kodeksu postępowania cywilnego |
+| Zakupy i długi | Wezwanie do zwrotu kaucji za mieszkanie | Gdy właściciel nie oddaje kaucji | Na podstawie art. 6 ustawy o ochronie praw lokatorów |
+| Zakupy i długi | Wniosek o umorzenie lub zawieszenie egzekucji | Pismo do komornika od wierzyciela lub dłużnika | Na podstawie art. 820, 824 i 825 Kodeksu postępowania cywilnego |
+| Zakupy i długi | Wypowiedzenie umowy: internet, telefon, siłownia, OC | Rezygnacja z abonamentu lub ubezpieczenia | Na podstawie regulaminu usługi, art. 746 i 750 Kodeksu cywilnego oraz art. 28 ustawy o ubezpieczeniach obowiązkowych |
+| Zakupy i długi | Żądanie w sprawie danych osobowych (RODO) | Usunięcie, kopia lub poprawka danych, koniec reklam | Na podstawie art. 15-21 RODO |
+
 ## Ministerstwo Finansów
 
 | Dział | Druk | Do czego | Wersja |
@@ -619,75 +744,6 @@ Razem w aplikacji: 677. Plik powstaje sam z katalogu `tresc/`.
 | Podatki › VAT i akcyza | Zarejestrowany wysyłający | Zezwolenie na wysyłanie wyrobów akcyzowych | wzór z podatki.gov.pl |
 | Podatki › VAT i akcyza | Zwrot akcyzy | Zwrot akcyzy od wyrobów wysłanych za granicę | wzór z podatki.gov.pl |
 | Podatki › VAT i akcyza | Zwrot akcyzy od auta | Zwrot akcyzy, gdy auto wyjechało z Polski | wzór z podatki.gov.pl |
-
-## Wzory Petenta
-
-| Dział | Druk | Do czego | Wersja |
-|---|---|---|---|
-| Auto | Oświadczenie sprawcy kolizji | Spisz na miejscu, gdy nikt nie jest ranny | Na podstawie art. 44 Prawa o ruchu drogowym i art. 16 ustawy o ubezpieczeniach obowiązkowych |
-| Auto | Zawiadomienie o sprzedaży auta | Do urzędu i do ubezpieczyciela OC | Na podstawie art. 78 Prawa o ruchu drogowym i art. 32 ustawy o ubezpieczeniach obowiązkowych |
-| Auto | Zgłoszenie szkody z OC sprawcy | Naprawa auta na koszt sprawcy | Na podstawie art. 14 i 16 ustawy o ubezpieczeniach obowiązkowych |
-| Firma | Faktura bez VAT dla osoby prywatnej | Dla firm zwolnionych z VAT i działalności nierejestrowanej | Na podstawie § 3 rozporządzenia w sprawie wystawiania faktur |
-| Firma | Faktura korygująca dla osoby prywatnej | Poprawka błędu, zwrotu lub rabatu | Na podstawie art. 106j ustawy o VAT |
-| Firma | Faktura pro forma | Oferta z kwotą do zapłaty z góry | Dokument zwyczajowy, przepisy o VAT go nie opisują |
-| Firma | Faktura z VAT dla osoby prywatnej | Dla klienta bez firmy, sama liczy VAT | Na podstawie art. 106e ustawy o VAT |
-| Firma | Faktura zaliczkowa dla osoby prywatnej | Gdy klient wpłacił zaliczkę | Na podstawie art. 106f ustawy o VAT |
-| Firma | Nota obciążeniowa | Kara umowna, odszkodowanie, odsetki, koszty | Na podstawie art. 471, 481 i 483 Kodeksu cywilnego |
-| Firma | Protokół odbioru prac | Potwierdzenie końca remontu, usługi lub dzieła | Na podstawie art. 642 i 643 Kodeksu cywilnego |
-| Firma | Rachunek | Gdy nie masz obowiązku wystawiać faktury | Na podstawie art. 87 Ordynacji podatkowej i § 14 rozporządzenia o rachunkach |
-| Firma | Umowa o dzieło | Konkretny, gotowy efekt za umówioną cenę | Na podstawie art. 627-646 Kodeksu cywilnego |
-| Firma | Umowa o wykonanie usługi lub remontu | Remont, naprawa, strona internetowa, transport | Na podstawie art. 627-646 i 750 Kodeksu cywilnego |
-| Firma | Umowa zlecenia | Praca lub usługa rozliczana za wykonane czynności | Na podstawie art. 734-751 Kodeksu cywilnego |
-| Podatki | Czynny żal | Spóźniony PIT, VAT lub niezgłoszona darowizna bez kary | Na podstawie art. 16 Kodeksu karnego skarbowego |
-| Podatki | Wniosek o raty, odroczenie lub umorzenie podatku | Gdy nie masz z czego zapłacić | Na podstawie art. 67a Ordynacji podatkowej |
-| Podatki | Wniosek o zaświadczenie z urzędu skarbowego | O dochodach lub o niezaleganiu z podatkami | Na podstawie art. 306a-306e Ordynacji podatkowej |
-| Praca | Ewidencja godzin zleceniobiorcy | Miesięczne zestawienie, samo sumuje godziny | Na podstawie art. 8b ustawy o minimalnym wynagrodzeniu za pracę |
-| Praca | Informacja o warunkach zatrudnienia | Dodatek do umowy o pracę, robi go pracodawca | Na podstawie art. 29 § 3 Kodeksu pracy |
-| Praca | Odwołanie od zwolnienia do sądu pracy | Gdy firma zwolniła Cię niesłusznie | Na podstawie art. 44, 45, 56 i 264 Kodeksu pracy |
-| Praca | Polecenie wyjazdu służbowego | Podróż służbowa i jej rozliczenie | Na podstawie art. 77(5) Kodeksu pracy |
-| Praca | Rozwiązanie umowy o pracę za porozumieniem stron | Koniec pracy w dniu, na który obie strony się zgadzają | Na podstawie art. 30 § 1 pkt 1 Kodeksu pracy |
-| Praca | Umowa o pracę | Okres próbny, czas określony lub nieokreślony | Na podstawie art. 25 i 29 Kodeksu pracy |
-| Praca | Wniosek o pracę zdalną | Okazjonalna, do 24 dni w roku, albo stała | Na podstawie art. 67(19) i 67(33) Kodeksu pracy |
-| Praca | Wniosek o urlop lub dzień wolny | Wypoczynkowy, na żądanie, bezpłatny, na dziecko, siła wyższa | Na podstawie Kodeksu pracy, m.in. art. 148(1), 163, 167(2), 173(1), 174 i 188 |
-| Praca | Wniosek o urlop ojcowski, rodzicielski lub wychowawczy | Dla mamy i taty na etacie | Na podstawie § 15, 17 i 19 rozporządzenia o wnioskach związanych z rodzicielstwem |
-| Praca | Wniosek o wydanie lub sprostowanie świadectwa pracy | Gdy go nie dostałeś albo ma błędy | Na podstawie art. 97 Kodeksu pracy |
-| Praca | Wypowiedzenie umowy o pracę przez pracodawcę | Z powodem i pouczeniem o sądzie pracy | Na podstawie art. 30, 36 i 264 Kodeksu pracy |
-| Praca | Wypowiedzenie umowy o pracę przez pracownika | Gdy to Ty odchodzisz z pracy | Na podstawie art. 30, 32 i 36 Kodeksu pracy |
-| Sąd i zaświadczenia | Pozew o alimenty na dziecko | Także podwyższenie, z wnioskiem o pieniądze od razu | Na podstawie art. 133, 135 i 138 Kodeksu rodzinnego i opiekuńczego |
-| Sąd i zaświadczenia | Pozew o rozwód | Bez orzekania o winie lub z winą | Na podstawie art. 56-61 Kodeksu rodzinnego i opiekuńczego |
-| Sąd i zaświadczenia | Pozew o zapłatę | Niezapłacona faktura, pożyczka, kaucja | Na podstawie art. 126 i 187 Kodeksu postępowania cywilnego |
-| Sąd i zaświadczenia | Sprzeciw od nakazu zapłaty | Gdy sąd każe zapłacić dług, z którym się nie zgadzasz | Na podstawie art. 480(2), 480(3) i 505 Kodeksu postępowania cywilnego |
-| Sąd i zaświadczenia | Wniosek o przyjęcie oświadczenia o odrzuceniu spadku | Gdy zmarły zostawił długi | Na podstawie art. 1015 i 1018 Kodeksu cywilnego oraz art. 640 i 641 Kodeksu postępowania cywilnego |
-| Sąd i zaświadczenia | Wniosek o stwierdzenie nabycia spadku | Kto i ile dziedziczy | Na podstawie art. 1025 Kodeksu cywilnego i art. 669-677 Kodeksu postępowania cywilnego |
-| Sąd i zaświadczenia | Wniosek o ustalenie kontaktów z dzieckiem | Weekendy, wakacje, święta | Na podstawie art. 113-113(6) Kodeksu rodzinnego i opiekuńczego |
-| Sąd i zaświadczenia | Wniosek o wyrok z uzasadnieniem | Pierwszy krok do apelacji | Na podstawie art. 328 Kodeksu postępowania cywilnego |
-| Sąd i zaświadczenia | Wniosek o zmianę terminu rozprawy lub usprawiedliwienie | Choroba, wyjazd, kolizja z inną sprawą | Na podstawie art. 214 i 214(1) Kodeksu postępowania cywilnego |
-| Umowy | Pełnomocnictwo | Ktoś załatwi sprawę za Ciebie | Na podstawie art. 98-109 Kodeksu cywilnego i art. 32-33 Kodeksu postępowania administracyjnego |
-| Umowy | Protokół zdawczo-odbiorczy mieszkania | Stan lokalu, liczniki i klucze przy najmie lub sprzedaży | Na podstawie art. 6c ustawy o ochronie praw lokatorów |
-| Umowy | Umowa darowizny pieniędzy lub rzeczy | Prezent od rodziny lub znajomych | Na podstawie art. 888-902 Kodeksu cywilnego |
-| Umowy | Umowa najmu mieszkania | Dla właściciela i lokatora | Na podstawie art. 659-692 Kodeksu cywilnego i ustawy o ochronie praw lokatorów |
-| Umowy | Umowa pożyczki | Między rodziną, znajomymi lub firmami | Na podstawie art. 720-724 Kodeksu cywilnego |
-| Umowy | Umowa sprzedaży rzeczy | Telefon, meble, sprzęt, rower i inne rzeczy | Na podstawie art. 535-581 Kodeksu cywilnego |
-| Umowy | Umowa sprzedaży samochodu | Kupno lub sprzedaż auta, motocykla, przyczepy | Na podstawie art. 535-581 Kodeksu cywilnego |
-| Umowy | Umowa użyczenia | Bezpłatne używanie auta, mieszkania lub rzeczy | Na podstawie art. 710-719 Kodeksu cywilnego |
-| Umowy | Upoważnienie do odbioru | Dziecko z przedszkola, paczka, wyniki badań, dokumenty | Na podstawie art. 95-98 Kodeksu cywilnego |
-| Umowy | Wypowiedzenie umowy najmu | Dla lokatora i dla właściciela | Na podstawie art. 673 i 688 Kodeksu cywilnego oraz art. 11 ustawy o ochronie praw lokatorów |
-| Urząd | Odwołanie od decyzji urzędu | Gdy nie zgadzasz się z decyzją | Na podstawie art. 127-129 Kodeksu postępowania administracyjnego |
-| Urząd | Podanie do urzędu | Uniwersalne pismo do każdego urzędu | Na podstawie art. 63 Kodeksu postępowania administracyjnego |
-| Urząd | Ponaglenie na opieszały urząd | Gdy urząd nie załatwia sprawy w terminie | Na podstawie art. 35-37 Kodeksu postępowania administracyjnego |
-| Urząd | Skarga na urząd lub urzędnika | Złe zachowanie, zaniedbanie, łamanie prawa | Na podstawie art. 221-240 Kodeksu postępowania administracyjnego |
-| Urząd | Usprawiedliwienie nieobecności lub zwolnienie dla szkoły | Dla rodzica i pełnoletniego ucznia | Według statutu szkoły, na podstawie art. 99 Prawa oświatowego |
-| Urząd | Wniosek o informację publiczną | Pytanie do urzędu, szkoły, szpitala lub spółki miejskiej | Na podstawie art. 2, 10 i 13 ustawy o dostępie do informacji publicznej |
-| Urząd | Wniosek o odpis aktu z USC | Akt urodzenia, małżeństwa lub zgonu | Na podstawie art. 44 i 45 Prawa o aktach stanu cywilnego |
-| ZUS i świadczenia | Odwołanie od decyzji ZUS | Emerytura, renta, zasiłek, składki | Na podstawie art. 477(9) i 477(10) Kodeksu postępowania cywilnego |
-| Zakupy i długi | Odszkodowanie za opóźniony lub odwołany lot | 250, 400 lub 600 euro od linii lotniczej | Na podstawie art. 5-7 rozporządzenia (WE) nr 261/2004 |
-| Zakupy i długi | Reklamacja do banku lub ubezpieczyciela | Transakcja, której nie zrobiłeś, błędna opłata, odmowa wypłaty | Na podstawie ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego |
-| Zakupy i długi | Reklamacja towaru | Zepsuta lub niezgodna z opisem rzecz ze sklepu | Na podstawie art. 43a-43g ustawy o prawach konsumenta |
-| Zakupy i długi | Reklamacja usługi | Remont, naprawa, kurs, wycieczka, fryzjer | Na podstawie art. 636-638 i 750 Kodeksu cywilnego oraz art. 7a ustawy o prawach konsumenta |
-| Zakupy i długi | Wezwanie do zapłaty | Ostatni krok przed sądem | Na podstawie art. 455 i 481 Kodeksu cywilnego oraz art. 187 Kodeksu postępowania cywilnego |
-| Zakupy i długi | Wezwanie do zwrotu kaucji za mieszkanie | Gdy właściciel nie oddaje kaucji | Na podstawie art. 6 ustawy o ochronie praw lokatorów |
-| Zakupy i długi | Wypowiedzenie umowy: internet, telefon, siłownia, OC | Rezygnacja z abonamentu lub ubezpieczenia | Na podstawie regulaminu usługi, art. 746 i 750 Kodeksu cywilnego oraz art. 28 ustawy o ubezpieczeniach obowiązkowych |
-| Zakupy i długi | Żądanie w sprawie danych osobowych (RODO) | Usunięcie, kopia lub poprawka danych, koniec reklam | Na podstawie art. 15-21 RODO |
 
 ## Inne urzędy
 
