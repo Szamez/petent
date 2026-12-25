@@ -221,7 +221,7 @@ private object KropkiWDacie : VisualTransformation {
     var pisze by remember { mutableStateOf(false) }; val klawiatura = WindowInsets.ime.getBottom(LocalDensity.current) > 0; val nast = { pisze = klawiatura; dalej() }; val poprz = { pisze = klawiatura; wstecz() }
     Column(Modifier.fillMaxWidth().navigationBarsPadding().padding(20.dp, 10.dp, 20.dp, 10.dp)) {
         Column(Modifier.heightIn(max = 330.dp).verticalScroll(rememberScrollState()), Arrangement.spacedBy(8.dp)) {
-            Row { Column(Modifier.weight(1f).padding(top = 6.dp)) { if (p.sek.isNotEmpty()) Surowy(p.sek, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant); Naglowek(p.t) }; IconButton(zamknij) { Icon(Icons.Filled.Close, "Zamknij rubrykę") } }
+            Row { Column(Modifier.weight(1f).padding(top = 6.dp)) { if (p.sek.isNotEmpty()) Text(p.sek, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant); Naglowek(p.t) }; IconButton(zamknij) { Icon(Icons.Filled.Close, "Zamknij rubrykę") } }
             Text(p.o, style = MaterialTheme.typography.bodyMedium)
             if (p.p.isNotEmpty()) Text("Przygotuj: ${p.p}", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
             key(p.id) { Wpis(d, p, w, foto, zmien, zmienFoto, pisze, nast) }
