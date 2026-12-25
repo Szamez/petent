@@ -5,7 +5,7 @@ kategoria: Umowy
 wersja: Na podstawie art. 535-581 Kodeksu cywilnego
 kiedy: W dniu sprzedaży, przy przekazaniu kluczyków i pieniędzy.
 gdzie: Dwa egzemplarze, po jednym dla każdej strony
-uwaga: Kupujący płaci 2% podatku PCC-3 w 14 dni, jeśli auto jest warte ponad 1000 zł. Sprzedający zgłasza zbycie w urzędzie i ubezpieczycielowi.
+uwaga: Kupujący płaci 2% podatku PCC-3 w 14 dni, jeśli auto jest warte ponad 3000 zł. Sprzedający zgłasza zbycie w urzędzie i ubezpieczycielowi.
 przygotuj: dowód rejestracyjny; dowody osobiste; polisa OC; przebieg z licznika
 razem: pcc-3; pojazd; zbycie-pojazdu; umowa-rzecz
 strona: https://eli.gov.pl/eli/DU/2026/795/ogl

@@ -5,7 +5,7 @@ kategoria: Umowy
 wersja: Na podstawie art. 535-581 Kodeksu cywilnego
 kiedy: Przy przekazaniu rzeczy i pieniędzy.
 gdzie: Dwa egzemplarze, po jednym dla każdej strony
-uwaga: Kupujący płaci 2% podatku PCC-3 w 14 dni, jeśli rzecz jest warta ponad 1000 zł i kupił ją od osoby prywatnej.
+uwaga: Kupujący płaci 2% podatku PCC-3 w 14 dni, jeśli rzecz jest warta ponad 3000 zł i kupił ją od osoby prywatnej.
 przygotuj: dowody osobiste; numer seryjny rzeczy
 razem: pcc-3; umowa-auto
 strona: https://eli.gov.pl/eli/DU/2026/795/ogl

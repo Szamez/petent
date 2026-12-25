@@ -12,6 +12,6 @@ kotwica: ztytułupełnieniafunkcjisołtysaaadnotac
 sposob: zw
 zsieci: 1
 linie: etykiety
-uwaga: Gmina odmówiła zaświadczenia? Wystarczą oświadczenia 5 mieszkańców sołectwa.
+uwaga: Gmina odmówiła zaświadczenia? Wystarczą oświadczenia 3 mieszkańców sołectwa.
 przygotuj: zaświadczenie z gminy o pełnieniu funkcji; oświadczenie o niekaralności; numer konta
 ==

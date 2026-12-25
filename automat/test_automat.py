@@ -7,6 +7,8 @@ def uruchom(kat, podmiana=""):
     return [(z["rodzaj"], z["cel"]) for z in json.loads((kat/"dane/zmiany.json").read_text())], json.loads((kat/"dane/zmiany.json").read_text())
 with tempfile.TemporaryDirectory() as k:
     k = Path(k); [shutil.copytree(R/d, k/d) for d in ("automat", "tresc", "dane")]; sys.path.insert(0, str(k/"automat")); import sprawdz as S
+    # nowela PCC z września 2026: karta z kwotą 1000 zł ma dostać ostrzeżenie, karta z inną kwotą nie
+    n = "w art. 9 w pkt 6 wyrazy „1000 zł” zastępuje się wyrazami „3000 zł”."; assert S.podmiany(n, "Auto za 1000 zł") == ["1000 zł → 3000 zł"] and not S.podmiany(n, "Auto za 3000 zł")
     stary = k/"pit37-30.pdf"; stary.write_bytes(S.pobierz("https://www.gov.pl/attachment/81af17b5-62d1-4d9f-a144-83c36ff6befc")); inny = k/"inny.pdf"; inny.write_bytes(S.pobierz("https://www.gov.pl/attachment/7f92212b-0623-4c71-a3a1-efe6513f08d1"))
     bylo = len(json.loads((k/"dane/zmiany.json").read_text()))
     z, pelne = uruchom(k, f"pit-37={stary};pobyt-staly={inny}"); nowe = z[:len(z)-bylo]

@@ -1,6 +1,6 @@
 """Automat Petenta: sprawdza źródła, przebudowuje dokumenty po zmianie wzoru i dopisuje komunikaty dla aplikacji.
 Użycie: sprawdz.py [--start] [--tylko id,id]   (PODMIANA="id=plik.pdf;..." podstawia wzór w testach)"""
-import re, sys, os, json, html, time, shutil, zipfile, hashlib, tempfile, subprocess, urllib.parse, datetime as dt
+import re, sys, os, json, html, time, functools, shutil, zipfile, hashlib, tempfile, subprocess, urllib.parse, datetime as dt
 from pathlib import Path
 import pypdf, pdfplumber
 import buduj as B, ksiazeczka, jezyki
@@ -194,16 +194,38 @@ def liczby(p):
     """Kwoty i terminy z karty, które muszą dosłownie być na stronie źródłowej."""
     t = " ".join(str(p.get(k, "")) for k in ("koszt", "czas", "termin")); return sorted({re.sub(r"\s", "", re.sub(r"miesi\w+", "miesi", x)) for x in re.findall(LICZBY, t)})
 
+@functools.cache
+def tresc_zrodla(u):
+    """Tekst strony albo PDF-a. Kodeks ma kilkaset stron i jest źródłem wielu spraw, więc czytamy go raz."""
+    b = pobierz(u)
+    if b[:4] != b"%PDF": return tekst(b)
+    with tempfile.NamedTemporaryFile(suffix=".pdf") as f: f.write(b); f.flush(); return " ".join(q.extract_text() or "" for q in pypdf.PdfReader(f.name).pages)
+
+def podmiany(nowela, karta):
+    """Liczby z karty, które nowela podmienia wprost: „wyrazy „1000 zł” zastępuje się wyrazami „3000 zł””."""
+    # shortcut: nie widzi przepisów pisanych od nowa („otrzymuje brzmienie”), wtedy zostaje wpis NOWELA w dzienniku automatu
+    sam = lambda s: re.sub(r"\s", "", re.sub(r"miesi\w+", "miesi", s)); ma = {sam(x) for x in re.findall(LICZBY, karta)}
+    return [f"{x[0].strip()} → {x[1].strip()}" for x in re.findall(r"„([^„”]{1,80})”\s+zastępuje\s+się\s+wyraz\w+\s+„([^„”]{1,80})”", nowela) if ma & {sam(y) for y in re.findall(LICZBY, x[0])}]
+
+def nowele(p, st):
+    """Tekst jednolity ustawy sam się nie zmienia, więc osobno pytamy Dziennik Ustaw o ustawy, które go zmieniły."""
+    m = re.match(re.escape(ELI)+r"/DU/\d+/\d+", p["zrodlo"])
+    if not m: return []
+    r = json.loads(pobierz(m[0]))["references"]; S = sorted({x["id"] for k in ("Nowelizacje po tekście jednolitym", "Akty zmieniające") for x in r.get(k, [])}); znane = st.get("nowele"); st["nowele"] = S; out = []
+    for i in S if znane is not None else []:
+        if i in znane: continue
+        print("NOWELA", p["id"], i); out += podmiany(tresc_zrodla(f"{ELI}/{i}/text.pdf"), " ".join(str(v) for v in p.values()))
+    return out
+
 def sprawdz_sprawe(p, stan, zm, start):
-    st = stan.setdefault("sprawy", {}).setdefault(p["id"], {}); b = pobierz(p["zrodlo"])
-    if b[:4] == b"%PDF":
-        with tempfile.NamedTemporaryFile(suffix=".pdf") as f: f.write(b); f.flush(); t = " ".join(q.extract_text() or "" for q in pypdf.PdfReader(f.name).pages)
-    else: t = tekst(b)
+    st = stan.setdefault("sprawy", {}).setdefault(p["id"], {}); t = tresc_zrodla(p["zrodlo"]); N = nowele(p, st)
     z = re.sub(r"\s", "", re.sub(r"miesi\w+", "miesi", t)); L = liczby(p); jest = [x for x in L if x in z]; o = hashlib.sha256(z.encode()).hexdigest(); karta = hashlib.sha256(json.dumps(p, sort_keys=True).encode()).hexdigest(); wyn = False
-    if start or st.get("karta") != karta: st.update(jest=jest, karta=karta); st.pop("nieaktualna", None)
+    if start or st.get("karta") != karta: st.update(jest=jest, karta=karta); st.pop("nieaktualna", None); st.pop("nowela", None)
+    elif N and not st.get("nieaktualna"):
+        st["nieaktualna"] = DZIS; st["nowela"] = 1; wyn = True; komunikat(zm, "nieaktualny", "sprawa", p["id"], f"{p['nazwa']}: zmieniło się prawo", "Nowa ustawa zmienia liczby, które podaje ta karta. Zanim pójdziesz, sprawdź stronę urzędu.", N)
     elif (brak := [x for x in st["jest"] if x not in z]) and not st.get("nieaktualna"):
         st["nieaktualna"] = DZIS; wyn = True; komunikat(zm, "nieaktualny", "sprawa", p["id"], f"{p['nazwa']}: urząd zmienił informacje", "Na stronie urzędu nie ma już liczb, które podaje ta karta. Zanim pójdziesz, sprawdź stronę urzędu.", [re.sub(r"(\d)([a-zA-Zł])", r"\1 \2", x).replace("miesi", "mies.") for x in brak])
-    elif st.get("nieaktualna") and all(x in z for x in st["jest"]):
+    elif st.get("nieaktualna") and not st.get("nowela") and all(x in z for x in st["jest"]):
         st.pop("nieaktualna"); wyn = True; komunikat(zm, "naprawiony", "sprawa", p["id"], f"{p['nazwa']}: znowu aktualna", "Kwoty i terminy na karcie znowu zgadzają się ze stroną urzędu.")
     st.update(odcisk=o, sprawdzono=DZIS); return wyn, [x for x in L if x not in jest]
 
