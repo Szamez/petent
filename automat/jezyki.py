@@ -24,8 +24,8 @@ def jedno(z, j):
         a, sep, b = (m[1], m[2], m[3]) if m[1] else (m[4], m[5], m[6]); t = jedno(b, j); return None if t is None else S[a][j]+sep+t
     m = NUMER.match(z)
     if m: t = jedno(m[2], j); return None if t is None else m[1]+t
-    if m := re.match(r"^(.+), (pozycja|stawka) (\S+)$", z):     # rubryki tabel z własnych wzorów: „Kwota VAT, pozycja 3”
-        t = jedno(m[1], j); return None if t is None else f"{t}, {S[m[2]][j]} {m[3]}"
+    if m := re.match(r"^(.+), (pozycja|stawka|wiersz|rubryka|dalszy ciąg)(?: (\S+))?$", z):     # rubryki tabel: „Kwota VAT, pozycja 3”
+        t = jedno(m[1], j); return None if t is None else f"{t}, {S[m[2]][j]}"+(f" {m[3]}" if m[3] else "")
     if m := re.match(r"^([^:„]{2,45}): (.+)$", z):                # „Najemca: adres”
         a, b = jedno(m[1], j), jedno(m[2], j); return None if None in (a, b) else f"{a}: {b}"
     if " – " in z:
