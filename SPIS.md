@@ -41,12 +41,12 @@ Razem w aplikacji: 677. Plik powstaje sam z katalogu `tresc/`.
 | Dom i budowa › Księgi wieczyste | KW-WU | Załącznik: kolejny wnioskodawca lub uczestnik | Dz.U. 2023 poz. 2179 |
 | Dom i budowa › Księgi wieczyste | KW-ZAD | Załącznik: dodatkowe żądanie wpisu | Dz.U. 2023 poz. 2179 |
 | Dom i budowa › Księgi wieczyste | KW-ZAL | Wniosek o założenie księgi wieczystej | Dz.U. 2023 poz. 2179 |
-| Dom i budowa › Mapy i geodezja | Dane z centralnego zasobu geodezyjnego (C) | Zdjęcia lotnicze i mapy z całego kraju | Dz.U. 2026 poz. 1068 |
-| Dom i budowa › Mapy i geodezja | Dane z wojewódzkiego zasobu geodezyjnego (W) | Mapy topograficzne z województwa | Dz.U. 2026 poz. 1068 |
-| Dom i budowa › Mapy i geodezja | Mapa zasadnicza i dane z powiatu (P) | Mapa do projektu, warunków zabudowy lub własnych potrzeb | Dz.U. 2026 poz. 1068 |
+| Dom i budowa › Mapy i geodezja | Dane z centralnego zasobu geodezyjnego (C) | Zdjęcia lotnicze i mapy z całego kraju | Dz.U. 2026 poz. 1068, układ 2 |
+| Dom i budowa › Mapy i geodezja | Dane z wojewódzkiego zasobu geodezyjnego (W) | Mapy topograficzne z województwa | Dz.U. 2026 poz. 1068, układ 2 |
+| Dom i budowa › Mapy i geodezja | Mapa zasadnicza i dane z powiatu (P) | Mapa do projektu, warunków zabudowy lub własnych potrzeb | Dz.U. 2026 poz. 1068, układ 2 |
 | Dom i budowa › Mapy i geodezja | Przekazanie wyników prac geodezyjnych | Składa geodeta po pomiarach | Dz.U. 2020 poz. 1316 |
-| Dom i budowa › Mapy i geodezja | Wypis i wyrys z ewidencji gruntów (EGiB) | Dokument o działce do notariusza, sądu lub banku | Dz.U. 2026 poz. 1068 |
-| Dom i budowa › Mapy i geodezja | Zgłoszenie prac geodezyjnych | Składa geodeta przed pomiarami | Dz.U. 2020 poz. 1316 |
+| Dom i budowa › Mapy i geodezja | Wypis i wyrys z ewidencji gruntów (EGiB) | Dokument o działce do notariusza, sądu lub banku | Dz.U. 2026 poz. 1068, układ 2 |
+| Dom i budowa › Mapy i geodezja | Zgłoszenie prac geodezyjnych | Składa geodeta przed pomiarami | Dz.U. 2020 poz. 1316, układ 2 |
 | Dom i budowa › Plan miejscowy i warunki zabudowy | Oświadczenie o prawie do działki (warunki zabudowy) | Załącznik do wniosku o warunki zabudowy | Dz.U. 2026 poz. 1758 |
 | Dom i budowa › Plan miejscowy i warunki zabudowy | Pismo w sprawie planu miejscowego lub ogólnego | Wniosek lub uwaga do planu gminy | Dz.U. 2023 poz. 2509 |
 | Dom i budowa › Plan miejscowy i warunki zabudowy | Warunki zabudowy | Wniosek dla działki bez planu miejscowego | Dz.U. 2026 poz. 1758 |

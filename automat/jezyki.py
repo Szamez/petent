@@ -18,6 +18,10 @@ def jedno(z, j):
     for a, b in ((k, ""), (k[:-1], ".") if k.endswith(".") else (k+".", None)):
         if a in S:
             t = S[a][j]; t = t.rstrip(".") if b is None else t.rstrip(".")+b if b else t; i = iter(n); return re.sub("#", lambda _: next(i, ""), t)
+    duza = z[:1].isupper(); y = LICZBA.sub("#", (z[:1].lower() if duza else z[:1].upper())+z[1:]); y = y if y in S else y.rstrip(".")      # to samo zaczęte małą albo wielką literą
+    if y in S and y != k.rstrip("."):
+        i = iter(n); x = re.sub("#", lambda _: next(i, ""), S[y][j].rstrip(".")); x = (x[:1].upper() if duza else x[:1] if j == 1 else x[:1].lower())+x[1:]      # niemieckie rzeczowniki zostają wielką
+        return x+("." if z.endswith(".") else "")
     if not male(z): return z
     m = PRZED.match(z)
     if m:

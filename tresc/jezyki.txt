@@ -14697,3 +14697,834 @@ Podpis pracownika|Employee's signature|Unterschrift des Beschäftigten|Підп�
 Pracownik podpisuje się odręcznie|The employee signs by hand|Der Beschäftigte unterschreibt eigenhändig|Працівник підписується від руки|Работник подписывается от руки
 Potwierdza, że podał prawdę|This confirms that the data are true|Damit bestätigt er, dass die Angaben stimmen|Він підтверджує, що вказав правду|Он подтверждает, что указал правду
 Jeśli tak, dopisz kiedy i w jakim urzędzie|If so, add when and in which office|Wenn ja, ergänze wann und in welchem Amt|Якщо так, допишіть коли і в якій установі|Если да, допишите когда и в каком учреждении
+wnioskodawca|applicant|Antragsteller|заявник|заявитель
+pełnomocnik|representative|Bevollmächtigter|представник|представитель
+pełnomocnik, wnioskodawca|applicant's representative|Bevollmächtigter des Antragstellers|представник заявника|представитель заявителя
+zastawnik|pledgee (zastawnik)|Pfandgläubiger (zastawnik)|заставодержатель (zastawnik)|залогодержатель (zastawnik)
+zastawca|pledger (zastawca)|Pfandgeber (zastawca)|заставодавець (zastawca)|залогодатель (zastawca)
+dłużnik|debtor (dłużnik)|Schuldner (dłużnik)|боржник (dłużnik)|должник (dłużnik)
+Liczba podmiotów|Number of entities|Anzahl der Beteiligten|Кількість суб’єктів|Количество субъектов
+Nazwa firmy albo nazwisko i imię|Company name or last and first name|Firmenname oder Nachname und Vorname|Назва фірми або прізвище та ім’я|Название фирмы или фамилия и имя
+REGON albo PESEL|REGON or PESEL|REGON oder PESEL|REGON або PESEL|REGON или PESEL
+Pełnomocnik albo adres dla doręczeń|Representative or address for service|Bevollmächtigter oder Zustelladresse|Представник або адреса для вручень|Представитель или адрес для вручений
+Zasiłek w wysokości zasiłku macierzyńskiego|Benefit equal to maternity benefit|Leistung in Höhe des Mutterschaftsgelds|Допомога в розмірі допомоги по материнству|Пособие в размере пособия по материнству
+Wnioskuję o zasiłek macierzyński w wysokości zasiłku macierzyńskiego od|I apply for maternity benefit equal to maternity benefit from|Ich beantrage Mutterschaftsgeld in Höhe des Mutterschaftsgelds ab|Прошу допомогу по материнству в розмірі допомоги по материнству від|Прошу пособие по материнству в размере пособия по материнству с
+Nie zapewniono mi innego zatrudnienia|I was not given other work|Mir wurde keine andere Beschäftigung angeboten|Мені не надали іншої роботи|Мне не предоставили другую работу
+Zapewniono mi inne zatrudnienie|I was given other work|Mir wurde eine andere Beschäftigung angeboten|Мені надали іншу роботу|Мне предоставили другую работу
+Wnioskuję o zasiłek wyrównawczy od|I apply for a compensatory allowance from|Ich beantrage Ausgleichsgeld ab|Прошу компенсаційну допомогу від|Прошу выравнивающее пособие с
+Nazwa organu właściwego prowadzącego postępowanie w sprawie jednorazowego…|Name of the authority handling the one-off…|Name der Behörde, die das Verfahren zur einmaligen…|Назва органу, який веде справу про одноразову…|Название органа, который ведёт дело о единовременной…
+Numer telefonu (nieobowiązkowo)|Phone number (optional)|Telefonnummer (freiwillig)|Номер телефону (необов’язково)|Номер телефона (необязательно)
+Adres poczty elektronicznej – e-mail (nieobowiązkowo)|E-mail address (optional)|E-Mail-Adresse (freiwillig)|Електронна адреса (необов’язково)|Адрес электронной почты (необязательно)
+Numer PESEL Obywatelstwo Data urodzenia (dd-mm-rrrr)|PESEL number Citizenship Date of birth (dd-mm-yyyy)|PESEL-Nummer Staatsangehörigkeit Geburtsdatum (TT-MM-JJJJ)|Номер PESEL Громадянство Дата народження (дд-мм-рррр)|Номер PESEL Гражданство Дата рождения (дд-мм-гггг)
+Nie przebywam ani członek mojej rodziny, w tym współmałżonek lub drugi rodzic…|Neither I nor a member of my family, including my spouse or the other parent, is staying…|Weder ich noch ein Familienmitglied, auch nicht mein Ehepartner oder der andere Elternteil, hält sich…|Ні я, ні член моєї сім’ї, зокрема чоловік/дружина чи другий із батьків, не перебуваємо…|Ни я, ни член моей семьи, включая супруга или второго родителя, не находимся…
+Przebywam lub członek mojej rodziny, w tym współmałżonek lub drugi rodzic…|I or a member of my family, including my spouse or the other parent, am staying…|Ich oder ein Familienmitglied, auch mein Ehepartner oder der andere Elternteil, halte mich auf…|Я або член моєї сім’ї, зокрема чоловік/дружина чи другий із батьків, перебуваємо…|Я или член моей семьи, включая супруга или второго родителя, находимся…
+Proszę o wpłatę jednorazowego świadczenia na następujący nr rachunku…|Please pay the one-off benefit into the following account…|Bitte die einmalige Leistung auf folgendes Konto überweisen…|Прошу перерахувати одноразову допомогу на такий рахунок…|Прошу перечислить единовременную выплату на следующий счёт…
+W banku/spółdzielczej kasie oszczędnościowo-kredytowej|At a bank/credit union|Bei einer Bank/Genossenschaftskasse|У банку/кредитній спілці|В банке/кредитном союзе
+Zaświadczenie potwierdzające ciężkie i nieodwracalne upośledzenie albo…|Certificate confirming a severe and irreversible impairment or…|Bescheinigung über eine schwere und unheilbare Beeinträchtigung oder…|Довідка, що підтверджує важке й незворотне ураження або…|Справка, подтверждающая тяжёлое и необратимое поражение или…
+Zaświadczenie lekarskie/zaświadczenie wystawione przez położną potwierdzające…|Certificate from a doctor/midwife confirming…|Bescheinigung vom Arzt/von der Hebamme über…|Довідка лікаря/акушерки, що підтверджує…|Справка врача/акушерки, подтверждающая…
+Niezdolność do pracy w okresie|Inability to work in the period|Arbeitsunfähigkeit im Zeitraum|Непрацездатність у період|Нетрудоспособность в период
+Wybierz, czego dotyczy zaświadczenie niezdolność do pracy w okresie|Choose what the certificate is about: inability to work in the period|Wähle, worum es in der Bescheinigung geht: Arbeitsunfähigkeit im Zeitraum|Виберіть, чого стосується довідка: непрацездатність у період|Выберите, о чём справка: нетрудоспособность в период
+Osoba ubezpieczona w ostatnim dniu zatrudnienia, tj|The insured person on the last day of employment, i.e|Die versicherte Person am letzten Tag der Beschäftigung, d. h|Застрахована особа в останній день роботи, тобто|Застрахованный в последний день работы, то есть
+Podaj datę od–do osoba ubezpieczona w ostatnim dniu zatrudnienia, tj|Give the date from–to, the insured person on the last day of employment, i.e|Gib das Datum von–bis an, die versicherte Person am letzten Tag der Beschäftigung, d. h|Вкажіть дату від–до, застрахована особа в останній день роботи, тобто|Укажите дату с–по, застрахованный в последний день работы, то есть
+Data przewidywanego porodu osoby ubezpieczonej przypada w dniu|The insured person's expected date of birth of the child is|Der voraussichtliche Entbindungstermin der versicherten Person ist am|Очікувана дата пологів застрахованої особи припадає на|Предполагаемая дата родов застрахованной приходится на
+Podaj datę od–do osoba ubezpieczona w ostatnim dniu zatrudnienia, tj.: była w…|Give the date from–to, the insured person on the last day of employment, i.e.: was in…|Gib das Datum von–bis an, die versicherte Person am letzten Tag der Beschäftigung, d. h.: war in…|Вкажіть дату від–до, застрахована особа в останній день роботи, тобто: була в…|Укажите дату с–по, застрахованный в последний день работы, то есть: был в…
+Umowa spółki: Opłaty i koszty związane z zawarciem umowy spółki lub jej zmiany – na podstawie art. # ust. # ustawy|Partnership agreement: Fees and costs of signing or changing the agreement – under art. # par. # of the act|Gesellschaftsvertrag: Gebühren und Kosten für Abschluss oder Änderung des Vertrags – nach Art. # Abs. # des Gesetzes|Договір товариства: Оплати й витрати, пов’язані з укладенням договору або його зміною – на підставі ст. # ч. # закону|Договор общества: Платежи и расходы, связанные с заключением договора или его изменением – на основании ст. # ч. # закона
+(imię i nazwisko lub nazwa właściciela)#)|(first and last name or company name of the owner)#)|(Vor- und Nachname oder Name des Eigentümers)#)|(ім’я та прізвище або назва власника)#)|(имя и фамилия или название владельца)#)
+(miejscowość, data) (imię i nazwisko lub nazwa właściciela)#)|(town, date) (first and last name or company name of the owner)#)|(Ort, Datum) (Vor- und Nachname oder Name des Eigentümers)#)|(населений пункт, дата) (ім’я та прізвище або назва власника)#)|(населённый пункт, дата) (имя и фамилия или название владельца)#)
+(adres właściciela)#)|(owner's address)#)|(Adresse des Eigentümers)#)|(адреса власника)#)|(адрес владельца)#)
+(adres właściciela)#) (nazwa organu rejestrującego)|(owner's address)#) (name of the registration authority)|(Adresse des Eigentümers)#) (Name der Zulassungsstelle)|(адреса власника)#) (назва органу реєстрації)|(адрес владельца)#) (название органа регистрации)
+Wtórnika dowodu rejestracyjnego|A duplicate registration certificate|Zweitschrift der Zulassungsbescheinigung|Дубліката техпаспорта|Дубликата свидетельства о регистрации
+Wtórnika pozwolenia czasowego|A duplicate temporary permit|Zweitschrift der vorläufigen Zulassung|Дубліката тимчасового дозволу|Дубликата временного разрешения
+Nowego dowodu rejestracyjnego|A new registration certificate|Neue Zulassungsbescheinigung|Нового техпаспорта|Нового свидетельства о регистрации
+Wtórnika tablic (tablicy) rejestracyjnych|A duplicate number plate or plates|Zweitschrift des Kennzeichens oder der Kennzeichen|Дубліката номерного знака (знаків)|Дубликата номерного знака (знаков)
+Zalegalizowanych tablic (tablicy) rejestracyjnych z nowym numerem…|Certified number plates (plate) with a new number…|Amtliche Kennzeichen mit neuer Nummer…|Легалізованих номерних знаків (знака) з новим номером…|Легализованных номерных знаков (знака) с новым номером…
+Numer VIN/nr nadwozia, podwozia lub ramy|VIN/body, chassis or frame number|FIN/Nummer der Karosserie, des Fahrgestells oder Rahmens|Номер VIN/№ кузова, шасі або рами|Номер VIN/№ кузова, шасси или рамы
+Z powodu|Because of|Wegen|Через|По причине
+Pozwolenia czasowego na okres konieczny do wydania wtórnika dowodu…|A temporary permit for the time needed to issue a duplicate registration certificate…|Vorläufige Zulassung für die Zeit bis zur Ausstellung der Zweitschrift…|Тимчасового дозволу на час, потрібний для видачі дубліката техпаспорта…|Временного разрешения на время, нужное для выдачи дубликата свидетельства…
+Pozwolenia czasowego oraz tymczasowych tablic rejestracyjnych/tymczasowej…|A temporary permit and temporary number plates/a temporary…|Vorläufige Zulassung und vorläufige Kennzeichen/vorläufiges…|Тимчасового дозволу та тимчасових номерних знаків/тимчасового…|Временного разрешения и временных номерных знаков/временного…
+Do wniosku załączam następujące dokumenty|I attach the following documents to the application|Dem Antrag füge ich folgende Dokumente bei|До заяви додаю такі документи|К заявлению прилагаю следующие документы
+Zamieszkały(-ła) w|Living in|Wohnhaft in|Проживаю в|Проживаю в
+Oświadczam, że w dniu|I declare that on|Ich erkläre, dass am|Заявляю, що дня|Заявляю, что
+Marka pojazdu|Make of the vehicle|Marke des Fahrzeugs|Марка транспортного засобу|Марка транспортного средства
+Typ pojazdu|Type of the vehicle|Typ des Fahrzeugs|Тип транспортного засобу|Тип транспортного средства
+Model pojazdu|Model of the vehicle|Modell des Fahrzeugs|Модель транспортного засобу|Модель транспортного средства
+Numer VIN albo numer nadwozia, podwozia lub ramy pojazdu|VIN or body, chassis or frame number of the vehicle|FIN oder Nummer der Karosserie, des Fahrgestells oder Rahmens|Номер VIN або номер кузова, шасі чи рами|Номер VIN или номер кузова, шасси либо рамы
+Inne dane identyfikujące pojazd|Other data that identify the vehicle|Andere Angaben, die das Fahrzeug kennzeichnen|Інші дані, що ідентифікують транспортний засіб|Другие данные, идентифицирующие транспортное средство
+Miejsce złożenia oświadczenia|Place where the declaration was made|Ort der Abgabe der Erklärung|Місце подання заяви|Место подачи заявления
+Jestem świadomy(-ma) odpowiedzialności karnej za złożenie fałszywego…|I am aware of criminal liability for making a false…|Mir ist die Strafbarkeit einer falschen Erklärung bekannt…|Мені відомо про кримінальну відповідальність за подання неправдивої…|Мне известно об уголовной ответственности за подачу ложного…
+Firma, instytucja lub organ|Company, institution or authority|Firma, Einrichtung oder Behörde|Фірма, установа або орган|Фирма, учреждение или орган
+Numer identyfikacyjny|Identification number|Identifikationsnummer|Ідентифікаційний номер|Идентификационный номер
+Jestem właścicielem lub użytkownikiem pojazdu|I own or use the vehicle|Ich bin Halter oder Nutzer des Fahrzeugs|Я власник або користувач транспортного засобу|Я владелец или пользователь транспортного средства
+Wnioskuję w imieniu organu lub instytucji|I apply on behalf of an authority or institution|Ich stelle den Antrag im Namen einer Behörde oder Einrichtung|Подаю заяву від імені органу або установи|Подаю заявление от имени органа или учреждения
+Sygnatura postępowania|Case reference number|Aktenzeichen des Verfahrens|Номер провадження|Номер производства
+Mam udokumentowany interes prawny|I have a documented legal interest|Ich habe ein nachgewiesenes rechtliches Interesse|Маю документально підтверджений правовий інтерес|Имею документально подтверждённый правовой интерес
+Dane do celów komercyjnych lub statystycznych|Data for commercial or statistical purposes|Daten für kommerzielle oder statistische Zwecke|Дані для комерційних або статистичних цілей|Данные для коммерческих или статистических целей
+Cel udostępnienia danych|Purpose of sharing the data|Zweck der Datenauskunft|Мета надання даних|Цель предоставления данных
+Kogo lub czego szukasz|Whom or what you are looking for|Wen oder was du suchst|Кого або що шукаєте|Кого или что ищете
+Liczba osi|Number of axles|Anzahl der Achsen|Кількість осей|Количество осей
+Rodzaj pojazdu|Type of vehicle|Fahrzeugart|Вид транспортного засобу|Вид транспортного средства
+Liczba miejsc|Number of seats|Anzahl der Plätze|Кількість місць|Количество мест
+Marka, typ i model|Make, type and model|Marke, Typ und Modell|Марка, тип і модель|Марка, тип и модель
+Kto wydał dowód rejestracyjny|Who issued the registration certificate|Wer die Zulassungsbescheinigung ausgestellt hat|Хто видав техпаспорт|Кто выдал свидетельство о регистрации
+Numer VIN lub nadwozia|VIN or body number|FIN oder Karosserienummer|Номер VIN або кузова|Номер VIN или кузова
+Seria i numer dowodu rejestracyjnego|Series and number of the registration certificate|Serie und Nummer der Zulassungsbescheinigung|Серія й номер техпаспорта|Серия и номер свидетельства о регистрации
+Data pierwszej rejestracji w kraju|Date of first registration in Poland|Datum der ersten Zulassung in Polen|Дата першої реєстрації в країні|Дата первой регистрации в стране
+Data pierwszej rejestracji za granicą|Date of first registration abroad|Datum der ersten Zulassung im Ausland|Дата першої реєстрації за кордоном|Дата первой регистрации за границей
+Seria i numer karty pojazdu|Series and number of the vehicle card|Serie und Nummer der Fahrzeugkarte|Серія й номер картки транспортного засобу|Серия и номер карты транспортного средства
+Pojemność i moc silnika|Engine capacity and power|Hubraum und Leistung des Motors|Об’єм і потужність двигуна|Объём и мощность двигателя
+Dane właściciela i użytkownika|Details of the owner and user|Angaben zu Halter und Nutzer|Дані власника й користувача|Данные владельца и пользователя
+Dopuszczalna masa całkowita|Maximum permitted weight|Zulässiges Gesamtgewicht|Допустима повна маса|Разрешённая полная масса
+Inne dane|Other data|Andere Angaben|Інші дані|Другие данные
+Inne dane: jakie|Other data: which|Andere Angaben: welche|Інші дані: які|Другие данные: какие
+Dowód opłaty|Proof of payment|Zahlungsnachweis|Підтвердження оплати|Подтверждение оплаты
+Dokumenty o interesie prawnym|Documents on the legal interest|Unterlagen zum rechtlichen Interesse|Документи про правовий інтерес|Документы о правовом интересе
+Inne dokumenty: jakie|Other documents: which|Andere Dokumente: welche|Інші документи: які|Другие документы: какие
+Data: dzień|Date: day|Datum: Tag|Дата: день|Дата: день
+Data: miesiąc|Date: month|Datum: Monat|Дата: місяць|Дата: месяц
+Sąd, do którego składasz wniosek|The court you file the application with|Das Gericht, bei dem du den Antrag stellst|Суд, до якого подаєте заяву|Суд, в который подаёте заявление
+Data wpływu|Date of receipt|Eingangsdatum|Дата надходження|Дата поступления
+Numer pozycji rejestru|Register entry number|Nummer des Registereintrags|Номер позиції реєстру|Номер позиции реестра
+Nazwa przedmiotu zastawu|Name of the pledged item|Name des Pfandgegenstands|Назва предмета застави|Название предмета залога
+Numer pozycji Katalogu|Catalogue item number|Nummer der Katalogposition|Номер позиції Каталогу|Номер позиции Каталога
+Kwota wierzytelności zabezpieczona zastawem|Amount of the claim secured by the pledge|Höhe der durch das Pfand gesicherten Forderung|Сума вимоги, забезпеченої заставою|Сумма требования, обеспеченного залогом
+Najwyższa suma zabezpieczenia|Highest amount of security|Höchstbetrag der Sicherung|Найвища сума забезпечення|Наивысшая сумма обеспечения
+Kwota zabezpieczenia|Amount of security|Sicherungsbetrag|Сума забезпечення|Сумма обеспечения
+Imię i nazwisko lub nazwa właściciela)|First and last name or company name of the owner)|Vor- und Nachname oder Name des Eigentümers)|Ім’я та прізвище або назва власника)|Имя и фамилия или название владельца)
+Adres pobytu właściciela na terytorium Rzeczypospolitej (adres pobytu…|Address of the owner's stay in the Republic of Poland (address of…|Aufenthaltsadresse des Eigentümers in der Republik Polen (Adresse…|Адреса перебування власника на території Польщі (адреса…|Адрес пребывания владельца на территории Польши (адрес…
+Zaznacz właściwe|Tick the right one|Zutreffendes ankreuzen|Позначте потрібне|Отметьте нужное
+Rejestrację/registration|Registration|Zulassung|Реєстрацію|Регистрацию
+Czasową rejestrację/temporary registration|Temporary registration|Vorläufige Zulassung|Тимчасову реєстрацію|Временную регистрацию
+Wyrejestrowanie/deregistration vehicle|Deregistration of the vehicle|Abmeldung des Fahrzeugs|Зняття з обліку|Снятие с учёта
+Marka, typ, model/make, type, model|Make, type, model|Marke, Typ, Modell|Марка, тип, модель|Марка, тип, модель
+Sprowadzonego z państwa członkowskiego UE dnia|Brought from an EU member state on|Eingeführt aus einem EU-Mitgliedstaat am|Ввезеного з держави-члена ЄС дня|Ввезённого из государства-члена ЕС
+Sprowadzenia pojazdu jest dzień po # grudnia # r.)|the vehicle was brought in after # December #)|Einfuhr des Fahrzeugs nach dem #. Dezember #)|ввезення транспортного засобу після # грудня #)|ввоз транспортного средства после # декабря #)
+Dowód rejestracyjny/registration certificate|Registration certificate|Zulassungsbescheinigung|Техпаспорт|Свидетельство о регистрации
+Wnoszę o wydanie indywidualnych tablic rejestracyjnych o następującym wyróżniku…|I apply for personalised number plates with the following text…|Ich beantrage ein Wunschkennzeichen mit folgendem Text…|Прошу видати індивідуальні номерні знаки з таким позначенням…|Прошу выдать индивидуальные номерные знаки со следующим обозначением…
+Wnoszę o zachowanie dotychczasowego numeru rejestracyjnego|I ask to keep the current registration number|Ich möchte das bisherige Kennzeichen behalten|Прошу зберегти теперішній реєстраційний номер|Прошу сохранить нынешний регистрационный номер
+Data dokonania czynności|Date of the transaction|Datum des Vorgangs|Дата здійснення дії|Дата совершения действия
+Urząd skarbowy, do którego jest adresowana deklaracja PCC-#|Tax office the PCC-# return is addressed to|Finanzamt, an das die PCC-# gerichtet ist|Податкова, якій адресовано декларацію PCC-#|Налоговая, которой адресована декларация PCC-#
+Cel złożenia informacji|Purpose of filing the information|Zweck der Abgabe der Angaben|Мета подання інформації|Цель подачи сведений
+korekta informacji|correction of the information|Korrektur der Angaben|виправлення інформації|исправление сведений
+Nazwa skrócona* / Imię ojca, imię matki|Short name* / Father's first name, mother's first name|Kurzname* / Vorname des Vaters, Vorname der Mutter|Скорочена назва* / Ім’я батька, ім’я матері|Краткое название* / Имя отца, имя матери
+Podpis podatnika wymienionego w części B|Signature of the taxpayer named in part B|Unterschrift des Steuerpflichtigen aus Teil B|Підпис платника, указаного в частині B|Подпись плательщика, указанного в части B
+Podpis osoby reprezentującej podatnika wymienionego w części B|Signature of the person representing the taxpayer named in part B|Unterschrift des Vertreters des Steuerpflichtigen aus Teil B|Підпис представника платника, указаного в частині B|Подпись представителя плательщика, указанного в части B
+Oświadczam: nie został orzeczony w stosunku do mnie – prawomocnym wyrokiem sądu – zakaz prowadzenia|I declare: no final court judgment has banned me from running|Ich erkläre: gegen mich wurde kein rechtskräftiges gerichtliches Verbot verhängt zur Führung|Заявляю: щодо мене суд не ухвалив остаточного вироку про заборону ведення|Заявляю: в отношении меня суд не вынес окончательного решения о запрете ведения
+Wnioskuję o własne dane|I ask for my own data|Ich beantrage meine eigenen Daten|Прошу власні дані|Прошу собственные данные
+Utrata i odnalezienie dokumentu|Loss and finding of the document|Verlust und Wiederauffinden des Dokuments|Втрата й віднайдення документа|Утрата и нахождение документа
+Zakaz prowadzenia pojazdów|Driving bans|Fahrverbote|Заборона керування|Запрет на управление
+Wykroczenia i punkty karne|Offences and penalty points|Verkehrsverstöße und Punkte|Порушення й штрафні бали|Нарушения и штрафные баллы
+Rodzaj i zakres uprawnienia|Type and scope of the licence|Art und Umfang der Berechtigung|Вид і обсяг права|Вид и объём права
+Data uzyskania i ważności uprawnienia|Date the licence was obtained and is valid until|Datum des Erwerbs und Gültigkeit der Berechtigung|Дата отримання й строк дії права|Дата получения и срок действия права
+Zaświadczenie ADR|ADR certificate|ADR-Bescheinigung|Свідоцтво ADR|Свидетельство ADR
+Numer dokumentu i kto go wydał|Document number and who issued it|Nummer des Dokuments und wer es ausgestellt hat|Номер документа й хто його видав|Номер документа и кто его выдал
+Świadectwo kwalifikacji zawodowej|Certificate of professional competence|Nachweis der beruflichen Qualifikation|Свідоцтво про професійну кваліфікацію|Свидетельство о профессиональной квалификации
+Zatrzymanie, zwrot lub cofnięcie uprawnienia|Seizure, return or withdrawal of the licence|Einziehung, Rückgabe oder Entzug der Berechtigung|Вилучення, повернення або позбавлення права|Изъятие, возврат или лишение права
+Imię i nazwisko/ nazwa firmy|First and last name/ company name|Vor- und Nachname/ Firmenname|Ім’я та прізвище/ назва фірми|Имя и фамилия/ название фирмы
+Uwagi np. inny adres do doręczenia|Remarks, e.g. another delivery address|Anmerkungen, z. B. andere Zustelladresse|Примітки, напр. інша адреса доставки|Примечания, напр. другой адрес доставки
+Z tytułu nabycia wewnątrzwspólnotowego samochodu osobowego niezarejestrowanego…|For the intra-Community purchase of a passenger car not registered…|Für den innergemeinschaftlichen Erwerb eines nicht zugelassenen Pkw…|За внутрішньосоюзне придбання легкового авто, не зареєстрованого…|За внутрисоюзное приобретение легкового автомобиля, не зарегистрированного…
+Dopuszczalnej masie całkowitej nieprzekraczającej # t (dot. samochodu…|Maximum permitted weight of no more than # t (for a car…|Zulässiges Gesamtgewicht von höchstens # t (bei einem Fahrzeug…|Допустимою повною масою до # т (стосується авто…|Разрешённой полной массой до # т (касается автомобиля…
+Zmieniających rodzaj tego pojazdu na samochód ciężarowy lub specjalny, o…|Changing the type of this vehicle to a lorry or special vehicle, of…|Änderung der Fahrzeugart in Lkw oder Sonderfahrzeug, mit…|Що змінюють вид цього транспортного засобу на вантажний або спеціальний, з…|Меняющих вид этого транспортного средства на грузовой или специальный, с…
+Numer VIN znaków lub niestandardowy nr VIN)|VIN number (or a non-standard VIN)|FIN (oder abweichende FIN)|Номер VIN (або нестандартний номер VIN)|Номер VIN (или нестандартный номер VIN)
+Pojemność silnika w cm|Engine capacity in cm|Hubraum in cm|Об’єм двигуна в см|Объём двигателя в см
+Moc silnika w KW|Engine power in kW|Motorleistung in kW|Потужність двигуна в кВт|Мощность двигателя в кВт
+# informacje od producenta|# information from the manufacturer|# Angaben des Herstellers|# інформація від виробника|# сведения от производителя
+# pełnomocnictwo i opłata skarbowa od pełnomocnictwa|# power of attorney and stamp duty on it|# Vollmacht und Stempelgebühr dafür|# довіреність і гербовий збір за неї|# доверенность и гербовый сбор за неё
+Data i podpis składającego|Date and signature of the person filing|Datum und Unterschrift des Einreichenden|Дата й підпис того, хто подає|Дата и подпись подающего
+Data i podpis składającego wniosek|Date and signature of the applicant|Datum und Unterschrift des Antragstellers|Дата й підпис заявника|Дата и подпись заявителя
+Nr telefonu adres e-mail|Phone no. e-mail address|Telefonnr. E-Mail-Adresse|№ телефону електронна адреса|№ телефона электронный адрес
+Naczelnik urzędu skarbowego, do którego adresowana jest informacja|Head of the tax office the information is addressed to|Leiter des Finanzamts, an den die Angaben gerichtet sind|Начальник податкової, якому адресовано інформацію|Начальник налоговой, которому адресованы сведения
+Nazwa pełna / Nazwisko, pierwsze imię, data urodzenia|Full name / Last name, first given name, date of birth|Voller Name / Nachname, erster Vorname, Geburtsdatum|Повна назва / Прізвище, перше ім’я, дата народження|Полное название / Фамилия, первое имя, дата рождения
+Nowy środek transportu|New means of transport|Neues Fahrzeug|Новий транспортний засіб|Новое транспортное средство
+Rodzaj środka transportu|Type of means of transport|Art des Fahrzeugs|Вид транспортного засобу|Вид транспортного средства
+pojazd lądowy |land vehicle|Landfahrzeug|наземний транспортний засіб|наземное транспортное средство
+jednostka pływająca |vessel|Wasserfahrzeug|плавзасіб|плавсредство
+statek powietrzny|aircraft|Luftfahrzeug|повітряне судно|воздушное судно
+Typ (dotyczy pojazdu lądowego)|Type (for a land vehicle)|Typ (bei Landfahrzeugen)|Тип (стосується наземного транспорту)|Тип (для наземного транспорта)
+Kolor|Colour|Farbe|Колір|Цвет
+Numer rejestracyjny / znak rozpoznawczy|Registration number / identification mark|Kennzeichen / Erkennungszeichen|Реєстраційний номер / розпізнавальний знак|Регистрационный номер / опознавательный знак
+Numer w poz. # dotyczy|The number in item # refers to|Die Nummer in Pos. # betrifft|Номер у поз. # стосується|Номер в поз. # относится к
+nadwozia |body|Karosserie|кузова|кузову
+podwozia |chassis|Fahrgestell|шасі|шасси
+ramy|frame|Rahmen|рами|раме
+Numer VIN / nadwozia / podwozia / ramy (dotyczy pojazdu lądowego)|VIN / body / chassis / frame number (for a land vehicle)|FIN / Nummer der Karosserie / des Fahrgestells / Rahmens (bei Landfahrzeugen)|Номер VIN / кузова / шасі / рами (для наземного транспорту)|Номер VIN / кузова / шасси / рамы (для наземного транспорта)
+Numer kadłuba (dotyczy jednostki pływającej)|Hull number (for a vessel)|Rumpfnummer (bei Wasserfahrzeugen)|Номер корпусу (для плавзасобу)|Номер корпуса (для плавсредства)
+Numer fabryczny (dotyczy statku powietrznego)|Serial number (for an aircraft)|Werknummer (bei Luftfahrzeugen)|Заводський номер (для повітряного судна)|Заводской номер (для воздушного судна)
+Data dopuszczenia do użytku|Date it was put into service|Datum der ersten Inbetriebnahme|Дата допуску до експлуатації|Дата допуска к эксплуатации
+Przebieg (km) / liczba godzin roboczych|Mileage (km) / number of working hours|Kilometerstand (km) / Betriebsstunden|Пробіг (км) / кількість годин роботи|Пробег (км) / количество часов работы
+Cena nabycia|Purchase price|Kaufpreis|Ціна придбання|Цена приобретения
+Data faktury / umowy stwierdzającej nabycie|Date of the invoice / contract that confirms the purchase|Datum der Rechnung / des Kaufvertrags|Дата фактури / договору, що підтверджує придбання|Дата фактуры / договора, подтверждающего приобретение
+Wniosek o zwrot akcyzy od samochodu osobowego|Application for a refund of excise duty on a passenger car|Antrag auf Erstattung der Verbrauchsteuer für einen Pkw|Заява про повернення акцизу за легкове авто|Заявление о возврате акциза за легковой автомобиль
+Identyfikator podatkowy NIP/numer PESEL wnioskodawcy|Applicant's NIP/PESEL number|NIP/PESEL-Nummer des Antragstellers|Номер NIP/PESEL заявника|Номер NIP/PESEL заявителя
+Ulica i numer domu|Street and house number|Straße und Hausnummer|Вулиця й номер будинку|Улица и номер дома
+Kod pocztowy, miejscowość i kraj|Postcode, town and country|Postleitzahl, Ort und Land|Індекс, населений пункт і країна|Индекс, населённый пункт и страна
+Całkowita kwota żądanego zwrotu (w pełnych złotych z pominięciem końcówek…|Total refund requested (in full złoty, without the grosz…|Gesamtbetrag der Erstattung (in vollen Złoty, ohne Groszy…|Загальна сума повернення (у повних злотих, без грошів…|Общая сумма возврата (в полных злотых, без грошей…
+Całkowita kwota żądanego zwrotu (w pełnych złotych z pominięciem końcó|Total refund requested (in full złoty, without the grosz|Gesamtbetrag der Erstattung (in vollen Złoty, ohne Groszy|Загальна сума повернення (у повних злотих, без грошів|Общая сумма возврата (в полных злотых, без грошей
+W kasie właściwego organu podatkowego|At the cash desk of the tax authority|An der Kasse der zuständigen Steuerbehörde|У касі відповідного податкового органу|В кассе соответствующего налогового органа
+Na rachunek bankowy/rachunek spółdzielczej kasy oszczędnościowo-kredytowej|To a bank account/credit union account|Auf ein Bankkonto/Konto einer Genossenschaftskasse|На банківський рахунок/рахунок кредитної спілки|На банковский счёт/счёт кредитного союза
+Nazwa i adres banku/spółdzielczej kasy oszczędnościowo-kredytowej|Name and address of the bank/credit union|Name und Adresse der Bank/Genossenschaftskasse|Назва й адреса банку/кредитної спілки|Название и адрес банка/кредитного союза
+VIN albo numer osobowego skarbowego nadwozia podwozia lub ramy samochodu…|VIN or body, chassis or frame number of the car…|FIN oder Nummer der Karosserie, des Fahrgestells oder Rahmens des Pkw…|VIN або номер кузова, шасі чи рами авто…|VIN или номер кузова, шасси либо рамы автомобиля…
+Nazwa, adres odbiorcy samochodu osobowego|Name and address of the person receiving the car|Name und Adresse des Empfängers des Pkw|Назва й адреса отримувача авто|Название и адрес получателя автомобиля
+Data i numer faktury|Date and number of the invoice|Datum und Nummer der Rechnung|Дата й номер фактури|Дата и номер фактуры
+Uwagi naczelnika urzędu skarbowego|Remarks of the head of the tax office|Anmerkungen des Leiters des Finanzamts|Примітки начальника податкової|Примечания начальника налоговой
+Marka, model i numer identyfikacyjny VIN albo numer nadwozia, podwozia|Make, model and VIN or body, chassis number|Marke, Modell und FIN oder Nummer der Karosserie, des Fahrgestells|Марка, модель і номер VIN або номер кузова, шасі|Марка, модель и номер VIN или номер кузова, шасси
+Razem – Uwagi naczelnika urzędu skarbowego|Total – Remarks of the head of the tax office|Summe – Anmerkungen des Leiters des Finanzamts|Разом – Примітки начальника податкової|Итого – Примечания начальника налоговой
+Rodzaj inwestycji|Type of investment|Art der Investition|Вид інвестиції|Вид инвестиции
+Zaznacz, na co poszedł kredyt|Tick what the loan was spent on|Kreuze an, wofür der Kredit verwendet wurde|Позначте, на що пішов кредит|Отметьте, на что пошёл кредит
+budowa budynku mieszkalnego albo|building a residential building or|Bau eines Wohngebäudes oder|будівництво житлового будинку або|строительство жилого здания или
+wniesienie wkładu budowlanego lub mieszkaniowego do spółdzielni mieszkaniowej na nabycie prawa do nowo budowanego budynk|paying a building or housing contribution to a housing cooperative for a right to a newly built|Einzahlung eines Bau- oder Wohnbeitrags in eine Wohnungsgenossenschaft für ein Recht an einem neu gebauten|внесення будівельного або житлового внеску до житлового кооперативу за право на новобудову|внесение строительного или жилищного взноса в жилищный кооператив за право на новостройку
+zakup nowo wybudowanego budynku mieszkalnego lub lokalu mieszkalnego w takim budynku od gminy albo od osoby, która wybud|buying a newly built residential building or a flat in it from the municipality or from the person who built|Kauf eines neu gebauten Wohngebäudes oder einer Wohnung darin von der Gemeinde oder vom Erbauer|купівля нового житлового будинку або квартири в ньому в гміни чи в особи, яка збудувала|покупка нового жилого здания или квартиры в нём у гмины либо у того, кто построил
+nadbudowa lub rozbudowa budynku na cele mieszkalne, lub przebudowa (przystosowanie) budynku niemieszkalnego, jego części|adding a storey or extending a building for housing, or converting a non-residential building or its part|Aufstockung oder Erweiterung eines Gebäudes zu Wohnzwecken oder Umbau eines Nichtwohngebäudes, eines Teils davon|надбудова чи розбудова будинку для житла або перебудова нежитлового будинку, його частини|надстройка или расширение здания для жилья либо перестройка нежилого здания, его части
+Łączne wydatki na inwestycję|Total spending on the investment|Gesamtausgaben für die Investition|Загальні витрати на інвестицію|Общие расходы на инвестицию
+Wszystko, co wydaliście do końca inwestycji|Everything you spent until the investment was finished|Alles, was ihr bis zum Ende der Investition ausgegeben habt|Усе, що ви витратили до завершення інвестиції|Всё, что вы потратили до конца инвестиции
+W tym na faktury od podatników VAT|Of which on invoices from VAT payers|Davon auf Rechnungen von Umsatzsteuerpflichtigen|Зокрема за фактурами від платників VAT|В том числе по фактурам от плательщиков VAT
+Część wydatków, na którą masz faktury|The part of the spending you have invoices for|Der Teil der Ausgaben, für den du Rechnungen hast|Частина витрат, на яку маєте фактури|Часть расходов, на которую у вас есть фактуры
+Rok rozpoczęcia inwestycji|Year the investment started|Jahr des Beginns der Investition|Рік початку інвестиції|Год начала инвестиции
+Rok zakończenia inwestycji|Year the investment ended|Jahr des Abschlusses der Investition|Рік завершення інвестиції|Год окончания инвестиции
+Rok udzielenia kredytu mieszkaniowego|Year the housing loan was granted|Jahr der Gewährung des Wohnungskredits|Рік надання житлового кредиту|Год предоставления жилищного кредита
+Kwota udzielonego kredytu mieszkaniowego|Amount of the housing loan|Höhe des gewährten Wohnungskredits|Сума наданого житлового кредиту|Сумма предоставленного жилищного кредита
+Numer informacji|Number of the information|Nummer der Angaben|Номер інформації|Номер сведений
+Urząd skarbowy właściwy według miejsca zamieszkania w dniu składania informacji|Tax office for your home address on the day of filing|Finanzamt am Wohnort am Tag der Abgabe|Податкова за місцем проживання на день подання|Налоговая по месту жительства на день подачи
+Składasz|You file|Du reichst ein|Подаєте|Подаёте
+informację|information|Angaben|інформацію|сведения
+korektę informacji|a correction of the information|eine Korrektur der Angaben|виправлення інформації|исправление сведений
+Imię i nazwisko oraz podpis osoby uprawnionej do podpisania informacji w…|First and last name and signature of the person authorised to sign the information on…|Vor- und Nachname sowie Unterschrift der zur Unterzeichnung befugten Person im…|Ім’я, прізвище та підпис особи, уповноваженої підписати інформацію від…|Имя, фамилия и подпись лица, уполномоченного подписать сведения от…
+# dla pierwszej osoby, # dla drugiej i tak dalej|# for the first person, # for the second and so on|# für die erste Person, # für die zweite und so weiter|# для першої особи, # для другої і так далі|# для первого человека, # для второго и так далее
+Urząd skarbowy, do którego jest adresowane zeznanie SD-#|Tax office the SD-# return is addressed to|Finanzamt, an das die SD-# gerichtet ist|Податкова, якій адресовано декларацію SD-#|Налоговая, которой адресована декларация SD-#
+Nazwa pełna* /Nazwisko, pierwsze imię, data urodzenia, data śmierci spadkodawcy|Full name* /Last name, first given name, date of birth, date of death of the testator|Voller Name* /Nachname, erster Vorname, Geburtsdatum, Todesdatum des Erblassers|Повна назва* /Прізвище, перше ім’я, дата народження, дата смерті спадкодавця|Полное название* /Фамилия, первое имя, дата рождения, дата смерти наследодателя
+nabycie jednostek uczestnictwa na podstawie dyspozycji uczestnika funduszu inwestycyjnego otwartego albo specjalistyczne|acquiring units under the instruction of a participant in an open or specialist investment fund|Erwerb von Anteilen aufgrund der Verfügung des Anlegers eines offenen oder spezialisierten Investmentfonds|набуття паїв за розпорядженням учасника відкритого або спеціалізованого інвестфонду|приобретение паёв по распоряжению участника открытого или специализированного инвестфонда
+nieodpłatne nabycie własności rzeczy wspólnej (wspólnego prawa majątkowego) na dalszą współwłasność (zwiększenie udziału|free acquisition of a jointly owned item (joint property right) for further co-ownership (bigger share)|unentgeltlicher Erwerb einer gemeinsamen Sache (eines Rechts) zu weiterem Miteigentum (größerer Anteil)|безоплатне набуття спільної речі (спільного майнового права) у подальшу співвласність (збільшення частки)|безвозмездное приобретение общей вещи (общего имущественного права) в дальнейшую совместную собственность (увеличение доли)
+nieodpłatne nabycie własności części rzeczy wspólnej (wspólnego prawa majątkowego) #|free acquisition of a part of a jointly owned item (joint property right) #|unentgeltlicher Erwerb eines Teils einer gemeinsamen Sache (eines Rechts) #|безоплатне набуття частини спільної речі (спільного майнового права) #|безвозмездное приобретение части общей вещи (общего имущественного права) #
+Czysta wartość majątku|Net value of the property|Reinwert des Vermögens|Чиста вартість майна|Чистая стоимость имущества
+Przepisz kwotę z rubryki # zeznania SD-#|Copy the amount from field # of the SD-# return|Übernimm den Betrag aus Feld # der SD-#|Перепишіть суму з поля # декларації SD-#|Перепишите сумму из поля # декларации SD-#
+Co dostałeś wcześniej|What you received earlier|Was du früher bekommen hast|Що ви отримали раніше|Что вы получили раньше
+Gdzie znajduje się ta rzecz|Where the item is|Wo sich diese Sache befindet|Де ця річ розташована|Где находится эта вещь
+Wartość rynkowa rzeczy lub praw majątkowych w dniu powstania obowiązku|Market value of the items or property rights on the day the tax liability arose|Marktwert der Sachen oder Vermögensrechte am Tag der Entstehung der Steuerpflicht|Ринкова вартість речей або майнових прав на день виникнення обов’язку|Рыночная стоимость вещей или имущественных прав на день возникновения обязанности
+Kwota podatku przypadającego z tytułu tego nabycia w zł|Tax due on this acquisition in zł|Auf diesen Erwerb entfallende Steuer in zł|Сума податку з цього набуття в зл|Сумма налога с этого приобретения в зл
+Łączna wartość wcześniejszego majątku|Total value of the earlier property|Gesamtwert des früheren Vermögens|Загальна вартість попереднього майна|Общая стоимость прежнего имущества
+Suma wartości z tabeli wyżej|Sum of the values from the table above|Summe der Werte aus der Tabelle oben|Сума вартостей з таблиці вище|Сумма стоимостей из таблицы выше
+Łączny podatek od wcześniejszego majątku|Total tax on the earlier property|Gesamtsteuer auf das frühere Vermögen|Загальний податок з попереднього майна|Общий налог с прежнего имущества
+Suma podatku z tabeli wyżej|Sum of the tax from the table above|Summe der Steuer aus der Tabelle oben|Сума податку з таблиці вище|Сумма налога из таблицы выше
+Określenie tytułu nabycia|How it was acquired|Erwerbsgrund|Підстава набуття|Основание приобретения
+Oświadczenie o przyjęciu spadku #|Declaration of accepting the inheritance #|Erklärung über die Annahme der Erbschaft #|Заява про прийняття спадщини #|Заявление о принятии наследства #
+zarejestrowany akt poświadczenia dziedziczenia #|registered certificate of succession #|eingetragene Erbschaftsurkunde #|зареєстрований акт посвідчення спадкування #|зарегистрированный акт удостоверения наследования #
+europejskie poświadczenie spadkowe #|European certificate of succession #|Europäisches Nachlasszeugnis #|європейське свідоцтво про спадщину #|европейское свидетельство о наследстве #
+Określenie przedmiotu nabycia|What was acquired|Gegenstand des Erwerbs|Предмет набуття|Предмет приобретения
+przedsiębiorstwo|business|Unternehmen|підприємство|предприятие
+udział w przedsiębiorstwie|share in a business|Anteil am Unternehmen|частка в підприємстві|доля в предприятии
+Wielkość nabytego udziału w przedsiębiorstwie (wypełnić, jeżeli w poz. #…|Size of the share acquired in the business (fill in if in item #…|Größe des erworbenen Unternehmensanteils (ausfüllen, wenn in Pos. #…|Розмір набутої частки в підприємстві (заповнити, якщо в поз. #…|Размер приобретённой доли в предприятии (заполнить, если в поз. #…
+Spółdzielcze własnościowe prawo do lokalu o pow. użytk .…|Cooperative ownership right to a flat with a floor area of .…|Genossenschaftliches Eigentumsrecht an einer Wohnung mit Nutzfläche .…|Кооперативне право власності на житло корисною площею .…|Кооперативное право собственности на жильё полезной площадью .…
+Lokal mieszkalny stanowiący odrębną nieruchomość o pow. użytk .…|Flat that is a separate property with a floor area of .…|Wohnung als eigenständige Immobilie mit Nutzfläche .…|Квартира як окрема нерухомість корисною площею .…|Квартира как отдельная недвижимость полезной площадью .…
+Nieruchomość niezabudowana o powierzchni gruntu m² ;…|Undeveloped property with a land area of m² ;…|Unbebautes Grundstück mit einer Fläche von m² ;…|Незабудована нерухомість площею ґрунту м² ;…|Незастроенная недвижимость площадью земли м² ;…
+Nieruchomość o powierzchni gruntu m² ; nr Kw .…|Property with a land area of m² ; land register no. .…|Immobilie mit einer Grundfläche von m² ; Grundbuch Nr. .…|Нерухомість площею ґрунту м² ; № земельної книги .…|Недвижимость площадью земли м² ; № земельной книги .…
+(w tym wartość budynku – udziału)|(including the value of the building – share)|(darunter Wert des Gebäudes – Anteils)|(зокрема вартість будівлі – частки)|(в том числе стоимость здания – доли)
+Samochód ciężarowy, marka .…|Lorry, make .…|Lkw, Marke .…|Вантажне авто, марка .…|Грузовой автомобиль, марка .…
+Samochód osobowy, marka .…|Passenger car, make .…|Pkw, Marke .…|Легкове авто, марка .…|Легковой автомобиль, марка .…
+Środki pieniężne na rachunku zmarłego przedsiębiorcy|Money in the deceased entrepreneur's account|Geld auf dem Konto des verstorbenen Unternehmers|Гроші на рахунку померлого підприємця|Деньги на счёте умершего предпринимателя
+Nazwa banku lub SKOK-u|Name of the bank or credit union (SKOK)|Name der Bank oder Genossenschaftskasse (SKOK)|Назва банку або кредитної спілки (SKOK)|Название банка или кредитного союза (SKOK)
+Wierzytelności przedsiębiorstwa|Claims of the business|Forderungen des Unternehmens|Вимоги підприємства|Требования предприятия
+Łączna wartość nabytych rzeczy lub praw majątkowych (w zł) wykazanych w…|Total value of the items or property rights acquired (in zł) shown in…|Gesamtwert der erworbenen Sachen oder Vermögensrechte (in zł) aus…|Загальна вартість набутих речей або майнових прав (у зл), показаних у…|Общая стоимость приобретённых вещей или имущественных прав (в зл), указанных в…
+Liczba dołączonych załączników SD-ZP/A|Number of SD-ZP/A attachments|Anzahl der beigefügten Anlagen SD-ZP/A|Кількість доданих додатків SD-ZP/A|Количество приложений SD-ZP/A
+Podaj okres (daty od-do)|Give the period (dates from-to)|Gib den Zeitraum an (Daten von-bis)|Вкажіть період (дати від-до)|Укажите период (даты с-по)
+Chorobowego|Sickness|Kranken|На випадок хвороби|На случай болезни
+Wypadkowego|Accident|Unfall|Від нещасних випадків|От несчастных случаев
+Wojskowej renty inwalidzkiej renty z tytułu niezdolności do służby|Military disability pension, pension for inability to serve|Militärinvalidenrente, Rente wegen Dienstunfähigkeit|Військової пенсії за інвалідністю, пенсії за непридатністю до служби|Военной пенсии по инвалидности, пенсии по негодности к службе
+Podaj, przez kogo zostało ustalone prawo do świadczenia oraz od kiedy zostało…|Say who set the right to the benefit and since when it…|Gib an, wer den Anspruch festgestellt hat und seit wann er…|Вкажіть, хто встановив право на виплату і з якого часу її…|Укажите, кто установил право на выплату и с какого времени она…
+Podaj, przez kogo oraz od kiedy została przyznana (dd/mm/rrrr)|Say who granted it and since when (dd/mm/yyyy)|Gib an, wer sie bewilligt hat und seit wann (TT/MM/JJJJ)|Вкажіть, хто її призначив і з якого часу (дд/мм/рррр)|Укажите, кто её назначил и с какого времени (дд/мм/гггг)
+Rodzicielskie świadczenie uzupełniające nauczycielskie świadczenie kompensacyjne|Parental supplementary benefit, teachers' compensation benefit|Ergänzende Elternleistung, Ausgleichsleistung für Lehrer|Батьківська додаткова виплата, компенсаційна виплата вчителям|Родительское дополнительное пособие, компенсационное пособие учителям
+Podaj, gdzie złożyłeś wniosek oraz datę złożenia wniosku (dd/mm/rrrr)|Say where you filed the application and when (dd/mm/yyyy)|Gib an, wo und wann du den Antrag gestellt hast (TT/MM/JJJJ)|Вкажіть, де ви подали заяву й дату подання (дд/мм/рррр)|Укажите, где вы подали заявление и дату подачи (дд/мм/гггг)
+Nauczycielskiego świadczenia kompensacyjnego rodzicielskiego świadczenia uzupełniającego|Teachers' compensation benefit, parental supplementary benefit|Ausgleichsleistung für Lehrer, ergänzende Elternleistung|Компенсаційної виплати вчителям, батьківської додаткової виплати|Компенсационного пособия учителям, родительского дополнительного пособия
+Gospodarstwo rolne|Farm|Landwirtschaftlicher Betrieb|Сільське господарство|Сельское хозяйство
+Podaj o jakiej powierzchni (ha przeliczeniowych)|Say what area (conversion hectares)|Gib die Fläche an (Umrechnungshektar)|Вкажіть площу (умовні гектари)|Укажите площадь (условные гектары)
+Dział specjalny|Special section of agriculture|Sonderzweig der Landwirtschaft|Спеціальний розділ|Специальный раздел
+Czy podlegasz ubezpieczeniu społecznemu rolników|Are you covered by farmers' social insurance|Unterliegst du der Sozialversicherung der Landwirte|Чи підлягаєте ви соціальному страхуванню фермерів|Подлежите ли вы социальному страхованию фермеров
+Obowiązkowo|Compulsorily|Pflichtversichert|Обов’язково|Обязательно
+Dobrowolnie|Voluntarily|Freiwillig|Добровільно|Добровольно
+Czy podlegasz ubezpieczeniu społecznemu rolników, jako domownik rolnika|Are you covered by farmers' social insurance as a member of the farmer's household|Unterliegst du der Sozialversicherung der Landwirte als Haushaltsangehöriger|Чи підлягаєте ви соціальному страхуванню фермерів як член домогосподарства фермера|Подлежите ли вы социальному страхованию фермеров как член домохозяйства фермера
+Czy prowadzisz działalność pozarolniczą lub współpracujesz z osobą prowadzącą…|Do you run a non-farm business or work with a person who runs…|Führst du ein nicht landwirtschaftliches Gewerbe oder arbeitest du mit einer Person zusammen…|Чи ведете ви несільськогосподарську діяльність або співпрацюєте з особою, яка веде…|Ведёте ли вы несельскохозяйственную деятельность или сотрудничаете с тем, кто ведёт…
+Czy masz zawartą umowę o pracę|Do you have an employment contract|Hast du einen Arbeitsvertrag|Чи маєте ви трудовий договір|Есть ли у вас трудовой договор
+Czy prowadzisz działalność pozarolniczą TAK NIE lub współpracujesz z osobą…|Do you run a non-farm business YES NO or work with a person…|Führst du ein nicht landwirtschaftliches Gewerbe JA NEIN oder arbeitest du mit einer Person…|Чи ведете ви несільськогосподарську діяльність ТАК НІ або співпрацюєте з особою…|Ведёте ли вы несельскохозяйственную деятельность ДА НЕТ или сотрудничаете с человеком…
+Pracodawcy podczas zatrudnienia u innego pracodawcy|for the employer while employed by another employer|für den Arbeitgeber während der Beschäftigung bei einem anderen Arbeitgeber|роботодавця під час роботи в іншого роботодавця|работодателя во время работы у другого работодателя
+Czy masz zawartą umowę zlecenia|Do you have a contract of mandate (umowa zlecenie)|Hast du einen Auftragsvertrag (umowa zlecenie)|Чи маєте ви договір доручення (umowa zlecenie)|Есть ли у вас договор поручения (umowa zlecenie)
+Czy wykonujesz działalność zarobkową inną niż wymienioną w ppkt. #–#|Do you do paid work other than listed in points #–#|Übst du eine andere Erwerbstätigkeit aus als in Punkt #–# genannt|Чи виконуєте ви оплачувану роботу, іншу ніж указана в п. #–#|Выполняете ли вы оплачиваемую работу, кроме указанной в п. #–#
+Podaj rodzaj działalności|Give the type of activity|Gib die Art der Tätigkeit an|Вкажіть вид діяльності|Укажите вид деятельности
+Stypendium|Scholarship|Stipendium|Стипендія|Стипендия
+Innego świadczenia pieniężnego z tytułu pozostawania bez pracy|Another cash benefit for being out of work|Einer anderen Geldleistung wegen Arbeitslosigkeit|Іншої грошової виплати у зв’язку з відсутністю роботи|Другой денежной выплаты в связи с отсутствием работы
+Rachunek bankowy pracownika|Employee's bank account|Bankkonto des Arbeitnehmers|Банківський рахунок працівника|Банковский счёт работника
+Zasiłek macierzyński|Maternity benefit|Mutterschaftsgeld|Допомога по материнству|Пособие по материнству
+Jest zatrudniony|Is employed|Ist beschäftigt|Працює|Работает
+Podaj datę, od kiedy jest zatrudniony lub okres zatrudnienia od–do w wymiarze…|Give the date since when the person is employed or the employment period from–to with working time of…|Gib an, seit wann die Person beschäftigt ist, oder den Zeitraum von–bis mit dem Umfang…|Вкажіть, відколи працює, або період роботи від–до з обсягом…|Укажите, с какого времени работает, или период работы с–по с объёмом…
+Podaj datę, od kiedy jest zatrudniony lub okres zatrudnienia od–do|Give the date since when the person is employed or the employment period from–to|Gib an, seit wann die Person beschäftigt ist, oder den Zeitraum von–bis|Вкажіть, відколи працює, або період роботи від–до|Укажите, с какого времени работает, или период работы с–по
+Choroby zawodowej wypadku przy pracy wypadku w drodze do pracy lub z pracy|Occupational disease, accident at work, accident on the way to or from work|Berufskrankheit, Arbeitsunfall, Unfall auf dem Weg zur oder von der Arbeit|Професійної хвороби, нещасного випадку на роботі, випадку дорогою на роботу або з роботи|Профессиональной болезни, несчастного случая на работе, случая по пути на работу или с работы
+Korzysta z urlopu bezpłatnego|Is on unpaid leave|Ist in unbezahltem Urlaub|Перебуває в неоплачуваній відпустці|Находится в неоплачиваемом отпуске
+Przebywa w areszcie tymczasowym|Is in pre-trial detention|Ist in Untersuchungshaft|Перебуває під арештом|Находится под арестом
+Korzysta z urlopu opiekuńczego przysługującego z Kodeksu pracy|Is on carer's leave under the Labour Code|Ist in Pflegeurlaub nach dem Arbeitsgesetzbuch|Перебуває у відпустці по догляду за Кодексом праці|Находится в отпуске по уходу по Трудовому кодексу
+Korzysta z urlopu wychowawczego|Is on childcare leave|Ist in Erziehungsurlaub|Перебуває у відпустці для догляду за дитиною|Находится в отпуске по уходу за ребёнком
+Odbywa karę pozbawienia wolności|Is serving a prison sentence|Verbüßt eine Freiheitsstrafe|Відбуває покарання у вигляді позбавлення волі|Отбывает наказание в виде лишения свободы
+Ma usprawiedliwioną nieobecność w pracy, (śmierć o której pracodawcy) mowa w…|Has an excused absence from work (employer's death) under…|Fehlt entschuldigt (Tod des Arbeitgebers) nach…|Має поважну відсутність на роботі (смерть роботодавця) згідно з…|Имеет уважительное отсутствие на работе (смерть работодателя) согласно…
+(śmierć pracodawcy)|(employer's death)|(Tod des Arbeitgebers)|(смерть роботодавця)|(смерть работодателя)
+NIE ( wniosek dotyczy zasiłku macierzyńskiego|NO (the application is for maternity benefit|NEIN (der Antrag betrifft Mutterschaftsgeld|НІ (заява стосується допомоги по материнству|НЕТ (заявление касается пособия по материнству
+Podaj okres od–do, datę złożenia wniosku oraz stawkę procentową zasiłku…|Give the period from–to, the application date and the percentage rate of the benefit…|Gib den Zeitraum von–bis, das Antragsdatum und den Prozentsatz der Leistung an…|Вкажіть період від–до, дату подання заяви та відсоткову ставку допомоги…|Укажите период с–по, дату подачи заявления и процентную ставку пособия…
+Podaj dane dziecka/dzieci: imię i nazwisko, PESEL oraz datę i miejsce urodzenia|Give the child's/children's details: first and last name, PESEL, date and place of birth|Gib die Angaben zum Kind/zu den Kindern an: Vor- und Nachname, PESEL, Geburtsdatum und -ort|Вкажіть дані дитини/дітей: ім’я та прізвище, PESEL, дату й місце народження|Укажите данные ребёнка/детей: имя и фамилию, PESEL, дату и место рождения
+Podaj imię i nazwisko, PESEL albo serię i numer dokumentu stwierdzającego…|Give the first and last name, PESEL or series and number of the identity document…|Gib Vor- und Nachname, PESEL oder Serie und Nummer des Ausweisdokuments an…|Вкажіть ім’я та прізвище, PESEL або серію й номер документа, що посвідчує…|Укажите имя и фамилию, PESEL или серию и номер удостоверения…
+Podaj okres od–do oraz wymiar czasu pracy|Give the period from–to and the working time|Gib den Zeitraum von–bis und den Umfang der Arbeitszeit an|Вкажіть період від–до та обсяг робочого часу|Укажите период с–по и объём рабочего времени
+Czy wypłaciłeś wynagrodzenie za okresy orzeczonej niezdolności do pracy w danym roku…|Did you pay for periods of certified inability to work in the year…|Hast du für Zeiten bescheinigter Arbeitsunfähigkeit im Jahr Lohn gezahlt…|Чи виплатили ви зарплату за періоди встановленої непрацездатності в році…|Выплатили ли вы зарплату за периоды установленной нетрудоспособности в году…
+Podaj okresy od–do oraz kod literowy|Give the periods from–to and the letter code|Gib die Zeiträume von–bis und den Buchstabencode an|Вкажіть періоди від–до та літерний код|Укажите периоды с–по и буквенный код
+Podaj także okresy wynagrodzenia…|Give also the periods of pay…|Gib auch die Zeiten der Lohnzahlung an…|Вкажіть також періоди зарплати…|Укажите также периоды зарплаты…
+Podaj okresy wliczone do jednego okresu…|Give the periods counted into one period…|Gib die Zeiten an, die in einen Zeitraum zählen…|Вкажіть періоди, зараховані до одного періоду…|Укажите периоды, засчитанные в один период…
+Podaj okresy wliczone do jednego okresu zasiłkowego lub mające wpływ na okres|Give the periods counted into one benefit period or affecting the period|Gib die Zeiten an, die in einen Leistungszeitraum zählen oder ihn beeinflussen|Вкажіть періоди, зараховані до одного періоду виплати або такі, що впливають на період|Укажите периоды, засчитанные в один период выплаты или влияющие на период
+Do # ubezpieczonych|Up to # insured people|Bis zu # Versicherte|До # застрахованих|До # застрахованных
+Powyżej # ubezpieczonych|Over # insured people|Über # Versicherte|Понад # застрахованих|Более # застрахованных
+Przyczyna nieprzepracowania całego kwartału|Reason for not working the whole quarter|Grund, warum nicht das ganze Quartal gearbeitet wurde|Причина, чому не відпрацьовано весь квартал|Причина, почему не отработан весь квартал
+Przyczyna nieprzepracowania całego roku|Reason for not working the whole year|Grund, warum nicht das ganze Jahr gearbeitet wurde|Причина, чому не відпрацьовано весь рік|Причина, почему не отработан весь год
+Przyczyna nieprzepracowania danego okresu|Reason for not working the given period|Grund, warum der Zeitraum nicht gearbeitet wurde|Причина, чому не відпрацьовано цей період|Причина, почему не отработан этот период
+Pracownikowi składnik wynagrodzenia przyznany do określonego terminu|a pay component granted to the employee until a set date|dem Arbeitnehmer einen befristet gewährten Lohnbestandteil|працівникові складову зарплати, призначену до визначеної дати|работнику составляющую зарплаты, назначенную до определённой даты
+Podaj datę, do której zawarta jest umowa zlecenia (lub inna) – podaj datę, do…|Give the date until which the contract runs – give the date until…|Gib das Datum an, bis zu dem der Vertrag läuft – gib das Datum an, bis zu…|Вкажіть дату, до якої укладено договір – вкажіть дату, до…|Укажите дату, до которой заключён договор – укажите дату, до…
+Jeśli TAK, podaj datę, do której zawarta jest umowa zlecenia (lub inna) – podaj datę, do której składnik|If YES, give the date until which the contract runs – give the date until which the component|Wenn JA, gib das Datum an, bis zu dem der Vertrag läuft – gib das Datum an, bis zu dem der Bestandteil|Якщо ТАК, вкажіть дату, до якої укладено договір – вкажіть дату, до якої складова|Если ДА, укажите дату, до которой заключён договор – укажите дату, до которой составляющая
+Pierwszy wniosek o świadczenie|First application for the benefit|Erster Antrag auf die Leistung|Перша заява про виплату|Первое заявление о выплате
+Wniosek o zasiłek macierzyński złożył w dniu|Filed the application for maternity benefit on|Hat den Antrag auf Mutterschaftsgeld gestellt am|Заяву про допомогу по материнству подав дня|Заявление о пособии по материнству подал
+Jeśli wypłacałeś zasiłek macierzyński, podaj stawkę procentową wypłaconego…|If you paid maternity benefit, give the percentage rate paid…|Wenn du Mutterschaftsgeld gezahlt hast, gib den Prozentsatz an…|Якщо ви виплачували допомогу по материнству, вкажіть відсоткову ставку…|Если вы выплачивали пособие по материнству, укажите процентную ставку…
+W razie choroby i macierzyństwa (ubezpieczenie chorobowe)|In case of sickness and maternity (sickness insurance)|Bei Krankheit und Mutterschaft (Krankenversicherung)|На випадок хвороби та материнства (страхування на випадок хвороби)|На случай болезни и материнства (страхование на случай болезни)
+Z tytułu wypadków przy pracy i chorób zawodowych (ubezpieczenie wypadkowe)|For accidents at work and occupational diseases (accident insurance)|Bei Arbeitsunfällen und Berufskrankheiten (Unfallversicherung)|Від нещасних випадків на роботі та професійних хвороб (страхування від нещасних випадків)|От несчастных случаев на работе и профессиональных болезней (страхование от несчастных случаев)
+Jako członek rolniczej spółdzielni produkcyjnej lub spółdzielni kółek rolniczych|As a member of an agricultural production or farmers' circles cooperative|Als Mitglied einer landwirtschaftlichen Produktionsgenossenschaft oder Genossenschaft der Landwirtekreise|Як член сільськогосподарського виробничого кооперативу або кооперативу фермерських гуртків|Как член сельскохозяйственного производственного кооператива или кооператива крестьянских кружков
+Jako osoba wykonująca pracę na podstawie umowy agencyjnej lub umowy zlecenia…|As a person working under an agency contract or contract of mandate…|Als Person mit Agentur- oder Auftragsvertrag…|Як особа, що працює за агентським договором або договором доручення…|Как работающий по агентскому договору или договору поручения…
+Jako osoba wykonująca umowę o pracę nakładczą|As a person doing outwork (umowa o pracę nakładczą)|Als Heimarbeiter (umowa o pracę nakładczą)|Як особа, що виконує надомну роботу|Как надомный работник
+Jako osoba wykonująca odpłatnie pracę na podstawie skierowania do pracy w…|As a person doing paid work after being referred to work in…|Als Person, die aufgrund einer Zuweisung bezahlt arbeitet in…|Як особа, що виконує оплачувану роботу за направленням у…|Как выполняющий оплачиваемую работу по направлению в…
+Jako poseł lub senator pobierający uposażenie|As a member of parliament or senator receiving a salary|Als Abgeordneter oder Senator mit Bezügen|Як депутат або сенатор, що отримує утримання|Как депутат или сенатор, получающий содержание
+Jako osoba pobierająca stypendium sportowe|As a person receiving a sports scholarship|Als Bezieher eines Sportstipendiums|Як особа, що отримує спортивну стипендію|Как получающий спортивную стипендию
+Jako słuchacz Krajowej Szkoły Administracji Publicznej pobierający stypendium|As a student of the National School of Public Administration on a scholarship|Als Hörer der Staatlichen Verwaltungsschule mit Stipendium|Як слухач Національної школи державного управління, що отримує стипендію|Как слушатель Национальной школы государственного управления, получающий стипендию
+Jako osoba pobierająca stypendium w okresie odbywania szkolenia, stażu lub…|As a person receiving a scholarship during training, an internship or…|Als Person mit Stipendium während einer Schulung, eines Praktikums oder…|Як особа, що отримує стипендію під час навчання, стажування або…|Как получающий стипендию во время обучения, стажировки или…
+Jako osoba odbywająca służbę zastępczą|As a person doing alternative service|Als Ersatzdienstleistender|Як особа, що проходить альтернативну службу|Как проходящий альтернативную службу
+Jako osoba sprawująca opiekę nad dzieckiem na podstawie umowy uaktywniającej w…|As a person caring for a child under an activation contract in…|Als Person, die ein Kind mit Aktivierungsvertrag betreut in…|Як особа, що доглядає за дитиною за активаційним договором у…|Как ухаживающий за ребёнком по активационному договору в…
+Jako doktorant, który otrzymuje stypendium doktoranckie|As a doctoral student receiving a doctoral scholarship|Als Doktorand mit Promotionsstipendium|Як докторант, що отримує докторську стипендію|Как докторант, получающий докторскую стипендию
+Ubezpieczeniu chorobowemu podlega|Is covered by sickness insurance|Ist krankenversichert|Підлягає страхуванню на випадок хвороби|Подлежит страхованию на случай болезни
+Ubezpieczeniu wypadkowemu podlega|Is covered by accident insurance|Ist unfallversichert|Підлягає страхуванню від нещасних випадків|Подлежит страхованию от несчастных случаев
+Czy wypłaciłeś wynagrodzenie za okresy orzeczonej niezdolności do pracy w danym roku kalendarzowym na podstawie art. # Kodeksu pracy (dotyczy osoby wykonującej pracę nakładczą oraz osoby odbywającej |Did you pay for periods of certified inability to work in the calendar year under art. # of the Labour Code (for outworkers and people doing|Hast du für Zeiten bescheinigter Arbeitsunfähigkeit im Kalenderjahr Lohn nach Art. # des Arbeitsgesetzbuchs gezahlt (betrifft Heimarbeiter und Personen im|Чи виплатили ви зарплату за періоди непрацездатності в календарному році на підставі ст. # Кодексу праці (стосується надомників та осіб, які проходять|Выплатили ли вы зарплату за периоды нетрудоспособности в календарном году на основании ст. # Трудового кодекса (касается надомников и проходящих
+Podaj także okresy wynagrodzenia wypłaconego w poprzednim roku wliczane do jednego|Give also the periods of pay in the previous year that count into one|Gib auch die Zeiten der Zahlung im Vorjahr an, die zu einem zählen|Вкажіть також періоди зарплати, виплаченої торік, що зараховуються до одного|Укажите также периоды зарплаты, выплаченной в прошлом году, которые входят в один
+Czy wypłaciłeś uposażenie / stypendium / inne świadczenie za okresy orzeczonej…|Did you pay a salary / scholarship / other benefit for periods of certified…|Hast du Bezüge / Stipendium / andere Leistung für Zeiten bescheinigter…|Чи виплатили ви утримання / стипендію / іншу виплату за періоди встановленої…|Выплатили ли вы содержание / стипендию / другую выплату за периоды установленной…
+Czy wypłaciłeś uposażenie / stypendium / inne świadczenie za okresy orzeczonej niezdolności do pracy (dotyczy tylko osób, o których mowa w pkt #–# sekcji Informacje o ubezpieczeniu)|Did you pay a salary / scholarship / other benefit for periods of certified inability to work (only for people from points #–# of the section Insurance information)|Hast du Bezüge / Stipendium / andere Leistung für Zeiten bescheinigter Arbeitsunfähigkeit gezahlt (nur für Personen aus Punkt #–# des Abschnitts Versicherungsangaben)|Чи виплатили ви утримання / стипендію / іншу виплату за періоди непрацездатності (лише для осіб із п. #–# розділу Інформація про страхування)|Выплатили ли вы содержание / стипендию / другую выплату за периоды нетрудоспособности (только для лиц из п. #–# раздела Сведения о страховании)
+Podaj okresy wliczone do jednego okresu zasiłkowego w danym roku kalendarzowym oraz|Give the periods counted into one benefit period in the calendar year and|Gib die Zeiten an, die im Kalenderjahr in einen Leistungszeitraum zählen, sowie|Вкажіть періоди, зараховані до одного періоду виплати в календарному році, а також|Укажите периоды, засчитанные в один период выплаты в календарном году, а также
+Rok Miesiąc był obowiązany Podstawa wymiaru składek przepracował|Year Month was obliged Contribution base worked|Jahr Monat musste Beitragsbemessungsgrundlage gearbeitet|Рік Місяць мав відпрацювати База внесків відпрацював|Год Месяц должен был База взносов отработал
+Rok Miesiąc był obowiązany Podstawa wymiaru składek przepracował przepracować|Year Month was obliged to work Contribution base worked|Jahr Monat musste arbeiten Beitragsbemessungsgrundlage gearbeitet|Рік Місяць мав відпрацювати База внесків відпрацював|Год Месяц должен был отработать База взносов отработал
+Podaj, jeśli jesteś płatnikiem składek NIP|Give your NIP if you are a contribution payer|Gib deine NIP an, wenn du Beitragszahler bist|Вкажіть NIP, якщо ви платник внесків|Укажите NIP, если вы плательщик взносов
+Podaj, jakiego rodzaju świadczenia dotyczy wniosek i za jaki okres, kto wypłaca…|Say what benefit the application is for and for which period, who pays…|Gib an, um welche Leistung und welchen Zeitraum es geht, wer zahlt…|Вкажіть, якої виплати й за який період стосується заява, хто виплачує…|Укажите, о какой выплате и за какой период заявление, кто выплачивает…
+Zasiłek macierzyński lub zasiłek w wysokości zasiłku macierzyńskiego|Maternity benefit or benefit equal to maternity benefit|Mutterschaftsgeld oder Leistung in Höhe des Mutterschaftsgelds|Допомога по материнству або допомога в її розмірі|Пособие по материнству или пособие в его размере
+Zmiany adresu zamieszkania|Change of home address|Änderung der Wohnadresse|Зміни адреси проживання|Изменения адреса проживания
+Zgłoszenia/ zmiany adresu do korespondencji|New/ changed mailing address|Meldung/ Änderung der Postanschrift|Повідомлення/ зміни адреси для листування|Сообщения/ изменения адреса для переписки
+Zmiany nazwiska/ imienia|Change of last name/ first name|Änderung des Nachnamens/ Vornamens|Зміни прізвища/ імені|Изменения фамилии/ имени
+Zgłoszenia/ zmiany numeru rachunku bankowego|New/ changed bank account number|Meldung/ Änderung der Kontonummer|Повідомлення/ зміни номера банківського рахунку|Сообщения/ изменения номера банковского счёта
+Dotychczasowe nazwisko|Previous last name|Bisheriger Nachname|Дотеперішнє прізвище|Прежняя фамилия
+Nazwisko po zmianie|Last name after the change|Nachname nach der Änderung|Прізвище після зміни|Фамилия после изменения
+Dotychczasowe imię|Previous first name|Bisheriger Vorname|Дотеперішнє ім’я|Прежнее имя
+Imię po zmianie|First name after the change|Vorname nach der Änderung|Ім’я після зміни|Имя после изменения
+Wypłatę świadczenia na rachunek bankowy|Payment of the benefit into a bank account|Auszahlung der Leistung auf ein Bankkonto|Виплату на банківський рахунок|Выплату на банковский счёт
+Zmianę numeru rachunku bankowego|Change of the bank account number|Änderung der Kontonummer|Зміну номера банківського рахунку|Изменение номера банковского счёта
+Międzynarodowy numer rachunku bankowego|International bank account number|Internationale Bankkontonummer|Міжнародний номер банківського рахунку|Международный номер банковского счёта
+#/# kwoty zmniejszającej podatek|#/# of the tax-reducing amount|#/# des Steuerfreibetrags|#/# суми, що зменшує податок|#/# суммы, уменьшающей налог
+Wycofuję oświadczenie o stosowaniu pomniejszenia zaliczki na podatek|I withdraw the declaration on reducing the tax advance|Ich widerrufe die Erklärung zur Minderung der Steuervorauszahlung|Відкликаю заяву про зменшення авансу з податку|Отзываю заявление об уменьшении аванса по налогу
+Wycofuję oświadczenie o stosowaniu pomniejszenia zaliczki na podatek za rok|I withdraw the declaration on reducing the tax advance for the year|Ich widerrufe die Erklärung zur Minderung der Steuervorauszahlung für das Jahr|Відкликаю заяву про зменшення авансу з податку за рік|Отзываю заявление об уменьшении аванса по налогу за год
+Wnoszę o niepobieranie zaliczek w roku|I ask that no tax advances be taken in the year|Ich beantrage, im Jahr keine Vorauszahlungen einzubehalten|Прошу не утримувати аванси в році|Прошу не удерживать авансы в году
+Wycofuję wniosek o niepobieranie zaliczek na podatek od dochodu do # # zł w…|I withdraw the request not to take tax advances on income up to # # zł in…|Ich widerrufe den Antrag, keine Vorauszahlungen auf Einkommen bis # # zł einzubehalten im…|Відкликаю заяву про неутримання авансів з доходу до # # зл у…|Отзываю заявление о неудержании авансов с дохода до # # зл в…
+Badaniom lekarskim dla kandydatów na dawców komórek, tkanek, narządów|Medical tests for candidates to donate cells, tissues or organs|Ärztlichen Untersuchungen für Spender von Zellen, Gewebe, Organen|Медичним обстеженням для кандидатів у донори клітин, тканин, органів|Медицинским обследованиям для кандидатов в доноры клеток, тканей, органов
+Zabiegowi pobrania komórek, tkanek, narządów|A procedure to collect cells, tissues or organs|Einem Eingriff zur Entnahme von Zellen, Gewebe, Organen|Процедурі забору клітин, тканин, органів|Процедуре забора клеток, тканей, органов
+Wpisz datę (dd/mm/rrrr) lub daty (dd/mm/rrrr–dd/mm/rrrr) oraz serię i numer…|Enter the date (dd/mm/yyyy) or dates (dd/mm/yyyy–dd/mm/yyyy) and the series and number…|Trage das Datum (TT/MM/JJJJ) oder die Daten (TT/MM/JJJJ–TT/MM/JJJJ) sowie Serie und Nummer ein…|Впишіть дату (дд/мм/рррр) або дати (дд/мм/рррр–дд/мм/рррр), а також серію й номер…|Впишите дату (дд/мм/гггг) или даты (дд/мм/гггг–дд/мм/гггг), а также серию и номер…
+Po zakończeniu pobierania uposażenia|After the salary ended|Nach Ende der Bezüge|Після закінчення отримання утримання|После окончания получения содержания
+W okresie pobierania uposażenia|While receiving the salary|Während des Bezugs der Bezüge|У період отримання утримання|В период получения содержания
+Nie mam ustalonego prawa do żadnego z ww. świadczeń ustalone prawo do…|I have no established right to any of these benefits, the right to…|Ich habe keinen festgestellten Anspruch auf eine dieser Leistungen, Anspruch auf…|Не маю встановленого права на жодну з цих виплат, право на…|У меня не установлено право ни на одну из этих выплат, право на…
+Mam ustalone prawo do zagranicznej emerytury lub zagranicznej renty z tytułu niezdolności…|I have an established right to a foreign old-age or work-incapacity pension…|Ich habe einen festgestellten Anspruch auf eine ausländische Alters- oder Erwerbsminderungsrente…|Маю встановлене право на закордонну пенсію за віком або за непрацездатністю…|У меня установлено право на зарубежную пенсию по возрасту или нетрудоспособности…
+Jeśli złożyłeś, podaj nazwę instytucji, w której go złożyłeś, oraz datę…|If you filed one, give the name of the institution and the date…|Falls du einen gestellt hast, gib die Stelle und das Datum an…|Якщо ви її подали, вкажіть назву установи та дату…|Если вы его подали, укажите название учреждения и дату…
+Nie złożyłem wniosku o żadne z ww. świadczeń|I have not applied for any of these benefits|Ich habe keine dieser Leistungen beantragt|Я не подавав/ла заяви на жодну з цих виплат|Я не подавал/а заявления ни на одну из этих выплат
+Rodzicielskiego świadczenia|Parental benefit|Elternleistung|Батьківської виплати|Родительского пособия
+Nie jestem uprawniony do żadnego z ww. świadczeń|I am not entitled to any of these benefits|Ich habe auf keine dieser Leistungen Anspruch|Не маю права на жодну з цих виплат|Не имею права ни на одну из этих выплат
+Prowadzę|I run|Ich führe|Веду|Веду
+Małżonek prowadzi|My spouse runs|Mein Ehepartner führt|Чоловік/дружина веде|Супруг ведёт
+Gospodarstwo rolne o powierzchni|A farm with an area of|Landwirtschaftlicher Betrieb mit einer Fläche von|Сільське господарство площею|Сельское хозяйство площадью
+TAK, obowiązkowo|YES, compulsorily|JA, Pflicht|ТАК, обов’язково|ДА, обязательно
+TAK, dobrowolnie|YES, voluntarily|JA, freiwillig|ТАК, добровільно|ДА, добровольно
+Prowadzę działalność pozarolniczą lub współpracuję z osobą prowadzącą działalność|I run a non-farm business or work with a person who runs one|Ich führe ein nicht landwirtschaftliches Gewerbe oder arbeite mit einer Person zusammen, die eines führt|Веду несільськогосподарську діяльність або співпрацюю з особою, яка її веде|Веду несельскохозяйственную деятельность или сотрудничаю с тем, кто её ведёт
+Jeśli TAK, wpisz od kiedy (dd/mm/rrrr)|If YES, enter since when (dd/mm/yyyy)|Wenn JA, trage ein seit wann (TT/MM/JJJJ)|Якщо ТАК, впишіть відколи (дд/мм/рррр)|Если ДА, впишите с какого времени (дд/мм/гггг)
+Mam zawartą umowę o pracę|I have an employment contract|Ich habe einen Arbeitsvertrag|Маю трудовий договір|У меня есть трудовой договор
+Podczas zatrudnienia u innego pracodawcy|While employed by another employer|Während der Beschäftigung bei einem anderen Arbeitgeber|Під час роботи в іншого роботодавця|Во время работы у другого работодателя
+Wpisz okres od–do (dd/mm/rrrr–dd/mm/rrrr)|Enter the period from–to (dd/mm/yyyy–dd/mm/yyyy)|Trage den Zeitraum von–bis ein (TT/MM/JJJJ–TT/MM/JJJJ)|Впишіть період від–до (дд/мм/рррр–дд/мм/рррр)|Впишите период с–по (дд/мм/гггг–дд/мм/гггг)
+Mam zawartą umowę zlecenia|I have a contract of mandate (umowa zlecenie)|Ich habe einen Auftragsvertrag (umowa zlecenie)|Маю договір доручення (umowa zlecenie)|У меня есть договор поручения (umowa zlecenie)
+Pobieram uposażenie|I receive a uniformed-service salary|Ich beziehe Dienstbezüge|Отримую грошове утримання|Получаю денежное довольствие
+Wykonuję działalność zarobkową inną niż wymienioną w ppkt. #–#|I do paid work other than listed in points #–#|Ich übe eine andere Erwerbstätigkeit aus als in Punkt #–# genannt|Виконую оплачувану роботу, іншу ніж указана в п. #–#|Выполняю оплачиваемую работу, кроме указанной в п. #–#
+Wpisz rodzaj działalności|Enter the type of activity|Trage die Art der Tätigkeit ein|Впишіть вид діяльності|Впишите вид деятельности
+Dodatku aktywizacyjnego|Activation allowance|Aktivierungszulage|Активаційної доплати|Активационной доплаты
+Innego świadczenia pieniężnego|Another cash benefit|Einer anderen Geldleistung|Іншої грошової виплати|Другой денежной выплаты
+Rachunek bankowy, na który ma być przekazywany zasiłek chorobowy|Bank account for the sickness benefit|Bankkonto für das Krankengeld|Банківський рахунок для лікарняної допомоги|Банковский счёт для больничного пособия
+Zatrudnienie / tytuł ubezpieczenia ustał z dniem|The employment / title to insurance ended on|Die Beschäftigung / der Versicherungsgrund endete am|Робота / підстава страхування припинилася дня|Работа / основание страхования прекратилось
+Tytuł ubezpieczenia trwa nadal, ale ubezpieczenie chorobowe ustało/ustanie z…|The title to insurance continues, but sickness insurance ended/will end on…|Der Versicherungsgrund besteht weiter, aber die Krankenversicherung endete/endet am…|Підстава страхування триває, але страхування на випадок хвороби припинилося/припиниться з…|Основание страхования продолжается, но страхование на случай болезни прекратилось/прекратится с…
+Z powodu nieprzewidzianego zamknięcia|Because of the unexpected closing of|Wegen der unvorhergesehenen Schließung|Через непередбачене закриття|Из-за непредвиденного закрытия
+Żłobka|A nursery (żłobek)|Der Krippe|Ясел|Яслей
+Klubu dziecięcego|A children's club|Des Kinderklubs|Дитячого клубу|Детского клуба
+Przedszkola|A preschool|Des Kindergartens|Дитячого садка|Детского сада
+Szkoły|A school|Der Schule|Школи|Школы
+Nazwa placówki|Name of the facility|Name der Einrichtung|Назва закладу|Название учреждения
+Z powodu choroby|Because of illness|Wegen Krankheit|Через хворобу|По болезни
+Niani|Of the nanny|Des Kindermädchens|Няні|Няни
+Dziennego opiekuna|Of the day carer|Der Tagespflegeperson|Денного опікуна|Дневного воспитателя
+Podaj dane: imię i nazwisko oraz numer PESEL, jeśli nie ma nadanego numeru…|Give the details: first and last name and PESEL number, or if there is no number…|Gib die Angaben an: Vor- und Nachname und PESEL-Nummer, sonst…|Вкажіть дані: ім’я, прізвище та номер PESEL, а якщо номера немає…|Укажите данные: имя, фамилию и номер PESEL, а если номера нет…
+Podaj dane dziecka/dzieci: imię i nazwisko oraz numer PESEL, jeśli nie ma…|Give the child's/children's details: first and last name and PESEL number, or if there is no…|Gib die Angaben zum Kind/zu den Kindern an: Vor- und Nachname und PESEL-Nummer, sonst…|Вкажіть дані дитини/дітей: ім’я, прізвище та номер PESEL, а якщо його немає…|Укажите данные ребёнка/детей: имя, фамилию и номер PESEL, а если его нет…
+Dzieckiem/dziećmi|A child/children|Dem Kind/den Kindern|За дитиною/дітьми|За ребёнком/детьми
+Dorosłą osobą z niepełnosprawnością lub osobą zagrożoną niedostosowaniem…|An adult with a disability or a person at risk of maladjustment…|Einem Erwachsenen mit Behinderung oder einer gefährdeten Person…|За дорослою особою з інвалідністю або особою під загрозою дезадаптації…|За взрослым с инвалидностью или человеком под угрозой дезадаптации…
+Dziecko / osoba pod opieką ma orzeczenie o niepełnosprawności albo o znacznym lub…|The child / dependent person has a decision on disability or on a severe or…|Das Kind / die betreute Person hat einen Bescheid über Behinderung oder schweren oder…|Дитина / підопічна особа має висновок про інвалідність або про значний чи…|У ребёнка / подопечного есть заключение об инвалидности или о тяжёлой либо…
+Dziecko / osoba pod opieką ma orzeczenie o niepełnosprawności albo o znacznym lub umiarkowanym stopniu niepełnosprawności albo o potrzebie kształcenia specjalnego o potrzebie zajęć rewalidacyjno-wycho|The child / dependent person has a decision on disability or on a severe or moderate degree of it, or on the need for special education or remedial classes|Das Kind / die betreute Person hat einen Bescheid über Behinderung oder schweren oder mittleren Grad oder über sonderpädagogischen Bedarf oder Förderunterricht|Дитина / підопічна особа має висновок про інвалідність або про значний чи помірний ступінь, або про потребу в спеціальній освіті чи корекційних заняттях|У ребёнка / подопечного есть заключение об инвалидности или о тяжёлой либо умеренной степени, или о потребности в специальном образовании или коррекционных занятиях
+Dziecko / osoba pod opieką ma orzeczenie o niepełnosprawności albo o znacznym lub umiarkowanym stopniu niepełnosprawności albo o potrzebie kształcenia specjalnego lub o potrzebie zajęć rewalidacyjno-w|The child / dependent person has a decision on disability or on a severe or moderate degree of it, or on the need for special education or remedial classes|Das Kind / die betreute Person hat einen Bescheid über Behinderung oder schweren oder mittleren Grad oder über sonderpädagogischen Bedarf oder Förderunterricht|Дитина / підопічна особа має висновок про інвалідність або про значний чи помірний ступінь, або про потребу в спеціальній освіті чи корекційних заняттях|У ребёнка / подопечного есть заключение об инвалидности или о тяжёлой либо умеренной степени, или о потребности в специальном образовании или коррекционных занятиях
+W okresie, za który ubiegam się o dodatkowy zasiłek opiekuńczy, jest drugi rodzic /…|In the period I apply for there is another parent /…|Im beantragten Zeitraum gibt es einen anderen Elternteil /…|У період, за який подаю на додаткову допомогу, є другий із батьків /…|В период, за который прошу дополнительное пособие, есть второй родитель /…
+W okresie, za który ubiegam się o dodatkowy zasiłek opiekuńczy, jest drugi…|In the period I apply for there is another…|Im beantragten Zeitraum gibt es einen anderen…|У період, за який подаю на додаткову допомогу, є другий…|В период, за который прошу дополнительное пособие, есть второй…
+TAK NIE współmałżonek, który może zapewnić opiekę dziecku / dzieciom / osobie…|YES NO spouse who can care for the child / children / person…|JA NEIN Ehepartner, der das Kind / die Kinder / die Person versorgen kann…|ТАК НІ чоловік/дружина, хто може доглядати за дитиною / дітьми / особою…|ДА НЕТ супруг, который может ухаживать за ребёнком / детьми / человеком…
+Za okres od|For the period from|Für den Zeitraum von|За період від|За период с
+Rachunek bankowy, na który ma być przekazywane świadczenie|Bank account for the benefit|Bankkonto für die Leistung|Банківський рахунок для виплати|Банковский счёт для выплаты
+Zaświadczam, że ww. osoba w okresie|I certify that the above person in the period|Ich bescheinige, dass die oben genannte Person im Zeitraum|Засвідчую, що вказана вище особа в період|Удостоверяю, что указанное выше лицо в период
+Podaj imię i nazwisko dziecka/ dzieci|Give the first and last name of the child/ children|Gib Vor- und Nachname des Kindes/ der Kinder an|Вкажіть ім’я та прізвище дитини/ дітей|Укажите имя и фамилию ребёнка/ детей
+Podaj imię i nazwisko małżonka ubezpieczonego lub drugiego rodzica stale…|Give the first and last name of the insured person's spouse or the other parent who…|Gib Vor- und Nachname des Ehepartners der versicherten Person oder des anderen Elternteils an, der…|Вкажіть ім’я та прізвище чоловіка/дружини застрахованого або другого з батьків, який постійно…|Укажите имя и фамилию супруга застрахованного или второго родителя, который постоянно…
+Choroby|Illness|Krankheit|Хвороби|Болезни
+Porodu|Childbirth|Entbindung|Пологів|Родов
+Pobytu w szpitalu|Hospital stay|Krankenhausaufenthalt|Перебування в лікарні|Пребывания в больнице
+Urlop macierzyński na okres|Maternity leave for the period|Mutterschaftsurlaub für den Zeitraum|Відпустка по материнству на період|Отпуск по материнству на период
+Urlop na warunkach urlopu macierzyńskiego na okres|Leave on the terms of maternity leave for the period|Urlaub zu Bedingungen des Mutterschaftsurlaubs für den Zeitraum|Відпустка на умовах відпустки по материнству на період|Отпуск на условиях отпуска по материнству на период
+Podaj okres od–do urlop na warunkach urlopu macierzyńskiego na okres|Give the period from–to of leave on the terms of maternity leave|Gib den Zeitraum von–bis des Urlaubs zu Bedingungen des Mutterschaftsurlaubs an|Вкажіть період від–до відпустки на умовах відпустки по материнству|Укажите период с–по отпуска на условиях отпуска по материнству
+Urlop rodzicielski na okres|Parental leave for the period|Elternurlaub für den Zeitraum|Батьківська відпустка на період|Родительский отпуск на период
+Podaj okres od–do urlop rodzicielski na okres|Give the period from–to of parental leave|Gib den Zeitraum von–bis des Elternurlaubs an|Вкажіть період від–до батьківської відпустки|Укажите период с–по родительского отпуска
+Urlop rodzicielski przedłużony w związku z wykonywaniem pracy w czasie tego…|Parental leave extended because of work done during this…|Elternurlaub, verlängert wegen Arbeit während dieses…|Батьківська відпустка, продовжена у зв’язку з роботою під час цієї…|Родительский отпуск, продлённый в связи с работой во время этого…
+Podaj okres od–do urlop rodzicielski przedłużony w związku z wykonywaniem pracy…|Give the period from–to of parental leave extended because of work…|Gib den Zeitraum von–bis des wegen Arbeit verlängerten Elternurlaubs an…|Вкажіть період від–до батьківської відпустки, продовженої у зв’язку з роботою…|Укажите период с–по родительского отпуска, продлённого в связи с работой…
+Urlop ojcowski na okres|Paternity leave for the period|Vaterschaftsurlaub für den Zeitraum|Відпустка для батька на період|Отцовский отпуск на период
+Podaj okres od–do urlop ojcowski na okres|Give the period from–to of paternity leave|Gib den Zeitraum von–bis des Vaterschaftsurlaubs an|Вкажіть період від–до відпустки для батька|Укажите период с–по отцовского отпуска
+Proszę o wstrzymanie od dnia|Please stop it from|Bitte einstellen ab dem|Прошу припинити від дня|Прошу прекратить с
+Podaj datę (dd/mm/rrrr) do którego jestem uprawniony|Give the date (dd/mm/yyyy) to which I am entitled|Gib das Datum (TT/MM/JJJJ) an, auf das ich Anspruch habe|Вкажіть дату (дд/мм/рррр), на яку маю право|Укажите дату (дд/мм/гггг), на которую имею право
+Mojego powrotu do pracy po wykorzystaniu co najmniej # tygodni okresu…|My return to work after using at least # weeks of the period…|Meiner Rückkehr zur Arbeit nach mindestens # Wochen des Zeitraums…|Мого повернення до роботи після використання щонайменше # тижнів періоду…|Моего возвращения на работу после использования не менее # недель периода…
+Mojego pobytu w szpitalu po wykorzystaniu przeze mnie co najmniej # tygodni…|My hospital stay after I used at least # weeks…|Meines Krankenhausaufenthalts nach mindestens # Wochen…|Мого перебування в лікарні після використання мною щонайменше # тижнів…|Моего пребывания в больнице после использования мной не менее # недель…
+Pobytu dziecka w szpitalu po wykorzystaniu przeze mnie co najmniej # tygodni…|The child's hospital stay after I used at least # weeks…|Des Krankenhausaufenthalts des Kindes nach mindestens # Wochen…|Перебування дитини в лікарні після використання мною щонайменше # тижнів…|Пребывания ребёнка в больнице после использования мной не менее # недель…
+Przerwania przeze mnie okresu wypłaty zasiłku macierzyńskiego z powodu…|My interruption of the maternity benefit because of…|Meiner Unterbrechung des Mutterschaftsgelds wegen…|Переривання мною виплати допомоги по материнству через…|Прерывания мной выплаты пособия по материнству из-за…
+Rezygnacji z wychowania i oddania dziecka/ dzieci w celu przysposobienia lub do…|Giving up raising the child/ children for adoption or placement in…|Verzicht auf die Erziehung und Abgabe des Kindes/ der Kinder zur Adoption oder in…|Відмови від виховання й передання дитини/ дітей на всиновлення або до…|Отказа от воспитания и передачи ребёнка/ детей на усыновление или в…
+Podaj dane dziecka/ dzieci: imię i nazwisko oraz datę urodzenia|Give the child's/ children's details: first and last name and date of birth|Gib die Angaben zum Kind/ zu den Kindern an: Vor- und Nachname und Geburtsdatum|Вкажіть дані дитини/ дітей: ім’я, прізвище та дату народження|Укажите данные ребёнка/ детей: имя, фамилию и дату рождения
+Mojego powrotu do pracy z uwagi na wypisanie matki dziecka ze szpitala i…|My return to work because the child's mother left hospital and…|Meiner Rückkehr zur Arbeit wegen der Entlassung der Mutter aus dem Krankenhaus und…|Мого повернення до роботи у зв’язку з випискою матері дитини з лікарні та…|Моего возвращения на работу в связи с выпиской матери ребёнка из больницы и…
+Oświadczam, że przyjąłem na wychowanie dziecko/dzieci w dniu|I declare that I took in the child/children for upbringing on|Ich erkläre, dass ich das Kind/die Kinder zur Erziehung aufgenommen habe am|Заявляю, що прийняв/ла на виховання дитину/дітей дня|Заявляю, что принял/а на воспитание ребёнка/детей
+Jako rodzina zastępcza|As a foster family|Als Pflegefamilie|Як прийомна сім’я|Как приёмная семья
+Wystąpiłem do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie…|I applied to the guardianship court to start proceedings on…|Ich habe beim Familiengericht ein Verfahren beantragt über…|Я звернувся/лася до сімейного суду із заявою про відкриття справи щодо…|Я обратился/лась в семейный суд с заявлением об открытии дела о…
+Podaj dane dziecka/dzieci: imię i nazwisko oraz miejsce i datę urodzenia|Give the child's/children's details: first and last name, place and date of birth|Gib die Angaben zum Kind/zu den Kindern an: Vor- und Nachname, Geburtsort und -datum|Вкажіть дані дитини/дітей: ім’я, прізвище, місце й дату народження|Укажите данные ребёнка/детей: имя, фамилию, место и дату рождения
+Porzucenia dziecka/dzieci przez matkę|The mother abandoned the child/children|Verlassen des Kindes/der Kinder durch die Mutter|Залишення дитини/дітей матір’ю|Оставления ребёнка/детей матерью
+Podaj datę (dd/mm/rrrr)|Give the date (dd/mm/yyyy)|Gib das Datum an (TT/MM/JJJJ)|Вкажіть дату (дд/мм/рррр)|Укажите дату (дд/мм/гггг)
+Sprawuję opiekę nad dzieckiem/dziećmi od dnia|I have been caring for the child/children since|Ich betreue das Kind/die Kinder seit dem|Доглядаю за дитиною/дітьми від дня|Ухаживаю за ребёнком/детьми с
+Została przyjęta do szpitala w dniu dd / mm / rrrr|She was admitted to hospital on dd / mm / yyyy|Sie wurde ins Krankenhaus aufgenommen am TT / MM / JJJJ|Її прийняли до лікарні дня дд / мм / рррр|Её приняли в больницу дд / мм / гггг
+Została przyjęta do szpitala w dniu|She was admitted to hospital on|Sie wurde ins Krankenhaus aufgenommen am|Її прийняли до лікарні дня|Её приняли в больницу
+Została wypisana ze szpitala w dniu dd / mm / rrrr|She was discharged from hospital on dd / mm / yyyy|Sie wurde aus dem Krankenhaus entlassen am TT / MM / JJJJ|Її виписали з лікарні дня дд / мм / рррр|Её выписали из больницы дд / мм / гггг
+Została wypisana ze szpitala w dniu|She was discharged from hospital on|Sie wurde aus dem Krankenhaus entlassen am|Її виписали з лікарні дня|Её выписали из больницы
+Matce dziecka|To the child's mother|Der Mutter des Kindes|Матері дитини|Матери ребёнка
+Ojcu dziecka / innemu członkowi najbliższej rodziny|To the child's father / another close family member|Dem Vater des Kindes / einem anderen nahen Angehörigen|Батькові дитини / іншому члену найближчої родини|Отцу ребёнка / другому близкому родственнику
+Matce dziecka przysługiwał zasiłek macierzyński od|The child's mother was entitled to maternity benefit from|Die Mutter des Kindes hatte Anspruch auf Mutterschaftsgeld ab|Матері дитини належала допомога по материнству від|Матери ребёнка полагалось пособие по материнству с
+Podaj datę od Podaj datę do w wysokości|Give the date from Give the date to in the amount of|Gib das Datum von an Gib das Datum bis an in Höhe von|Вкажіть дату від Вкажіть дату до в розмірі|Укажите дату с Укажите дату по в размере
+Podaj stawkę procentową wypłacono zasiłek macierzyński od|Give the percentage rate; maternity benefit was paid from|Gib den Prozentsatz an; Mutterschaftsgeld wurde gezahlt ab|Вкажіть відсоткову ставку; допомогу по материнству виплачено від|Укажите процентную ставку; пособие по материнству выплачено с
+Podaj stawkę procentową|Give the percentage rate|Gib den Prozentsatz an|Вкажіть відсоткову ставку|Укажите процентную ставку
+Wypłacono zasiłek macierzyński za okres urlopu rodzicielskiego|Maternity benefit was paid for a period of parental leave|Mutterschaftsgeld für die Zeit des Elternurlaubs wurde gezahlt|Виплачено допомогу по материнству за період батьківської відпустки|Выплачено пособие по материнству за период родительского отпуска
+Liczba części wypłaconego zasiłku|Number of parts of the benefit paid|Anzahl der gezahlten Teile der Leistung|Кількість частин виплаченої допомоги|Количество частей выплаченного пособия
+Przysługiwał zasiłek macierzyński od|Was entitled to maternity benefit from|Hatte Anspruch auf Mutterschaftsgeld ab|Належала допомога по материнству від|Полагалось пособие по материнству с
+Ojcu dziecka lub innemu członkowi najbliższej rodziny dziecka|To the child's father or another close family member of the child|Dem Vater des Kindes oder einem anderen nahen Angehörigen des Kindes|Батькові дитини або іншому члену найближчої родини дитини|Отцу ребёнка или другому близкому родственнику ребёнка
+Zgłoszenie płatnika|Payer registration|Anmeldung des Beitragszahlers|Реєстрація платника|Регистрация плательщика
+Kod rodzaju uprawnienia|Licence type code|Code der Berechtigungsart|Код виду дозволу|Код вида разрешения
+Numer uprawnienia|Licence number|Nummer der Berechtigung|Номер дозволу|Номер разрешения
+Organ|Authority|Behörde|Орган|Орган
+Data wydania uprawnienia|Date the licence was issued|Ausstellungsdatum der Berechtigung|Дата видачі дозволу|Дата выдачи разрешения
+Od kiedy składki|Contributions due from|Beiträge ab wann|Відколи внески|С какого времени взносы
+Numer konta firmy|Company account number|Kontonummer der Firma|Номер рахунку фірми|Номер счёта фирмы
+Inne konta firmy|Other company accounts|Andere Konten der Firma|Інші рахунки фірми|Другие счета фирмы
+Inny adres prowadzenia firmy|Other address where the company operates|Andere Betriebsadresse der Firma|Інша адреса ведення фірми|Другой адрес ведения фирмы
+Zamieszkanie: kod pocztowy: dwie cyfry|Home: postcode: two digits|Wohnort: Postleitzahl: zwei Ziffern|Проживання: індекс: дві цифри|Проживание: индекс: две цифры
+Telefon do teletransmisji|Phone for data transfer|Telefon für die Datenübertragung|Телефон для передавання даних|Телефон для передачи данных
+REGON biura rachunkowego|REGON of the accounting office|REGON des Buchhaltungsbüros|REGON бухгалтерської фірми|REGON бухгалтерской фирмы
+Nazwa skrócona biura|Short name of the office|Kurzname des Büros|Скорочена назва бюро|Краткое название бюро
+RG-SC Informacja o wspólnikach spółki cywilnej Załącznik do wniosku RG-OP|RG-SC Information on partners of a civil-law partnership Attachment to RG-OP|RG-SC Angaben zu den Gesellschaftern einer GbR Anlage zum Antrag RG-OP|RG-SC Інформація про учасників цивільного товариства Додаток до заяви RG-OP|RG-SC Сведения об участниках гражданского общества Приложение к заявлению RG-OP
+Nazwa spółki cywilnej|Name of the civil-law partnership|Name der GbR (spółka cywilna)|Назва цивільного товариства|Название гражданского общества
+Numer identyfikacyjny REGON spółki #|REGON number of the partnership #|REGON-Nummer der Gesellschaft #|Номер REGON товариства #|Номер REGON общества #
+Identyfikator cywilnej|Partnership identifier|Kennung der Gesellschaft|Ідентифікатор товариства|Идентификатор общества
+Wpis wspólnika zmiana danych wykreślenie wspólnika|Entry of a partner, change of data, removal of a partner|Eintrag eines Gesellschafters, Datenänderung, Löschung|Внесення учасника, зміна даних, виключення учасника|Внесение участника, изменение данных, исключение участника
+zmiana danych|change of data|Datenänderung|зміна даних|изменение данных
+wykreślenie wspólnika|removal of a partner|Löschung eines Gesellschafters|виключення учасника|исключение участника
+Stopień pokrewieństwa/ powinowactwa|Degree of relationship by blood/ marriage|Verwandtschafts-/ Schwägerschaftsgrad|Ступінь спорідненості/ свояцтва|Степень родства/ свойства
+Uzasadnienie wniosku|Reasons for the application|Begründung des Antrags|Обґрунтування заяви|Обоснование заявления
+Data wypełnienia zawiadomienia|Date the notification was filled in|Datum des Ausfüllens der Mitteilung|Дата заповнення повідомлення|Дата заполнения уведомления
+Urząd skarbowy, do którego jest składane zawiadomienie|Tax office the notification is filed with|Finanzamt, bei dem die Mitteilung eingereicht wird|Податкова, до якої подають повідомлення|Налоговая, в которую подаётся уведомление
+Cel złożenia zawiadomienia|Purpose of the notification|Zweck der Mitteilung|Мета подання повідомлення|Цель подачи уведомления
+złożenie zawiadomienia|filing the notification|Abgabe der Mitteilung|подання повідомлення|подача уведомления
+korekta zawiadomienia|correction of the notification|Korrektur der Mitteilung|виправлення повідомлення|исправление уведомления
+I❑adomienie jest składane na podstawie|The notification is filed on the basis of|Die Mitteilung wird eingereicht auf Grundlage von|Повідомлення подається на підставі|Уведомление подаётся на основании
+Rodzaj rachunku|Type of account|Art des Kontos|Вид рахунку|Вид счёта
+rachunek polski|Polish account|polnisches Konto|польський рахунок|польский счёт
+rachunek zagraniczny|foreign account|ausländisches Konto|закордонний рахунок|зарубежный счёт
+Pełny numer rachunku w standardzie NRB (podać w przypadku zaznaczenia w poz. #…|Full account number in the NRB standard (if you ticked in item #…|Volle Kontonummer im NRB-Standard (wenn in Pos. # angekreuzt…|Повний номер рахунку у стандарті NRB (якщо позначено в поз. #…|Полный номер счёта в стандарте NRB (если отмечено в поз. #…
+Pełny numer rachunku (podać w przypadku zaznaczenia w poz. # kwadratu nr|Full account number (if you ticked in item # box no|Volle Kontonummer (wenn in Pos. # angekreuzt ist Kästchen Nr|Повний номер рахунку (якщо в поз. # позначено квадрат №|Полный номер счёта (если в поз. # отмечен квадрат №
+Kod SWIFT (podać w przypadku zaznaczenia w poz. # kwadratu nr|SWIFT code (if you ticked in item # box no|SWIFT-Code (wenn in Pos. # angekreuzt ist Kästchen Nr|Код SWIFT (якщо в поз. # позначено квадрат №|Код SWIFT (если в поз. # отмечен квадрат №
+Data zlecenia przelewu|Date the transfer was ordered|Datum des Überweisungsauftrags|Дата доручення переказу|Дата поручения перевода
+Wysokość należności zapłaconej przelewem|Amount paid by transfer|Höhe des überwiesenen Betrags|Сума, сплачена переказом|Сумма, уплаченная переводом
+Oświadczenie|Declaration|Erklärung|Заява|Заявление
+Zmiana oświadczenia|Change of the declaration|Änderung der Erklärung|Зміна заяви|Изменение заявления
+Data urodzenia (dd / mm / rrrr)|Date of birth (dd / mm / yyyy)|Geburtsdatum (TT / MM / JJJJ)|Дата народження (дд / мм / рррр)|Дата рождения (дд / мм / гггг)
+Gmina / Dzielnica|Municipality / District|Gemeinde / Stadtteil|Гміна / Район|Гмина / Район
+Numer domu #|House number #|Hausnummer #|Номер будинку #|Номер дома #
+Symbol|Symbol|Kürzel|Символ|Символ
+Zagraniczny kod pocztowy #|Foreign postcode #|Ausländische Postleitzahl #|Закордонний індекс #|Зарубежный индекс #
+Oświadczam, że między mną a współmałżonkiem istnieje albo istniała ustawowa wspólność…|I declare that there is or was statutory joint property between me and my spouse…|Ich erkläre, dass zwischen mir und meinem Ehepartner die gesetzliche Gütergemeinschaft besteht oder bestand…|Заявляю, що між мною та моїм чоловіком/дружиною існує або існувала законна спільність…|Заявляю, что между мной и супругом существует или существовала законная общность…
+Dotyczy wyłącznie osób pozostających w związku|Only for people in a relationship|Nur für Personen in einer Beziehung|Стосується лише осіб, які перебувають у шлюбі або стосунках|Только для людей, состоящих в браке или отношениях
+Data (dd / mm / rrrr)|Date (dd / mm / yyyy)|Datum (TT / MM / JJJJ)|Дата (дд / мм / рррр)|Дата (дд / мм / гггг)
+Powstanie ustawowej wspólności majątkowej od|Statutory joint property began on|Beginn der gesetzlichen Gütergemeinschaft ab|Виникнення законної спільності майна від|Возникновение законной общности имущества с
+Ustanie ustawowej wspólności majątkowej od|Statutory joint property ended on|Ende der gesetzlichen Gütergemeinschaft ab|Припинення законної спільності майна від|Прекращение законной общности имущества с
+Inny sposób uregulowania stosunków majątkowych od|Another arrangement of property relations from|Andere Regelung der Vermögensverhältnisse ab|Інший спосіб урегулювання майнових відносин від|Другой способ урегулирования имущественных отношений с
+Nazwa organu właściwego|Name of the competent authority|Name der zuständigen Behörde|Назва відповідного органу|Название соответствующего органа
+Data wpływu wniosku o dopłaty do czynszu|Date the rent subsidy application was received|Eingangsdatum des Antrags auf Mietzuschuss|Дата надходження заяви про доплату до оренди|Дата поступления заявления о доплате к аренде
+Wypełnia najemca składający wniosek o dopłaty do czynszu|Filled in by the tenant applying for the rent subsidy|Füllt der Mieter aus, der den Mietzuschuss beantragt|Заповнює орендар, який подає заяву про доплату до оренди|Заполняет арендатор, который подаёт заявление о доплате к аренде
+Adres organu właściwego|Address of the competent authority|Adresse der zuständigen Behörde|Адреса відповідного органу|Адрес соответствующего органа
+Adres organu właściwego: Imię i nazwisko osoby przyjmującej wniosek o dopłaty…|Address of the competent authority: First and last name of the person accepting the subsidy application…|Adresse der zuständigen Behörde: Vor- und Nachname der Person, die den Zuschussantrag annimmt…|Адреса відповідного органу: Ім’я та прізвище особи, яка приймає заяву про доплату…|Адрес соответствующего органа: Имя и фамилия принимающего заявление о доплате…
+Polskie|Polish|Polnisch|Польське|Польское
+Inne (wskazać jakie)|Other (state which)|Andere (angeben, welche)|Інші (вкажіть які)|Другие (укажите какие)
+Polskie inne (wskazać jakie)|Polish, other (state which)|Polnisch, andere (angeben, welche)|Польське, інше (вкажіть яке)|Польское, другое (укажите какое)
+Podstawa ubiegania się przez cudzoziemca o dopłaty do czynszu|Basis on which a foreigner applies for the rent subsidy|Grundlage, auf der ein Ausländer den Mietzuschuss beantragt|Підстава, на якій іноземець просить доплату до оренди|Основание, на котором иностранец просит доплату к аренде
+Emeryt|Pensioner|Rentner|Пенсіонер|Пенсионер
+Własność budynku mieszkalnego jednorodzinnego|Ownership of a detached house|Eigentum an einem Einfamilienhaus|Власність на приватний житловий будинок|Собственность на частный жилой дом
+Osoba niepełnosprawna|Disabled person|Mensch mit Behinderung|Особа з інвалідністю|Человек с инвалидностью
+Własność lokalu mieszkalnego|Ownership of a flat|Eigentum an einer Wohnung|Власність на квартиру|Собственность на квартиру
+Inny status|Other status|Anderer Status|Інший статус|Другой статус
+Spółdzielcze własnościowe prawo do lokalu|Cooperative ownership right to a flat|Genossenschaftliches Eigentumsrecht an einer Wohnung|Кооперативне право власності на житло|Кооперативное право собственности на жильё
+Spółdzielcze lokatorskie prawo do lokalu|Cooperative tenancy right to a flat|Genossenschaftliches Mietrecht an einer Wohnung|Кооперативне право користування житлом|Кооперативное право пользования жильём
+Najem lokalu mieszkalnego stanowiącego własność|Rental of a flat owned by|Miete einer Wohnung im Eigentum|Оренда житла, що є власністю|Аренда жилья, которое является собственностью
+Podnajem|Subletting|Untermiete|Суборенда|Субаренда
+Zamieszkiwanie u krewnego/powinowatego|Living with a relative/in-law|Wohnen bei Verwandten/Verschwägerten|Проживання в родича/свояка|Проживание у родственника/свойственника
+Inna (wskazać jaka)|Other (state which)|Andere (angeben, welche)|Інша (вкажіть яка)|Другая (укажите какая)
+Zakładu pracy najem lokalu mieszkalnego/budynku mieszkalnego jednorodzinnego…|Of the employer, rental of a flat/detached house…|Des Arbeitgebers, Miete einer Wohnung/eines Einfamilienhauses…|Підприємства, оренда квартири/приватного будинку…|Предприятия, аренда квартиры/частного дома…
+Sąd, do którego składany jest wykaz inwentarza (nazwa i siedziba sądu,…|Court the inventory list is filed with (name and seat of the court,…|Gericht, bei dem das Nachlassverzeichnis eingereicht wird (Name und Sitz,…|Суд, до якого подають перелік майна (назва й місце суду,…|Суд, в который подаётся перечень имущества (название и место суда,…
+Dane składającego/składających wykaz inwentarza|Details of the person/people filing the inventory list|Angaben zu den Einreichenden des Nachlassverzeichnisses|Дані того, хто подає перелік майна|Данные подающего перечень имущества
+Imię i nazwisko/nazwa podmiotu|First and last name/name of the entity|Vor- und Nachname/Name der Einrichtung|Ім’я та прізвище/назва суб’єкта|Имя и фамилия/название организации
+Numer Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL) albo…|PESEL number (population register) or…|PESEL-Nummer (Melderegister) oder…|Номер у реєстрі населення (PESEL) або…|Номер в реестре населения (PESEL) или…
+Adres składającego/składających wykaz inwentarza|Address of the person/people filing the inventory list|Adresse der Einreichenden des Nachlassverzeichnisses|Адреса того, хто подає перелік майна|Адрес подающего перечень имущества
+Dane spadkodawcy|Details of the testator|Angaben zum Erblasser|Дані спадкодавця|Данные наследодателя
+Imię i nazwisko oraz chwila otwarcia spadku – data śmierci spadkodawcy|First and last name and the moment the estate opened – date of the testator's death|Vor- und Nachname und Zeitpunkt des Erbfalls – Todesdatum des Erblassers|Ім’я, прізвище та момент відкриття спадщини – дата смерті спадкодавця|Имя, фамилия и момент открытия наследства – дата смерти наследодателя
+Numer Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL) – jeżeli…|PESEL number (population register) – if…|PESEL-Nummer (Melderegister) – falls…|Номер у реєстрі населення (PESEL) – якщо…|Номер в реестре населения (PESEL) – если…
+Ostatni adres spadkodawcy|Last address of the testator|Letzte Adresse des Erblassers|Остання адреса спадкодавця|Последний адрес наследодателя
+Dane dotyczące przedmiotów należących do spadku oraz przedmiotów zapisów…|Details of the items in the estate and the items of legacies…|Angaben zu den Nachlassgegenständen und den Vermächtnissen…|Дані про предмети спадщини та предмети заповідальних відказів…|Данные о предметах наследства и предметах завещательных отказов…
+Dane dotyczące długów spadkowych oraz ich wysokości według stanu z chwili…|Details of the estate's debts and their amount as of the moment…|Angaben zu den Nachlassschulden und ihrer Höhe zum Zeitpunkt…|Дані про борги спадщини та їх розмір станом на момент…|Данные о долгах наследства и их размере на момент…
+Podpis składającego wykaz inwentarza|Signature of the person filing the inventory list|Unterschrift des Einreichenden|Підпис того, хто подає перелік майна|Подпись подающего перечень имущества
+Akt urodzenia|Birth certificate|Geburtsurkunde|Свідоцтво про народження|Свидетельство о рождении
+Akt małżeństwa|Marriage certificate|Heiratsurkunde|Свідоцтво про шлюб|Свидетельство о браке
+Akt zgonu|Death certificate|Sterbeurkunde|Свідоцтво про смерть|Свидетельство о смерти
+Stopień pokrewieństwa/powinowactwa z osobą, której akt stanu cywilnego dotyczy|Degree of relationship to the person the civil status certificate is about|Verwandtschaftsgrad zur Person, die die Urkunde betrifft|Ступінь спорідненості/свояцтва з особою, якої стосується акт цивільного стану|Степень родства/свойства с человеком, которого касается акт гражданского состояния
+Data zawarcia małżeństwa|Date of marriage|Datum der Eheschließung|Дата укладення шлюбу|Дата заключения брака
+Miejsce zawarcia małżeństwa|Place of marriage|Ort der Eheschließung|Місце укладення шлюбу|Место заключения брака
+Miejsce znalezienia zwłok|Place where the body was found|Fundort des Leichnams|Місце виявлення тіла|Место обнаружения тела
+Data znalezienia zwłok|Date the body was found|Datum des Leichenfunds|Дата виявлення тіла|Дата обнаружения тела
+Data wpływu (wypełnia sąd)|Date of receipt (filled in by the court)|Eingangsdatum (füllt das Gericht aus)|Дата надходження (заповнює суд)|Дата поступления (заполняет суд)
+Sąd, do którego jest składany wniosek (nazwa i siedziba sądu oraz sygnatura akt…|Court the application is filed with (name and seat of the court and case reference…|Gericht, bei dem der Antrag gestellt wird (Name, Sitz und Aktenzeichen…|Суд, до якого подають заяву (назва й місце суду та номер справи…|Суд, в который подаётся заявление (название и место суда и номер дела…
+W rubryce # należy podać adres do korespondencji|In field # give the mailing address|In Feld # die Postanschrift angeben|У полі # вкажіть адресу для листування|В поле # укажите адрес для переписки
+Wnioskodawca i jego adres W rubryce # należy podać: imię i nazwis|The applicant and their address In field # give: first and last name|Antragsteller und seine Adresse In Feld # angeben: Vor- und Nachname|Заявник і його адреса У полі # вкажіть: ім’я та прізвище|Заявитель и его адрес В поле # укажите: имя и фамилию
+W rubryce # należy wskazać numer|In field # give the number|In Feld # die Nummer angeben|У полі # вкажіть номер|В поле # укажите номер
+W rubryce # należy wskazać numer wydanego aktu bądź sprawy, której akt|In field # give the number of the act issued or of the case whose act|In Feld # die Nummer des erlassenen Akts oder der Sache angeben, deren Akt|У полі # вкажіть номер виданого акта або справи, акт якої|В поле # укажите номер изданного акта или дела, акт которого
+W rubryce # należy wskazać numer wydanego aktu bądź sprawy, której akt,…|In field # give the number of the act issued or of the case whose act,…|In Feld # die Nummer des erlassenen Akts oder der Sache angeben, deren Akt,…|У полі # вкажіть номер виданого акта або справи, акт якої,…|В поле # укажите номер изданного акта или дела, акт которого,…
+Nazwa organu, którego akt, czynność, bezczynność lub przewlekłe prowadzenie…|Name of the authority whose act, action, inaction or delay…|Name der Behörde, deren Akt, Handlung, Untätigkeit oder Verzögerung…|Назва органу, акт, дія, бездіяльність або зволікання якого…|Название органа, акт, действие, бездействие или промедление которого…
+Wartość przedmiotu zaskarżenia|Value of the subject of the complaint|Wert des Beschwerdegegenstands|Вартість предмета оскарження|Стоимость предмета обжалования
+Wnoszę o (wniosek może objąć po jednym żądaniu z rubryki # oraz #)|I apply for (the application may cover one request each from field # and #)|Ich beantrage (der Antrag darf je eine Forderung aus Feld # und # enthalten)|Прошу про (заява може охоплювати по одній вимозі з полів # та #)|Прошу о (заявление может охватывать по одному требованию из полей # и #)
+Zwolnienie od kosztów sądowych* – częściowe zwolnienie od kosztów sądowych, w…|Exemption from court costs* – partial exemption from court costs, in…|Befreiung von den Gerichtskosten* – teilweise Befreiung, in…|Звільнення від судових витрат* – часткове звільнення від судових витрат, у…|Освобождение от судебных расходов* – частичное освобождение от судебных расходов, в…
+Stan rodzinny|Family situation|Familienstand|Сімейний стан|Семейное положение
+Nieruchomości: dom, jego wielkość (w m oraz szacunkowa wartość|Property: house, its size (in m and estimated value|Immobilien: Haus, seine Größe (in m und geschätzter Wert|Нерухомість: будинок, його площа (у м та орієнтовна вартість|Недвижимость: дом, его площадь (в м и примерная стоимость
+Mieszkanie, jego wielkość (w m oraz szacunkowa wartość|Flat, its size (in m and estimated value|Wohnung, ihre Größe (in m und geschätzter Wert|Квартира, її площа (у м та орієнтовна вартість|Квартира, её площадь (в м и примерная стоимость
+Oszczędności zgromadzone na rachunkach bankowych oraz w gotówce (wartość w…|Savings in bank accounts and in cash (value in…|Ersparnisse auf Bankkonten und in bar (Wert in…|Заощадження на банківських рахунках і готівкою (вартість у…|Сбережения на банковских счетах и наличными (стоимость в…
+Papiery wartościowe i inne prawa majątkowe, np. udziały, polisy inwestycyjne,…|Securities and other property rights, e.g. shares, investment policies,…|Wertpapiere und andere Vermögensrechte, z. B. Anteile, Investmentpolicen,…|Цінні папери та інші майнові права, напр. частки, інвестиційні поліси,…|Ценные бумаги и другие имущественные права, напр. доли, инвестиционные полисы,…
+Wierzytelności (rodzaj, wartość w złotych polskich lub innej walucie)|Claims (type, value in złoty or another currency)|Forderungen (Art, Wert in Złoty oder anderer Währung)|Вимоги (вид, вартість у злотих або іншій валюті)|Требования (вид, стоимость в злотых или другой валюте)
+Przedmioty wartościowe, np. pojazdy mechaniczne, maszyny, biżuteria|Valuable items, e.g. motor vehicles, machines, jewellery|Wertgegenstände, z. B. Kraftfahrzeuge, Maschinen, Schmuck|Цінні речі, напр. транспортні засоби, машини, прикраси|Ценные вещи, напр. транспортные средства, машины, украшения
+Stan majątkowy osób pozostających we wspólnym gospodarstwie domowym|Financial situation of people living in the same household|Vermögenslage der Personen im gemeinsamen Haushalt|Майновий стан осіб, які живуть в одному домогосподарстві|Имущественное положение лиц, живущих в одном домохозяйстве
+Inne, dodatkowe informacje o stanie majątkowym|Other, additional information on the financial situation|Weitere Angaben zur Vermögenslage|Інша, додаткова інформація про майновий стан|Другие, дополнительные сведения об имущественном положении
+Dochody|Income|Einkünfte|Доходи|Доходы
+Łączny dochód|Total income|Gesamteinkommen|Загальний дохід|Общий доход
+Zobowiązania i stałe wydatki (np. kredyty, pożyczki, raty leasingowe, alimenty,…|Liabilities and regular expenses (e.g. credits, loans, lease instalments, maintenance,…|Verbindlichkeiten und feste Ausgaben (z. B. Kredite, Darlehen, Leasingraten, Unterhalt,…|Зобов’язання й постійні витрати (напр. кредити, позики, лізингові платежі, аліменти,…|Обязательства и постоянные расходы (напр. кредиты, займы, лизинговые платежи, алименты,…
+Miejscowość, data|Town, date|Ort, Datum|Населений пункт, дата|Населённый пункт, дата
+Dzień, w którym składasz wniosek|The day you file the application|Der Tag, an dem du den Antrag stellst|День, коли подаєте заяву|День, когда подаёте заявление
+Adresat wniosku|Addressee of the application|Empfänger des Antrags|Адресат заяви|Адресат заявления
+Główny Geodeta Kraju w Warszawie|Chief National Surveyor (Główny Geodeta Kraju) in Warsaw|Oberster Landesvermesser (Główny Geodeta Kraju) in Warschau|Головний геодезист країни (Główny Geodeta Kraju) у Варшаві|Главный геодезист страны (Główny Geodeta Kraju) в Варшаве
+Adres: Wspólna #, #-# Warszawa|Address: Wspólna #, #-# Warszawa|Adresse: Wspólna #, #-# Warszawa|Адреса: Wspólna #, #-# Warszawa|Адрес: Wspólna #, #-# Warszawa
+Dane kontaktowe|Contact details|Kontaktdaten|Контактні дані|Контактные данные
+Telefon, e-mail albo adres do e-Doręczeń|Phone, e-mail or e-Doręczenia address|Telefon, E-Mail oder e-Doręczenia-Adresse|Телефон, e-mail або адреса e-Doręczenia|Телефон, e-mail или адрес e-Doręczenia
+Twoje oznaczenie wniosku|Your own reference for the application|Dein eigenes Zeichen für den Antrag|Ваше позначення заяви|Ваше обозначение заявления
+Własny numer pisma|Your own letter number|Eigene Nummer des Schreibens|Власний номер листа|Собственный номер письма
+Standardowe opracowania kartograficzne|Standard map products|Standardkarten|Стандартні картографічні матеріали|Стандартные картографические материалы
+Fotogrametryczne zdjęcia lotnicze|Photogrammetric aerial photos|Fotogrammetrische Luftbilder|Фотограмметричні аерознімки|Фотограмметрические аэроснимки
+Niestandardowe opracowania topograficzne|Non-standard topographic products|Nicht standardisierte topografische Karten|Нестандартні топографічні матеріали|Нестандартные топографические материалы
+Zbiór danych bazy K-GESUT#|K-GESUT# data set|Datensatz K-GESUT#|Набір даних бази K-GESUT#|Набор данных базы K-GESUT#
+Inne materiały: jakie|Other materials: which|Andere Materialien: welche|Інші матеріали: які|Другие материалы: какие
+Wpisz, czego szukasz|Write what you are looking for|Schreibe, was du suchst|Впишіть, що шукаєте|Впишите, что ищете
+Kartograficzne opracowania tematyczne|Thematic maps|Thematische Karten|Тематичні карти|Тематические карты
+Inne materiały|Other materials|Andere Materialien|Інші матеріали|Другие материалы
+Kartograficzne opracowania specjalne|Special maps|Spezialkarten|Спеціальні карти|Специальные карты
+Na co potrzebujesz materiałów|What you need the materials for|Wofür du die Materialien brauchst|Для чого вам матеріали|Для чего вам материалы
+Od tego zależy opłata|The fee depends on this|Davon hängt die Gebühr ab|Від цього залежить оплата|От этого зависит плата
+dla potrzeb własnych niezwiązanych z działalnością gospodarczą, bez prawa publikacji w sieci Internet|for your own needs, not for business, without the right to publish online|für eigene Zwecke ohne Gewerbe, ohne Recht zur Veröffentlichung im Internet|для власних потреб, не пов’язаних з бізнесом, без права публікації в інтернеті|для собственных нужд, не связанных с бизнесом, без права публикации в интернете
+dla dowolnych potrzeb|for any purpose|für beliebige Zwecke|для будь-яких потреб|для любых нужд
+Na cele edukacyjne jednostkom organizacyjnym wchodzącym w skład systemu…|For education, to units that are part of the system…|Für Bildungszwecke, an Einrichtungen des Systems…|На освітні цілі організаціям, що входять до системи…|На образовательные цели организациям, входящим в систему…
+W celu prowadzenia badań naukowych / prac rozwojowych#|For scientific research / development work#|Für wissenschaftliche Forschung / Entwicklungsarbeiten#|Для наукових досліджень / розробок#|Для научных исследований / разработок#
+W celu realizacji ustawowych zadań w zakresie ochrony bezpieczeństwa…|For statutory tasks in protecting security…|Für gesetzliche Aufgaben zum Schutz der Sicherheit…|Для виконання законних завдань у сфері охорони безпеки…|Для выполнения законных задач в сфере охраны безопасности…
+W celu realizacji zadań w zakresie obronności państwa – Ministrowi Obrony…|For national defence tasks – to the Minister of Defence…|Für Aufgaben der Landesverteidigung – an den Verteidigungsminister…|Для завдань оборони держави – Міністрові оборони…|Для задач обороны государства – Министру обороны…
+Osoba do kontaktu: imię i nazwisko|Contact person: first and last name|Kontaktperson: Vor- und Nachname|Контактна особа: ім’я та прізвище|Контактное лицо: имя и фамилия
+Odbiór osobisty|Collection in person|Persönliche Abholung|Особисте отримання|Личное получение
+Wysyłka pod wskazany adres|Sent to the address given|Versand an die angegebene Adresse|Надсилання на вказану адресу|Отправка на указанный адрес
+Usługa sieciowa udostępniania#|Network download service#|Netzdienst zur Bereitstellung#|Мережева послуга надання#|Сетевая услуга предоставления#
+Udostępnienie materiałów na nośniku danych elektronicznych dostarczonym przez…|Materials on an electronic data carrier supplied by…|Materialien auf einem Datenträger, bereitgestellt von…|Надання матеріалів на електронному носії, наданому…|Предоставление материалов на электронном носителе, предоставленном…
+Jak w nagłówku|As in the header|Wie im Kopf angegeben|Як у шапці|Как в шапке
+Udostępnienie inną usługą sieciową# GUGiK#|Another GUGiK# network service#|Anderer Netzdienst# des GUGiK#|Надання іншою мережевою послугою# GUGiK#|Предоставление другой сетевой услугой# GUGiK#
+Wysyłka na wskazany adres e-mail#|Sent to the e-mail address given#|Versand an die angegebene E-Mail-Adresse#|Надсилання на вказаний e-mail#|Отправка на указанный e-mail#
+Inny adres wysyłki|Other mailing address|Andere Versandadresse|Інша адреса надсилання|Другой адрес отправки
+Wypełnij tylko, jeśli zaznaczyłeś inny adres|Fill in only if you ticked another address|Nur ausfüllen, wenn du eine andere Adresse angekreuzt hast|Заповніть лише якщо позначили іншу адресу|Заполните, только если отметили другой адрес
+Inny sposób odbioru:#|Other way of collection:#|Andere Art der Abholung:#|Інший спосіб отримання:#|Другой способ получения:#
+Inny sposób odbioru: jaki|Other way of collection: which|Andere Art der Abholung: welche|Інший спосіб отримання: який|Другой способ получения: какой
+Wypełnij tylko, jeśli go zaznaczyłeś|Fill in only if you ticked it|Nur ausfüllen, wenn du es angekreuzt hast|Заповніть лише якщо його позначили|Заполните, только если его отметили
+Dodatkowe wyjaśnienia i uwagi|Additional explanations and remarks|Weitere Erläuterungen und Anmerkungen|Додаткові пояснення й зауваження|Дополнительные пояснения и замечания
+Imię i nazwisko oraz podpis|First and last name and signature|Vor- und Nachname sowie Unterschrift|Ім’я, прізвище та підпис|Имя, фамилия и подпись
+Imię i nazwisko drukiem, a podpis długopisem po wydrukowaniu|Your name in print, and the signature with a pen after printing|Name in Druckschrift, Unterschrift mit Kugelschreiber nach dem Ausdrucken|Ім’я та прізвище друкованими літерами, а підпис ручкою після роздрукування|Имя и фамилия печатными буквами, а подпись ручкой после распечатки
+Wektorowa|Vector|Vektor|Векторна|Векторная
+Rastrowa, w formacie|Raster, in the format|Raster, im Format|Растрова, у форматі|Растровая, в формате
+GeoTIFF|GeoTIFF|GeoTIFF|GeoTIFF|GeoTIFF
+Innym|Other|Anderem|Іншому|Другом
+Inny format: jaki|Other format: which|Anderes Format: welches|Інший формат: який|Другой формат: какой
+Drukowana|Printed|Gedruckt|Друкована|Печатная
+Ploterowy wydruk kolorowy|Colour plotter print|Farbiger Plotterdruck|Кольоровий плотерний друк|Цветная плоттерная печать
+Ploterowy wydruk czarno-biały|Black-and-white plotter print|Schwarz-weißer Plotterdruck|Чорно-білий плотерний друк|Чёрно-белая плоттерная печать
+Druk poligraficzny|Offset print|Offsetdruck|Поліграфічний друк|Полиграфическая печать
+Jednostki podziału terytorialnego|Administrative units|Verwaltungseinheiten|Одиниці територіального поділу|Единицы территориального деления
+Dane szczegółowe o obszarze|Details of the area|Genaue Angaben zum Gebiet|Детальні дані про ділянку|Подробные данные об участке
+Numery działek i obręb, godło mapy albo współrzędne|Plot numbers and cadastral district, map sheet number or coordinates|Flurstücksnummern und Katasterbezirk, Kartenblattnummer oder Koordinaten|Номери ділянок і кадастровий округ, номер аркуша мапи або координати|Номера участков и кадастровый округ, номер листа карты или координаты
+Obszar określony w załączniku|Area shown in the attachment|In der Anlage bezeichnetes Gebiet|Територія, вказана в додатку|Территория, указанная в приложении
+Godło arkusza mapy|Map sheet number|Kartenblattnummer|Номер аркуша мапи|Номер листа карты
+Współrzędne wielokąta (poligonu) w układzie współrzędnych|Coordinates of a polygon in the coordinate system|Koordinaten des Polygons im Koordinatensystem|Координати багатокутника (полігона) в системі координат|Координаты многоугольника (полигона) в системе координат
+Graficznym|Graphic|Grafisch|Графічному|Графическом
+Wektorowym, w układzie współrzędnych|Vector, in the coordinate system|Vektor, im Koordinatensystem|Векторному, у системі координат|Векторном, в системе координат
+Inny układ współrzędnych: jaki|Other coordinate system: which|Anderes Koordinatensystem: welches|Інша система координат: яка|Другая система координат: какая
+Mapa sozologiczna, PL-#|Environmental map, PL-#|Umweltkarte, PL-#|Созологічна карта, PL-#|Созологическая карта, PL-#
+W skali #:# #, PL-#|At scale #:# #, PL-#|Im Maßstab #:# #, PL-#|У масштабі #:# #, PL-#|В масштабе #:# #, PL-#
+Mapa hydrograficzna, PL-#|Hydrographic map, PL-#|Hydrografische Karte, PL-#|Гідрографічна карта, PL-#|Гидрографическая карта, PL-#
+W skali #:# #, #|At scale #:# #, #|Im Maßstab #:# #, #|У масштабі #:# #, #|В масштабе #:# #, #
+Mapa hydrograficzna, #|Hydrographic map, #|Hydrografische Karte, #|Гідрографічна карта, #|Гидрографическая карта, #
+Mapa glebowo-rolnicza|Soil and agriculture map|Boden- und Landwirtschaftskarte|Ґрунтово-сільськогосподарська карта|Почвенно-сельскохозяйственная карта
+Inna mapa: jaka|Other map: which|Andere Karte: welche|Інша карта: яка|Другая карта: какая
+Wypełnij tylko, jeśli ją zaznaczyłeś|Fill in only if you ticked it|Nur ausfüllen, wenn du sie angekreuzt hast|Заповніть лише якщо її позначили|Заполните, только если её отметили
+W skali #:# #, PL-UTM|At scale #:# #, PL-UTM|Im Maßstab #:# #, PL-UTM|У масштабі #:# #, PL-UTM|В масштабе #:# #, PL-UTM
+W skali #:# #, GUGiK#|At scale #:# #, GUGiK#|Im Maßstab #:# #, GUGiK#|У масштабі #:# #, GUGiK#|В масштабе #:# #, GUGiK#
+Mapy tyflologiczne|Tactile maps|Tastkarten|Тифлологічні карти|Тифлологические карты
+Elektroniczna (udostępnienie nieodpłatne)|Electronic (free of charge)|Elektronisch (kostenlos)|Електронна (безоплатно)|Электронная (бесплатно)
+Jednostki podziału terytorialnego kraju|Administrative units of the country|Verwaltungseinheiten des Landes|Одиниці територіального поділу країни|Единицы территориального деления страны
+Kompozycja barwna: RGB/BW CIR|Colour composition: RGB/BW CIR|Farbzusammensetzung: RGB/BW CIR|Кольорова композиція: RGB/BW CIR|Цветовая композиция: RGB/BW CIR
+Rok lub lata wykonania zdjęć|Year or years the photos were taken|Jahr oder Jahre der Aufnahmen|Рік або роки знімання|Год или годы съёмки
+Wpisz, z których lat chcesz zdjęcia|Write from which years you want the photos|Schreibe, aus welchen Jahren du Bilder willst|Впишіть, за які роки хочете знімки|Впишите, за какие годы хотите снимки
+Aerotriangulacja|Aerotriangulation|Aerotriangulation|Аеротріангуляція|Аэротриангуляция
+Pojedynczym|Single|Einzeln|Одиночному|Одиночном
+Stereoskopowym|Stereoscopic|Stereoskopisch|Стереоскопічному|Стереоскопическом
+Dokument wchodzący w skład operatu technicznego|Document from the technical survey file|Dokument aus der technischen Vermessungsakte|Документ зі складу технічної справи|Документ из состава технического дела
+Elektroniczna|Electronic|Elektronisch|Електронна|Электронная
+Inne niewymienione|Other, not listed|Andere, nicht genannte|Інші, не вказані|Другие, не указанные
+Drukowana Liczba egzemplarzy|Printed Number of copies|Gedruckt Anzahl der Exemplare|Друкована Кількість примірників|Печатная Количество экземпляров
+Ile wydruków chcesz dostać|How many printouts you want|Wie viele Ausdrucke du möchtest|Скільки роздруківок хочете отримати|Сколько распечаток хотите получить
+Starosta powiatu, w którym leży działka|The starost of the county where the plot is|Der Landrat (starosta) des Kreises, in dem das Grundstück liegt|Староста повіту, у якому лежить ділянка|Староста повята, в котором лежит участок
+W dużym mieście prezydent miasta|In a big city, the mayor|In einer Großstadt der Stadtpräsident|У великому місті – президент міста|В большом городе – президент города
+Mapa zasadnicza lub mapa ewidencji gruntów i budynków|Base map or land register map|Grundkarte oder Katasterkarte|Базова карта або кадастрова карта|Базовая карта или кадастровая карта
+Raporty tworzone na podstawie bazy danych EGiB#|Reports from the EGiB# database|Berichte aus der EGiB-Datenbank#|Звіти на основі бази даних EGiB#|Отчёты на основе базы данных EGiB#
+Baza danych ewidencji gruntów i budynków (EGiB)#|Land and building register database (EGiB)#|Datenbank des Katasters (EGiB)#|База даних земельного кадастру (EGiB)#|База данных земельного кадастра (EGiB)#
+Baza danych geodezyjnej ewidencji sieci uzbrojenia terenu (GESUT)#|Database of utility networks (GESUT)#|Datenbank der Versorgungsnetze (GESUT)#|База даних інженерних мереж (GESUT)#|База данных инженерных сетей (GESUT)#
+Baza danych obiektów topograficznych o szczegółowości zapewniającej tworzenie…|Database of topographic objects detailed enough to create…|Datenbank topografischer Objekte, detailliert genug für…|База даних топографічних об’єктів з деталізацією, що дає змогу створювати…|База данных топографических объектов с детализацией, позволяющей создавать…
+Dla potrzeb własnych niezwiązanych z działalnością gospodarczą, bez prawa…|For your own needs, not for business, without the right…|Für eigene Zwecke ohne Gewerbe, ohne Recht…|Для власних потреб, не пов’язаних з бізнесом, без права…|Для собственных нужд, не связанных с бизнесом, без права…
+W celu kolejnego udostępnienia zbiorów danych dotyczących sieci uzbrojenia…|For another release of data sets on utility networks…|Für die weitere Bereitstellung von Daten zu Versorgungsnetzen…|Для наступного надання даних про інженерні мережі…|Для следующего предоставления данных об инженерных сетях…
+W celu pierwszego udostępnienia zbiorów danych dotyczących sieci uzbrojenia…|For the first release of data sets on utility networks…|Für die erste Bereitstellung von Daten zu Versorgungsnetzen…|Для першого надання даних про інженерні мережі…|Для первого предоставления данных об инженерных сетях…
+Udostępnienie materiałów na nośniku danych elektronicznych|Materials on an electronic data carrier|Materialien auf einem elektronischen Datenträger|Надання матеріалів на електронному носії|Предоставление материалов на электронном носителе
+Udostępnienie inną usługą sieciową# organu# nośniku danych elektronicznych|Another network service# of the authority# electronic data carrier|Anderer Netzdienst# der Behörde# elektronischer Datenträger|Надання іншою мережевою послугою# органу# електронний носій|Предоставление другой сетевой услугой# органа# электронный носитель
+Wysyłka na wskazany adres e-mail|Sent to the e-mail address given|Versand an die angegebene E-Mail-Adresse|Надсилання на вказаний e-mail|Отправка на указанный e-mail
+Rodzaj mapy|Type of map|Art der Karte|Вид карти|Вид карты
+Mapa zasadnicza pokazuje też sieci i zabudowę, ewidencyjna granice działek|The base map also shows utilities and buildings, the register map shows plot boundaries|Die Grundkarte zeigt auch Leitungen und Bebauung, die Katasterkarte Grundstücksgrenzen|Базова карта показує також мережі й забудову, кадастрова – межі ділянок|Базовая карта показывает также сети и застройку, кадастровая – границы участков
+Mapa zasadnicza|Base map|Grundkarte|Базова карта|Базовая карта
+Mapa ewidencji gruntów i budynków|Land register map|Katasterkarte|Карта земельного кадастру|Карта земельного кадастра
+Postać mapy|Form of the map|Form der Karte|Форма карти|Форма карты
+Zaznacz, jak chcesz dostać mapę|Tick how you want to get the map|Kreuze an, wie du die Karte bekommen willst|Позначте, як хочете отримати карту|Отметьте, как хотите получить карту
+Rastrowa|Raster|Raster|Растрова|Растровая
+Skala mapy|Scale of the map|Maßstab der Karte|Масштаб карти|Масштаб карты
+Dla działki w mieście zwykle #:#, na wsi #:#|For a plot in a town usually #:#, in the country #:#|Für ein Grundstück in der Stadt meist #:#, auf dem Land #:#|Для ділянки в місті зазвичай #:#, у селі #:#|Для участка в городе обычно #:#, в деревне #:#
+Format wydruku|Print format|Druckformat|Формат роздруківки|Формат распечатки
+Tylko dla mapy drukowanej|Only for a printed map|Nur für die gedruckte Karte|Лише для друкованої карти|Только для печатной карты
+Kolorystyka wydruku|Print colours|Druckfarben|Кольори роздруківки|Цвета распечатки
+Czarno-biała|Black and white|Schwarz-weiß|Чорно-біла|Чёрно-белая
+Kolorowa|Colour|Farbig|Кольорова|Цветная
+Pełny zbiór danych (przedmiotowe i podmiotowe)#|Full data set (objects and people)#|Voller Datensatz (Objekte und Personen)#|Повний набір даних (про об’єкти й суб’єктів)#|Полный набор данных (об объектах и субъектах)#
+Dane przedmiotowe (geometryczne i opisowe)#|Object data (geometric and descriptive)#|Objektdaten (geometrisch und beschreibend)#|Дані про об’єкти (геометричні й описові)#|Данные об объектах (геометрические и описательные)#
+Działki ewidencyjne|Cadastral plots|Flurstücke|Кадастрові ділянки|Кадастровые участки
+Pełna informacja|Full information|Volle Angaben|Повна інформація|Полная информация
+Podmioty wykazane w EGiB#|Entities shown in EGiB#|Im EGiB geführte Personen#|Суб’єкти, вказані в EGiB#|Субъекты, указанные в EGiB#
+Lokale|Units (flats)|Wohnungen und Räume|Приміщення|Помещения
+Dane przedmiotowe (tylko geometryczne)|Object data (geometric only)|Objektdaten (nur geometrisch)|Дані про об’єкти (лише геометричні)|Данные об объектах (только геометрические)
+Tylko dane opisowe|Descriptive data only|Nur beschreibende Daten|Лише описові дані|Только описательные данные
+Punkty graniczne|Boundary points|Grenzpunkte|Межові точки|Межевые точки
+Dane przedmiotowe (tylko opisowe)#|Object data (descriptive only)#|Objektdaten (nur beschreibend)#|Дані про об’єкти (лише описові)#|Данные об объектах (только описательные)#
+Tylko dane geometryczne|Geometric data only|Nur geometrische Daten|Лише геометричні дані|Только геометрические данные
+Kontury użytków gruntowych|Land use contours|Nutzungsflächen|Контури угідь|Контуры угодий
+Budynki|Buildings|Gebäude|Будівлі|Здания
+Kontury klasyfikacyjne|Classification contours|Bodenklassenflächen|Класифікаційні контури|Классификационные контуры
+Inne obiekty EGiB|Other EGiB objects|Andere EGiB-Objekte|Інші об’єкти EGiB|Другие объекты EGiB
+Tylko dane geometryczne ewidencji gruntów i budynków zawierającego dane…|Only geometric data of the register containing data…|Nur geometrische Daten des Katasters mit Daten…|Лише геометричні дані кадастру, що містить дані…|Только геометрические данные кадастра, содержащего данные…
+Jest właścicielem, osobą lub jednostką organizacyjną władającą gruntami,…|Is the owner, person or unit holding the land,…|Ist Eigentümer, Person oder Einrichtung im Besitz des Grundstücks,…|Є власником, особою або організацією, що володіє землею,…|Является собственником, лицом или организацией, владеющей землёй,…
+Jest organem administracji publicznej albo podmiotem niebędącym organem…|Is a public authority or an entity that is not an authority…|Ist eine Behörde oder eine Stelle, die keine Behörde ist…|Є органом публічної адміністрації або суб’єктом, що не є органом…|Является органом публичной администрации или субъектом, не являющимся органом…
+Jest operatorem sieci w rozumieniu ustawy z dnia # maja # r. o wspieraniu…|Is a network operator under the act of # May # on supporting…|Ist Netzbetreiber nach dem Gesetz vom #. Mai # über die Förderung…|Є оператором мережі за законом від # травня # про підтримку…|Является оператором сети по закону от # мая # о поддержке…
+Jest operatorem systemu przesyłowego, systemu dystrybucyjnego oraz systemu…|Is an operator of a transmission, distribution or…|Ist Betreiber eines Übertragungs-, Verteilungsnetzes oder…|Є оператором системи передачі, розподільної системи або…|Является оператором системы передачи, распределительной системы или…
+Jest sądem prowadzącym postępowanie, dla którego potrzebne jest uzyskanie…|Is a court in proceedings for which it is necessary to obtain…|Ist ein Gericht in einem Verfahren, für das nötig ist…|Є судом, що веде справу, для якої потрібно отримати…|Является судом, ведущим дело, для которого нужно получить…
+Ma interes prawny w dostępie do danych objętych wnioskiem, wynikający w związku…|Has a legal interest in access to the data, resulting in connection…|Hat ein rechtliches Interesse am Zugang zu den Daten im Zusammenhang…|Має правовий інтерес у доступі до даних, що випливає у зв’язку…|Имеет правовой интерес в доступе к данным, вытекающий в связи…
+Interes prawny: w związku z czym|Legal interest: in connection with what|Rechtliches Interesse: im Zusammenhang womit|Правовий інтерес: у зв’язку з чим|Правовой интерес: в связи с чем
+Opisz sprawę, do której potrzebujesz tych danych|Describe the case you need the data for|Beschreibe die Sache, für die du die Daten brauchst|Опишіть справу, для якої вам потрібні ці дані|Опишите дело, для которого вам нужны эти данные
+Interes prawny: z czego wynika|Legal interest: what it results from|Rechtliches Interesse: woraus es folgt|Правовий інтерес: з чого випливає|Правовой интерес: из чего вытекает
+Podaj przepis albo dokument, np. artykuł ustawy lub postanowienie sądu|Give a provision or document, e.g. an article of an act or a court decision|Gib eine Vorschrift oder ein Dokument an, z. B. einen Gesetzesartikel oder Gerichtsbeschluss|Вкажіть норму або документ, напр. статтю закону чи ухвалу суду|Укажите норму или документ, напр. статью закона или определение суда
+Pełny zbiór danych|Full data set|Voller Datensatz|Повний набір даних|Полный набор данных
+Wybrany zbiór danych GESUT (klasa obiektów)|Selected GESUT data set (object class)|Ausgewählter GESUT-Datensatz (Objektklasse)|Вибраний набір даних GESUT (клас об’єктів)|Выбранный набор данных GESUT (класс объектов)
+Sieć wodociągowa|Water supply network|Wasserleitungsnetz|Водопровідна мережа|Водопроводная сеть
+Sieć kanalizacyjna|Sewage network|Kanalnetz|Каналізаційна мережа|Канализационная сеть
+Sieć telekomunikacyjna|Telecommunications network|Telekommunikationsnetz|Телекомунікаційна мережа|Телекоммуникационная сеть
+Sieć specjalna|Special network|Sondernetz|Спеціальна мережа|Специальная сеть
+Sieć elektroenergetyczna|Power network|Stromnetz|Електрична мережа|Электрическая сеть
+Sieć niezidentyfikowana|Unidentified network|Nicht identifiziertes Netz|Неідентифікована мережа|Неидентифицированная сеть
+Sieć gazowa|Gas network|Gasnetz|Газова мережа|Газовая сеть
+Urządzenia towarzyszące liniowe|Linear accompanying devices|Lineare Begleitanlagen|Супутні лінійні споруди|Сопутствующие линейные сооружения
+Sieć ciepłownicza|Heating network|Fernwärmenetz|Теплова мережа|Тепловая сеть
+Inne urządzenia towarzyszące Dane wnioskiem szczegółowe określające położenie…|Other accompanying devices; details of the area covered by the application…|Andere Begleitanlagen; genaue Angaben zur Lage…|Інші супутні пристрої; детальні дані про розташування…|Другие сопутствующие устройства; подробные данные о расположении…
+Wybrany zbiór danych BDOT# (kategoria)|Selected BDOT# data set (category)|Ausgewählter BDOT-Datensatz# (Kategorie)|Вибраний набір даних BDOT# (категорія)|Выбранный набор данных BDOT# (категория)
+Budynki niewykazane w ewidencji gruntów i budynków oraz obiekty budowlane…|Buildings not shown in the land register and structures…|Nicht im Kataster geführte Gebäude und Bauwerke…|Будівлі, не вказані в земельному кадастрі, та споруди…|Здания, не указанные в земельном кадастре, и сооружения…
+Zagospodarowanie terenu|Land development|Geländegestaltung|Облаштування території|Благоустройство территории
+Sport i rekreacja|Sport and recreation|Sport und Erholung|Спорт і відпочинок|Спорт и отдых
+Ogrodzenia|Fences|Zäune|Огорожі|Ограждения
+Wody|Waters|Gewässer|Води|Воды
+Komunikacja|Transport|Verkehr|Транспорт|Транспорт
+Rzeźba terenu określające położenie obszaru objętego wnioskiem|Terrain relief of the area covered by the application|Relief des beantragten Gebiets|Рельєф території, якої стосується заява|Рельеф территории, которой касается заявление
+Postać dokumentu|Form of the document|Form des Dokuments|Форма документа|Форма документа
+Zaznacz, jak chcesz go dostać|Tick how you want to get it|Kreuze an, wie du es bekommen willst|Позначте, як хочете його отримати|Отметьте, как хотите его получить
+drukowana|printed|gedruckt|друкована|печатная
+Gruntów|Land|Grundstücke|Земель|Земель
+W pełnym zakresie|In full|In vollem Umfang|У повному обсязі|В полном объёме
+Budynków|Buildings|Gebäude|Будівель|Зданий
+Lokali|Units (flats)|Wohnungen und Räume|Приміщень|Помещений
+Działek ewidencyjnych|Cadastral plots|Flurstücke|Кадастрових ділянок|Кадастровых участков
+Podmiotów EGiB#, #|EGiB entities#, #|Personen im EGiB#, #|Суб’єктів EGiB#, #|Субъектов EGiB#, #
+Bez danych osobowych|Without personal data|Ohne personenbezogene Daten|Без персональних даних|Без персональных данных
+Jednostki podziału terytorialnego kraju jednostki podziału kraju dla celów EGiB…|Administrative units of the country, units for the EGiB division…|Verwaltungseinheiten des Landes, Einheiten für EGiB…|Одиниці територіального поділу країни, одиниці поділу для EGiB…|Единицы территориального деления страны, единицы деления для EGiB…
+jednostki podziału kraju dla celów EGiB # (jednostki ewid., obręby ewid.)|units of the country's division for EGiB # (register units, cadastral districts)|Einheiten für EGiB # (Katastereinheiten, Katasterbezirke)|одиниці поділу країни для EGiB # (кадастрові одиниці, кадастрові округи)|единицы деления страны для EGiB # (кадастровые единицы, кадастровые округа)
+Drukowana egzemplarzy|Printed, copies|Gedruckt, Exemplare|Друкована, примірників|Печатная, экземпляров
+W wielu województwach wnioski przyjmuje wojewódzki ośrodek dokumentacji geodezyjnej|In many voivodeships applications are accepted by the regional survey documentation centre|In vielen Woiwodschaften nimmt die Vermessungsdokumentationsstelle die Anträge an|У багатьох воєводствах заяви приймає воєводський центр геодезичної документації|Во многих воеводствах заявления принимает воеводский центр геодезической документации
+Mapa topograficzna w skali #:# #, PL-UTM|Topographic map at scale #:# #, PL-UTM|Topografische Karte im Maßstab #:# #, PL-UTM|Топографічна карта в масштабі #:# #, PL-UTM|Топографическая карта в масштабе #:# #, PL-UTM
+Jednostki podziału terytorialnego kraju lub podziału dla celów EGiB#|Administrative units of the country or of the EGiB division#|Verwaltungseinheiten des Landes oder Einheiten für EGiB#|Одиниці територіального поділу країни або поділу для EGiB#|Единицы территориального деления страны или деления для EGiB#
+Lub podziału dla celów EGiB#|Or of the EGiB division#|Oder Einheiten für EGiB#|Або поділу для EGiB#|Или деления для EGiB#
+W skali #:#|At scale #:#|Im Maßstab #:#|У масштабі #:#|В масштабе #:#
+W skali #:# #|At scale #:# #|Im Maßstab #:# #|У масштабі #:# #|В масштабе #:# #
+Wektorowym w układzie współrzędnych|Vector in the coordinate system|Vektor im Koordinatensystem|Векторному в системі координат|Векторном в системе координат
+W celu prowadzenia badań naukowych / prac rozwojowych|For scientific research / development work|Für wissenschaftliche Forschung / Entwicklungsarbeiten|Для наукових досліджень / розробок|Для научных исследований / разработок
+Inny: sieciowa udostępniania#|Other: network download service#|Andere: Netzdienst zur Bereitstellung#|Інший: мережева послуга надання#|Другой: сетевая услуга предоставления#
+Udostępnienie materiałów na nośniku danych elektronicznych dostarczonym przez|Materials on an electronic data carrier supplied by|Materialien auf einem Datenträger, bereitgestellt von|Надання матеріалів на електронному носії, наданому|Предоставление материалов на электронном носителе, предоставленном
+Elektronicznych dostarczonym przez|electronic, supplied by|elektronischen, bereitgestellt von|електронних, наданому|электронных, предоставленном
+Udostępnienie inną usługą sieciową# organu#|Another network service# of the authority#|Anderer Netzdienst# der Behörde#|Надання іншою мережевою послугою# органу#|Предоставление другой сетевой услугой# органа#
+Osoba wpisuje PESEL, firma REGON|A person enters PESEL, a company REGON|Eine Person trägt PESEL ein, eine Firma REGON|Особа вписує PESEL, фірма – REGON|Человек вписывает PESEL, фирма – REGON
+Wypis z rejestru gruntów#, #|Extract from the land register#, #|Auszug aus dem Grundstücksregister#, #|Витяг з реєстру земель#, #|Выписка из реестра земель#, #
+Wypis z kartoteki budynków#, #|Extract from the building file#, #|Auszug aus der Gebäudekartei#, #|Витяг з картотеки будівель#, #|Выписка из картотеки зданий#, #
+Wypis z rejestru gruntów oraz wyrys z mapy ewidencyjnej#, #|Extract from the land register with a map extract#, #|Auszug aus dem Grundstücksregister mit Kartenauszug#, #|Витяг з реєстру земель і викопіювання з кадастрової карти#, #|Выписка из реестра земель и выкопировка из кадастровой карты#, #
+Wypis z kartoteki lokali#, #|Extract from the unit file#, #|Auszug aus der Wohnungskartei#, #|Витяг з картотеки приміщень#, #|Выписка из картотеки помещений#, #
+Wyrys z mapy ewidencyjnej|Map extract from the register map|Auszug aus der Katasterkarte|Викопіювання з кадастрової карти|Выкопировка из кадастровой карты
+Wypis z rejestru budynków#, #|Extract from the building register#, #|Auszug aus dem Gebäuderegister#, #|Витяг з реєстру будівель#, #|Выписка из реестра зданий#, #
+Uproszczony wypis z rejestru gruntów#, #|Simplified extract from the land register#, #|Vereinfachter Auszug aus dem Grundstücksregister#, #|Спрощений витяг з реєстру земель#, #|Упрощённая выписка из реестра земель#, #
+Wypis z rejestru lokali#, #|Extract from the unit register#, #|Auszug aus dem Wohnungsregister#, #|Витяг з реєстру приміщень#, #|Выписка из реестра помещений#, #
+Wypis z rejestru gruntów bez danych osobowych|Extract from the land register without personal data|Auszug aus dem Grundstücksregister ohne personenbezogene Daten|Витяг з реєстру земель без персональних даних|Выписка из реестра земель без персональных данных
+Wypis z wykazu działek ewidencyjnych#|Extract from the list of cadastral plots#|Auszug aus dem Flurstücksverzeichnis#|Витяг з переліку кадастрових ділянок#|Выписка из перечня кадастровых участков#
+Wypis z wykazu podmiotów#, #|Extract from the list of entities#, #|Auszug aus dem Personenverzeichnis#, #|Витяг з переліку суб’єктів#, #|Выписка из перечня субъектов#, #
+Powiat, w którym leży nieruchomość|The county where the property is|Der Kreis, in dem die Immobilie liegt|Повіт, у якому розташована нерухомість|Повят, в котором находится недвижимость
+Numer jednostki rejestrowej|Register unit number|Nummer der Registereinheit|Номер реєстрової одиниці|Номер регистровой единицы
+Wystarczy jeden z numerów po tej stronie|One of the numbers on this side is enough|Eine der Nummern auf dieser Seite reicht|Достатньо одного з номерів на цьому боці|Достаточно одного из номеров на этой стороне
+Jeśli go nie znasz, zostaw puste|If you do not know it, leave it empty|Wenn du sie nicht kennst, lass das Feld leer|Якщо його не знаєте, залиште порожнім|Если его не знаете, оставьте пустым
+Gmina, w której leży nieruchomość|The municipality where the property is|Die Gemeinde, in der die Immobilie liegt|Гміна, у якій розташована нерухомість|Гмина, в которой находится недвижимость
+Numery działek|Plot numbers|Flurstücksnummern|Номери ділянок|Номера участков
+Część gminy w ewidencji, np|Part of the municipality in the register, e.g|Teil der Gemeinde im Kataster, z. B|Частина гміни в кадастрі, напр|Часть гмины в кадастре, напр
+„# Łąki”|“# Łąki”|„# Łąki“|«# Łąki»|«# Łąki»
+Numery budynków|Building numbers|Gebäudenummern|Номери будівель|Номера зданий
+Wypełnij tylko, jeśli wniosek dotyczy budynku|Fill in only if the application is about a building|Nur ausfüllen, wenn der Antrag ein Gebäude betrifft|Заповніть лише якщо заява стосується будівлі|Заполните, только если заявление касается здания
+Możesz go podać zamiast obrębu|You can give it instead of the cadastral district|Du kannst sie statt des Katasterbezirks angeben|Можете вказати її замість кадастрового округу|Можете указать его вместо кадастрового округа
+Numery lokali|Unit (flat) numbers|Wohnungsnummern|Номери приміщень|Номера помещений
+Wypełnij tylko, jeśli wniosek dotyczy mieszkania|Fill in only if the application is about a flat|Nur ausfüllen, wenn der Antrag eine Wohnung betrifft|Заповніть лише якщо заява стосується квартири|Заполните, только если заявление касается квартиры
+Jeśli go znasz|If you know it|Falls du sie kennst|Якщо його знаєте|Если его знаете
+Ma interes prawny w dostępie do danych objętych wnioskiem, wynikający z#|Has a legal interest in access to the data, resulting from#|Hat ein rechtliches Interesse am Zugang zu den Daten, das sich ergibt aus#|Має правовий інтерес у доступі до даних, що випливає з#|Имеет правовой интерес в доступе к данным, вытекающий из#
+Osoba do kontaktu: e-mail|Contact person: e-mail|Kontaktperson: E-Mail|Контактна особа: e-mail|Контактное лицо: e-mail
+Osoba do kontaktu: telefon|Contact person: phone|Kontaktperson: Telefon|Контактна особа: телефон|Контактное лицо: телефон
+Postać papierowa|Paper form|In Papierform|Паперова форма|Бумажная форма
+Odbiór osobisty w siedzibie organu|Collection in person at the office|Persönliche Abholung im Amt|Особисте отримання в установі|Личное получение в учреждении
+Postać elektroniczna|Electronic form|In elektronischer Form|Електронна форма|Электронная форма
+Inny sposób odbioru|Other way of collection|Andere Art der Abholung|Інший спосіб отримання|Другой способ получения
+Imię i nazwisko albo nazwa wykonawcy|First and last name or company name of the contractor|Vor- und Nachname oder Name des Auftragnehmers|Ім’я та прізвище або назва виконавця|Имя и фамилия или название исполнителя
+Pełna nazwa firmy geodezyjnej albo imię i nazwisko geodety|Full name of the survey company or the surveyor's first and last name|Voller Name der Vermessungsfirma oder Vor- und Nachname des Vermessers|Повна назва геодезичної фірми або ім’я та прізвище геодезиста|Полное название геодезической фирмы или имя и фамилия геодезиста
+Dzień, w którym składasz zgłoszenie|The day you file the notification|Der Tag, an dem du die Meldung einreichst|День, коли подаєте повідомлення|День, когда подаёте уведомление
+Adres wykonawcy|Contractor's address|Adresse des Auftragnehmers|Адреса виконавця|Адрес исполнителя
+Adresat zgłoszenia|Addressee of the notification|Empfänger der Meldung|Адресат повідомлення|Адресат уведомления
+Nazwa i adres starostwa, które prowadzi zasób geodezyjny|Name and address of the county office that keeps the survey records|Name und Adresse der Kreisverwaltung, die die Vermessungsdaten führt|Назва й адреса староства, яке веде геодезичний фонд|Название и адрес староства, которое ведёт геодезический фонд
+Identyfikator wykonawcy|Contractor's identifier|Kennung des Auftragnehmers|Ідентифікатор виконавця|Идентификатор исполнителя
+Firma podaje NIP, geodeta będący biegłym sądowym numer uprawnień|A company gives its NIP, a surveyor acting as a court expert the licence number|Eine Firma gibt die NIP an, ein Vermesser als Gerichtssachverständiger die Zulassungsnummer|Фірма вказує NIP, геодезист, який є судовим експертом, – номер дозволу|Фирма указывает NIP, геодезист, который является судебным экспертом, – номер разрешения
+Na ten adres przyjdzie wynik kontroli|The result of the check will come to this address|An diese Adresse kommt das Prüfergebnis|На цю адресу прийде результат перевірки|На этот адрес придёт результат проверки
+Imię i nazwisko, osoba #|First and last name, person #|Vor- und Nachname, Person #|Ім’я та прізвище, особа #|Имя и фамилия, лицо #
+Osoba, która wykonuje te prace albo nimi kieruje|The person who does or manages this work|Die Person, die diese Arbeiten ausführt oder leitet|Особа, яка виконує ці роботи або керує ними|Человек, который выполняет эти работы или руководит ими
+Numer uprawnień, osoba #|Licence number, person #|Zulassungsnummer, Person #|Номер дозволу, особа #|Номер разрешения, лицо #
+Wpisz numer uprawnień zawodowych albo numer wpisu w centralnym rejestrze|Enter the professional licence number or the number in the central register|Trage die Zulassungsnummer oder die Nummer im zentralen Register ein|Впишіть номер професійного дозволу або номер запису в центральному реєстрі|Впишите номер профессионального разрешения или номер записи в центральном реестре
+Zakres czynności, osoba #|Scope of tasks, person #|Aufgabenbereich, Person #|Обсяг дій, особа #|Объём действий, лицо #
+Co ta osoba robi w tej pracy|What this person does in this job|Was diese Person bei dieser Arbeit macht|Що ця особа робить у цій роботі|Что этот человек делает в этой работе
+Dane kontaktowe, osoba #|Contact details, person #|Kontaktdaten, Person #|Контактні дані, особа #|Контактные данные, лицо #
+Nieobowiązkowe, np. telefon|Optional, e.g. a phone number|Freiwillig, z. B. Telefon|Необов’язково, напр. телефон|Необязательно, напр. телефон
+Obszar: jednostki podziału kraju|Area: administrative units|Gebiet: Verwaltungseinheiten|Територія: одиниці поділу країни|Территория: единицы деления страны
+Zaznacz, jak podajesz położenie obszaru|Tick how you describe the location of the area|Kreuze an, wie du die Lage des Gebiets angibst|Позначте, як указуєте розташування території|Отметьте, как указываете расположение территории
+Można kilka sposobów|You can use several ways|Mehrere Arten sind möglich|Можна кілька способів|Можно несколько способов
+Mapa do celów projektowych|Map for design purposes|Karte für Planungszwecke|Карта для проєктування|Карта для проектирования
+Zaznacz jeden cel pracy|Tick one purpose of the work|Kreuze einen Zweck der Arbeiten an|Позначте одну мету роботи|Отметьте одну цель работы
+Obszar: godło mapy|Area: map sheet number|Gebiet: Kartenblattnummer|Територія: номер аркуша карти|Территория: номер листа карты
+Inwentaryzacja powykonawcza budynku|As-built survey of a building|Bestandsvermessung eines Gebäudes|Виконавче знімання будівлі|Исполнительная съёмка здания
+Obszar: zakres w załączniku|Area: shown in the attachment|Gebiet: in der Anlage|Територія: у додатку|Территория: в приложении
+Obszar: współrzędne wielokąta|Area: polygon coordinates|Gebiet: Koordinaten des Polygons|Територія: координати багатокутника|Территория: координаты многоугольника
+Wznowienie lub wyznaczenie granic działki|Restoring or marking plot boundaries|Wiederherstellung oder Absteckung der Grundstücksgrenzen|Відновлення або винесення меж ділянки|Восстановление или вынос границ участка
+Mapa z projektem podziału nieruchomości|Map with a plan to divide the property|Karte mit Teilungsplan der Immobilie|Карта з проєктом поділу нерухомості|Карта с проектом раздела недвижимости
+Dane szczegółowe o położeniu|Details of the location|Genaue Angaben zur Lage|Детальні дані про розташування|Подробные данные о расположении
+Np. numery działek i obręb, godło mapy albo współrzędne|E.g. plot numbers and cadastral district, map sheet number or coordinates|Z. B. Flurstücksnummern und Katasterbezirk, Kartenblattnummer oder Koordinaten|Напр. номери ділянок і кадастровий округ, номер аркуша карти або координати|Напр. номера участков и кадастровый округ, номер листа карты или координаты
+Projekt scalenia i podziału nieruchomości|Plan to merge and divide property|Zusammenlegungs- und Teilungsplan|Проєкт об’єднання й поділу нерухомості|Проект объединения и раздела недвижимости
+Inna mapa do celów prawnych|Other map for legal purposes|Andere Karte für rechtliche Zwecke|Інша карта для правових цілей|Другая карта для правовых целей
+Projekt scalenia lub wymiany gruntów|Plan to consolidate or exchange land|Plan zur Zusammenlegung oder zum Tausch von Land|Проєкт консолідації або обміну земель|Проект консолидации или обмена земель
+Dokumentacja do rozgraniczenia nieruchomości|Documents for setting property boundaries|Unterlagen zur Grenzfeststellung|Документація для розмежування нерухомості|Документация для разграничения недвижимости
+Inne czynności geodezyjne|Other survey work|Andere Vermessungsarbeiten|Інші геодезичні роботи|Другие геодезические работы
+Szerokość bufora w metrach|Buffer width in metres|Breite des Puffers in Metern|Ширина буфера в метрах|Ширина буфера в метрах
+Nieobowiązkowa|Optional|Freiwillig|Необов’язкова|Необязательна
+O ile metrów powiększyć obszar|By how many metres to enlarge the area|Um wie viele Meter das Gebiet erweitert werden soll|На скільки метрів збільшити територію|На сколько метров увеличить территорию
+Termin rozpoczęcia prac|Start date of the work|Beginn der Arbeiten|Дата початку робіт|Дата начала работ
+Dzień, miesiąc i rok, np. #-#-#|Day, month and year, e.g. #-#-#|Tag, Monat und Jahr, z. B. #-#-#|День, місяць і рік, напр. #-#-#|День, месяц и год, напр. #-#-#
+Termin przekazania wyników|Date the results will be handed over|Termin der Übergabe der Ergebnisse|Строк передання результатів|Срок передачи результатов
+Najpóźniej rok od rozpoczęcia|No later than a year after the start|Spätestens ein Jahr nach Beginn|Щонайпізніше рік від початку|Не позднее года с начала
+Podpis wykonawcy|Contractor's signature|Unterschrift des Auftragnehmers|Підпис виконавця|Подпись исполнителя
+Tę stronę wypełniasz tylko przy pracach dla Głównego Geodety Kraju|Fill in this page only for work for the Chief National Surveyor|Diese Seite füllst du nur bei Arbeiten für den Obersten Landesvermesser aus|Цю сторінку заповнюєте лише для робіт для Головного геодезиста країни|Эту страницу заполняете только для работ для Главного геодезиста страны
+Zdjęcia lotnicze|Aerial photos|Luftbilder|Аерознімки|Аэроснимки
+Numeryczny model terenu|Digital terrain model|Digitales Geländemodell|Цифрова модель рельєфу|Цифровая модель рельефа
+Np. godło mapy albo współrzędne|E.g. map sheet number or coordinates|Z. B. Kartenblattnummer oder Koordinaten|Напр. номер аркуша карти або координати|Напр. номер листа карты или координаты
+Ortofotomapa|Orthophoto map|Orthofotokarte|Ортофотоплан|Ортофотоплан
+Tę stronę wypełniasz tylko wtedy, gdy zmieniasz wcześniejsze zgłoszenie|Fill in this page only if you change an earlier notification|Diese Seite füllst du nur aus, wenn du eine frühere Meldung änderst|Цю сторінку заповнюєте лише тоді, коли змінюєте попереднє повідомлення|Эту страницу заполняете только если меняете прежнее уведомление
+Identyfikator wcześniejszego zgłoszenia|Identifier of the earlier notification|Kennung der früheren Meldung|Ідентифікатор попереднього повідомлення|Идентификатор прежнего уведомления
+Nadało go starostwo|It was given by the county office|Sie wurde von der Kreisverwaltung vergeben|Його надало староство|Его присвоило староство
+Dzień, w którym składasz uzupełnienie|The day you file the supplement|Der Tag, an dem du die Ergänzung einreichst|День, коли подаєте доповнення|День, когда подаёте дополнение
+Nazwa i adres organu, który dostał pierwsze zgłoszenie|Name and address of the authority that got the first notification|Name und Adresse der Behörde, die die erste Meldung erhielt|Назва й адреса органу, який отримав перше повідомлення|Название и адрес органа, который получил первое уведомление
+Zmiana: większy obszar|Change: larger area|Änderung: größeres Gebiet|Зміна: більша територія|Изменение: большая территория
+Zaznacz, jeśli zgłaszasz właśnie tę zmianę|Tick if this is the change you report|Kreuze an, wenn du genau diese Änderung meldest|Позначте, якщо повідомляєте саме про цю зміну|Отметьте, если сообщаете именно об этом изменении
+Zmiana: późniejszy termin|Change: later date|Änderung: späterer Termin|Зміна: пізніший строк|Изменение: более поздний срок
+Nowy termin przekazania wyników|New date for handing over the results|Neuer Termin der Übergabe der Ergebnisse|Новий строк передання результатів|Новый срок передачи результатов
+Zmiana: nowy kierownik prac|Change: new manager of the work|Änderung: neuer Leiter der Arbeiten|Зміна: новий керівник робіт|Изменение: новый руководитель работ
+Zmiana: dodatkowe prace przy granicach działek|Change: additional work on plot boundaries|Änderung: zusätzliche Arbeiten an Grundstücksgrenzen|Зміна: додаткові роботи з межами ділянок|Изменение: дополнительные работы с границами участков
+Numer identyfikacyjny podmiotu zagranicznego EU#|Identification number of the foreign entity EU#|Identifikationsnummer der ausländischen Einrichtung EU#|Ідентифікаційний номер іноземного суб’єкта EU#|Идентификационный номер иностранной организации EU#
+Kolejny nr egz./ogółem liczba egzemplarzy|Copy number/total number of copies|Nr. des Exemplars/Gesamtzahl der Exemplare|№ примірника/загальна кількість примірників|№ экземпляра/общее количество экземпляров
+Adresat: Twój urząd skarbowy|Addressee: your tax office|Empfänger: dein Finanzamt|Адресат: ваша податкова|Адресат: ваша налоговая
+Zaznacz, jeśli zawiadomienie idzie do urzędu właściwego dla Ciebie|Tick if the notification goes to the office responsible for you|Kreuze an, wenn die Mitteilung an das für dich zuständige Amt geht|Позначте, якщо повідомлення йде до відповідної для вас установи|Отметьте, если уведомление идёт в ваше учреждение
+Adresat: urząd dla zagranicy|Addressee: office for foreign cases|Empfänger: Amt für das Ausland|Адресат: установа для закордону|Адресат: учреждение для заграницы
+Zaznacz, jeśli podatnik ma siedzibę lub mieszka za granicą|Tick if the taxpayer is based or lives abroad|Kreuze an, wenn der Steuerpflichtige seinen Sitz oder Wohnort im Ausland hat|Позначте, якщо платник розташований або живе за кордоном|Отметьте, если плательщик находится или живёт за границей
+Naczelnik Drugiego Urzędu Skarbowego|Head of the Second Tax Office (Drugi Urząd Skarbowy)|Leiter des Zweiten Finanzamts (Drugi Urząd Skarbowy)|Начальник Другої податкової (Drugi Urząd Skarbowy)|Начальник Второй налоговой (Drugi Urząd Skarbowy)
+Podmiot niebędący osobą fizyczną|Entity that is not a natural person|Einrichtung, die keine natürliche Person ist|Суб’єкт, який не є фізичною особою|Организация, не являющаяся физическим лицом
+Numer i seria paszportu lub innego dokumentu potwierdzającego tożsamość lub…|Number and series of the passport or another document confirming identity or…|Nummer und Serie des Passes oder eines anderen Ausweisdokuments oder…|Номер і серія паспорта або іншого документа, що посвідчує особу, або…|Номер и серия паспорта или другого удостоверения личности или…
+Oś wiadczam, żezdniem|I declare that as of|Ich erkläre, dass ab dem|Заявляю, що з дня|Заявляю, что с
+Numery zmienionych pozycji|Numbers of the changed items|Nummern der geänderten Positionen|Номери змінених позицій|Номера изменённых позиций
+Stanowisko/Funkcja #|Position/Function #|Stelle/Funktion #|Посада/Функція #|Должность/Функция #
+Uwierzytelnienie odpisu zawiadomienia o zmianie lub odwołaniu, pełnomocnictwa…|Certification of a copy of the notice of change or withdrawal of the power of attorney…|Beglaubigung der Abschrift der Mitteilung über Änderung oder Widerruf der Vollmacht…|Засвідчення копії повідомлення про зміну або відкликання довіреності…|Заверение копии уведомления об изменении или отзыве доверенности…
+Podpis pełnomocnika będącego adwokatem, radcą prawnym lub doradcą podatkowym…|Signature of the representative who is an advocate, legal counsel or tax adviser…|Unterschrift des Bevollmächtigten, der Anwalt, Rechtsberater oder Steuerberater ist…|Підпис представника, який є адвокатом, юрисконсультом або податковим консультантом…|Подпись представителя, который является адвокатом, юрисконсультом или налоговым консультантом…
+Data uwierzytelnienia odpisu zawiadomienia|Date the copy of the notice was certified|Datum der Beglaubigung der Abschrift|Дата засвідчення копії повідомлення|Дата заверения копии уведомления
+Zaznacz, jeśli pełnomocnictwo idzie do urzędu właściwego dla Ciebie|Tick if the power of attorney goes to the office responsible for you|Kreuze an, wenn die Vollmacht an das für dich zuständige Amt geht|Позначте, якщо довіреність іде до відповідної для вас установи|Отметьте, если доверенность идёт в ваше учреждение
+Urząd skarbowy, do którego jest adresowana informacja|Tax office the information is addressed to|Finanzamt, an das die Angaben gerichtet sind|Податкова, якій адресовано інформацію|Налоговая, которой адресованы сведения
+Złożenie informacji|Filing the information|Abgabe der Angaben|Подання інформації|Подача сведений
+Aktualizacja informacji|Updating the information|Aktualisierung der Angaben|Оновлення інформації|Обновление сведений
+Zaznacz, jeśli zmieniasz dane podane wcześniej|Tick if you change data given earlier|Kreuze an, wenn du früher gemachte Angaben änderst|Позначте, якщо змінюєте раніше вказані дані|Отметьте, если меняете ранее указанные данные
+Nazwa pełna* / Nazwisko, pierwsze imię, data urodzenia|Full name* / Last name, first given name, date of birth|Voller Name* / Nachname, erster Vorname, Geburtsdatum|Повна назва* / Прізвище, перше ім’я, дата народження|Полное название* / Фамилия, первое имя, дата рождения
